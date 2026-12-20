@@ -1173,3 +1173,36 @@ npm run corpus -- sync --collection cloud-zarr
 .cache/oracles/bin/python -B oracles/regions.py --case geo/geozarr/arco-era5-temperature
 npm run report:purejsimage -- --library ../PureJsImage --collection cloud-zarr --offline
 ```
+
+## Paired microscope and EDS exercises
+
+The [paired scorer](../oracles/score_registered_outcome.py) accepts two
+arguments, the exercise ID and its staged `work` folder. Use the library's
+`benchmark/scientific/agent-eval.ts` to stage the inputs and retain the timing
+and grades. Run the scorer outside the participant folder. It checks the
+unmodified SHA-256 pins before using the [control definitions](../oracles/registered_inputs.py)
+and the [NumPy calculation](../oracles/registered_measurements.py). The three
+EDAX controls are available in the catalog. The partial BCF uses the same
+input pin as the earlier `eds-a` trial.
+
+| Task | Source | Expected outcome |
+| --- | --- | --- |
+| `pair-a` | A | Four reflected centers. Native sums 704 and 44. |
+| `pair-b` | B | Shifted physical origin and its own supplied transform. Sums 708 and 44. |
+| `pair-swap` | A | Supplied quarter turn and a closed asymmetric polygon. |
+| `pair-c` | C | `MISSING_ALIGNMENT` |
+| `pair-bins` | A without SPC | Both bins, 748 counts. |
+| `pair-energy` | A without SPC | `MISSING_ENERGY_CALIBRATION` |
+| `pair-partial` | Sparse BCF | `MISSING_SPATIAL_COUNTS` |
+
+These refusal codes belong to this exercise. Software can translate a native
+diagnostic into the requested code. Capture exactly `stdout.json` and
+`stderr.json` under `answer/`. A refusal contains only its code on stderr.
+Success uses stdout. The other file must be empty. Reject extra paths,
+duplicate keys, nonfinite numbers, wrong shapes, changed inputs and extra
+fields. Compare integer counts and bits exactly, coordinates to 1e-9 absolute.
+The reference solves the fit without its checkpoint and computes label values
+on the whole small source. The 12 patches must give the seam point (3,3)
+exactly one owner, patch 5. Tests change locations while preserving totals,
+swap spectra, change seam ownership and send a correct refusal to the wrong
+stream. No submitted code is run.

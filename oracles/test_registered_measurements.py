@@ -1,9 +1,14 @@
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 
 import numpy as np
 
 from microanalysis import axis
-from registered_inputs import Input, experiment, polygon
+from registered_inputs import Input, ROOT, acquisition, experiment, polygon
+from score_registered_outcome import (IncorrectRefusal, IncorrectValues, InputChanged, InvalidFormat,
+                                      reference, score)
 from registered_measurements import coefficients, contains, native_region, slices
 
 
@@ -55,3 +60,65 @@ class RegisteredMeasurements(unittest.TestCase):
                                       [True, True, False])
         parts = slices(17, 9, 4, 1)
         self.assertEqual([i for x, left, n in parts for i in range(x+left, x+left+n)], list(range(17)))
+
+class RegisteredOutcomes(unittest.TestCase):
+    def setUp(self):
+        temp = TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.work = Path(temp.name)
+        self.folder = self.work/"input"
+        self.folder.mkdir()
+        answer = self.work/"answer"
+        answer.mkdir()
+        self.out, self.err = answer/"stdout.json", answer/"stderr.json"
+        self.err.write_bytes(b"")
+        catalog = ROOT / "catalog/cases/scientific/scientific-edax-control-a.json"
+        for asset in json.loads(catalog.read_text())["assets"]:
+            digest = asset["sha256"]
+            original = ROOT/"assets/vendored/sha256"/digest[:2]/digest
+            (self.folder/asset["path"]).write_bytes(original.read_bytes())
+        self.expected = reference(acquisition("A", self.folder))
+        self.out.write_text(json.dumps(self.expected))
+
+    def test_independent_intermediate_values(self):
+        self.assertEqual(self.expected["indices"], [7, 8, 12, 13])
+        self.assertEqual(self.expected["totals"], [704, 44])
+        self.assertEqual(self.expected["seamOwner"], 5)
+        self.assertEqual(score("pair-a", self.work)["patches"], 12)
+        # A wrong location with exactly the right sums and a plausible mask must fail.
+        wrong = dict(self.expected, indices=[6, 7, 11, 12], mask=self.expected["mask"][::-1])
+        for changed in [wrong, dict(self.expected, forward=[.5, 0, 0, 0, .5, 0]),
+                        dict(self.expected, seamOwner=0), dict(self.expected, valid=[1]*36),
+                        dict(self.expected, checkpoint=True), dict(self.expected, spectrum=[704., 44.]),
+                        dict(self.expected, imageCenters=self.expected["imageCenters"][::-1]),
+                        dict(self.expected, samples=self.expected["samples"][::-1])]:
+            self.out.write_text(json.dumps(changed))
+            with self.assertRaises(IncorrectValues):
+                score("pair-a", self.work)
+
+    def test_require_empty_stream_and_exact_inputs(self):
+        self.err.write_bytes(b"\n")
+        with self.assertRaises(InvalidFormat):
+            score("pair-a", self.work)
+        self.err.write_bytes(b"")
+        (self.out.parent/"extra").mkdir()
+        with self.assertRaises(InvalidFormat):
+            score("pair-a", self.work)
+        (self.folder/"image.gsf").write_bytes(b"")
+        with self.assertRaises(InputChanged):
+            score("pair-a", self.work)
+
+    def test_energy_diagnostic_must_be_alone_on_stderr(self):
+        (self.folder/"map.spc").unlink()
+        message = '{"code":"MISSING_ENERGY_CALIBRATION"}'
+        self.out.write_text(message)
+        with self.assertRaises(IncorrectRefusal):
+            score("pair-energy", self.work)
+        self.out.write_bytes(b"")
+        self.err.write_text('{"code":"MISSING_ALIGNMENT"}')
+        with self.assertRaises(IncorrectRefusal):
+            score("pair-energy", self.work)
+        self.err.write_text(message)
+        self.assertEqual(score("pair-energy", self.work)["outcome"], "declined")
+        with self.assertRaises(IncorrectRefusal):
+            score("pair-bins", self.work)

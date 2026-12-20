@@ -290,3 +290,8 @@ plus a detector mask. This counts distinct recorded inputs. Specimen
 independence is unknown. Distinct vendored bytes grew from 2,948,503 to
 2,965,039. No original instrument data entered Git. The CLI experiments
 check four refused registrations and one additional refused keV operation.
+
+From the built sibling library, exercise the [paired task pack](ORACLES.md#paired-microscope-and-eds-exercises)
+with `PUREJSIMAGE_EVAL_CORPUS=../PureJsImage-corpus node_modules/.bin/vitest run tests/measurement-eval.test.ts`.
+The scripted public API test passed all four usable cases and three refusals.
+Fresh participant trials remain unrun. This optional check adds no hosted job.

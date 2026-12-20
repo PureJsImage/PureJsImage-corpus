@@ -133,7 +133,7 @@ def bmp(path):
     return image, [axis("x", w), axis("y", h)]
 
 
-def acquisition(name):
+def acquisition(name, folder=None):
     if name not in (*REAL, *CONTROL):
         raise ValueError("Unknown experiment")
     if name in BCF:
@@ -142,7 +142,8 @@ def acquisition(name):
         case = "edax/allende-69-g"
     else:
         case = "edax/control-" + (name.lower() if name in ("B", "C") else "a")
-    folder = ROOT / ".cache/materialized/scientific" / case
+    if folder is None:
+        folder = ROOT / ".cache/materialized/scientific" / case
     record = json.loads((ROOT / "catalog/cases/scientific" /
                          ("scientific-"+case.replace("/", "-")+".json")).read_text())
     files, resources = {}, {}
