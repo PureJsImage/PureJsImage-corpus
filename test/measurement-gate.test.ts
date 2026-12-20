@@ -9,6 +9,7 @@ import {
   measurementCases,
   registeredFull,
   registeredSmoke,
+  regressionCount,
   smoke,
 } from '../src/purejsimage/measurement-gate.js';
 
@@ -77,9 +78,22 @@ describe('companion measurement checks', () => {
     expect(select).toThrow();
   });
 
+  it('requires the registered regressions only for registered comparisons', () => {
+    expect(regressionCount('Ran 49 tests')).toBe(49);
+    expect(() => regressionCount('Ran 48 tests')).toThrow();
+    expect(() => regressionCount('Ran 59 tests', true)).toThrow();
+    expect(regressionCount('Ran 60 tests', true)).toBe(60);
+    expect(() => regressionCount('Ran 61 tests\nOK (skipped=1)', true)).toThrow();
+    expect(() => regressionCount('No tests')).toThrow();
+  });
+
   it('requires the gated evaluation tests and refuses a skip even in a successful run', () => {
     const complete = { success: true, numTotalTests: 3, numPassedTests: 3 };
     expect(evaluationCount(complete)).toBe(3);
+    expect(() => evaluationCount(complete, true)).toThrow();
+    const registered = { success: true, numTotalTests: 4, numPassedTests: 4 };
+    expect(evaluationCount(registered, true)).toBe(4);
+    expect(() => evaluationCount({ ...registered, numTotalTests: 5 }, true)).toThrow();
     for (const invalid of [
       null,
       { ...complete, success: false },

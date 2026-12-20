@@ -56,8 +56,19 @@ export function measurementCases(catalog: Catalog, name: keyof typeof budgets) {
   return cases;
 }
 
+export function regressionCount(log: string, registered = false): number {
+  const count = Number(/Ran (\d+) tests/u.exec(log)?.[1]);
+  const minimum = registered ? 60 : 49;
+  assert(
+    Number.isSafeInteger(count) && count >= minimum && !log.includes('skipped='),
+    `Expected at least ${minimum} Python regression tests without skips`,
+  );
+  return count;
+}
+
 // Without PUREJSIMAGE_EVAL_CORPUS only the first staging test runs.
-export function evaluationCount(report: unknown): number {
+export function evaluationCount(report: unknown, registered = false): number {
+  const minimum = registered ? 4 : 3;
   assert(
     report &&
       typeof report === 'object' &&
@@ -66,10 +77,10 @@ export function evaluationCount(report: unknown): number {
       'numTotalTests' in report &&
       typeof report.numTotalTests === 'number' &&
       Number.isSafeInteger(report.numTotalTests) &&
-      report.numTotalTests >= 3 &&
+      report.numTotalTests >= minimum &&
       'numPassedTests' in report &&
       report.numPassedTests === report.numTotalTests,
-    'Expected all three companion evaluation tests to run and pass',
+    `Expected at least ${minimum} companion evaluation tests and no failures or skips`,
   );
   return report.numPassedTests;
 }

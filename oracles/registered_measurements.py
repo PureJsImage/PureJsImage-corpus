@@ -6,11 +6,19 @@ import numpy as np
 
 
 def same(actual, expected, field):
-    if actual != expected:
+    # In Python True == 1 and False == 0. Keep the JSON types distinct at any depth.
+    if isinstance(expected, dict) and isinstance(actual, dict) and actual.keys() == expected.keys():
+        for key, value in expected.items():
+            same(actual[key], value, f"{field}.{key}")
+    elif isinstance(expected, (list, tuple)) and type(actual) is type(expected):
+        for index, (value, wanted) in enumerate(zip(actual, expected, strict=True)):
+            same(value, wanted, f"{field}[{index}]")
+    elif isinstance(actual, bool) != isinstance(expected, bool) or actual != expected:
         raise ValueError(f"{field} differs")
 
 
 def close(actual, expected, field):
+    same(np.shape(actual), np.shape(expected), field+" shape")
     np.testing.assert_allclose(actual, expected, rtol=0, atol=1e-9, err_msg=field)
 
 
@@ -50,10 +58,16 @@ def check_fit(alignment, evidence, matrix):
     close(alignment["inverse"], np.linalg.inv(matrix)[:2].ravel(), "inverse transform")
     same(alignment["physicalAlignment"], "unverified", "physical alignment claim")
     if evidence["kind"] != "landmarks":
+        same(alignment["diagnostics"], None, "supplied transform diagnostics")
         return
     report = alignment["diagnostics"]
     for key in ("model", "reflected"):
         same(report[key], evidence[key], key)
+    train = points(p["from"] for p in evidence["pairs"] if p["role"] == "fit")
+    affine = evidence["model"] == "affine"
+    same(report["minimal"], len(train) == (3 if affine else 2), "minimal fit")
+    condition = np.linalg.cond(train-train.mean(axis=0)) if affine else 1
+    close(report["condition"], condition, "fit condition")
     for label, role in (("training", "fit"), ("checkpoints", "checkpoint")):
         indices = [i for i, p in enumerate(evidence["pairs"]) if p["role"] == role]
         group = report[label]
@@ -70,6 +84,26 @@ def check_fit(alignment, evidence, matrix):
                   [*d, distances[-1]], label+" residual")
         close(group["rms"], np.sqrt(np.mean(np.square(distances))), label+" RMS")
         close(group["maximum"], max(distances), label+" maximum")
+
+
+def check_footprint(case, matrix, saved):
+    """Intersect both acquisition rectangles in detector coordinates."""
+    from scipy.spatial import ConvexHull, HalfspaceIntersection
+    h, w = case.detector.shape[:2]
+    height, width = case.image.shape
+    # Each vertex must satisfy 0 <= (x, y, image_x, image_y) <= the axis lengths.
+    basis = np.vstack((np.eye(3)[:2], np.linalg.inv(matrix)[:2]))
+    limits = np.outer([w, h, width, height], [0, 0, 1])
+    planes = np.vstack((-basis, basis-limits))
+    # All the pinned experiments cover the detector center.
+    corners = HalfspaceIntersection(planes, np.array([w/2, h/2])).intersections
+    polygon = corners[ConvexHull(corners).vertices]
+    if np.linalg.det(matrix) < 0:
+        polygon = polygon[::-1]
+    actual = points(saved)
+    same(actual.shape, polygon.shape, "overlap footprint shape")
+    first = np.argmin(np.linalg.norm(polygon-actual[0], axis=1))
+    close(actual, np.roll(polygon, -first, axis=0), "overlap footprint")
 
 
 def contains(geometry, x, y):
@@ -126,7 +160,22 @@ def native_region(case, roi, matrix):
                  bounds=bounds, clipped=clipped), indices, mask, values)
 
 
-def check_axis(axis, expected):
+def calibration_source(reader, key):
+    letter = key.upper()
+    if reader == "bcf":
+        locator = ("SpectrumData0/TRTSpectrumHeader/CalibAbs,CalibLin" if key == "energy"
+                   else "TRTSEMData/D"+letter)
+        return "embedded", "detector", locator
+    if reader == "gsf":
+        return "derived", "image", f"gsf:header:{letter}Real,{letter}Res,{letter}Offset,XYUnits"
+    if key == "energy":
+        return "sidecar", "spectrum", "SPC/startEnergy,evPerChan"
+    return "sidecar", "parameters", "IPR/mpp"+letter
+
+
+def check_axis(axis, expected, reader):
+    kind = "spectral" if axis["id"] == "energy" else "index" if reader == "bmp" else "space"
+    same(axis["kind"], kind, axis["id"]+" kind")
     same(axis["length"], expected["length"], axis["id"]+" length")
     same(axis.get("unit"), expected.get("unit"), axis["id"]+" unit")
     coords = axis["coordinates"]
@@ -134,6 +183,56 @@ def check_axis(axis, expected):
     if "step" in expected:
         close([coords["origin"], coords["step"]], [expected["origin"], expected["step"]],
               axis["id"]+" origin/step")
+        cal = axis["calibration"]
+        same((cal["kind"], cal["resourceId"], cal["locator"]), calibration_source(reader, axis["id"]),
+             axis["id"]+" calibration source")
+    elif "calibration" in axis:
+        raise ValueError(f"Unexpected calibration for {axis['id']}")
+
+
+def check_sources(job, case, req):
+    """Rebuild both identities from pinned resources and check each ordered descriptor."""
+    pair = {}
+    bcf = "image" not in case.resources
+    for role, axes in (("image", case.image_axes), ("detector", case.axes)):
+        image = role == "image"
+        if bcf:
+            ids, reader = ["detector"], "bcf"
+        elif image:
+            ids, reader = ["image"], case.files["image"].suffix[1:]
+        else:
+            ids, reader = sorted(set(case.resources)-{"image"}), "edax"
+        resources = []
+        for key in ids:
+            digest, size = case.resources[key]
+            resource = dict(kind="content", stability="content-addressed", strength="strong",
+                            algorithm="sha256", digest=digest, size=size)
+            resources.append(dict(id=key, identity=resource))
+        pair[role] = dict(kind="scientific-dataset", datasetId=req[role+"Dataset"],
+                          reader=dict(id="purejsimage/"+reader, version="1.0.0"), resources=resources)
+        same(job[role]["identity"], pair[role], role+" identity")
+        saved = job[role]["descriptor"]
+        same(saved["schemaVersion"], 1, role+" descriptor version")
+        lengths = [dict(axisId=a["id"], length=a["length"]) for a in axes]
+        same(saved["levels"], [dict(level=0, axisLengths=lengths)], role+" native level")
+        if not image:
+            components = [dict(id="counts", kind="intensity", unit="counts")]
+        elif reader == "bmp":
+            components = [dict(id=c, kind=c) for c in ("red", "green", "blue")]
+        else:
+            components = [dict(id="value", kind="intensity" if bcf else "scalar")]
+        same(saved["components"], components, role+" components")
+        # RosettaSciIO narrows the hypermap by observed count range. The public
+        # Bruker count grid always expands the packed records to uint32.
+        dtype = case.image.dtype.name if image else "uint32" if bcf else case.detector.dtype.name
+        same(saved["sampleType"], dtype, role+" sample type")
+        same([a["id"] for a in saved["axes"]], [a["id"] for a in axes], role+" axis order")
+        for axis, expected in zip(saved["axes"], axes, strict=True):
+            check_axis(axis, expected, reader)
+    # All strings in these pinned identities are ASCII and sizes are integers.
+    payload = json.dumps(pair, sort_keys=True, separators=(",", ":")).encode("ascii")
+    digest = hashlib.sha256(b"purejsimage.registered.pair.v1\0"+payload).hexdigest()
+    same(job["request"]["alignment"]["pairId"], digest, "pair ID")
 
 
 def native_windows(case, windows, spectrum):
@@ -200,6 +299,12 @@ def check_patches(folder, case, grid, saved):
     gy, gx = np.indices((height, width))
     u, v = (gx+.5)*dx, (gy+.5)*dy
     valid = (u < extent["width"]) & (v < extent["height"])
+    # A partial last cell has no sample when its center falls outside the extent.
+    # Edge padding repeats the nearest valid sample and retains a false validity bit.
+    same(grid["padding"], {"mode": "edge"}, "reference padding mode")
+    nx, ny = np.count_nonzero(valid.any(axis=0)), np.count_nonzero(valid.any(axis=1))
+    if not nx or not ny:
+        raise ValueError("No samples in patch extent")
     u += extent["x"]
     v += extent["y"]
     linear = grid["sampling"] == "bilinear"
@@ -235,8 +340,8 @@ def check_patches(folder, case, grid, saved):
             close(tile[key], matrix[:2].ravel(), f"patch {index} {key}")
         close(tile["fromBase"], np.linalg.inv(matrix)[:2].ravel(), f"patch {index} inverse")
         j, i = np.mgrid[y:y+h, x:x+w]
-        samples = np.s_[np.clip(j, 0, height-1), np.clip(i, 0, width-1)]
-        inside = (i >= 0) & (i < width) & (j >= 0) & (j < height) & valid[samples]
+        samples = np.s_[np.clip(j, 0, ny-1), np.clip(i, 0, nx-1)]
+        inside = (i >= 0) & (i < nx) & (j >= 0) & (j < ny)
         np.testing.assert_array_equal(patches[index, 1], inside, err_msg=f"patch {index} validity")
         compare_values(patches[index, 0], image[samples], linear, f"patch {index} input")
         if grid["policy"] == "mean":
@@ -261,34 +366,56 @@ def check_patches(folder, case, grid, saved):
 def read_json(path):
     if path.stat().st_size > 2**20:
         raise ValueError("Oversized JSON")
-    return json.loads(path.read_text())
+
+    def unique(items):
+        obj = dict(items)
+        same(len(obj), len(items), path.name+" duplicate key")
+        return obj
+
+    def reject(value):
+        raise ValueError("Invalid JSON number "+value)
+
+    return json.loads(path.read_text(encoding="utf8"), object_pairs_hook=unique, parse_constant=reject)
+
+
+def inventory(folder, patches):
+    expected = {"values.npy", "mask.npy", "samples.npy", "project.json", "summary.json", "preview.bmp"}
+    if patches:
+        expected.update(["stitch.npy", "patches.npy"])
+    missing = expected | {"measurement.json", "complete.json"}
+    if folder.is_symlink():
+        raise ValueError("Expected a local directory")
+    for path in folder.iterdir():
+        if path.name not in missing or path.is_symlink() or not path.is_file():
+            raise ValueError("Unexpected artifact "+path.name)
+        missing.remove(path.name)
+    if missing:
+        raise ValueError("Missing artifacts "+", ".join(sorted(missing)))
+    return expected
 
 
 def verify(folder, case):
     if case.refusal:
         raise ValueError("A refused experiment must not produce a result")
-    manifest = read_json(folder/"measurement.json")
-    job = manifest["job"]
     req = case.request
+    expected_files = inventory(folder, "patches" in req)
+    manifest = read_json(folder/"measurement.json")
+    same(manifest["profile"], "purejsimage.measurement", "measurement profile")
+    same(set(manifest["files"]), expected_files, "artifact inventory")
+    complete = read_json(folder/"complete.json")
+    job = manifest["job"]
     actual = job["request"]
+    for obj in (complete, manifest, job, actual):
+        if type(obj.get("schemaVersion")) is not int or obj["schemaVersion"] != 1:
+            raise ValueError("Unsupported registered measurement version")
+    same(job["operation"], req["operation"], "job operation")
     align = dict(actual["alignment"])
-    pair = align.pop("pairId")
-    same(len(pair), 64, "pair ID length")
+    align.pop("pairId")
     same(dict(actual, alignment=align), req, "experiment inputs")
-    for role, axes in (("image", case.image_axes), ("detector", case.axes)):
-        plane = job[role]
-        expected = {"detector"} if "image" not in case.resources else (
-            {"image"} if role == "image" else set(case.resources)-{"image"})
-        same(plane["identity"]["datasetId"], req[role+"Dataset"], role+" dataset")
-        resources = {r["id"]: (r["identity"]["digest"], r["identity"]["size"])
-                     for r in plane["identity"]["resources"]}
-        same(resources, {k: case.resources[k] for k in expected}, role+" identity")
-        recorded = {a["id"]: a for a in plane["descriptor"]["axes"]}
-        same(set(recorded), {a["id"] for a in axes}, role+" axes")
-        for a in axes:
-            check_axis(recorded[a["id"]], a)
+    check_sources(job, case, req)
     matrix = coefficients(req["alignment"])
     check_fit(job["alignment"], req["alignment"], matrix)
+    check_footprint(case, matrix, job["alignment"]["footprint"])
     region, ids, mask, samples = native_region(case, req["recipe"]["roi"], matrix)
     for field in ("bounds", "selected", "clipped"):
         same(job["region"][field], region[field], field)
@@ -302,23 +429,23 @@ def verify(folder, case):
         raw = array(folder/(filename+".npy"), dtype, values.shape)
         np.testing.assert_array_equal(raw, values, err_msg=filename)
     grid = req.get("patches")
+    if not grid:
+        same(job.get("patches"), None, "unexpected patch plan")
     patches = check_patches(folder, case, grid, job["patches"]) if grid else None
     summary = dict(schemaVersion=1, operation="registered-spectrum", unit="counts", channels=len(spectrum),
                    total=int(spectrum.sum()), included=len(ids), bounds=region["bounds"], windows=sums,
                    status="partial" if region["clipped"] else "complete", invalid=0, missingCoverage=0,
                    outsideRoi=mask.size-len(ids), physicalAlignment="unverified", subset=True, patches=patches)
     same(read_json(folder/"summary.json"), summary, "result summary")
-    expected_files = {"values.npy", "mask.npy", "samples.npy", "project.json", "summary.json", "preview.bmp"}
-    if patches:
-        expected_files.update(["stitch.npy", "patches.npy"])
-    same(set(manifest["files"]), expected_files, "artifact inventory")
+
     def check_file(filename, record):
         file = folder / filename
         if file.stat().st_size > 16*1024**2:
             raise ValueError("Oversized artifact")
         same(record, dict(bytes=file.stat().st_size, sha256=hashlib.sha256(file.read_bytes()).hexdigest()),
              filename+" receipt")
+
     for filename in expected_files:
         check_file(filename, manifest["files"][filename])
-    check_file("measurement.json", read_json(folder/"complete.json")["manifest"])
+    check_file("measurement.json", complete["manifest"])
     return {"input": case.name, "indices": ids.tolist(), "summary": summary}

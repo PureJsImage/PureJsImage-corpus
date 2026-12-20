@@ -9,7 +9,8 @@ from microanalysis import axis
 from registered_inputs import Input, ROOT, acquisition, experiment, polygon
 from score_registered_outcome import (IncorrectRefusal, IncorrectValues, InputChanged, InvalidFormat,
                                       reference, score)
-from registered_measurements import coefficients, contains, native_region, slices
+from registered_measurements import (check_footprint, check_patches, check_sources, coefficients,
+                                     contains, inventory, native_region, read_json, same, slices)
 
 
 class RegisteredMeasurements(unittest.TestCase):
@@ -61,6 +62,61 @@ class RegisteredMeasurements(unittest.TestCase):
         parts = slices(17, 9, 4, 1)
         self.assertEqual([i for x, left, n in parts for i in range(x+left, x+left+n)], list(range(17)))
 
+    def test_overlap_stops_at_the_detector_boundary(self):
+        matrix = coefficients(experiment("swap", 10)["alignment"])
+        footprint = polygon((4, 0), (4, 4), (0, 4), (0, 0))["points"]
+        check_footprint(self.case, matrix, footprint)
+        footprint[1]["y"] = 5
+        with self.assertRaisesRegex(AssertionError, "overlap footprint"):
+            check_footprint(self.case, matrix, footprint)
+
+    def test_partial_grid_cell_repeats_the_last_valid_sample(self):
+        self.case.image = np.array([[1], [7], [9]], dtype="<f4")
+        grid = self.request["patches"]
+        grid.update(size=[1, 2], overlap=[0, 0], halo=0, spacing=dict(x=1, y=2, unit="pixel"))
+        grid.pop("threshold")
+        forward = [1, 0, 0, 0, 2, 0]
+        tile = dict(index=0, id="a/0", x=0, y=0, halo=0, shape=[2, 1, 1],
+                    core=dict(x=0, y=0, width=1, height=2),
+                    toBase=forward, toLevel=forward, fromBase=[1, 0, 0, 0, .5, 0])
+        saved = dict(id="a", count=1, width=1, height=2, level=0, stride=[1, 2],
+                     gridToBase=forward, gridToLevel=forward, levelToBase=[1, 0, 0, 0, 1, 0],
+                     dtype="float32", geometry=[tile])
+        with TemporaryDirectory() as root:
+            folder = Path(root)
+            # Centers y = 1 and 3. The second is exactly on the excluded upper boundary.
+            np.save(folder/"stitch.npy", np.array([7, 0, 1, 0], ">f8").reshape(2, 2, 1))
+            patches = np.array([7, 7, 1, 0], ">f8").reshape(1, 2, 2, 1)
+            np.save(folder/"patches.npy", patches)
+            self.assertEqual(check_patches(folder, self.case, grid, saved)["covered"], 1)
+            patches[0, 0, 1, 0] = 9
+            np.save(folder/"patches.npy", patches)
+            with self.assertRaisesRegex(AssertionError, "patch 0 input"):
+                check_patches(folder, self.case, grid, saved)
+
+    def test_require_exact_bundle_inventory_and_unique_json_fields(self):
+        with TemporaryDirectory() as root:
+            folder = Path(root)
+            for name in ("values.npy", "mask.npy", "samples.npy", "preview.bmp", "project.json",
+                         "summary.json", "complete.json", "measurement.json"):
+                (folder/name).touch()
+            self.assertEqual(len(inventory(folder, False)), 6)
+            with self.assertRaisesRegex(ValueError, "Missing artifacts"):
+                inventory(folder, True)
+            (folder/"extra").mkdir()
+            with self.assertRaisesRegex(ValueError, "Unexpected artifact"):
+                inventory(folder, False)
+            manifest = folder/"measurement.json"
+            manifest.write_text('{"pairId":"a","pairId":"b"}')
+            with self.assertRaisesRegex(ValueError, "duplicate key"):
+                read_json(manifest)
+            manifest.write_text('{"x":NaN}')
+            with self.assertRaisesRegex(ValueError, "Invalid JSON number"):
+                read_json(manifest)
+            with self.assertRaisesRegex(ValueError, "reflected"):
+                same([{"reflected": 1}], [{"reflected": True}], "alignment")
+
+
 class RegisteredOutcomes(unittest.TestCase):
     def setUp(self):
         temp = TemporaryDirectory()
@@ -79,6 +135,57 @@ class RegisteredOutcomes(unittest.TestCase):
             (self.folder/asset["path"]).write_bytes(original.read_bytes())
         self.expected = reference(acquisition("A", self.folder))
         self.out.write_text(json.dumps(self.expected))
+
+    def test_source_assignments_axis_order_and_sample_type(self):
+        case = acquisition("A", self.folder)
+
+        def plane(dataset, reader, dtype, resources, axes):
+            def content(name):
+                digest, size = case.resources[name]
+                return dict(id=name, identity=dict(kind="content", digest=digest, size=size,
+                            strength="strong", algorithm="sha256", stability="content-addressed"))
+            identity = dict(kind="scientific-dataset", reader=dict(id="purejsimage/"+reader, version="1.0.0"),
+                            datasetId=dataset, resources=[content(key) for key in resources])
+            component = (dict(id="value", kind="scalar") if reader == "gsf" else
+                         dict(id="counts", kind="intensity", unit="counts"))
+            lengths = [dict(axisId=a["id"], length=a["length"]) for a in axes]
+            descriptor = dict(schemaVersion=1, axes=axes, sampleType=dtype, components=[component],
+                              levels=[dict(level=0, axisLengths=lengths)])
+            return dict(identity=identity, descriptor=descriptor)
+
+        def linear(key, n, unit, start, step, source, locator):
+            calibration = dict(kind="derived" if source == "image" else "sidecar", resourceId=source,
+                               locator=locator)
+            return dict(id=key, kind="spectral" if key == "energy" else "space", length=n, unit=unit,
+                        calibration=calibration, coordinates=dict(type="linear", origin=start, step=step))
+
+        image = [linear("x", 10, "um", .5, 1, "image", "gsf:header:XReal,XRes,XOffset,XYUnits"),
+                 linear("y", 8, "um", .5, 1, "image", "gsf:header:YReal,YRes,YOffset,XYUnits")]
+        detector = [linear("energy", 2, "keV", 1, .5, "spectrum", "SPC/startEnergy,evPerChan"),
+                    linear("x", 5, "µm", 0, 2, "parameters", "IPR/mppX"),
+                    linear("y", 4, "µm", 0, 2, "parameters", "IPR/mppY")]
+        pair = "5fbb217fc60bfa9c6cb74695f4e5777ac808432fb561a76572098cf8d5d8967a"
+        job = dict(image=plane("surface", "gsf", "float32", ["image"], image),
+                   detector=plane("map", "edax", "uint16", ["detector", "parameters", "spectrum"], detector),
+                   request=dict(alignment=dict(pairId=pair)))
+        check_sources(job, case, case.request)
+        refs = job["detector"]["identity"]["resources"]
+        for obj, key, bad in (
+                (job["image"]["descriptor"], "axes", image[::-1]),
+                (job["detector"]["descriptor"], "axes", detector+detector[:1]),
+                (job["detector"]["descriptor"], "sampleType", "uint8"),
+                (job["detector"]["descriptor"], "levels", []),
+                (job["detector"]["descriptor"]["components"][0], "unit", "keV"),
+                (job["detector"]["identity"], "resources", refs+refs[:1]),
+                (detector[0]["calibration"], "resourceId", "image"),
+                (detector[1]["calibration"], "locator", "IPR/mppY"),
+                (job["request"]["alignment"], "pairId", "0"*64)):
+            with self.subTest(key=key):
+                original = obj[key]
+                obj[key] = bad
+                with self.assertRaises(ValueError):
+                    check_sources(job, case, case.request)
+                obj[key] = original
 
     def test_independent_intermediate_values(self):
         self.assertEqual(self.expected["indices"], [7, 8, 12, 13])

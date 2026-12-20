@@ -203,10 +203,11 @@ The [experiment inputs](../oracles/registered_inputs.py) specify what to
 measure. The [oracle](../oracles/registered_measurements.py) enumerates the
 full small detector plane and compares individual exported files. It uses
 SciPy for bilinear interpolation and compares predictions with the complete
-small image and a separate reconstruction. It checks file receipts and
-selected descriptors. Use the CLI for the full project and integrity checks.
-The pair ID is an opaque token from inspection. No computed geometry or
-window membership is supplied by the library.
+small image and a separate reconstruction. It checks file receipts, axes, calibration,
+components, array lengths, patch IDs, edge values and masks. It rebuilds
+both source identities and the pair ID from the pinned resources and
+reader identities. No computed geometry or window membership is supplied
+by the library. Use the CLI to check the full project and its integrity.
 
 The run on library `5fadb904ebc06dcbef89e5dc7a0abad4aeb9345d` passed
 both 16-case comparisons, 15 CLI experiments, 53 Python tests and three
@@ -310,4 +311,6 @@ check four refused registrations and one additional refused keV operation.
 From the built sibling library, exercise the [paired task pack](ORACLES.md#paired-microscope-and-eds-exercises)
 with `PUREJSIMAGE_EVAL_CORPUS=../PureJsImage-corpus node_modules/.bin/vitest run tests/measurement-eval.test.ts`.
 The scripted public API test passed all four usable cases and three refusals.
-Fresh participant trials remain unrun. This optional check adds no hosted job.
+Fourteen offline attempts in fresh contexts also passed on the first
+submission, seven with the packed library at `97841b58` and seven with
+independent tools. This optional check adds no hosted job.

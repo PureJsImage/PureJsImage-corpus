@@ -14,6 +14,7 @@ import {
   measurementCases,
   registeredFull,
   registeredSmoke,
+  regressionCount,
   smoke,
 } from './measurement-gate.js';
 import { identifyPureJsImageLibrary, runPureJsImageCorpus } from './runner.js';
@@ -53,6 +54,13 @@ for (const path of [
   fromRoot('oracles/test_measurement_outcome.py'),
   fromRoot('oracles/test_regions.py'),
   fromRoot('oracles/test_measurement_compatibility.py'),
+  ...(values.registered
+    ? [
+        fromRoot('oracles/check_registered.py'),
+        fromRoot('oracles/test_registered_measurements.py'),
+        fromRoot('oracles/score_registered_outcome.py'),
+      ]
+    : []),
 ])
   await access(path);
 
@@ -106,11 +114,8 @@ const regressions = await check(
   ['-B', '-m', 'unittest', 'discover', '-s', 'oracles', '-p', 'test_*.py'],
   root,
 );
-const testCount = Number(/Ran (\d+) tests/u.exec(regressions.log)?.[1]);
-assert(
-  regressions.verdict === 'pass' && testCount >= 49 && !regressions.log.includes('skipped='),
-  'The pinned Python regression suite did not complete',
-);
+assert.equal(regressions.verdict, 'pass', 'The pinned Python regression suite did not complete');
+const testCount = regressionCount(regressions.log, values.registered);
 const json = join(output, 'evaluations.json');
 const tests = await check(
   'evaluations',
@@ -119,7 +124,7 @@ const tests = await check(
   libraryPath,
 );
 assert.equal(tests.verdict, 'pass', 'Companion evaluation failed');
-const evaluations = evaluationCount(JSON.parse(await readFile(json, 'utf8')));
+const evaluations = evaluationCount(JSON.parse(await readFile(json, 'utf8')), values.registered);
 
 const report = await runPureJsImageCorpus({
   root,
@@ -182,6 +187,11 @@ if (values.registered && s.pass === cases.length && replay.pass === cases.length
   assert(
     result.verdict === 'pass' && result.log.includes(`Verified ${expected} registered experiments`),
     'Registered CLI and independent export comparison did not complete',
+  );
+  assert.deepEqual(
+    await identifyPureJsImageLibrary(libraryPath),
+    library,
+    'The tested library changed during the registered comparison',
   );
   lines.push('', `Verified ${expected} registered experiments including expected refusals.`);
 }
