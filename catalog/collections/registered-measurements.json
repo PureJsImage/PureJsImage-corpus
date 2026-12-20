@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "registered-measurements",
+  "title": "Registered measurements and microanalysis",
+  "description": "Offline controls, Bruker containers, EDAX acquisitions and one original MLA pair.",
+  "intendedUse": "Verify native samples and replay selected registrations and patch results.",
+  "networkPolicy": "optional",
+  "maximumVendoredBytes": 32768,
+  "caseIds": [
+    "scientific/bcf/bruker-16x16-12bit-packed-8bit-bcf",
+    "scientific/bcf/bruker-30x30-instructively-packed-16bit-compressed-bcf",
+    "scientific/bcf/bruker-bcf-edx-ebsd-bcf",
+    "scientific/bcf/bruker-bcf-v2-50x50px-bcf",
+    "scientific/bcf/bruker-hitachi-tm3030plus-bcf",
+    "scientific/bcf/bruker-over16bit-bcf",
+    "scientific/bcf/bruker-p45-the-default-job-bcf",
+    "scientific/bcf/bruker-test-tem-bcf",
+    "scientific/edax/allende-69-g",
+    "scientific/edax/control-a",
+    "scientific/edax/control-b",
+    "scientific/edax/control-c",
+    "scientific/edax/standalone",
+    "scientific/edax/team-map",
+    "scientific/edax/xrf-map",
+    "scientific/mla-xpoints/kindisch-3"
+  ],
+  "selectors": [],
+  "exclusions": []
+}

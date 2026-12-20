@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/ebsd-text/kam-187-11-121",
+  "caseRevision": 1,
+  "title": "Oxford CTF orientation grid",
+  "description": "Original CTF export of Kāmāʻehuakanaloa 187-11_121. Corresponding H5OINA uses radians and different error codes.",
+  "domain": "scientific",
+  "format": {
+    "family": "ebsd-text",
+    "extensions": ["ctf"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "calibration.linear",
+      "discipline.diffraction",
+      "format.ebsd-text",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.ebsd-text"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "187-11_121.ctf",
+    "requiredPaths": ["187-11_121.ctf"]
+  },
+  "assets": [
+    {
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "cljdevitre-kamaehu-evo-2025-7670d1c",
+      "path": "187-11_121.ctf",
+      "mediaType": "application/octet-stream",
+      "bytes": 1618201,
+      "sha256": "880b2abdded6c09c8d244ea2691099a1295d216bb513c72e8b809dd9f8a5ce4a",
+      "sourcePath": "media/cljdevitre/Kamaehu_evo_2025/7670d1cb18bff325fb60fcc6793e0581e34037e2/Other_Data/EBSD/EBSD_KAM_PW/ctf/187-11_121 - EBSD Data.ctf",
+      "resolvedUrl": "https://media.githubusercontent.com/media/cljdevitre/Kamaehu_evo_2025/7670d1cb18bff325fb60fcc6793e0581e34037e2/Other_Data/EBSD/EBSD_KAM_PW/ctf/187-11_121%20-%20EBSD%20Data.ctf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "cljdevitre-kamaehu-evo-2025-7670d1c",
+    "originalUrl": "https://media.githubusercontent.com/media/cljdevitre/Kamaehu_evo_2025/7670d1cb18bff325fb60fcc6793e0581e34037e2/Other_Data/EBSD/EBSD_KAM_PW/ctf/187-11_121%20-%20EBSD%20Data.ctf",
+    "resolvedAt": "2026-12-20T02:51:00.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Asset redistribution rights unconfirmed",
+    "evidenceUrl": "https://github.com/cljdevitre/Kamaehu_evo_2025/tree/7670d1cb18bff325fb60fcc6793e0581e34037e2",
+    "attribution": "cljdevitre/Kamaehu_evo_2025 contributors",
+    "redistribution": "unknown"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "unknown",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Nonmedical scientific instrument files. Keep originals and embedded identifiers external."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "result": "success",
+        "operation": "acquisition_variants.py"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 119,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 10.0,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 216,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 10.0,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "float64",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [],
+            "x": 45,
+            "y": 91,
+            "width": 5,
+            "height": 3
+          },
+          "dataset": "orientation-map",
+          "values": [
+            1.0, 450.0, 910.0, 9.0, 0.0, 131.2172, 164.3302, 61.0338, 0.6709, 125.0, 130.0, 1.0,
+            460.0, 910.0, 11.0, 0.0, 130.7638, 164.4861, 60.4306, 0.7892, 135.0, 135.0, 0.0, 470.0,
+            910.0, 0.0, 3.0, 0.0, 0.0, 0.0, 0.0, 135.0, 138.0, 1.0, 480.0, 910.0, 11.0, 0.0,
+            130.9509, 164.3758, 60.5835, 0.7305, 127.0, 130.0, 1.0, 490.0, 910.0, 11.0, 0.0,
+            131.0625, 164.4429, 60.7285, 0.7817, 129.0, 127.0, 1.0, 450.0, 920.0, 11.0, 0.0,
+            130.7917, 164.3132, 60.379, 0.6835, 128.0, 127.0, 1.0, 460.0, 920.0, 11.0, 0.0,
+            130.7055, 164.4185, 60.3772, 0.7619, 134.0, 132.0, 1.0, 470.0, 920.0, 9.0, 0.0,
+            131.2794, 164.2556, 60.7534, 0.8733, 135.0, 126.0, 1.0, 480.0, 920.0, 10.0, 0.0,
+            131.3769, 164.206, 60.9287, 0.6989, 130.0, 124.0, 1.0, 490.0, 920.0, 10.0, 0.0,
+            131.2359, 164.1554, 61.0737, 0.6593, 121.0, 126.0, 1.0, 450.0, 930.0, 11.0, 0.0,
+            130.8342, 164.8167, 60.608, 1.0088, 94.0, 76.0, 1.0, 460.0, 930.0, 10.0, 0.0, 131.3527,
+            164.5138, 61.0216, 0.8204, 123.0, 115.0, 1.0, 470.0, 930.0, 11.0, 0.0, 131.0938,
+            164.3203, 60.7673, 0.6791, 128.0, 124.0, 1.0, 480.0, 930.0, 11.0, 0.0, 131.0517,
+            164.3057, 60.6402, 0.7367, 127.0, 126.0, 1.0, 490.0, 930.0, 12.0, 0.0, 130.5213,
+            164.3809, 60.2982, 0.7571, 127.0, 122.0
+          ]
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 15000,
+      "maxInputBytes": 1618201,
+      "maxDecodedPixels": 165,
+      "maxFrames": 1,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "calibration.linear",
+      "discipline.diffraction",
+      "format.ebsd-text",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.ebsd-text"
+    ],
+    "selectionReason": "Compare all eleven text fields including phase, error and Euler angles in degrees.",
+    "priority": "high"
+  },
+  "notes": [
+    "See oracles/acquisition_variants.py for the independent reference. All paths are required to repeat this comparison."
+  ]
+}

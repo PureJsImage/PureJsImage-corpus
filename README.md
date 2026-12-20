@@ -18,8 +18,8 @@
 
 <p>
   <a href="https://github.com/PureJsImage/PureJsImage-corpus/actions/workflows/ci.yml"><img alt="CI status" src="https://img.shields.io/github/actions/workflow/status/PureJsImage/PureJsImage-corpus/ci.yml?branch=main&amp;logo=githubactions&amp;logoColor=white&amp;label=CI&amp;labelColor=262a3e"></a>
-  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-713-d52677?labelColor=262a3e"></a>
-  <a href="generated/coverage.md"><img alt="Format families" src="https://img.shields.io/badge/format_families-187-0866cd?labelColor=262a3e"></a>
+  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-730-d52677?labelColor=262a3e"></a>
+  <a href="generated/coverage.md"><img alt="Format families" src="https://img.shields.io/badge/format_families-190-0866cd?labelColor=262a3e"></a>
   <a href="LICENSE"><img alt="Code license MIT" src="https://img.shields.io/badge/code_license-MIT-6b57e8?labelColor=262a3e"></a>
 </p>
 
@@ -206,8 +206,9 @@ generated; external files are checksum-checked downloads.
 | **`dsn6`** | DSN6 / BRIX. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`dted`** | Digital Terrain Elevation Data profiles. | 2 | 2 | 0 | 2 | geo | single-file |
 | **`dv`** | DeltaVision DV. | 2 | 2 | 0 | 2 | scientific | single-file |
-| **`ebsd-text`** | ANG/CTF orientation map. | 1 | 1 | 1 | 0 | scientific | single-file |
+| **`ebsd-text`** | ANG/CTF orientation map. | 2 | 2 | 1 | 1 | scientific | single-file |
 | **`ebsp`** | Oxford EBSP. | 1 | 1 | 0 | 1 | scientific | single-file |
+| **`edax`** | EDAX SPD spectrum images and SPC spectra with explicit IPR calibration. | 7 | 23 | 12 | 11 | scientific | companion-set, single-file |
 | **`edf`** | ESRF EDF. | 12 | 12 | 0 | 12 | scientific | single-file |
 | **`eer`** | Cryo-EM EER. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`ehdr`** | ESRI labeled binary rasters and detached headers. | 2 | 5 | 0 | 5 | geo | companion-set |
@@ -220,7 +221,7 @@ generated; external files are checksum-checked downloads.
 | **`esri-ascii-grid`** | Text-based geospatial elevation or raster grids. | 7 | 8 | 1 | 7 | geo | companion-set, single-file |
 | **`evt3`** | Prophesee EVT3. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`fit2d`** | Fit2D diffraction arrays. | 2 | 2 | 0 | 2 | scientific | single-file |
-| **`fit2d-mask`** | Fit2D detector mask bits. | 1 | 1 | 0 | 1 | scientific | single-file |
+| **`fit2d-mask`** | Fit2D detector mask bits. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`fits`** | Astronomy images and arrays in FITS containers. | 20 | 20 | 1 | 19 | scientific | single-file |
 | **`flir`** | FLIR radiometric JPEG. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`frt`** | FRT surface topography. | 2 | 2 | 0 | 2 | scientific | single-file |
@@ -238,7 +239,7 @@ generated; external files are checksum-checked downloads.
 | **`gtx`** | NOAA vertical datum shift grids. | 1 | 1 | 0 | 1 | geo | single-file |
 | **`gwy`** | Gwyddion GWY. | 3 | 3 | 0 | 3 | scientific | single-file |
 | **`gxf`** | Geosoft Grid Exchange Format. | 2 | 2 | 0 | 2 | geo | single-file |
-| **`h5oina`** | Oxford H5OINA. | 1 | 1 | 0 | 1 | scientific | single-file |
+| **`h5oina`** | Oxford H5OINA. | 3 | 3 | 0 | 3 | scientific | single-file |
 | **`hamamatsu-img`** | Hamamatsu streak camera IMG data. | 5 | 5 | 0 | 5 | scientific | single-file |
 | **`hdf5`** | HDF5. | 11 | 11 | 0 | 11 | scientific | single-file |
 | **`heic`** | HEIF/HEIC image containers and Apple image samples. | 4 | 4 | 0 | 4 | ordinary | single-file |
@@ -275,11 +276,12 @@ generated; external files are checksum-checked downloads.
 | **`metropro`** | Zygo MetroPro DAT. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`mgh`** | FreeSurfer MGH / MGZ. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`mi`** | Molecular Imaging scanning probe measurements. | 1 | 1 | 0 | 1 | scientific | single-file |
-| **`mib`** | Quantum Detectors Merlin MIB. | 1 | 2 | 0 | 2 | scientific | companion-set |
+| **`mib`** | Quantum Detectors Merlin MIB. | 3 | 6 | 0 | 6 | scientific | companion-set |
 | **`micro-manager`** | Micro-Manager multipage TIFF. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`minc1`** | NetCDF-backed MINC volumes. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`minc2`** | MINC2. | 3 | 3 | 0 | 3 | scientific | single-file |
 | **`mirax`** | MIRAX MRXS. | 2 | 26 | 0 | 26 | scientific | directory-tree |
+| **`mla-xpoints`** | FEI and Thermo MLA xpoints observation spectra and JKF grain assignments. | 1 | 2 | 0 | 2 | scientific | companion-set |
 | **`mpa`** | Multi-parameter acquisition histogram. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`mrc`** | MRC/CCP4 microscopy volumes and maps. | 5 | 5 | 1 | 4 | scientific | single-file |
 | **`n5`** | N5. | 2 | 10 | 0 | 10 | scientific | directory-tree |
@@ -348,9 +350,10 @@ generated; external files are checksum-checked downloads.
 | **`surfer`** | Golden Software Surfer ASCII and binary grids. | 3 | 3 | 0 | 3 | geo | single-file |
 | **`terragen`** | Terragen floating-point elevations. | 1 | 1 | 0 | 1 | geo | single-file |
 | **`tga`** | Truevision TGA raster images. | 1 | 1 | 1 | 0 | ordinary | single-file |
-| **`tia-emi`** | FEI/TIA metadata paired with SER microscopy data. | 1 | 2 | 0 | 2 | scientific | companion-set |
-| **`tia-ser`** | FEI/TIA SER microscopy images and spectra. | 1 | 1 | 0 | 1 | scientific | single-file |
+| **`tia-emi`** | FEI/TIA metadata paired with SER microscopy data. | 2 | 4 | 0 | 4 | scientific | companion-set |
+| **`tia-ser`** | FEI/TIA SER microscopy images and spectra. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`tiff`** | Tagged Image File Format strips, compression, and sample layouts. | 10 | 10 | 3 | 7 | negative, ordinary | single-file |
+| **`tofwerk`** | Tofwerk fibTOF nominal peak intensities by sputter slice, position and mass. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`trivista`** | TriVista spectroscopy and line scans. | 9 | 9 | 0 | 9 | scientific | single-file |
 | **`tvips`** | TVIPS electron microscopy frame sequences. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`usgsdem`** | USGS DEM elevation profiles. | 1 | 1 | 0 | 1 | geo | single-file |
@@ -366,7 +369,7 @@ generated; external files are checksum-checked downloads.
 | **`xsf`** | XCrySDen XSF. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`zarr`** | Zarr. | 2 | 7 | 0 | 7 | scientific | directory-tree |
 | **`zspy`** | HyperSpy ZSpy. | 4 | 4 | 0 | 4 | scientific | single-file |
-| **Total: 187 formats** | Logical files, including shared references | **713** | **1064** | **151** | **913** | — | — |
+| **Total: 190 formats** | Logical files, including shared references | **730** | **1101** | **163** | **938** | — | — |
 
 ## Use the catalog in another tool
 

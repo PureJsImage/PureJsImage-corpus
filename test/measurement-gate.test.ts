@@ -7,6 +7,9 @@ import {
   evaluationCount,
   full,
   measurementCases,
+  registeredFull,
+  registeredSmoke,
+  regressionCount,
   smoke,
 } from '../src/purejsimage/measurement-gate.js';
 
@@ -22,6 +25,21 @@ describe('companion measurement checks', () => {
       expect(all).toContain(item);
       expect(item.assets.every((asset) => asset.storage !== 'external')).toBe(true);
     }
+  });
+
+  it('isolates paired controls and opt-in originals from the existing gate', () => {
+    const local = measurementCases(catalog, registeredSmoke);
+    const all = measurementCases(catalog, registeredFull);
+    expect(local).toHaveLength(3);
+    expect(all).toHaveLength(16);
+    expect(
+      all.filter((item) => item.assets.every((asset) => asset.storage !== 'external')),
+    ).toEqual(local);
+    const edited = structuredClone(catalog);
+    const input = edited.cases.find((c) => c.id === 'scientific/edax/allende-69-g')?.assets[0];
+    assert(input);
+    input.bytes *= 2;
+    expect(() => measurementCases(edited, registeredFull)).toThrow();
   });
 
   it('refuses to silently narrow a comparison or download an input for a smoke test', () => {
@@ -60,9 +78,22 @@ describe('companion measurement checks', () => {
     expect(select).toThrow();
   });
 
+  it('requires the registered regressions only for registered comparisons', () => {
+    expect(regressionCount('Ran 49 tests')).toBe(49);
+    expect(() => regressionCount('Ran 48 tests')).toThrow();
+    expect(() => regressionCount('Ran 59 tests', true)).toThrow();
+    expect(regressionCount('Ran 60 tests', true)).toBe(60);
+    expect(() => regressionCount('Ran 61 tests\nOK (skipped=1)', true)).toThrow();
+    expect(() => regressionCount('No tests')).toThrow();
+  });
+
   it('requires the gated evaluation tests and refuses a skip even in a successful run', () => {
     const complete = { success: true, numTotalTests: 3, numPassedTests: 3 };
     expect(evaluationCount(complete)).toBe(3);
+    expect(() => evaluationCount(complete, true)).toThrow();
+    const registered = { success: true, numTotalTests: 4, numPassedTests: 4 };
+    expect(evaluationCount(registered, true)).toBe(4);
+    expect(() => evaluationCount({ ...registered, numTotalTests: 5 }, true)).toThrow();
     for (const invalid of [
       null,
       { ...complete, success: false },

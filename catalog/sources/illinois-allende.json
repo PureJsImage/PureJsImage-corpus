@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "illinois-allende",
+  "project": "University of Illinois Allende SEM scans",
+  "homepage": "https://publish.illinois.edu/allendedata/sem-data/",
+  "sourceType": "http-index",
+  "pinnedRevision": "69-G, scan index April 2025",
+  "evidence": {
+    "sourceUrls": [
+      "https://publish.illinois.edu/allendedata/sem-data/",
+      "https://uofi.box.com/s/o4l6syakonhcxmjbx8rmdg6i40mp4mlh"
+    ],
+    "licenseUrls": ["https://publish.illinois.edu/allendedata/sem-data/"]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "unstable",
+  "updatePolicy": "Check the record, file sizes and hashes before accepting a new revision.",
+  "notes": [
+    "Use the published scan locations and file IDs. No asset reuse grant verified. Keep the originals and all instrument metadata local."
+  ]
+}

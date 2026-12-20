@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/fit2d-mask/pilatus-1m",
+  "caseRevision": 1,
+  "title": "Pilatus 1M detector mask",
+  "description": "A 981 × 1,043 bit mask. The selected region contains both included and excluded positions.",
+  "domain": "scientific",
+  "format": {
+    "family": "fit2d-mask",
+    "extensions": ["msk"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "discipline.diffraction",
+      "format.fit2d-mask",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "Pilatus1M.msk",
+    "requiredPaths": ["Pilatus1M.msk"]
+  },
+  "assets": [
+    {
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "silx-detectors-20261217",
+      "path": "Pilatus1M.msk",
+      "mediaType": "application/octet-stream",
+      "bytes": 130356,
+      "sha256": "00f92397c19191c1a647794d0385c4d729687e32c473685a67b57243325f0b64",
+      "sourcePath": "pub/fabio/testimages/Pilatus1M.msk.bz2",
+      "resolvedUrl": "https://www.silx.org/pub/fabio/testimages/Pilatus1M.msk.bz2",
+      "archive": {
+        "kind": "bzip2",
+        "bytes": 732,
+        "sha256": "bffab354df5bbf3efc8652979b9ccc72cd82630a38aa69974f4a000464bba6dc"
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "silx-detectors-20261217",
+    "originalUrl": "https://www.silx.org/pub/fabio/testimages/Pilatus1M.msk.bz2",
+    "resolvedAt": "2026-12-20T02:51:00.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Asset redistribution rights unconfirmed",
+    "evidenceUrl": "https://www.silx.org/pub/",
+    "attribution": "FabIO and pyFAI detector test images contributors",
+    "redistribution": "unknown"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "unknown",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Nonmedical scientific instrument files. Keep originals and embedded identifiers external."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "fabio",
+        "version": "2026.6.0",
+        "result": "success",
+        "operation": "acquisition_variants.py"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 981
+            },
+            {
+              "id": "y",
+              "length": 1043
+            }
+          ],
+          "sampleType": "uint8",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [],
+            "x": 485,
+            "y": 192,
+            "width": 5,
+            "height": 3
+          },
+          "dataset": "mask",
+          "values": [0, 0, 1, 1, 1, 0, 0, 1, 1, 1, 0, 0, 1, 1, 1]
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 15000,
+      "maxInputBytes": 130356,
+      "maxDecodedPixels": 15,
+      "maxFrames": 1,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "discipline.diffraction",
+      "format.fit2d-mask",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay"
+    ],
+    "selectionReason": "Check packed row padding at a 981-pixel width and a detector gap.",
+    "priority": "high"
+  },
+  "notes": [
+    "See oracles/acquisition_variants.py for the independent reference. All paths are required to repeat this comparison."
+  ]
+}

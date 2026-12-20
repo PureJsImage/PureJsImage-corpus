@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/edax/xrf-map",
+  "caseRevision": 1,
+  "title": "EDAX XRF with SPC 0.61 and IPR 333",
+  "description": "A 2,000-channel map with a 4,000-bin SPC and a 254-byte IPR.",
+  "domain": "scientific",
+  "format": {
+    "family": "edax",
+    "extensions": ["ipr", "spc", "spd"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "companion-files",
+      "compression.none",
+      "discipline.spectroscopy",
+      "endian.little",
+      "format.edax",
+      "image.bit-depth.16",
+      "image.color.multiband",
+      "image.sample.unsigned",
+      "interleave.bip",
+      "layout.companion-set",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.edax"
+    ]
+  },
+  "layout": {
+    "kind": "companion-set",
+    "entrypoint": "spc0_61-ipr333_xrf.spd",
+    "requiredPaths": ["Garnet1_Img.ipr", "spc0_61-ipr333_xrf.spc", "spc0_61-ipr333_xrf.spd"]
+  },
+  "assets": [
+    {
+      "path": "spc0_61-ipr333_xrf.spd",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "rosettasciio",
+      "mediaType": "application/octet-stream",
+      "bytes": 204801068,
+      "sha256": "319612452372c35a1ae2fd4b98392aa4b89302518d9ca4ec83e2e8cb3c45cf3a",
+      "sourcePath": "edax/edax_files.zip/spc0_61-ipr333_xrf.spd",
+      "resolvedUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax/edax_files.zip",
+      "archive": {
+        "kind": "zip",
+        "member": "spc0_61-ipr333_xrf.spd",
+        "bytes": 36543564,
+        "sha256": "fdf845254df324cf421b75d319e8050f7904cf6ec9bbe81adad17ae5345cb580",
+        "largeMember": true
+      }
+    },
+    {
+      "path": "spc0_61-ipr333_xrf.spc",
+      "role": "sidecar",
+      "storage": "external",
+      "sourceId": "rosettasciio",
+      "mediaType": "application/octet-stream",
+      "bytes": 20740,
+      "sha256": "3f3650eaafec2df5db12c2d7a155e0ea5ec506f21111daf12044e8aec5894de0",
+      "sourcePath": "edax/edax_files.zip/spc0_61-ipr333_xrf.spc",
+      "resolvedUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax/edax_files.zip",
+      "archive": {
+        "kind": "zip",
+        "member": "spc0_61-ipr333_xrf.spc",
+        "bytes": 36543564,
+        "sha256": "fdf845254df324cf421b75d319e8050f7904cf6ec9bbe81adad17ae5345cb580"
+      }
+    },
+    {
+      "path": "Garnet1_Img.ipr",
+      "role": "sidecar",
+      "storage": "external",
+      "sourceId": "rosettasciio",
+      "mediaType": "application/octet-stream",
+      "bytes": 254,
+      "sha256": "01d5278a904e5352cbae380fff8106ded3cb0051ac7ea5d64c54d8f458cd412d",
+      "sourcePath": "edax/edax_files.zip/Garnet1_Img.ipr",
+      "resolvedUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax/edax_files.zip",
+      "archive": {
+        "kind": "zip",
+        "member": "Garnet1_Img.ipr",
+        "bytes": 36543564,
+        "sha256": "fdf845254df324cf421b75d319e8050f7904cf6ec9bbe81adad17ae5345cb580"
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "rosettasciio",
+    "originalUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax/edax_files.zip",
+    "resolvedAt": "2026-12-20T02:35:00.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Asset redistribution rights unconfirmed",
+    "evidenceUrl": "https://github.com/hyperspy/rosettasciio/tree/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax",
+    "attribution": "RosettaSciIO EDAX test data contributors",
+    "redistribution": "unknown"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Nonclinical instrument data. Keep originals external and do not publish embedded paths or instrument metadata."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "rosettasciio",
+        "version": "0.16.0",
+        "result": "success",
+        "operation": "microanalysis.py"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "map",
+          "axes": [
+            {
+              "id": "energy",
+              "length": 2000,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.01,
+              "unit": "keV"
+            },
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 565.1920166015625,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 200,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 565.1920166015625,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "uint16",
+          "values": [
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0,
+            0, 0, 0, 0, 0, 1, 0
+          ],
+          "selection": {
+            "displayAxes": ["energy", "x"],
+            "x": 70,
+            "y": 3,
+            "width": 12,
+            "height": 3,
+            "fixedIndices": [
+              {
+                "axisId": "y",
+                "index": 2
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "map",
+          "axes": [
+            {
+              "id": "energy",
+              "length": 2000,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.01,
+              "unit": "keV"
+            },
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 565.1920166015625,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 200,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 565.1920166015625,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "uint16",
+          "values": [0, 0, 0, 0, 0, 0, 1, 0, 0],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 253,
+            "y": 196,
+            "width": 3,
+            "height": 3,
+            "fixedIndices": [
+              {
+                "axisId": "energy",
+                "index": 70
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "spectrum",
+          "axes": [
+            {
+              "id": "energy",
+              "length": 4000,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.01,
+              "unit": "keV"
+            }
+          ],
+          "sampleType": "uint32",
+          "values": [2613, 2494, 2630, 2584, 2507, 2528, 2590, 2637, 2557, 2677, 2618, 2625],
+          "selection": {
+            "displayAxes": ["energy"],
+            "x": 70,
+            "y": 0,
+            "width": 12,
+            "height": 1,
+            "fixedIndices": []
+          }
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 45000,
+      "maxInputBytes": 204822062,
+      "maxDecodedPixels": 57,
+      "maxFrames": 3,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "companion-files",
+      "compression.none",
+      "discipline.spectroscopy",
+      "endian.little",
+      "format.edax",
+      "image.bit-depth.16",
+      "image.color.multiband",
+      "image.sample.unsigned",
+      "interleave.bip",
+      "layout.companion-set",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.edax"
+    ],
+    "selectionReason": "Check an older calibration pair at a much larger physical step.",
+    "priority": "high"
+  },
+  "notes": [
+    "All listed paths are required for the reference checks. The reader can open the primary alone."
+  ]
+}

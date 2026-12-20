@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/mla-xpoints/kindisch-3",
+  "caseRevision": 1,
+  "title": "Kindisch sample 3 X-Ray observations",
+  "description": "2,981 observations with 2,000 uint8 bins each. Keep index coordinates until an acquisition calibration is established.",
+  "domain": "scientific",
+  "format": {
+    "family": "mla-xpoints",
+    "extensions": ["jkf", "xpoints"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "companion-files",
+      "discipline.microscopy",
+      "endian.little",
+      "format.mla-xpoints",
+      "image.bit-depth.8",
+      "image.sample.unsigned",
+      "layout.companion-set",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.mla-xpoints"
+    ]
+  },
+  "layout": {
+    "kind": "companion-set",
+    "entrypoint": "3_test_X-Ray.xpoints",
+    "requiredPaths": ["3_test_X-Ray.jkf", "3_test_X-Ray.xpoints"]
+  },
+  "assets": [
+    {
+      "path": "3_test_X-Ray.xpoints",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "rodare-kindisch",
+      "mediaType": "application/octet-stream",
+      "bytes": 6200480,
+      "sha256": "32bd4ed3fdc31ef4977fe8a8060138c6bbe0cfffee84ffed8b518024d542ae2e",
+      "sourcePath": "Samples/3/Measurements/test/Processing Stages/X-Ray/3_test_X-Ray.xpoints",
+      "resolvedUrl": "https://rodare.hzdr.de/record/4896/files/Datenpublikation_RODARE.zip",
+      "archive": {
+        "kind": "zip",
+        "member": "Samples/3/Measurements/test/Processing Stages/X-Ray/3_test_X-Ray.xpoints",
+        "range": {
+          "offset": 6686695736,
+          "objectBytes": 15821751662
+        },
+        "bytes": 1631506,
+        "sha256": "b114499c11326bc507ead0d6b349f75fcaae77a661b5e9b5fd8548c3adbf18e3"
+      }
+    },
+    {
+      "path": "3_test_X-Ray.jkf",
+      "role": "sidecar",
+      "storage": "external",
+      "sourceId": "rodare-kindisch",
+      "mediaType": "application/octet-stream",
+      "bytes": 259933,
+      "sha256": "85433176831a0fc760dc5f922f4cb535b5703f57966ac2fa416c46f9447ba64b",
+      "sourcePath": "Samples/3/Measurements/test/Processing Stages/X-Ray/3_test_X-Ray.jkf",
+      "resolvedUrl": "https://rodare.hzdr.de/record/4896/files/Datenpublikation_RODARE.zip",
+      "archive": {
+        "kind": "zip",
+        "member": "Samples/3/Measurements/test/Processing Stages/X-Ray/3_test_X-Ray.jkf",
+        "range": {
+          "offset": 6686632072,
+          "objectBytes": 15821751662
+        },
+        "bytes": 63664,
+        "sha256": "63c1b80099066f2224a2958f8bc14631a28e9092093b8546f12046811357d4b2"
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "rodare-kindisch",
+    "originalUrl": "https://doi.org/10.14278/rodare.4896",
+    "resolvedAt": "2026-12-20T02:35:00.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "spdx": "CC-BY-4.0",
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "evidenceUrl": "https://doi.org/10.14278/rodare.4896",
+    "attribution": "Kai Bachmann, Axel D. Renno, Solveig Pospiech and Alexandra Duckstein. SEM-based automated mineralogy analysis of various granodiorite samples from the Kindisch quarry (Upper Lusatia, Germany). Original X-Ray members, 10.14278/rodare.4896.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Nonclinical instrument data. Keep originals external and do not publish embedded paths or instrument metadata."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "rosettasciio",
+        "version": "0.16.0",
+        "result": "success",
+        "operation": "microanalysis.py"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "points",
+          "axes": [
+            {
+              "id": "field",
+              "length": 12
+            },
+            {
+              "id": "record",
+              "length": 2981
+            }
+          ],
+          "sampleType": "float64",
+          "values": [68.0, 363.0, 1.0, 1.0, 81.0, 0.75, 121.0, 364.0, 1.0, 1.0, 85.0, 0.5],
+          "selection": {
+            "displayAxes": ["field", "record"],
+            "x": 0,
+            "y": 0,
+            "width": 6,
+            "height": 2,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "points",
+          "axes": [
+            {
+              "id": "field",
+              "length": 12
+            },
+            {
+              "id": "record",
+              "length": 2981
+            }
+          ],
+          "sampleType": "float64",
+          "values": [151.0, 1.0, 2.0, 151.0, 1.0, 6.0],
+          "selection": {
+            "displayAxes": ["field", "record"],
+            "x": 9,
+            "y": 0,
+            "width": 3,
+            "height": 2,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "spectra",
+          "axes": [
+            {
+              "id": "energy",
+              "length": 2000
+            },
+            {
+              "id": "record",
+              "length": 2981
+            }
+          ],
+          "sampleType": "uint16",
+          "values": [
+            13, 20, 31, 28, 32, 31, 37, 24, 12, 7, 8, 4, 3, 1, 0, 1, 17, 21, 37, 43, 40, 46, 38, 38,
+            28, 18, 17, 5, 5, 1, 2, 1
+          ],
+          "selection": {
+            "displayAxes": ["energy", "record"],
+            "x": 48,
+            "y": 0,
+            "width": 16,
+            "height": 2,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "points",
+          "axes": [
+            {
+              "id": "field",
+              "length": 12
+            },
+            {
+              "id": "record",
+              "length": 2981
+            }
+          ],
+          "sampleType": "float64",
+          "values": [
+            295.0, 345.0, 10.0, 10.0, 88.0, 0.11299999803304672, 325.0, 345.0, 10.0, 10.0, 88.0,
+            0.11299999803304672
+          ],
+          "selection": {
+            "displayAxes": ["field", "record"],
+            "x": 0,
+            "y": 2111,
+            "width": 6,
+            "height": 2,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "points",
+          "axes": [
+            {
+              "id": "field",
+              "length": 12
+            },
+            {
+              "id": "record",
+              "length": 2981
+            }
+          ],
+          "sampleType": "float64",
+          "values": [151.0, 8.0, 3.0, 151.0, 8.0, 3.0],
+          "selection": {
+            "displayAxes": ["field", "record"],
+            "x": 9,
+            "y": 2111,
+            "width": 3,
+            "height": 2,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "spectra",
+          "axes": [
+            {
+              "id": "energy",
+              "length": 2000
+            },
+            {
+              "id": "record",
+              "length": 2981
+            }
+          ],
+          "sampleType": "uint16",
+          "values": [
+            19, 29, 29, 36, 36, 31, 32, 28, 29, 16, 7, 6, 4, 3, 2, 2, 17, 24, 26, 30, 43, 34, 44,
+            37, 30, 15, 7, 5, 5, 2, 1, 2
+          ],
+          "selection": {
+            "displayAxes": ["energy", "record"],
+            "x": 48,
+            "y": 2111,
+            "width": 16,
+            "height": 2,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "points",
+          "axes": [
+            {
+              "id": "field",
+              "length": 12
+            },
+            {
+              "id": "record",
+              "length": 2981
+            }
+          ],
+          "sampleType": "float64",
+          "values": [
+            310.0, 498.0, 10.0, 10.0, 86.0, 0.2849999964237213, 32.0, 499.0, 10.0, 10.0, 158.0,
+            0.1420000046491623
+          ],
+          "selection": {
+            "displayAxes": ["field", "record"],
+            "x": 0,
+            "y": 2979,
+            "width": 6,
+            "height": 2,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "points",
+          "axes": [
+            {
+              "id": "field",
+              "length": 12
+            },
+            {
+              "id": "record",
+              "length": 2981
+            }
+          ],
+          "sampleType": "float64",
+          "values": [151.0, 9.0, 210.0, 151.0, 9.0, 214.0],
+          "selection": {
+            "displayAxes": ["field", "record"],
+            "x": 9,
+            "y": 2979,
+            "width": 3,
+            "height": 2,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "spectra",
+          "axes": [
+            {
+              "id": "energy",
+              "length": 2000
+            },
+            {
+              "id": "record",
+              "length": 2981
+            }
+          ],
+          "sampleType": "uint16",
+          "values": [
+            22, 27, 34, 48, 35, 44, 40, 34, 16, 13, 9, 8, 0, 1, 3, 1, 9, 11, 21, 17, 21, 23, 16, 14,
+            12, 9, 6, 4, 2, 3, 3, 2
+          ],
+          "selection": {
+            "displayAxes": ["energy", "record"],
+            "x": 48,
+            "y": 2979,
+            "width": 16,
+            "height": 2,
+            "fixedIndices": []
+          }
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 45000,
+      "maxInputBytes": 6460413,
+      "maxDecodedPixels": 150,
+      "maxFrames": 9,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "companion-files",
+      "discipline.microscopy",
+      "endian.little",
+      "format.mla-xpoints",
+      "image.bit-depth.8",
+      "image.sample.unsigned",
+      "layout.companion-set",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.mla-xpoints"
+    ],
+    "selectionReason": "Check spatially sparse measurements, record order and particle and grain joins.",
+    "priority": "high"
+  },
+  "notes": [
+    "All listed paths are required for the reference checks. The reader can open the primary alone."
+  ]
+}

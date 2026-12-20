@@ -246,6 +246,53 @@ it.each(['zip', 'gzip'] as const)(
   },
 );
 
+it('streams an exact gzip slice across blocks and checks both expansion bounds offline', async () => {
+  const cacheRoot = await mkdtemp(`${tmpdir()}/corpus-slice-`);
+  cleanup.push(async () => rm(cacheRoot, { recursive: true }));
+  const bytes = Buffer.alloc(33000, 3);
+  const raw = Buffer.concat([Buffer.alloc(16380, 1), bytes, Buffer.alloc(65536, 2)]);
+  const compressed = gzipSync(raw);
+  const digest = (v: Uint8Array) => createHash('sha256').update(v).digest('hex');
+  const port = await listen(createServer((_request, response) => response.end(compressed)));
+  const archive = {
+    kind: 'gzip-slice' as const,
+    offset: 16380,
+    expandedBytes: raw.length,
+    bytes: compressed.length,
+    sha256: digest(compressed),
+  };
+  const asset: CaseAsset = {
+    path: 'image.h5',
+    role: 'primary',
+    sourceId: 'test',
+    storage: 'external',
+    bytes: bytes.length,
+    sha256: digest(bytes),
+    resolvedUrl: `http://127.0.0.1:${port}/input`,
+    archive,
+  };
+  const path = await fetchAsset(asset, { cacheRoot });
+  expect(await readFile(path)).toEqual(bytes);
+  await rm(path);
+  for (const expandedBytes of [raw.length - 1, raw.length + 1]) {
+    await expect(
+      fetchAsset(
+        { ...asset, archive: { ...archive, expandedBytes } },
+        { cacheRoot, offline: true },
+      ),
+    ).rejects.toThrow('Gzip expansion');
+  }
+  for (const change of [{ offset: -1 }, { offset: raw.length }, { expandedBytes: 536870913 }]) {
+    await expect(
+      fetchAsset({ ...asset, archive: { ...archive, ...change } }, { cacheRoot, offline: true }),
+    ).rejects.toThrow('Invalid archive bounds');
+  }
+  await expect(
+    fetchAsset({ ...asset, archive: { ...archive, offset: 16381 } }, { cacheRoot, offline: true }),
+  ).rejects.toThrow('Unpacked checksum');
+  expect(await fetchAsset(asset, { cacheRoot, offline: true })).toBe(path);
+});
+
 describe('range-selected ZIP transport', () => {
   const member = 'instrument data/file.bin';
   const contents = Buffer.from('measurement');
@@ -348,4 +395,30 @@ describe('range-selected ZIP transport', () => {
       ).toBe(false);
     },
   );
+});
+
+it('admits large streamed members only by opt-in and preserves the ZIP transport limit', async () => {
+  const cacheRoot = await mkdtemp(`${tmpdir()}/corpus-large-member-`);
+  cleanup.push(async () => rm(cacheRoot, { recursive: true }));
+  const archive = { kind: 'zip', member: 'map.spd', bytes: 8192, sha256: 'a'.repeat(64) } as const;
+  const asset: CaseAsset = {
+    path: archive.member,
+    role: 'primary',
+    sourceId: 'test',
+    storage: 'external',
+    bytes: 256 * 1024 * 1024,
+    sha256: 'b'.repeat(64),
+    archive,
+    resolvedUrl: 'https://example.org/map.zip',
+  };
+  const offline = { cacheRoot, offline: true };
+  await expect(fetchAsset(asset, offline)).rejects.toThrow('Invalid archive bounds');
+  const large = { ...archive, largeMember: true } as const;
+  await expect(fetchAsset({ ...asset, archive: large }, offline)).rejects.toThrow(/offline/i);
+  await expect(
+    fetchAsset({ ...asset, archive: large, bytes: asset.bytes + 1 }, offline),
+  ).rejects.toThrow('Invalid archive bounds');
+  await expect(
+    fetchAsset({ ...asset, archive: { ...large, bytes: 134217729 } }, offline),
+  ).rejects.toThrow('Invalid archive bounds');
 });

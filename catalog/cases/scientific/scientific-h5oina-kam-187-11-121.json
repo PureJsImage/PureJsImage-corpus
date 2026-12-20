@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/h5oina/kam-187-11-121",
+  "caseRevision": 1,
+  "title": "Oxford H5OINA orientation grid",
+  "description": "Version 6.0 with a padded HDF5 allocator message. A 119 × 216 grid uses a 10 µm step.",
+  "domain": "scientific",
+  "format": {
+    "family": "h5oina",
+    "extensions": ["h5oina"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "calibration.linear",
+      "discipline.diffraction",
+      "format.h5oina",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.h5oina"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "187-11_121.h5oina",
+    "requiredPaths": ["187-11_121.h5oina"]
+  },
+  "assets": [
+    {
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "cljdevitre-kamaehu-evo-2025-7670d1c",
+      "path": "187-11_121.h5oina",
+      "mediaType": "application/octet-stream",
+      "bytes": 23464670,
+      "sha256": "ea2a5bf1bf663595388cdf3196cf60f8f61fb6d67e502bdcdd68f5cd69982d1b",
+      "sourcePath": "media/cljdevitre/Kamaehu_evo_2025/7670d1cb18bff325fb60fcc6793e0581e34037e2/Other_Data/EBSD/EBSD_KAM_PW/h5oina/Day6_ML MLY_charlotte 187-11_121 187-11_121.h5oina",
+      "resolvedUrl": "https://media.githubusercontent.com/media/cljdevitre/Kamaehu_evo_2025/7670d1cb18bff325fb60fcc6793e0581e34037e2/Other_Data/EBSD/EBSD_KAM_PW/h5oina/Day6_ML%20MLY_charlotte%20187-11_121%20187-11_121.h5oina"
+    }
+  ],
+  "provenance": {
+    "sourceId": "cljdevitre-kamaehu-evo-2025-7670d1c",
+    "originalUrl": "https://media.githubusercontent.com/media/cljdevitre/Kamaehu_evo_2025/7670d1cb18bff325fb60fcc6793e0581e34037e2/Other_Data/EBSD/EBSD_KAM_PW/h5oina/Day6_ML%20MLY_charlotte%20187-11_121%20187-11_121.h5oina",
+    "resolvedAt": "2026-12-20T02:51:00.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Asset redistribution rights unconfirmed",
+    "evidenceUrl": "https://github.com/cljdevitre/Kamaehu_evo_2025/tree/7670d1cb18bff325fb60fcc6793e0581e34037e2",
+    "attribution": "cljdevitre/Kamaehu_evo_2025 contributors",
+    "redistribution": "unknown"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "unknown",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Nonmedical scientific instrument files. Keep originals and embedded identifiers external."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "h5py",
+        "version": "3.16.0",
+        "result": "success",
+        "operation": "acquisition_variants.py"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "/1/EBSD/Data/Phase",
+          "axes": [
+            {
+              "id": "x",
+              "length": 119,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 10.0,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 216,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 10.0,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [1, 1, 0, 1, 1, 0, 0, 1, 1, 0, 1, 1, 1, 0, 1],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 44,
+            "y": 98,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "/1/EBSD/Data/Error",
+          "axes": [
+            {
+              "id": "x",
+              "length": 119,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 10.0,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 216,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 10.0,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [1, 1, 2, 1, 1, 2, 2, 1, 1, 2, 1, 1, 1, 2, 1],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 44,
+            "y": 98,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "/1/EBSD/Data/Euler",
+          "axes": [
+            {
+              "id": "x",
+              "length": 119,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 10.0,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 216,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 10.0,
+              "unit": "µm"
+            },
+            {
+              "id": "euler",
+              "length": 3
+            }
+          ],
+          "sampleType": "float32",
+          "values": [
+            1.0540722608566284, 1.0487303733825684, 0.0, 1.053178310394287, 1.048364281654358, 0.0,
+            0.0, 1.0528666973114014, 1.0509779453277588, 0.0, 1.0621436834335327,
+            1.0563316345214844, 1.0583196878433228, 0.0, 1.0548146963119507
+          ],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 44,
+            "y": 98,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": [
+              {
+                "axisId": "euler",
+                "index": 2
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "/1/EBSD/Data/Band Contrast",
+          "axes": [
+            {
+              "id": "x",
+              "length": 119,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 10.0,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 216,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 10.0,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [128, 133, 134, 137, 133, 125, 132, 133, 129, 123, 130, 136, 137, 134, 135],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 44,
+            "y": 98,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": []
+          }
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 15000,
+      "maxInputBytes": 23464670,
+      "maxDecodedPixels": 60,
+      "maxFrames": 4,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "calibration.linear",
+      "discipline.diffraction",
+      "format.h5oina",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.h5oina"
+    ],
+    "selectionReason": "Verify raw orientation fields at an indexing boundary and compare positions with the CTF export.",
+    "priority": "high"
+  },
+  "notes": [
+    "See oracles/acquisition_variants.py for the independent reference. All paths are required to repeat this comparison."
+  ]
+}

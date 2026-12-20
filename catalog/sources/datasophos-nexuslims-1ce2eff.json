@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "datasophos-nexuslims-1ce2eff",
+  "project": "datasophos/NexusLIMS",
+  "homepage": "https://github.com/datasophos/NexusLIMS",
+  "sourceType": "github-tree",
+  "trackingRef": "HEAD",
+  "pinnedRevision": "1ce2effd1491891e0b1e0f0c350ce061711c7baa",
+  "evidence": {
+    "sourceUrls": [
+      "https://github.com/datasophos/NexusLIMS/commit/ab2b4077aa2d6463d3f05afa22b4a321b9c5e039",
+      "https://github.com/datasophos/NexusLIMS/blob/1ce2effd1491891e0b1e0f0c350ce061711c7baa/tests/unit/files/test_record_files.tar.gz"
+    ],
+    "licenseUrls": [
+      "https://github.com/datasophos/NexusLIMS/blob/1ce2effd1491891e0b1e0f0c350ce061711c7baa/LICENSE"
+    ]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "repository",
+  "updatePolicy": "Review each archive revision and recalculate uncompressed offsets, transport and member hashes and calibration checks.",
+  "notes": [
+    "The MIT software license does not establish redistribution rights for independent instrument records. Download only for local verification. Do not mirror the archive."
+  ]
+}

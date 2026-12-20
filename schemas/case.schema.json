@@ -274,6 +274,18 @@
             {
               "type": "object",
               "properties": {
+                "bytes": { "type": "integer", "minimum": 1, "maximum": 33554432 },
+                "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+                "kind": { "const": "gzip-slice" },
+                "offset": { "type": "integer", "minimum": 0, "maximum": 536870911 },
+                "expandedBytes": { "type": "integer", "minimum": 1, "maximum": 536870912 }
+              },
+              "additionalProperties": false,
+              "required": ["bytes", "sha256", "kind", "offset", "expandedBytes"]
+            },
+            {
+              "type": "object",
+              "properties": {
                 "bytes": {
                   "type": "integer",
                   "minimum": 1,
@@ -290,6 +302,7 @@
                   "type": "string",
                   "minLength": 1
                 },
+                "largeMember": { "const": true },
                 "range": {
                   "type": "object",
                   "properties": {

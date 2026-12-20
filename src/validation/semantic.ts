@@ -4,7 +4,14 @@ import { stat } from 'node:fs/promises';
 import { isAbsolute, win32 } from 'node:path';
 import { vendoredBlobPath } from '../cache/paths.js';
 import { selectCollection } from '../catalog/load.js';
-import type { Catalog, CorpusCase, PeakRatio, Region, ZipMemberRange } from '../catalog/types.js';
+import type {
+  CaseAsset,
+  Catalog,
+  CorpusCase,
+  PeakRatio,
+  Region,
+  ZipMemberRange,
+} from '../catalog/types.js';
 
 function validPeakRatio(region: Region, ratio: PeakRatio) {
   const { width, height, fixedIndices, displayAxes } = region.selection;
@@ -48,6 +55,35 @@ function validPeakRatio(region: Region, ratio: PeakRatio) {
 export interface ValidationIssue {
   location: string;
   message: string;
+}
+
+// Large ZIP members must be opted in separately. Transport caps do not change.
+// Validate both at catalog admission and before fetching or opening an archive.
+export function validArchiveSizes(
+  archive: NonNullable<CaseAsset['archive']>,
+  bytes: number,
+): boolean {
+  if (
+    archive.kind === 'gzip-slice' &&
+    (!Number.isSafeInteger(archive.offset) ||
+      archive.offset < 0 ||
+      !Number.isSafeInteger(archive.expandedBytes) ||
+      archive.expandedBytes > 512 * 1024 * 1024 ||
+      archive.offset > archive.expandedBytes - bytes)
+  )
+    return false;
+  const transport =
+    (archive.kind === 'bzip2' ? 256 : archive.kind === 'zip' ? 128 : 32) * 1024 * 1024;
+  const expanded =
+    archive.kind === 'zip' && archive.largeMember === true ? 256 * 1024 * 1024 : transport;
+  return (
+    Number.isSafeInteger(archive.bytes) &&
+    archive.bytes > 0 &&
+    archive.bytes <= transport &&
+    Number.isSafeInteger(bytes) &&
+    bytes > 0 &&
+    bytes <= expanded
+  );
 }
 
 export function validZipRange({ offset, objectBytes }: ZipMemberRange, bytes: number): boolean {
@@ -531,12 +567,7 @@ export async function validateSemantics(
       if (
         asset.archive &&
         (asset.storage !== 'external' ||
-          Math.max(asset.archive.bytes, asset.bytes) >
-            (asset.archive.kind === 'bzip2'
-              ? 268435456
-              : asset.archive.kind === 'zip'
-                ? 134217728
-                : 33554432) ||
+          !validArchiveSizes(asset.archive, asset.bytes) ||
           asset.archive.sha256 === asset.sha256 ||
           (asset.archive.kind === 'zip' &&
             (!isSafeRelativePath(asset.archive.member) ||

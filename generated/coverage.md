@@ -1,6 +1,6 @@
 # Corpus coverage
 
-Total cases: 713
+Total cases: 730
 
 ## discipline
 
@@ -10,13 +10,13 @@ Total cases: 713
 | astronomy | 31 |
 | cameras | 6 |
 | chemistry | 7 |
-| diffraction | 31 |
+| diffraction | 39 |
 | earth | 14 |
 | geo | 115 |
 | medical | 21 |
-| microscopy | 174 |
+| microscopy | 175 |
 | planetary | 19 |
-| spectroscopy | 62 |
+| spectroscopy | 70 |
 | surfaces | 53 |
 | weather | 22 |
 
@@ -24,7 +24,7 @@ Total cases: 713
 
 | Value | Cases |
 | --- | ---: |
-| regions | 635 |
+| regions | 652 |
 | structural | 78 |
 
 ## numericalEvidence
@@ -32,7 +32,7 @@ Total cases: 713
 | Value | Cases |
 | --- | ---: |
 | published | 75 |
-| replay | 561 |
+| replay | 578 |
 
 ## numericalCasesByFamily
 
@@ -63,8 +63,9 @@ Total cases: 713
 | dsn6 | 2 |
 | dted | 2 |
 | dv | 2 |
-| ebsd-text | 1 |
+| ebsd-text | 2 |
 | ebsp | 1 |
+| edax | 7 |
 | edf | 12 |
 | eer | 1 |
 | ehdr | 2 |
@@ -77,7 +78,7 @@ Total cases: 713
 | esri-ascii-grid | 7 |
 | evt3 | 1 |
 | fit2d | 2 |
-| fit2d-mask | 1 |
+| fit2d-mask | 2 |
 | fits | 20 |
 | flir | 1 |
 | frt | 2 |
@@ -94,7 +95,7 @@ Total cases: 713
 | gtx | 1 |
 | gwy | 3 |
 | gxf | 2 |
-| h5oina | 1 |
+| h5oina | 3 |
 | hamamatsu-img | 5 |
 | hdf5 | 11 |
 | hfa | 5 |
@@ -126,11 +127,12 @@ Total cases: 713
 | metropro | 2 |
 | mgh | 2 |
 | mi | 1 |
-| mib | 1 |
+| mib | 3 |
 | micro-manager | 1 |
 | minc1 | 2 |
 | minc2 | 3 |
 | mirax | 2 |
+| mla-xpoints | 1 |
 | mpa | 1 |
 | mrc | 5 |
 | n5 | 2 |
@@ -190,8 +192,9 @@ Total cases: 713
 | srtm-hgt | 1 |
 | surfer | 3 |
 | terragen | 1 |
-| tia-emi | 1 |
-| tia-ser | 1 |
+| tia-emi | 2 |
+| tia-ser | 2 |
+| tofwerk | 1 |
 | trivista | 9 |
 | tvips | 2 |
 | usgsdem | 1 |
@@ -238,8 +241,9 @@ Total cases: 713
 | dsn6 | 2 |
 | dted | 2 |
 | dv | 2 |
-| ebsd-text | 1 |
+| ebsd-text | 2 |
 | ebsp | 1 |
+| edax | 7 |
 | edf | 12 |
 | eer | 1 |
 | ehdr | 2 |
@@ -252,7 +256,7 @@ Total cases: 713
 | esri-ascii-grid | 7 |
 | evt3 | 1 |
 | fit2d | 2 |
-| fit2d-mask | 1 |
+| fit2d-mask | 2 |
 | fits | 20 |
 | flir | 1 |
 | frt | 2 |
@@ -270,7 +274,7 @@ Total cases: 713
 | gtx | 1 |
 | gwy | 3 |
 | gxf | 2 |
-| h5oina | 1 |
+| h5oina | 3 |
 | hamamatsu-img | 5 |
 | hdf5 | 11 |
 | heic | 4 |
@@ -307,11 +311,12 @@ Total cases: 713
 | metropro | 2 |
 | mgh | 2 |
 | mi | 1 |
-| mib | 1 |
+| mib | 3 |
 | micro-manager | 1 |
 | minc1 | 2 |
 | minc2 | 3 |
 | mirax | 2 |
+| mla-xpoints | 1 |
 | mpa | 1 |
 | mrc | 5 |
 | n5 | 2 |
@@ -380,9 +385,10 @@ Total cases: 713
 | surfer | 3 |
 | terragen | 1 |
 | tga | 1 |
-| tia-emi | 1 |
-| tia-ser | 1 |
+| tia-emi | 2 |
+| tia-ser | 2 |
 | tiff | 10 |
+| tofwerk | 1 |
 | trivista | 9 |
 | tvips | 2 |
 | usgsdem | 1 |
@@ -404,16 +410,16 @@ Total cases: 713
 | Value | Cases |
 | --- | ---: |
 | stac-offset-applied | 1 |
-| unspecified | 712 |
+| unspecified | 729 |
 
 ## layoutType
 
 | Value | Cases |
 | --- | ---: |
 | archive | 2 |
-| companion-set | 58 |
+| companion-set | 68 |
 | directory-tree | 18 |
-| single-file | 635 |
+| single-file | 642 |
 
 ## classification
 
@@ -421,7 +427,7 @@ Total cases: 713
 | --- | ---: |
 | invalid | 14 |
 | nonconformant | 1 |
-| valid | 698 |
+| valid | 715 |
 
 ## certification
 
@@ -429,7 +435,7 @@ Total cases: 713
 | --- | ---: |
 | generator-reviewed | 26 |
 | multi-oracle | 6 |
-| single-oracle | 629 |
+| single-oracle | 646 |
 | uncertified | 52 |
 
 ## bitDepth
@@ -437,9 +443,9 @@ Total cases: 713
 | Value | Cases |
 | --- | ---: |
 | 1 | 2 |
-| 8 | 22 |
-| 16 | 28 |
-| 32 | 7 |
+| 8 | 24 |
+| 16 | 33 |
+| 32 | 9 |
 | text | 1 |
 | unknown | 65 |
 
@@ -447,10 +453,10 @@ Total cases: 713
 
 | Value | Cases |
 | --- | ---: |
-| float | 11 |
+| float | 12 |
 | signed | 28 |
 | unknown | 65 |
-| unsigned | 26 |
+| unsigned | 34 |
 
 ## colorModel
 
@@ -458,7 +464,7 @@ Total cases: 713
 | --- | ---: |
 | bilevel | 2 |
 | gray | 29 |
-| multiband | 10 |
+| multiband | 16 |
 | rgb | 4 |
 | rgba | 13 |
 | rgbe | 1 |
@@ -469,11 +475,11 @@ Total cases: 713
 | Value | Cases |
 | --- | ---: |
 | ccitt-2dh | 1 |
-| deflate | 12 |
+| deflate | 13 |
 | gzip | 8 |
 | jpeg2000 | 1 |
 | lzw | 1 |
-| none | 71 |
+| none | 78 |
 | qoi | 8 |
 | rle | 1 |
 | unknown | 64 |
@@ -484,7 +490,7 @@ Total cases: 713
 | Value | Cases |
 | --- | ---: |
 | big | 25 |
-| little | 48 |
+| little | 57 |
 
 ## frameCount
 
@@ -497,7 +503,7 @@ Total cases: 713
 
 | Value | Cases |
 | --- | ---: |
-| xy | 136 |
+| xy | 142 |
 | xyz | 36 |
 
 ## tiling
@@ -514,21 +520,21 @@ Total cases: 713
 
 | Value | Cases |
 | --- | ---: |
-| no | 655 |
-| yes | 58 |
+| no | 662 |
+| yes | 68 |
 
 ## directoryTrees
 
 | Value | Cases |
 | --- | ---: |
-| no | 695 |
+| no | 712 |
 | yes | 18 |
 
 ## httpRange
 
 | Value | Cases |
 | --- | ---: |
-| no | 713 |
+| no | 730 |
 
 ## pureJsImageRegistration
 
@@ -551,8 +557,9 @@ Total cases: 713
 | digital-surf | 12 |
 | dsn6 | 2 |
 | dv | 2 |
-| ebsd-text | 1 |
+| ebsd-text | 2 |
 | ebsp | 1 |
+| edax | 7 |
 | edf | 12 |
 | eer | 1 |
 | eiger | 1 |
@@ -571,7 +578,7 @@ Total cases: 713
 | grib2 | 16 |
 | gsf | 1 |
 | gwy | 3 |
-| h5oina | 1 |
+| h5oina | 3 |
 | hdf5 | 11 |
 | heic | 4 |
 | hspy | 9 |
@@ -594,10 +601,11 @@ Total cases: 713
 | meta-image | 3 |
 | metropro | 2 |
 | mgh | 2 |
-| mib | 1 |
+| mib | 3 |
 | micro-manager | 1 |
 | minc2 | 3 |
 | mirax | 2 |
+| mla-xpoints | 1 |
 | mrc | 5 |
 | n5 | 2 |
 | nanonis-3ds | 1 |
@@ -643,9 +651,10 @@ Total cases: 713
 | spe | 2 |
 | srtm-hgt | 2 |
 | tga | 1 |
-| tia-emi | 1 |
-| tia-ser | 1 |
+| tia-emi | 2 |
+| tia-ser | 2 |
 | tiff | 10 |
+| tofwerk | 1 |
 | velox-emd | 8 |
 | ventana | 1 |
 | vicar | 14 |

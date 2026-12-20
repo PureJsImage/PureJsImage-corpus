@@ -6,13 +6,18 @@ import { checkUnavailableWindow, readPeakRatio } from '../src/purejsimage/spectr
 import { createSchemaValidators } from '../src/validation/schema.js';
 import { validateSemantics } from '../src/validation/semantic.js';
 
-it('keeps the offline measurements reproducible from the two documented sync commands', async () => {
+it('keeps the offline measurements reproducible from the three documented sync commands', async () => {
   const catalog = await loadCatalog();
   const focus = selectCollection(catalog, 'verified-measurements');
   const offline = selectCollection(catalog, 'verified-measurements-smoke');
   const local = (c: CorpusCase) => c.assets.every((a) => a.storage !== 'external');
   expect(offline.map((c) => c.id)).toEqual(focus.filter(local).map((c) => c.id));
-  const ids = new Set([...selectCollection(catalog, 'numeric-smoke'), ...offline].map((c) => c.id));
+  const controls = selectCollection(catalog, 'registered-measurements-smoke');
+  const all = selectCollection(catalog, 'registered-measurements');
+  expect(controls.map((c) => c.id)).toEqual(all.filter(local).map((c) => c.id));
+  const ids = new Set(
+    [...selectCollection(catalog, 'numeric-smoke'), ...offline, ...controls].map((c) => c.id),
+  );
   const replay = selectCollection(catalog, 'oracle-replay').filter(local);
   expect(replay.filter((c) => !ids.has(c.id)).map((c) => c.id)).toEqual([]);
 });
@@ -131,7 +136,7 @@ function measurement() {
       ...selection,
       displayAxes: [...selection.displayAxes],
       resolutionLevel: 0,
-      fixedIndices: new Array<{ axisId: string; index: number }>(),
+      fixedIndices: [] as { axisId: string; index: number }[],
     },
     sampleType: 'uint16',
     invalid: 'propagate-nodata-nonfinite-zero-divisor',

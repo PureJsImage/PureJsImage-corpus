@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "rodare-kindisch",
+  "project": "Kindisch SEM mineralogy data",
+  "homepage": "https://doi.org/10.14278/rodare.4896",
+  "sourceType": "archive",
+  "pinnedRevision": "10.14278/rodare.4896",
+  "evidence": {
+    "sourceUrls": [
+      "https://doi.org/10.14278/rodare.4896",
+      "https://rodare.hzdr.de/record/4896/files/Datenpublikation_RODARE.zip"
+    ],
+    "licenseUrls": ["https://doi.org/10.14278/rodare.4896"]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "immutable",
+  "updatePolicy": "Check the record, file sizes and hashes before accepting a new revision.",
+  "notes": [
+    "The DOI record lists CC BY 4.0. Keep the large archive external and request just the indexed X-ray entries."
+  ]
+}

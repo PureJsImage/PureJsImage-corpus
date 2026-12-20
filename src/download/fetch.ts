@@ -5,11 +5,11 @@ import { mkdir, mkdtemp, open, readFile, rename, rm, stat, writeFile } from 'nod
 import { dirname, join } from 'node:path';
 import { Readable, Transform } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
-import { gunzipSync } from 'node:zlib';
+import { createGunzip, gunzipSync } from 'node:zlib';
 import { blobPath } from '../cache/paths.js';
 import type { CaseAsset, ZipMemberRange } from '../catalog/types.js';
 import { extractAllowedZip } from '../materialize/archive.js';
-import { validZipRange } from '../validation/semantic.js';
+import { validArchiveSizes, validZipRange } from '../validation/semantic.js';
 
 export interface DownloadOptions {
   cacheRoot: string;
@@ -195,10 +195,6 @@ async function fetchOnce(
   }
 }
 
-function archiveLimit(kind: 'gzip' | 'zip' | 'bzip2'): number {
-  return (kind === 'bzip2' ? 256 : kind === 'zip' ? 128 : 32) * 1024 * 1024;
-}
-
 // Large FabIO acquisitions use the system bzip2 command only during opt-in sync.
 async function decodeBzip2(source: string, path: string, limit: number): Promise<void> {
   const child = spawn('bzip2', ['-dc'], { stdio: ['pipe', 'pipe', 'ignore'], timeout: 120000 });
@@ -226,15 +222,42 @@ async function decodeBzip2(source: string, path: string, limit: number): Promise
     child.kill();
   }
 }
+
+// The exact archive and the selected bytes both have pinned hashes. Stream
+// past unrelated TAR members without interpreting names or writing them.
+async function gzipSlice(
+  source: string,
+  path: string,
+  offset: number,
+  length: number,
+  expandedBytes: number,
+) {
+  let position = 0;
+  const select = new Transform({
+    transform(chunk: Buffer, _encoding, callback) {
+      const start = position;
+      position += chunk.length;
+      if (position > expandedBytes)
+        return callback(new Error('Gzip expansion exceeds pinned length'));
+      const from = Math.max(0, offset - start);
+      const to = Math.min(chunk.length, offset + length - start);
+      callback(null, from < to ? chunk.subarray(from, to) : undefined);
+    },
+  });
+  await pipeline(
+    createReadStream(source),
+    createGunzip(),
+    select,
+    createWriteStream(path, { flags: 'wx' }),
+  );
+  if (position !== expandedBytes) throw new Error('Gzip expansion shorter than pinned length');
+}
+
 // The transport and the opened member have separate identities. Only hash-verified
 // archives can reach the extractor. Publish the member under its own cache lock.
 async function unpack(asset: CaseAsset, source: string, destination: string): Promise<void> {
   const archive = asset.archive;
-  if (
-    !archive ||
-    archive.bytes > archiveLimit(archive.kind) ||
-    asset.bytes > archiveLimit(archive.kind)
-  )
+  if (!archive || !validArchiveSizes(archive, asset.bytes))
     throw new Error('Archive exceeds extraction budget');
   const staging = await mkdtemp(`${destination}.tmp-`);
   try {
@@ -250,6 +273,8 @@ async function unpack(asset: CaseAsset, source: string, destination: string): Pr
     } else {
       member = join(staging, 'payload');
       if (archive.kind === 'bzip2') await decodeBzip2(source, member, asset.bytes);
+      else if (archive.kind === 'gzip-slice')
+        await gzipSlice(source, member, archive.offset, asset.bytes, archive.expandedBytes);
       else
         await writeFile(
           member,
@@ -271,8 +296,7 @@ export async function fetchAsset(asset: CaseAsset, options: DownloadOptions): Pr
     const range = archive.kind === 'zip' ? archive.range : undefined;
     if (
       archive.sha256 === asset.sha256 ||
-      archive.bytes > archiveLimit(archive.kind) ||
-      asset.bytes > archiveLimit(archive.kind) ||
+      !validArchiveSizes(archive, asset.bytes) ||
       (range && !validZipRange(range, archive.bytes))
     )
       throw new Error('Invalid archive bounds or identity');

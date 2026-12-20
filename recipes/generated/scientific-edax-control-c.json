@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "generated/scientific-edax-control-c",
+  "kind": "generated",
+  "caseId": "scientific/edax/control-c",
+  "description": "Registered microscope control C.",
+  "generator": "registered-pair",
+  "parameters": {
+    "variant": "C"
+  }
+}

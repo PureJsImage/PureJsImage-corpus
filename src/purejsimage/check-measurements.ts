@@ -8,13 +8,22 @@ import { fromRoot } from '../catalog/paths.js';
 import { materializeCase } from '../materialize/index.js';
 import { buildIndexes } from '../reporting/index.js';
 import { validateRepository } from '../validation/index.js';
-import { evaluationCount, full, measurementCases, smoke } from './measurement-gate.js';
+import {
+  evaluationCount,
+  full,
+  measurementCases,
+  registeredFull,
+  registeredSmoke,
+  regressionCount,
+  smoke,
+} from './measurement-gate.js';
 import { identifyPureJsImageLibrary, runPureJsImageCorpus } from './runner.js';
 
 const { values } = parseArgs({
   options: {
     library: { type: 'string' },
     full: { type: 'boolean' },
+    registered: { type: 'boolean' },
     sync: { type: 'boolean' },
     revision: { type: 'string' },
   },
@@ -45,6 +54,13 @@ for (const path of [
   fromRoot('oracles/test_measurement_outcome.py'),
   fromRoot('oracles/test_regions.py'),
   fromRoot('oracles/test_measurement_compatibility.py'),
+  ...(values.registered
+    ? [
+        fromRoot('oracles/check_registered.py'),
+        fromRoot('oracles/test_registered_measurements.py'),
+        fromRoot('oracles/score_registered_outcome.py'),
+      ]
+    : []),
 ])
   await access(path);
 
@@ -58,7 +74,13 @@ if (values.revision !== undefined) {
 assert.equal((await validateRepository()).length, 0, 'Run npm run corpus -- validate');
 await buildIndexes(root, true);
 const catalog = await loadCatalog();
-const collection = values.full ? full : smoke;
+const collection = values.registered
+  ? values.full
+    ? registeredFull
+    : registeredSmoke
+  : values.full
+    ? full
+    : smoke;
 const cases = measurementCases(catalog, collection);
 await mkdir(cacheRoot, { recursive: true });
 const output = await mkdtemp(join(cacheRoot, 'measurements-'));
@@ -92,11 +114,8 @@ const regressions = await check(
   ['-B', '-m', 'unittest', 'discover', '-s', 'oracles', '-p', 'test_*.py'],
   root,
 );
-const testCount = Number(/Ran (\d+) tests/u.exec(regressions.log)?.[1]);
-assert(
-  regressions.verdict === 'pass' && testCount >= 49 && !regressions.log.includes('skipped='),
-  'The pinned Python regression suite did not complete',
-);
+assert.equal(regressions.verdict, 'pass', 'The pinned Python regression suite did not complete');
+const testCount = regressionCount(regressions.log, values.registered);
 const json = join(output, 'evaluations.json');
 const tests = await check(
   'evaluations',
@@ -105,7 +124,7 @@ const tests = await check(
   libraryPath,
 );
 assert.equal(tests.verdict, 'pass', 'Companion evaluation failed');
-const evaluations = evaluationCount(JSON.parse(await readFile(json, 'utf8')));
+const evaluations = evaluationCount(JSON.parse(await readFile(json, 'utf8')), values.registered);
 
 const report = await runPureJsImageCorpus({
   root,
@@ -149,5 +168,32 @@ const lines = [
   `| Library | ${s.pass} | ${s.fail} | ${s.unsupported} | ${s.unavailable} | ${s.timeout} | ${s.crash} | ${cases.length - s.total} |`,
   `| Python | ${replay.pass} | ${replay.fail} | 0 | 0 | ${replay.timeout} | ${replay.crash} | ${replay.skipped} |`,
 ];
+if (values.registered && s.pass === cases.length && replay.pass === cases.length) {
+  const expected = values.full ? 15 : 6;
+  const result = await check(
+    'registered',
+    python,
+    [
+      '-B',
+      'oracles/check_registered.py',
+      '--cli',
+      join(libraryPath, 'dist/analysis/measurements/cli.js'),
+      '--output',
+      join(output, 'registered'),
+      ...(values.full ? ['--full'] : []),
+    ],
+    root,
+  );
+  assert(
+    result.verdict === 'pass' && result.log.includes(`Verified ${expected} registered experiments`),
+    'Registered CLI and independent export comparison did not complete',
+  );
+  assert.deepEqual(
+    await identifyPureJsImageLibrary(libraryPath),
+    library,
+    'The tested library changed during the registered comparison',
+  );
+  lines.push('', `Verified ${expected} registered experiments including expected refusals.`);
+}
 process.stdout.write(`${lines.join('\n')}\n`);
 if (s.pass !== cases.length || replay.pass !== cases.length) process.exitCode = 1;
