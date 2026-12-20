@@ -1,30 +1,30 @@
 # Corpus coverage
 
-Total cases: 730
+Total cases: 736
 
 ## discipline
 
 | Value | Cases |
 | --- | ---: |
 | arrays | 57 |
-| astronomy | 31 |
+| astronomy | 32 |
 | cameras | 6 |
 | chemistry | 7 |
 | diffraction | 39 |
 | earth | 14 |
 | geo | 115 |
 | medical | 21 |
-| microscopy | 175 |
+| microscopy | 177 |
 | planetary | 19 |
-| spectroscopy | 70 |
-| surfaces | 53 |
+| spectroscopy | 72 |
+| surfaces | 54 |
 | weather | 22 |
 
 ## comparison
 
 | Value | Cases |
 | --- | ---: |
-| regions | 652 |
+| regions | 658 |
 | structural | 78 |
 
 ## numericalEvidence
@@ -32,7 +32,7 @@ Total cases: 730
 | Value | Cases |
 | --- | ---: |
 | published | 75 |
-| replay | 578 |
+| replay | 584 |
 
 ## numericalCasesByFamily
 
@@ -45,7 +45,7 @@ Total cases: 730
 | asdf | 6 |
 | astro-zarr | 2 |
 | bag | 4 |
-| bcf | 8 |
+| bcf | 9 |
 | bcrf | 1 |
 | bdv | 2 |
 | blockfile | 2 |
@@ -65,7 +65,7 @@ Total cases: 730
 | dv | 2 |
 | ebsd-text | 2 |
 | ebsp | 1 |
-| edax | 7 |
+| edax | 8 |
 | edf | 12 |
 | eer | 1 |
 | ehdr | 2 |
@@ -79,7 +79,7 @@ Total cases: 730
 | evt3 | 1 |
 | fit2d | 2 |
 | fit2d-mask | 2 |
-| fits | 20 |
+| fits | 21 |
 | flir | 1 |
 | frt | 2 |
 | gaussian-cube | 2 |
@@ -91,7 +91,7 @@ Total cases: 730
 | grib1 | 1 |
 | grib2 | 16 |
 | gsc | 1 |
-| gsf | 1 |
+| gsf | 2 |
 | gtx | 1 |
 | gwy | 3 |
 | gxf | 2 |
@@ -194,6 +194,7 @@ Total cases: 730
 | terragen | 1 |
 | tia-emi | 2 |
 | tia-ser | 2 |
+| tiff | 2 |
 | tofwerk | 1 |
 | trivista | 9 |
 | tvips | 2 |
@@ -222,7 +223,7 @@ Total cases: 730
 | astro-zarr | 2 |
 | avif | 1 |
 | bag | 4 |
-| bcf | 8 |
+| bcf | 9 |
 | bcrf | 1 |
 | bdv | 2 |
 | blockfile | 2 |
@@ -243,7 +244,7 @@ Total cases: 730
 | dv | 2 |
 | ebsd-text | 2 |
 | ebsp | 1 |
-| edax | 7 |
+| edax | 8 |
 | edf | 12 |
 | eer | 1 |
 | ehdr | 2 |
@@ -257,7 +258,7 @@ Total cases: 730
 | evt3 | 1 |
 | fit2d | 2 |
 | fit2d-mask | 2 |
-| fits | 20 |
+| fits | 21 |
 | flir | 1 |
 | frt | 2 |
 | gaussian-cube | 2 |
@@ -270,7 +271,7 @@ Total cases: 730
 | grib1 | 1 |
 | grib2 | 16 |
 | gsc | 1 |
-| gsf | 1 |
+| gsf | 2 |
 | gtx | 1 |
 | gwy | 3 |
 | gxf | 2 |
@@ -387,7 +388,7 @@ Total cases: 730
 | tga | 1 |
 | tia-emi | 2 |
 | tia-ser | 2 |
-| tiff | 10 |
+| tiff | 12 |
 | tofwerk | 1 |
 | trivista | 9 |
 | tvips | 2 |
@@ -410,16 +411,16 @@ Total cases: 730
 | Value | Cases |
 | --- | ---: |
 | stac-offset-applied | 1 |
-| unspecified | 729 |
+| unspecified | 735 |
 
 ## layoutType
 
 | Value | Cases |
 | --- | ---: |
 | archive | 2 |
-| companion-set | 68 |
+| companion-set | 69 |
 | directory-tree | 18 |
-| single-file | 642 |
+| single-file | 647 |
 
 ## classification
 
@@ -427,7 +428,7 @@ Total cases: 730
 | --- | ---: |
 | invalid | 14 |
 | nonconformant | 1 |
-| valid | 715 |
+| valid | 721 |
 
 ## certification
 
@@ -435,7 +436,7 @@ Total cases: 730
 | --- | ---: |
 | generator-reviewed | 26 |
 | multi-oracle | 6 |
-| single-oracle | 646 |
+| single-oracle | 652 |
 | uncertified | 52 |
 
 ## bitDepth
@@ -443,9 +444,9 @@ Total cases: 730
 | Value | Cases |
 | --- | ---: |
 | 1 | 2 |
-| 8 | 24 |
-| 16 | 33 |
-| 32 | 9 |
+| 8 | 26 |
+| 16 | 34 |
+| 32 | 11 |
 | text | 1 |
 | unknown | 65 |
 
@@ -453,18 +454,18 @@ Total cases: 730
 
 | Value | Cases |
 | --- | ---: |
-| float | 12 |
+| float | 14 |
 | signed | 28 |
 | unknown | 65 |
-| unsigned | 34 |
+| unsigned | 37 |
 
 ## colorModel
 
 | Value | Cases |
 | --- | ---: |
 | bilevel | 2 |
-| gray | 29 |
-| multiband | 16 |
+| gray | 32 |
+| multiband | 17 |
 | rgb | 4 |
 | rgba | 13 |
 | rgbe | 1 |
@@ -479,7 +480,7 @@ Total cases: 730
 | gzip | 8 |
 | jpeg2000 | 1 |
 | lzw | 1 |
-| none | 78 |
+| none | 83 |
 | qoi | 8 |
 | rle | 1 |
 | unknown | 64 |
@@ -489,21 +490,21 @@ Total cases: 730
 
 | Value | Cases |
 | --- | ---: |
-| big | 25 |
-| little | 57 |
+| big | 28 |
+| little | 59 |
 
 ## frameCount
 
 | Value | Cases |
 | --- | ---: |
 | multiple | 4 |
-| single | 114 |
+| single | 117 |
 
 ## dimensionalityAndAxes
 
 | Value | Cases |
 | --- | ---: |
-| xy | 142 |
+| xy | 148 |
 | xyz | 36 |
 
 ## tiling
@@ -520,21 +521,21 @@ Total cases: 730
 
 | Value | Cases |
 | --- | ---: |
-| no | 662 |
-| yes | 68 |
+| no | 667 |
+| yes | 69 |
 
 ## directoryTrees
 
 | Value | Cases |
 | --- | ---: |
-| no | 712 |
+| no | 718 |
 | yes | 18 |
 
 ## httpRange
 
 | Value | Cases |
 | --- | ---: |
-| no | 730 |
+| no | 736 |
 
 ## pureJsImageRegistration
 
@@ -545,7 +546,7 @@ Total cases: 730
 | asdf | 6 |
 | astro-zarr | 2 |
 | avif | 1 |
-| bcf | 8 |
+| bcf | 9 |
 | bdv | 2 |
 | blockfile | 2 |
 | bmp | 14 |
@@ -559,7 +560,7 @@ Total cases: 730
 | dv | 2 |
 | ebsd-text | 2 |
 | ebsp | 1 |
-| edax | 7 |
+| edax | 8 |
 | edf | 12 |
 | eer | 1 |
 | eiger | 1 |
@@ -568,7 +569,7 @@ Total cases: 730
 | envi | 7 |
 | esri-ascii-grid | 1 |
 | evt3 | 1 |
-| fits | 20 |
+| fits | 21 |
 | flir | 1 |
 | gaussian-cube | 2 |
 | geo-envi | 3 |
@@ -576,7 +577,7 @@ Total cases: 730
 | geozarr | 5 |
 | gif | 2 |
 | grib2 | 16 |
-| gsf | 1 |
+| gsf | 2 |
 | gwy | 3 |
 | h5oina | 3 |
 | hdf5 | 11 |
@@ -653,7 +654,7 @@ Total cases: 730
 | tga | 1 |
 | tia-emi | 2 |
 | tia-ser | 2 |
-| tiff | 10 |
+| tiff | 12 |
 | tofwerk | 1 |
 | velox-emd | 8 |
 | ventana | 1 |

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "real-scientific-demos",
+  "title": "Original scientific demo acquisitions",
+  "description": "Original measurements behind the surface, spectral, stack, patch, detector and astronomy demos.",
+  "intendedUse": "Opt in to compare each reader with the independent values and complete plane or spectrum digests where listed.",
+  "networkPolicy": "optional",
+  "maximumVendoredBytes": 0,
+  "caseIds": [
+    "scientific/bcf/apollo-79221",
+    "scientific/edax/alloy-fig10",
+    "scientific/envi/apple-skin-flesh",
+    "scientific/fits/eagle-f656n",
+    "scientific/gsf/hela-z",
+    "scientific/lif/project007-lif",
+    "scientific/tiff/stardist-image76",
+    "scientific/tiff/stardist-mask76"
+  ],
+  "selectors": [],
+  "exclusions": []
+}

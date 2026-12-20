@@ -11,6 +11,76 @@ not independent implementation evidence. `single-oracle`, `multi-oracle`,
 `upstream-conformance-vector`, and `spec-derived` require recorded evidence. Exact comparison
 hashes must be backed by evidence carrying the same canonical-output SHA-256.
 
+## Original demo files
+
+The [real-scientific-demos collection](../catalog/collections/real-scientific-demos.json)
+checks the original instrument files behind the demos. Use the [pinned Python
+environment](../oracles/environment.txt) and a built PureJsImage checkout or unpacked
+package. All eight cases stay external. A cold sync selects 234,877,221 bytes
+across nine downloads, including one ZIP range. It materializes ten files
+totaling 188,515,318 bytes. Keep local acquisition metadata and reports private.
+
+```sh
+npm run corpus -- sync --collection real-scientific-demos
+npm run corpus -- verify --collection real-scientific-demos --offline
+.cache/oracles/bin/python -B oracles/regions.py --collection real-scientific-demos
+npm run report:purejsimage -- --library ../PureJsImage --offline --collection real-scientific-demos --output .cache/demo-results
+```
+
+The [replay](../oracles/real_demos.py) checks six cases across five sources. It
+uses zero-based coordinates and hashes complete images and series in
+big-endian row order. The [apple](#envi-sensor-data) and
+[Project007](#verify-the-calibrated-stack-writer) cases keep their original
+selections. The catalog records source URLs, license evidence, creator credit,
+archive members, byte sizes and SHA-256 values for each original. A case
+covers the stated samples and operations only.
+
+* **HeLa section.** [Marxer et al.](https://doi.org/10.5281/zenodo.15789575)
+  describe the topography in nm. The selected field stores metres. Read the
+  float32 plane from byte 324, keeping the [field offsets](measurement-checks.md#gsf-coordinates).
+  The heights at (144, 81) and (81, 144) differ by about 7.81 nm.
+  The ZIP end record gives a 2,157,813-byte central directory starting at
+  1,016,822,142. It identifies one matching member. The local 139-byte
+  header, path, sizes and CRC32 `57a14f54` agree. The [range](../catalog/cases/scientific/scientific-gsf-hela-z.json)
+  covers bytes 226,757,905 through 227,004,965 inclusive. Its digest covers
+  only that record. The full 1,018,979,977-byte archive was not verified.
+* **StarDist frame 76.** [Jukkala and Jacquemet](https://doi.org/10.5281/zenodo.7949940)
+  supply two independently readable TIFFs in the same ZIP. Check the
+  [signal](../catalog/cases/scientific/scientific-tiff-stardist-image76.json)
+  and [manual mask](../catalog/cases/scientific/scientific-tiff-stardist-mask76.json)
+  separately. At (208, 208) the uint16 signal is 470 and the uint8 palette index
+  is 14. That ID covers 525 pixels. The 209 nonzero IDs cover 96,218 pixels.
+  ImageJ writes the signal unit as `\u00B5m`. tifffile decodes it as µm.
+  The reader comparison checks the numerical step, 1,000,000 / 1,577,923,
+  independently of the unit spelling. This rounds to the published 634 nm
+  pitch. The mask has no scale tag.
+* **Alloy detector map.** In [Kozlík's Figure 10 pair](https://doi.org/10.5281/zenodo.13834660),
+  sum every uint8 SPD pixel by bin using uint64. All 1,100 bins agree with the
+  little-endian uint32 SPC series at byte 3,840, totaling 6,944,974 counts.
+  This equality applies to these files. The [crop](../catalog/cases/scientific/scientific-edax-alloy-fig10.json)
+  has X in `[184, 248)` and Y in `[64, 128)`. In bin ranges `[140, 160)`,
+  `[207, 228)`, `[435, 465)` and `[530, 550)` its sums are 51,974, 162,327,
+  27,051 and 23,325. Check each 64 × 64 sum map. To use inclusive physical
+  bounds, place the limits halfway between adjacent 0.01 keV channel centers.
+  The files supply no image alignment.
+* **Lunar soil 79221.** The [Figure S3 BCF](https://doi.org/10.5281/zenodo.8403583)
+  has a 452 × 464 image and a 2,048-channel stored spectrum totaling
+  126,948 counts. Every row of the map omits spectra, with 114,485 positions
+  absent in total. Check [the image and the aggregate](../catalog/cases/scientific/scientific-bcf-apollo-79221.json)
+  separately. Leave missing positions unmeasured. The record lists
+  Rhonda M. Stoud and the [paper](https://doi.org/10.1038/s43247-023-01060-5)
+  lists Rhonda M. Stroud.
+* **Eagle Nebula.** [The F656N mosaic](https://esahubble.org/projects/fits_liberator/eagledata/)
+  has native float32 values 121.8614273071289 at (871, 728) and
+  55.2872200012207 at (728, 871). Check all of HDU 0 before display
+  scaling or rotation. ESA/Hubble [lists the FITS as images](https://esahubble.org/projects/fits_liberator/datasets/).
+  Its [usage policy](https://esahubble.org/copyright/) covers the primary
+  [image](https://esahubble.org/images/opo9544a/) under CC BY 4.0.
+  Keep this credit visible with active links when using the image.
+  **Jeff Hester and Paul Scowen (Arizona State University), and [NASA](https://www.nasa.gov/)/[ESA](https://www.esa.int/)**
+  The [original file](../catalog/cases/scientific/scientific-fits-eagle-f656n.json)
+  stays external because separate rights for its ASCII table are unconfirmed.
+
 ## Verified scientific measurements
 
 To check a library change, start with the [eight offline controls and

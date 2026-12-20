@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "cutoffBytes": 100000000,
   "external": {
-    "references": 938,
+    "references": 945,
     "members": {
-      "objects": 928,
-      "bytes": 14362862419
+      "objects": 935,
+      "bytes": 14437767221
     },
     "transports": {
-      "objects": 895,
-      "bytes": 13681612933
+      "objects": 901,
+      "bytes": 13802879638
     }
   },
   "belowCutoff": {
-    "references": 927,
+    "references": 934,
     "members": {
-      "objects": 917,
-      "bytes": 4592855643
+      "objects": 924,
+      "bytes": 4667760445
     },
     "transports": {
-      "objects": 885,
-      "bytes": 3933744272
+      "objects": 891,
+      "bytes": 4055010977
     }
   },
   "dispositions": {
@@ -29,16 +29,16 @@
       "bytes": 0
     },
     "candidate": {
-      "objects": 120,
-      "bytes": 2332696988
+      "objects": 123,
+      "bytes": 2393794786
     },
     "size-review": {
       "objects": 2,
       "bytes": 211804671
     },
     "upstream-only": {
-      "objects": 773,
-      "bytes": 11137111274
+      "objects": 776,
+      "bytes": 11197280181
     }
   },
   "soleExternalCases": [
@@ -928,6 +928,19 @@
       "disposition": "upstream-only"
     },
     {
+      "sha256": "12d8c0ff9d0cc0ec82232fa91a47ce1b954f8e3827065d617fd39b35407c6c65",
+      "bytes": 20994,
+      "references": [
+        {
+          "caseId": "scientific/edax/alloy-fig10",
+          "path": "Fig10_EDS_AlTiNbMoCr_as-sintered.spc",
+          "memberSha256": "12d8c0ff9d0cc0ec82232fa91a47ce1b954f8e3827065d617fd39b35407c6c65"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
+    },
+    {
       "sha256": "12dbcd6f8ce16f6fca9fc76a9c4e3ac2df69a8dbee62c25102779b1e32c53682",
       "bytes": 49864396,
       "references": [
@@ -1528,6 +1541,19 @@
         "rights-unknown"
       ],
       "disposition": "upstream-only"
+    },
+    {
+      "sha256": "1b106fa2a4e1ad0b3cb9df4c16e2303b586359c2368b05ce36233f07a1adc8b7",
+      "bytes": 56321068,
+      "references": [
+        {
+          "caseId": "scientific/edax/alloy-fig10",
+          "path": "Fig10_EDS_AlTiNbMoCr_as-sintered.spd",
+          "memberSha256": "1b106fa2a4e1ad0b3cb9df4c16e2303b586359c2368b05ce36233f07a1adc8b7"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
     },
     {
       "sha256": "1b41cea09bf26d1ade34c747952ff40670b1f0a17ec71c3e34ebdd90d1f33629",
@@ -3458,6 +3484,19 @@
       "disposition": "upstream-only"
     },
     {
+      "sha256": "4212213188f9b67bcd6458cc19d1cd2e59c7616fcc2cc6227a1ad39721980d22",
+      "bytes": 4755736,
+      "references": [
+        {
+          "caseId": "scientific/bcf/apollo-79221",
+          "path": "FigS3_merrillite_context.bcf",
+          "memberSha256": "4212213188f9b67bcd6458cc19d1cd2e59c7616fcc2cc6227a1ad39721980d22"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
+    },
+    {
       "sha256": "424757bb8668de97abf73a07bc480d8701b81b0ee1fdc1c74416d009fce8013f",
       "bytes": 492,
       "references": [
@@ -4559,6 +4598,22 @@
       ],
       "reasons": [
         "rights-unknown"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
+      "sha256": "55a6f5f751220980e2307fae9f98d680c9e884898a48a4d0c40b687eaa91ba83",
+      "bytes": 6389965,
+      "references": [
+        {
+          "caseId": "scientific/fits/eagle-f656n",
+          "path": "656nmos.fits",
+          "memberSha256": "9c1c87da9e992cbaa784edca8d480afed504374ef9b7b8cc3632281427f06fe4"
+        }
+      ],
+      "reasons": [
+        "rights-unknown",
+        "whole-archive-review"
       ],
       "disposition": "upstream-only"
     },
@@ -11107,6 +11162,26 @@
       "disposition": "upstream-only"
     },
     {
+      "sha256": "d01ac95c92c987f2e027947c219c7790160c59eee2650c4710ee4784ba277101",
+      "bytes": 53531881,
+      "references": [
+        {
+          "caseId": "scientific/tiff/stardist-image76",
+          "path": "signal.tif",
+          "memberSha256": "ff48004dcf6236a6bdc16e92d978064cdfd2dcdab8412feab638614343f77fd3"
+        },
+        {
+          "caseId": "scientific/tiff/stardist-mask76",
+          "path": "labels.tif",
+          "memberSha256": "d679cf9ed4db76481cb16eabd24588095f19c7ef979fc9ec3327dbcc95e55884"
+        }
+      ],
+      "reasons": [
+        "whole-archive-review"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
       "sha256": "d075910ca724cd9c999c4d5391b61bfde20fd0ee5348e3836b1c5b1239324353",
       "bytes": 1383738,
       "references": [
@@ -11487,6 +11562,21 @@
       ],
       "reasons": [
         "rights-unknown"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
+      "sha256": "d90f526342ee15e3b4de6d03d3708558bdc26903fe7d829ca93859ff335c1be1",
+      "bytes": 247061,
+      "references": [
+        {
+          "caseId": "scientific/gsf/hela-z",
+          "path": "hela-z.gsf",
+          "memberSha256": "78606caae4d42d2d9cdb00ff7f84251f5f6f9b8cabc0851354dcb9028a2968a8"
+        }
+      ],
+      "reasons": [
+        "whole-archive-review"
       ],
       "disposition": "upstream-only"
     },

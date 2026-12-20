@@ -84,6 +84,19 @@ class IndependentMeasurements(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "symlink"):
                 check_sources("raman", path)
 
+    def test_scientific_demo_digest_uses_only_selected_big_endian_samples(self):
+        from instrument_maps import xy_selection
+        from real_demos import digest_region
+        # Two rows with a skipped sample at each end. Check both source byte orders.
+        selection = xy_selection(1, 0, 2, 2)
+        for dtype in ("<u2", ">u2"):
+            values = np.array([[0, 1, 258, 0], [0, 256, 65535, 0]], dtype=dtype)[:, 1:3]
+            result = digest_region("series-0", [], selection, values)
+            raw = struct.pack(">4H", 1, 258, 256, 65535)
+            self.assertEqual(result["sha256"], hashlib.sha256(raw).hexdigest())
+            with self.assertRaisesRegex(ValueError, "shape"):
+                digest_region("series-0", [], selection, values[:-1])
+
     def test_range_controls_hash_masks_in_pixel_order(self):
         from measurements import digest
         encoded = bytes.fromhex("3ff800000000000001 000000000000000000 c00000000000000001")

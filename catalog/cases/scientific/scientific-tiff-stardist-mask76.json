@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/tiff/stardist-mask76",
+  "caseRevision": 1,
+  "title": "StarDist test frame 76, manual labels",
+  "description": "One 1024 × 1024 ImageJ TIFF with 209 manually assigned nonzero IDs stored as palette indices.",
+  "domain": "scientific",
+  "format": {
+    "family": "tiff",
+    "extensions": ["tif"],
+    "mediaTypes": ["image/tiff"],
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "discipline.microscopy",
+      "endian.big",
+      "format.tiff",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.tiff"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "labels.tif",
+    "requiredPaths": ["labels.tif"]
+  },
+  "assets": [
+    {
+      "path": "labels.tif",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "stardist-light-7949940",
+      "sourcePath": "Stardist.zip",
+      "resolvedUrl": "https://zenodo.org/api/records/7949940/files/Stardist.zip/content",
+      "bytes": 1050272,
+      "sha256": "d679cf9ed4db76481cb16eabd24588095f19c7ef979fc9ec3327dbcc95e55884",
+      "archive": {
+        "kind": "zip",
+        "member": "Stardist/Test - Masks/cell migration R1 - Position 58_XY1562686154_Z0_T00_C1-image76.tif",
+        "bytes": 53531881,
+        "sha256": "d01ac95c92c987f2e027947c219c7790160c59eee2650c4710ee4784ba277101"
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "stardist-light-7949940",
+    "originalUrl": "https://zenodo.org/api/records/7949940/files/Stardist.zip/content",
+    "resolvedAt": "2026-12-20T20:44:53.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://zenodo.org/records/7949940",
+    "attribution": "Johanna Jukkala and Guillaume Jacquemet. ZeroCostDL4Mic - Stardist 2D example training and test dataset (light). Zenodo, v1 (2023). https://doi.org/10.5281/zenodo.7949940 (CC BY 4.0).",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": true,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "DCIS.COM cells from an established cell line. The reviewed TIFF tags and plane have no identifying subject or operator details or burned-in text."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12",
+        "operation": "real_demos.py",
+        "result": "success",
+        "canonicalOutputSha256": "7495940c5e00695b4bd93719f98781327bc503e58a421fb3525a8134f1d2903b"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "series-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1024,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 1024,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [14],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 208,
+            "y": 208,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "series-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1024,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 1024,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [0],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 192,
+            "y": 208,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "series-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1024,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 1024,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [14],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 193,
+            "y": 208,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "series-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1024,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 1024,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint8",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 1024,
+            "fixedIndices": []
+          },
+          "sha256": "7495940c5e00695b4bd93719f98781327bc503e58a421fb3525a8134f1d2903b"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 30000,
+      "maxInputBytes": 1050272,
+      "maxDecodedPixels": 1048579,
+      "maxFrames": 4,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "discipline.microscopy",
+      "endian.big",
+      "format.tiff",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.tiff"
+    ],
+    "selectionReason": "Check all original label IDs and a seam through ID 14 before any palette expansion.",
+    "priority": "high"
+  },
+  "notes": [
+    "Unmodified member saved locally as labels.tif. Its matching frame is scientific/tiff/stardist-image76.",
+    "The 96,218 foreground pixels include 525 with ID 14. Use native indices. No physical scale is stored in this mask."
+  ]
+}

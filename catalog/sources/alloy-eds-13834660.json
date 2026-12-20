@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "alloy-eds-13834660",
+  "project": "Experimental data related to the publication: \"Phase Composition of AlTiNbMoV, AlTiNbTaZr and AlTiNbMoCr Refractory Complex Concentrated Alloys: A Correlation of Predictions and Experiment",
+  "homepage": "https://zenodo.org/records/13834660",
+  "sourceType": "archive",
+  "trackingRef": "https://zenodo.org/records/13834660",
+  "pinnedRevision": "10.5281/zenodo.13834660",
+  "evidence": {
+    "sourceUrls": [
+      "https://zenodo.org/records/13834660",
+      "https://doi.org/10.5281/zenodo.13834660",
+      "https://zenodo.org/api/records/13834660",
+      "https://doi.org/10.1007/s11661-024-07595-2"
+    ],
+    "licenseUrls": [
+      "https://zenodo.org/records/13834660",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Check the record, license, file checksums and native samples before admitting another version.",
+  "notes": [
+    "The Zenodo record identifies the raw EDAX Genesis SPD and SPC files for the as-sintered condition. Only the pair with the same Figure 10 stem is selected. No IPR or matching microscope image is supplied.",
+    "The deposit lists no separate license file or README. These measurements supplement the linked paper."
+  ]
+}

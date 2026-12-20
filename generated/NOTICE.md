@@ -1956,6 +1956,18 @@ Cases:
 - ordinary/migrated/wpt-webcodecs-mozjpeg-rgb
 - ordinary/migrated/wpt-webcodecs-mozjpeg-yuv420
 
+## CC BY 4.0 for the primary image. Separate table rights unconfirmed.
+
+Evidence: https://esahubble.org/copyright/
+
+Attribution:
+
+- Jeff Hester and Paul Scowen (Arizona State University), and NASA/ESA
+
+Cases:
+
+- scientific/fits/eagle-f656n
+
 ## CC0 1.0 Universal
 
 Evidence: https://commons.wikimedia.org/wiki/File:Square_box_accelerating_trial_animation_2.gif
@@ -2140,6 +2152,30 @@ Cases:
 
 ## Creative Commons Attribution 4.0 International
 
+Evidence: https://zenodo.org/records/13834660
+
+Attribution:
+
+- Jiří Kozlík. Experimental data related to the publication: "Phase Composition of AlTiNbMoV, AlTiNbTaZr and AlTiNbMoCr Refractory Complex Concentrated Alloys: A Correlation of Predictions and Experiment". Zenodo, v1 (2024). https://doi.org/10.5281/zenodo.13834660 (CC BY 4.0).
+
+Cases:
+
+- scientific/edax/alloy-fig10
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://zenodo.org/records/15789575
+
+Attribution:
+
+- Florina Marxer, Carlos Sanchez-Cano, Marta Gallego, Tomasz Wrobel, Wolfgang J. Parak, Rainer Hillenbrand and Martin Schnell. Infrared nano-spectroscopy of single cell sections at the ultrastructural level -- Dataset. Zenodo, v1 (2025). https://doi.org/10.5281/zenodo.15789575 (CC BY 4.0).
+
+Cases:
+
+- scientific/gsf/hela-z
+
+## Creative Commons Attribution 4.0 International
+
 Evidence: https://zenodo.org/records/20675391
 
 Attribution:
@@ -2185,6 +2221,31 @@ Attribution:
 Cases:
 
 - scientific/sentinel1/rosamond-iw2-vv-20221016
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://zenodo.org/records/7949940
+
+Attribution:
+
+- Johanna Jukkala and Guillaume Jacquemet. ZeroCostDL4Mic - Stardist 2D example training and test dataset (light). Zenodo, v1 (2023). https://doi.org/10.5281/zenodo.7949940 (CC BY 4.0).
+
+Cases:
+
+- scientific/tiff/stardist-image76
+- scientific/tiff/stardist-mask76
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://zenodo.org/records/8403583
+
+Attribution:
+
+- Katherine D. Burgess, Brittany A. Cymes and Rhonda M. Stoud. Hydrogen-bearing vesicles in space weathered lunar calcium-phosphates. Zenodo, v1 (2023). https://doi.org/10.5281/zenodo.8403583 (CC BY 4.0).
+
+Cases:
+
+- scientific/bcf/apollo-79221
 
 ## Creative Commons Attribution-ShareAlike 3.0 Unported
 

@@ -101,6 +101,7 @@ follow [Test PureJsImage](#test-purejsimage).
 | `numeric-smoke` | Check local datasets including NPY storage order, NRRD spacing, ENVI layouts, ND2 positions and EBSD phase columns. |
 | `extended-science` | Run all scientific and geospatial cases, including unsupported profiles. |
 | `oracle-replay` | Replay local Python measurements after sync. |
+| [`real-scientific-demos`](docs/ORACLES.md#original-demo-files) | Check cell heights, apple spectra, a Leica stack, labeled microscopy, detector counts and an Eagle Nebula image against the original files. |
 | [`verified-measurements`](docs/ORACLES.md#verified-scientific-measurements) | Check native stage order, physical windows and raw signals without an assigned calibration. |
 | `published-regions` | Compare independently measured selections from the pinned scientific references. |
 | `science-benchmarks` | Read bounded regions in large datasets. |

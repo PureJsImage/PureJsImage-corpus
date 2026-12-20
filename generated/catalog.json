@@ -95,6 +95,34 @@
     },
     {
       "schemaVersion": 1,
+      "id": "alloy-eds-13834660",
+      "project": "Experimental data related to the publication: \"Phase Composition of AlTiNbMoV, AlTiNbTaZr and AlTiNbMoCr Refractory Complex Concentrated Alloys: A Correlation of Predictions and Experiment",
+      "homepage": "https://zenodo.org/records/13834660",
+      "sourceType": "archive",
+      "trackingRef": "https://zenodo.org/records/13834660",
+      "pinnedRevision": "10.5281/zenodo.13834660",
+      "evidence": {
+        "sourceUrls": [
+          "https://zenodo.org/records/13834660",
+          "https://doi.org/10.5281/zenodo.13834660",
+          "https://zenodo.org/api/records/13834660",
+          "https://doi.org/10.1007/s11661-024-07595-2"
+        ],
+        "licenseUrls": [
+          "https://zenodo.org/records/13834660",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "defaultRedistribution": "allowed",
+      "expectedStability": "release",
+      "updatePolicy": "Check the record, license, file checksums and native samples before admitting another version.",
+      "notes": [
+        "The Zenodo record identifies the raw EDAX Genesis SPD and SPC files for the as-sintered condition. Only the pair with the same Figure 10 stem is selected. No IPR or matching microscope image is supplied.",
+        "The deposit lists no separate license file or README. These measurements supplement the linked paper."
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "id": "antoinetue-spexread-b435f59",
       "project": "AntoineTUE/spexread",
       "homepage": "https://github.com/AntoineTUE/spexread",
@@ -114,6 +142,34 @@
       "updatePolicy": "Measure new bytes in a separate revision and review data rights and oracle results again.",
       "notes": [
         "The source index identifies the collection. No general redistribution grant is assumed for its test files."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "apollo-soil-8403583",
+      "project": "Hydrogen-bearing vesicles in space weathered lunar calcium-phosphates",
+      "homepage": "https://zenodo.org/records/8403583",
+      "sourceType": "archive",
+      "trackingRef": "https://zenodo.org/records/8403583",
+      "pinnedRevision": "10.5281/zenodo.8403583",
+      "evidence": {
+        "sourceUrls": [
+          "https://zenodo.org/records/8403583",
+          "https://doi.org/10.5281/zenodo.8403583",
+          "https://zenodo.org/api/records/8403583",
+          "https://doi.org/10.1038/s43247-023-01060-5"
+        ],
+        "licenseUrls": [
+          "https://zenodo.org/records/8403583",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "defaultRedistribution": "allowed",
+      "expectedStability": "release",
+      "updatePolicy": "Check the record, license, file checksums and native samples before admitting another version.",
+      "notes": [
+        "The third author appears as Rhonda M. Stoud on the data record and Rhonda M. Stroud in the linked paper. Preserve both references.",
+        "The record covers STEM data from lunar soil 79221. No separate license file or README is listed. This selection uses the original Figure S3 BCF only."
       ]
     },
     {
@@ -589,6 +645,35 @@
       "updatePolicy": "Measure new bytes in a separate revision and review data rights and oracle results again.",
       "notes": [
         "The source index identifies the collection. No general redistribution grant is assumed for its test files."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "esahubble-eagle-wfpc2",
+      "project": "ESA/Hubble FITS Liberator, The Eagle Nebula",
+      "homepage": "https://esahubble.org/projects/fits_liberator/eagledata/",
+      "sourceType": "archive",
+      "trackingRef": "https://esahubble.org/static/projects/fits_liberator/datasets/eagle/656nmos.zip",
+      "pinnedRevision": "sha256:55a6f5f751220980e2307fae9f98d680c9e884898a48a4d0c40b687eaa91ba83",
+      "evidence": {
+        "sourceUrls": [
+          "https://esahubble.org/projects/fits_liberator/eagledata/",
+          "https://esahubble.org/projects/fits_liberator/datasets/",
+          "https://esahubble.org/images/opo9544a/",
+          "https://esahubble.org/static/projects/fits_liberator/datasets/eagle/656nmos.zip"
+        ],
+        "licenseUrls": [
+          "https://esahubble.org/copyright/",
+          "https://esahubble.org/images/opo9544a/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "defaultRedistribution": "unknown",
+      "expectedStability": "unstable",
+      "updatePolicy": "Recheck the ZIP, HDUs, credit line and policy for a changed image.",
+      "notes": [
+        "ESA/Hubble identifies the WFPC2 FITS files as images under CC BY 4.0. Keep the complete original external. This review does not extend the image grant to the appended ASCII table.",
+        "Keep the full credit visible with active links to https://www.nasa.gov/ and https://www.esa.int/ and state any changes."
       ]
     },
     {
@@ -2447,6 +2532,62 @@
       "updatePolicy": "Measure new bytes in a separate revision and review data rights and oracle results again.",
       "notes": [
         "The source index identifies the collection. No general redistribution grant is assumed for its test files."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "snom-hela-15789575",
+      "project": "Infrared nano-spectroscopy of single cell sections at the ultrastructural level -- Dataset",
+      "homepage": "https://zenodo.org/records/15789575",
+      "sourceType": "archive",
+      "trackingRef": "https://zenodo.org/records/15789575",
+      "pinnedRevision": "10.5281/zenodo.15789575",
+      "evidence": {
+        "sourceUrls": [
+          "https://zenodo.org/records/15789575",
+          "https://doi.org/10.5281/zenodo.15789575",
+          "https://zenodo.org/api/records/15789575",
+          "https://gwyddion.net/documentation/user-guide-en/gsf.html"
+        ],
+        "licenseUrls": [
+          "https://zenodo.org/records/15789575",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "defaultRedistribution": "allowed",
+      "expectedStability": "release",
+      "updatePolicy": "Check the record, license, file checksums and native samples before admitting another version.",
+      "notes": [
+        "The record identifies Z raw.gsf as topography. The selected GSF declares both XYUnits=m and ZUnits=m. Convert metres to nanometres for display.",
+        "The central directory lists 13,213 entries with no separate license or README. A byte range selects only the complete ZIP record for one Z channel. The Zenodo MD5 covers the whole archive and was not verified by this range read."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "stardist-light-7949940",
+      "project": "ZeroCostDL4Mic - Stardist 2D example training and test dataset (light)",
+      "homepage": "https://zenodo.org/records/7949940",
+      "sourceType": "archive",
+      "trackingRef": "https://zenodo.org/records/7949940",
+      "pinnedRevision": "10.5281/zenodo.7949940",
+      "evidence": {
+        "sourceUrls": [
+          "https://zenodo.org/records/7949940",
+          "https://doi.org/10.5281/zenodo.7949940",
+          "https://zenodo.org/api/records/7949940",
+          "https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Stardist"
+        ],
+        "licenseUrls": [
+          "https://zenodo.org/records/7949940",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "defaultRedistribution": "allowed",
+      "expectedStability": "release",
+      "updatePolicy": "Check the record, license, file checksums and native samples before admitting another version.",
+      "notes": [
+        "The depositor identifies the fluorescence and corresponding manually segmented masks. The ZIP has no README, separate license or archive comment.",
+        "Use the two test entries named image76 together. Each TIFF opens separately and has its own full-plane reference."
       ]
     },
     {
@@ -62881,6 +63022,247 @@
     },
     {
       "schemaVersion": 1,
+      "id": "scientific/bcf/apollo-79221",
+      "caseRevision": 1,
+      "title": "Apollo soil 79221, merrillite context",
+      "description": "A 452 × 464 STEM image and a stored 2,048-bin EDS spectrum. The map omits spatial records in every row.",
+      "domain": "scientific",
+      "format": {
+        "family": "bcf",
+        "extensions": [
+          "bcf"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "discipline.spectroscopy",
+          "format.bcf",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.bcf"
+        ]
+      },
+      "layout": {
+        "kind": "single-file",
+        "entrypoint": "FigS3_merrillite_context.bcf",
+        "requiredPaths": [
+          "FigS3_merrillite_context.bcf"
+        ]
+      },
+      "assets": [
+        {
+          "path": "FigS3_merrillite_context.bcf",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "apollo-soil-8403583",
+          "sourcePath": "FigS3_merrillite_context.bcf",
+          "resolvedUrl": "https://zenodo.org/api/records/8403583/files/FigS3_merrillite_context.bcf/content",
+          "bytes": 4755736,
+          "sha256": "4212213188f9b67bcd6458cc19d1cd2e59c7616fcc2cc6227a1ad39721980d22"
+        }
+      ],
+      "provenance": {
+        "sourceId": "apollo-soil-8403583",
+        "originalUrl": "https://zenodo.org/api/records/8403583/files/FigS3_merrillite_context.bcf/content",
+        "resolvedAt": "2026-12-20T20:44:53.000Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "licenseName": "Creative Commons Attribution 4.0 International",
+        "spdx": "CC-BY-4.0",
+        "evidenceUrl": "https://zenodo.org/records/8403583",
+        "attribution": "Katherine D. Burgess, Brittany A. Cymes and Rhonda M. Stoud. Hydrogen-bearing vesicles in space weathered lunar calcium-phosphates. Zenodo, v1 (2023). https://doi.org/10.5281/zenodo.8403583 (CC BY 4.0).",
+        "redistribution": "allowed"
+      },
+      "privacy": {
+        "reviewStatus": "passed",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "none",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Lunar mineral. The reviewed micrograph has no burned-in text or people. Keep the instrument XML and overlay settings with the external original."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "rosettasciio",
+            "version": "0.16.0",
+            "operation": "real_demos.py",
+            "result": "success",
+            "canonicalOutputSha256": "3ec8646a17ba5e4defb789a6f0f65ae3651187b8825017d4bdde886e9ca95c75"
+          },
+          {
+            "implementation": "rosettasciio",
+            "version": "0.16.0",
+            "operation": "real_demos.py",
+            "result": "success",
+            "canonicalOutputSha256": "3f56561ce06c507d18af3a9c7f1a8053a41b261f6c3a395b6f4803d0be130ec2"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "dataset": "image/0",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 452,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 464,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "uint16",
+              "values": [
+                19912
+              ],
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 81,
+                "y": 144,
+                "width": 1,
+                "height": 1,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "image/0",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 452,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 464,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "uint16",
+              "values": [
+                16730
+              ],
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 144,
+                "y": 81,
+                "width": 1,
+                "height": 1,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "image/0",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 452,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 464,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "uint16",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 0,
+                "y": 0,
+                "width": 452,
+                "height": 464,
+                "fixedIndices": []
+              },
+              "sha256": "3ec8646a17ba5e4defb789a6f0f65ae3651187b8825017d4bdde886e9ca95c75"
+            },
+            {
+              "dataset": "SpectrumData0",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 2048,
+                  "coordinateType": "linear",
+                  "origin": -0.472597255,
+                  "step": 0.010001,
+                  "unit": "keV"
+                }
+              ],
+              "sampleType": "uint32",
+              "selection": {
+                "displayAxes": [
+                  "energy"
+                ],
+                "x": 0,
+                "y": 0,
+                "width": 2048,
+                "height": 1,
+                "fixedIndices": []
+              },
+              "sha256": "3f56561ce06c507d18af3a9c7f1a8053a41b261f6c3a395b6f4803d0be130ec2"
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 30000,
+          "maxInputBytes": 4755736,
+          "maxDecodedPixels": 211778,
+          "maxFrames": 4,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "discipline.spectroscopy",
+          "format.bcf",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.bcf"
+        ],
+        "selectionReason": "Check the complete image and recorded spectrum while preserving the difference between missing spectra and measured zeros.",
+        "priority": "high"
+      },
+      "notes": [
+        "The stored spectrum has 126,948 counts. The 464 sparse rows omit 114,485 detector positions. No dense map, registration or chemical identification is inferred."
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "id": "scientific/bcf/bruker-16x16-12bit-packed-8bit-bcf",
       "caseRevision": 3,
       "title": "Bruker BCF / 16x16_12bit_packed_8bit.bcf",
@@ -83734,6 +84116,507 @@
     },
     {
       "schemaVersion": 1,
+      "id": "scientific/edax/alloy-fig10",
+      "caseRevision": 1,
+      "title": "As-sintered AlTiNbMoCr detector map and spectrum",
+      "description": "The Figure 10 SPD holds 200 rows of 256 detector pixels with 1,100 uint8 bins each. Compare the matched SPC and four window sums on a native 64 × 64 crop.",
+      "domain": "scientific",
+      "format": {
+        "family": "edax",
+        "extensions": [
+          "spc",
+          "spd"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "companion-files",
+          "compression.none",
+          "discipline.spectroscopy",
+          "endian.little",
+          "format.edax",
+          "image.bit-depth.8",
+          "image.color.multiband",
+          "image.sample.unsigned",
+          "interleave.bip",
+          "layout.companion-set",
+          "operation.spectral-reduction",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.edax"
+        ]
+      },
+      "layout": {
+        "kind": "companion-set",
+        "entrypoint": "Fig10_EDS_AlTiNbMoCr_as-sintered.spd",
+        "requiredPaths": [
+          "Fig10_EDS_AlTiNbMoCr_as-sintered.spd",
+          "Fig10_EDS_AlTiNbMoCr_as-sintered.spc"
+        ]
+      },
+      "assets": [
+        {
+          "path": "Fig10_EDS_AlTiNbMoCr_as-sintered.spd",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "alloy-eds-13834660",
+          "sourcePath": "Fig10_EDS_AlTiNbMoCr_as-sintered.spd",
+          "resolvedUrl": "https://zenodo.org/api/records/13834660/files/Fig10_EDS_AlTiNbMoCr_as-sintered.spd/content",
+          "bytes": 56321068,
+          "sha256": "1b106fa2a4e1ad0b3cb9df4c16e2303b586359c2368b05ce36233f07a1adc8b7"
+        },
+        {
+          "path": "Fig10_EDS_AlTiNbMoCr_as-sintered.spc",
+          "role": "sidecar",
+          "storage": "external",
+          "sourceId": "alloy-eds-13834660",
+          "sourcePath": "Fig10_EDS_AlTiNbMoCr_as-sintered.spc",
+          "resolvedUrl": "https://zenodo.org/api/records/13834660/files/Fig10_EDS_AlTiNbMoCr_as-sintered.spc/content",
+          "bytes": 20994,
+          "sha256": "12d8c0ff9d0cc0ec82232fa91a47ce1b954f8e3827065d617fd39b35407c6c65"
+        }
+      ],
+      "provenance": {
+        "sourceId": "alloy-eds-13834660",
+        "originalUrl": "https://zenodo.org/api/records/13834660/files/Fig10_EDS_AlTiNbMoCr_as-sintered.spd/content",
+        "resolvedAt": "2026-12-20T20:44:53.000Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "licenseName": "Creative Commons Attribution 4.0 International",
+        "spdx": "CC-BY-4.0",
+        "evidenceUrl": "https://zenodo.org/records/13834660",
+        "attribution": "Jiří Kozlík. Experimental data related to the publication: \"Phase Composition of AlTiNbMoV, AlTiNbTaZr and AlTiNbMoCr Refractory Complex Concentrated Alloys: A Correlation of Predictions and Experiment\". Zenodo, v1 (2024). https://doi.org/10.5281/zenodo.13834660 (CC BY 4.0).",
+        "redistribution": "allowed"
+      },
+      "privacy": {
+        "reviewStatus": "passed",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "none",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Alloy measurements. The instrument headers include an image filename and a workstation path. Keep originals external and omit those strings from derivatives."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "numpy",
+            "version": "2.5.5",
+            "operation": "real_demos.py",
+            "result": "success",
+            "canonicalOutputSha256": "98a5c3cc3c6132f33c157730419f56fe5fafeafd1245a112a1cdeafccab0551a"
+          },
+          {
+            "implementation": "numpy",
+            "version": "2.5.5",
+            "operation": "real_demos.py",
+            "result": "success",
+            "canonicalOutputSha256": "3ab4bf9011531339f06c18c6a7740810d207d1cb5fdf7a956602caba2f2a3638"
+          },
+          {
+            "implementation": "numpy",
+            "version": "2.5.5",
+            "operation": "real_demos.py",
+            "result": "success",
+            "canonicalOutputSha256": "96f5c2d7767f187a672a8aacc75648aa969660b6bfe5dd7ffddad4926c038ce1"
+          },
+          {
+            "implementation": "numpy",
+            "version": "2.5.5",
+            "operation": "real_demos.py",
+            "result": "success",
+            "canonicalOutputSha256": "eff3d83752d447a5bec91085ba53d65ea4a52466353a9261c956720ba72bfe5d"
+          },
+          {
+            "implementation": "numpy",
+            "version": "2.5.5",
+            "operation": "real_demos.py",
+            "result": "success",
+            "canonicalOutputSha256": "47f43361d7b88136ad13fa34686fe5bd89a241ecb16c35a8bf67e1f7658bbf26"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "dataset": "spectrum",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 1100,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.01,
+                  "unit": "keV"
+                }
+              ],
+              "sampleType": "uint32",
+              "selection": {
+                "displayAxes": [
+                  "energy"
+                ],
+                "x": 0,
+                "y": 0,
+                "width": 1100,
+                "height": 1,
+                "fixedIndices": []
+              },
+              "sha256": "98a5c3cc3c6132f33c157730419f56fe5fafeafd1245a112a1cdeafccab0551a"
+            },
+            {
+              "dataset": "map",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 1100,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.01,
+                  "unit": "keV"
+                },
+                {
+                  "id": "x",
+                  "length": 256,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 200,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "uint8",
+              "values": [
+                0,
+                1,
+                3,
+                2,
+                1,
+                2,
+                3,
+                5,
+                9,
+                2,
+                2,
+                3,
+                8,
+                3,
+                7,
+                3,
+                9,
+                0,
+                2,
+                2,
+                2,
+                0,
+                1,
+                0,
+                0,
+                1,
+                5,
+                0,
+                4,
+                4,
+                3,
+                1,
+                11,
+                3,
+                4,
+                5,
+                1,
+                3,
+                3,
+                4,
+                1,
+                4,
+                0,
+                0,
+                0,
+                1,
+                0,
+                4,
+                4,
+                6,
+                6,
+                5,
+                0,
+                4,
+                3,
+                3,
+                3,
+                1,
+                1,
+                4,
+                3,
+                0,
+                5
+              ],
+              "selection": {
+                "displayAxes": [
+                  "energy",
+                  "x"
+                ],
+                "x": 207,
+                "y": 193,
+                "width": 21,
+                "height": 3,
+                "fixedIndices": [
+                  {
+                    "axisId": "y",
+                    "index": 71
+                  }
+                ]
+              }
+            },
+            {
+              "dataset": "map",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 1100,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.01,
+                  "unit": "keV"
+                },
+                {
+                  "id": "x",
+                  "length": 256,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 200,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "uint8",
+              "values": [
+                3,
+                1,
+                3,
+                0,
+                4,
+                1,
+                1,
+                1,
+                4,
+                4,
+                3,
+                1,
+                6,
+                5,
+                1
+              ],
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 191,
+                "y": 73,
+                "width": 5,
+                "height": 3,
+                "fixedIndices": [
+                  {
+                    "axisId": "energy",
+                    "index": 212
+                  }
+                ]
+              }
+            },
+            {
+              "dataset": "map",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 256,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 200,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "float64",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 184,
+                "y": 64,
+                "width": 64,
+                "height": 64,
+                "fixedIndices": []
+              },
+              "sha256": "3ab4bf9011531339f06c18c6a7740810d207d1cb5fdf7a956602caba2f2a3638",
+              "reduction": {
+                "spectralAxis": "energy",
+                "from": 1.395,
+                "to": 1.595,
+                "reduction": "sum"
+              }
+            },
+            {
+              "dataset": "map",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 256,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 200,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "float64",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 184,
+                "y": 64,
+                "width": 64,
+                "height": 64,
+                "fixedIndices": []
+              },
+              "sha256": "96f5c2d7767f187a672a8aacc75648aa969660b6bfe5dd7ffddad4926c038ce1",
+              "reduction": {
+                "spectralAxis": "energy",
+                "from": 2.065,
+                "to": 2.275,
+                "reduction": "sum"
+              }
+            },
+            {
+              "dataset": "map",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 256,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 200,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "float64",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 184,
+                "y": 64,
+                "width": 64,
+                "height": 64,
+                "fixedIndices": []
+              },
+              "sha256": "eff3d83752d447a5bec91085ba53d65ea4a52466353a9261c956720ba72bfe5d",
+              "reduction": {
+                "spectralAxis": "energy",
+                "from": 4.345,
+                "to": 4.645,
+                "reduction": "sum"
+              }
+            },
+            {
+              "dataset": "map",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 256,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 200,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "float64",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 184,
+                "y": 64,
+                "width": 64,
+                "height": 64,
+                "fixedIndices": []
+              },
+              "sha256": "47f43361d7b88136ad13fa34686fe5bd89a241ecb16c35a8bf67e1f7658bbf26",
+              "reduction": {
+                "spectralAxis": "energy",
+                "from": 5.295,
+                "to": 5.495,
+                "reduction": "sum"
+              }
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 30000,
+          "maxInputBytes": 56342062,
+          "maxDecodedPixels": 17562,
+          "maxFrames": 7,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "companion-files",
+          "compression.none",
+          "discipline.spectroscopy",
+          "endian.little",
+          "format.edax",
+          "image.bit-depth.8",
+          "image.color.multiband",
+          "image.sample.unsigned",
+          "interleave.bip",
+          "layout.companion-set",
+          "operation.spectral-reduction",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.edax"
+        ],
+        "selectionReason": "Check a measured 8-bit EDAX map with exact agreement between every spatially summed bin and an independently stored spectrum.",
+        "priority": "high"
+      },
+      "notes": [
+        "For this pair, the stored spectrum and detector sum both total 6,944,974. The 64 × 64 window at (184, 64) contains 566,976 counts over all bins.",
+        "The SPC calibrates energy only. Use detector indices for X and Y. No image alignment, physical pitch or composition follows from these counts."
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "id": "scientific/edax/control-a",
       "caseRevision": 2,
       "title": "Registered microscope control A",
@@ -94105,6 +94988,229 @@
     },
     {
       "schemaVersion": 1,
+      "id": "scientific/fits/eagle-f656n",
+      "caseRevision": 1,
+      "title": "Pillars of Creation, WFPC2 F656N",
+      "description": "Native float32 image of the Eagle Nebula. An ASCII table follows the primary image in the original FITS file.",
+      "domain": "scientific",
+      "format": {
+        "family": "fits",
+        "extensions": [
+          "fits"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "axes.xy",
+          "compression.none",
+          "discipline.astronomy",
+          "endian.big",
+          "format.fits",
+          "image.bit-depth.32",
+          "image.color.gray",
+          "image.sample.float",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.fits"
+        ]
+      },
+      "layout": {
+        "kind": "single-file",
+        "entrypoint": "656nmos.fits",
+        "requiredPaths": [
+          "656nmos.fits"
+        ]
+      },
+      "assets": [
+        {
+          "path": "656nmos.fits",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "esahubble-eagle-wfpc2",
+          "sourcePath": "656nmos.zip",
+          "resolvedUrl": "https://esahubble.org/static/projects/fits_liberator/datasets/eagle/656nmos.zip",
+          "bytes": 10298880,
+          "sha256": "9c1c87da9e992cbaa784edca8d480afed504374ef9b7b8cc3632281427f06fe4",
+          "archive": {
+            "kind": "zip",
+            "member": "656nmos.fits",
+            "bytes": 6389965,
+            "sha256": "55a6f5f751220980e2307fae9f98d680c9e884898a48a4d0c40b687eaa91ba83"
+          }
+        }
+      ],
+      "provenance": {
+        "sourceId": "esahubble-eagle-wfpc2",
+        "originalUrl": "https://esahubble.org/static/projects/fits_liberator/datasets/eagle/656nmos.zip",
+        "resolvedAt": "2026-12-20T20:44:53.000Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "licenseName": "CC BY 4.0 for the primary image. Separate table rights unconfirmed.",
+        "evidenceUrl": "https://esahubble.org/copyright/",
+        "attribution": "Jeff Hester and Paul Scowen (Arizona State University), and NASA/ESA",
+        "redistribution": "unknown"
+      },
+      "privacy": {
+        "reviewStatus": "passed",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "none",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Astronomical data. Reviewed the headers and image. No people or identifying overlay."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "astropy",
+            "version": "8.0.3",
+            "operation": "real_demos.py",
+            "result": "success",
+            "canonicalOutputSha256": "fef62f914cd5fdc7c59bfe0e14e369210b187550f4134c4e57940d7b093824e5"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "dataset": "hdu-0",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 1600,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 1600,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "float32",
+              "values": [
+                121.8614273071289
+              ],
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 871,
+                "y": 728,
+                "width": 1,
+                "height": 1,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "hdu-0",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 1600,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 1600,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "float32",
+              "values": [
+                55.2872200012207
+              ],
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 728,
+                "y": 871,
+                "width": 1,
+                "height": 1,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "hdu-0",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 1600,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 1600,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "float32",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 0,
+                "y": 0,
+                "width": 1600,
+                "height": 1600,
+                "fixedIndices": []
+              },
+              "sha256": "fef62f914cd5fdc7c59bfe0e14e369210b187550f4134c4e57940d7b093824e5"
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 30000,
+          "maxInputBytes": 10298880,
+          "maxDecodedPixels": 2560002,
+          "maxFrames": 3,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "axes.xy",
+          "compression.none",
+          "discipline.astronomy",
+          "endian.big",
+          "format.fits",
+          "image.bit-depth.32",
+          "image.color.gray",
+          "image.sample.float",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.fits"
+        ],
+        "selectionReason": "Check the full 1600 × 1600 WFPC2 exposure and asymmetric probes in stored row order, with a non-image extension after HDU 0.",
+        "priority": "high"
+      },
+      "notes": [
+        "The reference uses only the numerical primary image. No display stretch, row flip, color composition or WCS projection is applied.",
+        "For the image, use the full credit with links as described in the source record. The ASCII table remains outside the reuse review."
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "id": "scientific/fits/fits-byte-merc-fits",
       "caseRevision": 1,
       "title": "FITS / byte_merc.fits",
@@ -100837,6 +101943,256 @@
       },
       "notes": [
         "The generator is independent of PureJsImage codec implementations."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "scientific/gsf/hela-z",
+      "caseRevision": 1,
+      "title": "HeLa section topography in metres",
+      "description": "One unmodified Z field from a 25 × 25 µm s-SNOM scan. The physical origins are the first sample centers.",
+      "domain": "scientific",
+      "format": {
+        "family": "gsf",
+        "extensions": [
+          "gsf"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "compression.none",
+          "discipline.surfaces",
+          "endian.little",
+          "format.gsf",
+          "frames.single",
+          "image.bit-depth.32",
+          "image.color.gray",
+          "image.sample.float",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.gsf"
+        ]
+      },
+      "layout": {
+        "kind": "single-file",
+        "entrypoint": "hela-z.gsf",
+        "requiredPaths": [
+          "hela-z.gsf"
+        ]
+      },
+      "assets": [
+        {
+          "path": "hela-z.gsf",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "snom-hela-15789575",
+          "sourcePath": "SNOM - HeLa.zip",
+          "resolvedUrl": "https://zenodo.org/records/15789575/files/SNOM%20-%20HeLa.zip?download=1",
+          "bytes": 360324,
+          "sha256": "78606caae4d42d2d9cdb00ff7f84251f5f6f9b8cabc0851354dcb9028a2968a8",
+          "archive": {
+            "kind": "zip",
+            "member": "SNOM - HeLa/Hela1/SNOM/1660wavenumber/2021-10-26 153525 PH cellfound/2021-10-26 153525 PH cellfound Z raw.gsf",
+            "bytes": 247061,
+            "sha256": "d90f526342ee15e3b4de6d03d3708558bdc26903fe7d829ca93859ff335c1be1",
+            "range": {
+              "offset": 226757905,
+              "objectBytes": 1018979977
+            }
+          }
+        }
+      ],
+      "provenance": {
+        "sourceId": "snom-hela-15789575",
+        "originalUrl": "https://zenodo.org/records/15789575/files/SNOM%20-%20HeLa.zip?download=1",
+        "resolvedAt": "2026-12-20T20:44:53.000Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "licenseName": "Creative Commons Attribution 4.0 International",
+        "spdx": "CC-BY-4.0",
+        "evidenceUrl": "https://zenodo.org/records/15789575",
+        "attribution": "Florina Marxer, Carlos Sanchez-Cano, Marta Gallego, Tomasz Wrobel, Wolfgang J. Parak, Rainer Hillenbrand and Martin Schnell. Infrared nano-spectroscopy of single cell sections at the ultrastructural level -- Dataset. Zenodo, v1 (2025). https://doi.org/10.5281/zenodo.15789575 (CC BY 4.0).",
+        "redistribution": "allowed"
+      },
+      "privacy": {
+        "reviewStatus": "passed",
+        "containsHumanData": true,
+        "phi": "none",
+        "burnedInText": "none",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "HeLa cell line section. The Z header contains instrument settings and offsets. Visual inspection shows surface measurements and no person, annotation or identifying information."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "numpy",
+            "version": "2.5.5",
+            "operation": "real_demos.py",
+            "result": "success",
+            "canonicalOutputSha256": "60d7b04902b82a2937c715073ec974b5f0e3dabe814f3c5d39656cdcde33fc81"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "dataset": "surface",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 300,
+                  "coordinateType": "linear",
+                  "origin": 0.00003912166666666697,
+                  "step": 8.333333333333334e-8,
+                  "unit": "m"
+                },
+                {
+                  "id": "y",
+                  "length": 300,
+                  "coordinateType": "linear",
+                  "origin": 0.000026911666666666367,
+                  "step": 8.333333333333334e-8,
+                  "unit": "m"
+                }
+              ],
+              "sampleType": "float32",
+              "values": [
+                0.0000013661323237101897
+              ],
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 144,
+                "y": 81,
+                "width": 1,
+                "height": 1,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "surface",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 300,
+                  "coordinateType": "linear",
+                  "origin": 0.00003912166666666697,
+                  "step": 8.333333333333334e-8,
+                  "unit": "m"
+                },
+                {
+                  "id": "y",
+                  "length": 300,
+                  "coordinateType": "linear",
+                  "origin": 0.000026911666666666367,
+                  "step": 8.333333333333334e-8,
+                  "unit": "m"
+                }
+              ],
+              "sampleType": "float32",
+              "values": [
+                0.0000013583223790192278
+              ],
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 81,
+                "y": 144,
+                "width": 1,
+                "height": 1,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "surface",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 300,
+                  "coordinateType": "linear",
+                  "origin": 0.00003912166666666697,
+                  "step": 8.333333333333334e-8,
+                  "unit": "m"
+                },
+                {
+                  "id": "y",
+                  "length": 300,
+                  "coordinateType": "linear",
+                  "origin": 0.000026911666666666367,
+                  "step": 8.333333333333334e-8,
+                  "unit": "m"
+                }
+              ],
+              "sampleType": "float32",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 0,
+                "y": 0,
+                "width": 300,
+                "height": 300,
+                "fixedIndices": []
+              },
+              "sha256": "60d7b04902b82a2937c715073ec974b5f0e3dabe814f3c5d39656cdcde33fc81"
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 30000,
+          "maxInputBytes": 360324,
+          "maxDecodedPixels": 90002,
+          "maxFrames": 3,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "compression.none",
+          "discipline.surfaces",
+          "endian.little",
+          "format.gsf",
+          "frames.single",
+          "image.bit-depth.32",
+          "image.color.gray",
+          "image.sample.float",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.gsf"
+        ],
+        "selectionReason": "Check nonzero field offsets, a compact GSF header, two asymmetric heights and all 90,000 float32 samples.",
+        "priority": "high"
+      },
+      "notes": [
+        "The original ZIP member is named hela-z.gsf locally. Its CRC32 is 57a14f54. The transport ends immediately before the next ZIP header.",
+        "Compare raw metres in native row order. No baseline correction, rescaling or rotation is applied."
       ]
     },
     {
@@ -142294,6 +143650,534 @@
     },
     {
       "schemaVersion": 1,
+      "id": "scientific/tiff/stardist-image76",
+      "caseRevision": 1,
+      "title": "StarDist test frame 76, SiR-DNA fluorescence",
+      "description": "One 1024 × 1024 ImageJ TIFF with big-endian uint16 values from 0 to 8,023.",
+      "domain": "scientific",
+      "format": {
+        "family": "tiff",
+        "extensions": [
+          "tif"
+        ],
+        "mediaTypes": [
+          "image/tiff"
+        ],
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "compression.none",
+          "discipline.microscopy",
+          "endian.big",
+          "format.tiff",
+          "frames.single",
+          "image.bit-depth.16",
+          "image.color.gray",
+          "image.sample.unsigned",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.tiff"
+        ]
+      },
+      "layout": {
+        "kind": "single-file",
+        "entrypoint": "signal.tif",
+        "requiredPaths": [
+          "signal.tif"
+        ]
+      },
+      "assets": [
+        {
+          "path": "signal.tif",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "stardist-light-7949940",
+          "sourcePath": "Stardist.zip",
+          "resolvedUrl": "https://zenodo.org/api/records/7949940/files/Stardist.zip/content",
+          "bytes": 2097528,
+          "sha256": "ff48004dcf6236a6bdc16e92d978064cdfd2dcdab8412feab638614343f77fd3",
+          "archive": {
+            "kind": "zip",
+            "member": "Stardist/Test - Images/cell migration R1 - Position 58_XY1562686154_Z0_T00_C1-image76.tif",
+            "bytes": 53531881,
+            "sha256": "d01ac95c92c987f2e027947c219c7790160c59eee2650c4710ee4784ba277101"
+          }
+        }
+      ],
+      "provenance": {
+        "sourceId": "stardist-light-7949940",
+        "originalUrl": "https://zenodo.org/api/records/7949940/files/Stardist.zip/content",
+        "resolvedAt": "2026-12-20T20:44:53.000Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "licenseName": "Creative Commons Attribution 4.0 International",
+        "spdx": "CC-BY-4.0",
+        "evidenceUrl": "https://zenodo.org/records/7949940",
+        "attribution": "Johanna Jukkala and Guillaume Jacquemet. ZeroCostDL4Mic - Stardist 2D example training and test dataset (light). Zenodo, v1 (2023). https://doi.org/10.5281/zenodo.7949940 (CC BY 4.0).",
+        "redistribution": "allowed"
+      },
+      "privacy": {
+        "reviewStatus": "passed",
+        "containsHumanData": true,
+        "phi": "none",
+        "burnedInText": "none",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "DCIS.COM cells from an established cell line. The reviewed TIFF tags and plane have no identifying subject or operator details or burned-in text. The ImageJ metadata includes acquisition software and a timestamp."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "tifffile",
+            "version": "2026.12.12",
+            "operation": "real_demos.py",
+            "result": "success",
+            "canonicalOutputSha256": "e4ace364bf09ac9ab7a6bdcd25afa920747ca31e50b4cdeae5cb8f3c15bc2946"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "dataset": "series-0",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 1024,
+                  "origin": 0,
+                  "coordinateType": "linear",
+                  "step": 0.6337444856307944
+                },
+                {
+                  "id": "y",
+                  "length": 1024,
+                  "origin": 0,
+                  "coordinateType": "linear",
+                  "step": 0.6337444856307944
+                }
+              ],
+              "sampleType": "uint16",
+              "values": [
+                470
+              ],
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 208,
+                "y": 208,
+                "width": 1,
+                "height": 1,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "series-0",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 1024,
+                  "origin": 0,
+                  "coordinateType": "linear",
+                  "step": 0.6337444856307944
+                },
+                {
+                  "id": "y",
+                  "length": 1024,
+                  "origin": 0,
+                  "coordinateType": "linear",
+                  "step": 0.6337444856307944
+                }
+              ],
+              "sampleType": "uint16",
+              "values": [
+                320
+              ],
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 192,
+                "y": 208,
+                "width": 1,
+                "height": 1,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "series-0",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 1024,
+                  "origin": 0,
+                  "coordinateType": "linear",
+                  "step": 0.6337444856307944
+                },
+                {
+                  "id": "y",
+                  "length": 1024,
+                  "origin": 0,
+                  "coordinateType": "linear",
+                  "step": 0.6337444856307944
+                }
+              ],
+              "sampleType": "uint16",
+              "values": [
+                456
+              ],
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 193,
+                "y": 208,
+                "width": 1,
+                "height": 1,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "series-0",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 1024,
+                  "origin": 0,
+                  "coordinateType": "linear",
+                  "step": 0.6337444856307944
+                },
+                {
+                  "id": "y",
+                  "length": 1024,
+                  "origin": 0,
+                  "coordinateType": "linear",
+                  "step": 0.6337444856307944
+                }
+              ],
+              "sampleType": "uint16",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 0,
+                "y": 0,
+                "width": 1024,
+                "height": 1024,
+                "fixedIndices": []
+              },
+              "sha256": "e4ace364bf09ac9ab7a6bdcd25afa920747ca31e50b4cdeae5cb8f3c15bc2946"
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 30000,
+          "maxInputBytes": 2097528,
+          "maxDecodedPixels": 1048579,
+          "maxFrames": 4,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "compression.none",
+          "discipline.microscopy",
+          "endian.big",
+          "format.tiff",
+          "frames.single",
+          "image.bit-depth.16",
+          "image.color.gray",
+          "image.sample.unsigned",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.tiff"
+        ],
+        "selectionReason": "Check the full 16-bit signal and pixel pitch where a labeled nucleus crosses a patch boundary.",
+        "priority": "high"
+      },
+      "notes": [
+        "Unmodified member saved locally as signal.tif. Its matching frame is scientific/tiff/stardist-mask76.",
+        "The ImageJ unit is written as an escape. tifffile resolves it to µm. The numerical pitch is 1,000,000 / 1,577,923 µm, consistent with 634 nm rounded to the nearest nm. Compare the numerical step independent of the unit spelling."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "scientific/tiff/stardist-mask76",
+      "caseRevision": 1,
+      "title": "StarDist test frame 76, manual labels",
+      "description": "One 1024 × 1024 ImageJ TIFF with 209 manually assigned nonzero IDs stored as palette indices.",
+      "domain": "scientific",
+      "format": {
+        "family": "tiff",
+        "extensions": [
+          "tif"
+        ],
+        "mediaTypes": [
+          "image/tiff"
+        ],
+        "features": [
+          "axes.xy",
+          "compression.none",
+          "discipline.microscopy",
+          "endian.big",
+          "format.tiff",
+          "frames.single",
+          "image.bit-depth.8",
+          "image.sample.unsigned",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.tiff"
+        ]
+      },
+      "layout": {
+        "kind": "single-file",
+        "entrypoint": "labels.tif",
+        "requiredPaths": [
+          "labels.tif"
+        ]
+      },
+      "assets": [
+        {
+          "path": "labels.tif",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "stardist-light-7949940",
+          "sourcePath": "Stardist.zip",
+          "resolvedUrl": "https://zenodo.org/api/records/7949940/files/Stardist.zip/content",
+          "bytes": 1050272,
+          "sha256": "d679cf9ed4db76481cb16eabd24588095f19c7ef979fc9ec3327dbcc95e55884",
+          "archive": {
+            "kind": "zip",
+            "member": "Stardist/Test - Masks/cell migration R1 - Position 58_XY1562686154_Z0_T00_C1-image76.tif",
+            "bytes": 53531881,
+            "sha256": "d01ac95c92c987f2e027947c219c7790160c59eee2650c4710ee4784ba277101"
+          }
+        }
+      ],
+      "provenance": {
+        "sourceId": "stardist-light-7949940",
+        "originalUrl": "https://zenodo.org/api/records/7949940/files/Stardist.zip/content",
+        "resolvedAt": "2026-12-20T20:44:53.000Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "licenseName": "Creative Commons Attribution 4.0 International",
+        "spdx": "CC-BY-4.0",
+        "evidenceUrl": "https://zenodo.org/records/7949940",
+        "attribution": "Johanna Jukkala and Guillaume Jacquemet. ZeroCostDL4Mic - Stardist 2D example training and test dataset (light). Zenodo, v1 (2023). https://doi.org/10.5281/zenodo.7949940 (CC BY 4.0).",
+        "redistribution": "allowed"
+      },
+      "privacy": {
+        "reviewStatus": "passed",
+        "containsHumanData": true,
+        "phi": "none",
+        "burnedInText": "none",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "DCIS.COM cells from an established cell line. The reviewed TIFF tags and plane have no identifying subject or operator details or burned-in text."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "tifffile",
+            "version": "2026.12.12",
+            "operation": "real_demos.py",
+            "result": "success",
+            "canonicalOutputSha256": "7495940c5e00695b4bd93719f98781327bc503e58a421fb3525a8134f1d2903b"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "dataset": "series-0",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 1024,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 1024,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "uint8",
+              "values": [
+                14
+              ],
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 208,
+                "y": 208,
+                "width": 1,
+                "height": 1,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "series-0",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 1024,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 1024,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "uint8",
+              "values": [
+                0
+              ],
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 192,
+                "y": 208,
+                "width": 1,
+                "height": 1,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "series-0",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 1024,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 1024,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "uint8",
+              "values": [
+                14
+              ],
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 193,
+                "y": 208,
+                "width": 1,
+                "height": 1,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "series-0",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 1024,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 1024,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "uint8",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 0,
+                "y": 0,
+                "width": 1024,
+                "height": 1024,
+                "fixedIndices": []
+              },
+              "sha256": "7495940c5e00695b4bd93719f98781327bc503e58a421fb3525a8134f1d2903b"
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 30000,
+          "maxInputBytes": 1050272,
+          "maxDecodedPixels": 1048579,
+          "maxFrames": 4,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "axes.xy",
+          "compression.none",
+          "discipline.microscopy",
+          "endian.big",
+          "format.tiff",
+          "frames.single",
+          "image.bit-depth.8",
+          "image.sample.unsigned",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.tiff"
+        ],
+        "selectionReason": "Check all original label IDs and a seam through ID 14 before any palette expansion.",
+        "priority": "high"
+      },
+      "notes": [
+        "Unmodified member saved locally as labels.tif. Its matching frame is scientific/tiff/stardist-image76.",
+        "The 96,218 foreground pixels include 525 with ID 14. Use native indices. No physical scale is stored in this mask."
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "id": "scientific/tofwerk/pfib-opened",
       "caseRevision": 1,
       "title": "Tofwerk fibTOF processed scan from NexusLIMS",
@@ -156421,6 +158305,27 @@
         "scientific/ome-tiff/uint8-2x2",
         "scientific/rpl/uint16-3x2",
         "scientific/x3p/float32-3x2"
+      ],
+      "selectors": [],
+      "exclusions": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "real-scientific-demos",
+      "title": "Original scientific demo acquisitions",
+      "description": "Original measurements behind the surface, spectral, stack, patch, detector and astronomy demos.",
+      "intendedUse": "Opt in to compare each reader with the independent values and complete plane or spectrum digests where listed.",
+      "networkPolicy": "optional",
+      "maximumVendoredBytes": 0,
+      "caseIds": [
+        "scientific/bcf/apollo-79221",
+        "scientific/edax/alloy-fig10",
+        "scientific/envi/apple-skin-flesh",
+        "scientific/fits/eagle-f656n",
+        "scientific/gsf/hela-z",
+        "scientific/lif/project007-lif",
+        "scientific/tiff/stardist-image76",
+        "scientific/tiff/stardist-mask76"
       ],
       "selectors": [],
       "exclusions": []
