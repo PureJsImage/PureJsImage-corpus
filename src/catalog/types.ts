@@ -58,6 +58,7 @@ export interface CaseAsset {
   derivedFrom?: string;
   archive?: { bytes: number; sha256: string } & (
     | { kind: 'gzip' }
+    | { kind: 'gzip-slice'; offset: number; expandedBytes: number }
     | { kind: 'bzip2' }
     | { kind: 'zip'; member: string; range?: ZipMemberRange; largeMember?: true }
   );

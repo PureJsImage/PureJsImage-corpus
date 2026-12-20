@@ -109,9 +109,71 @@ def channel_text(path):
     return [result]
 
 
+def tofwerk(path):
+    """Compare the processed signal with storage, including the peak table and axes."""
+    import h5py
+    from hdf5_windows import check_layout
+    from instrument_maps import xy_selection
+    from measurements import digest, peak_ratio
+    from rsciio.tofwerk import file_reader
+    signal, = file_reader(str(path), signal="nominal_peak_data", show_progressbar=False)
+    with h5py.File(path) as file:
+        data = file["PeakData/PeakData"]
+        check_layout(data, (10, 64, 64, 259), "<f4", (1, 64, 64, 1), [1])
+        if data.id.get_num_chunks() != 2590 or file.userblock_size != 512:
+            raise ValueError("Unexpected fibTOF chunk coverage or header")
+        peaks = file["PeakData/PeakTable"][:]
+        mass = peaks["mass"]
+        np.testing.assert_array_equal(mass, np.arange(1, 260))
+        np.testing.assert_array_equal(peaks["lower integration limit"], mass - .5)
+        np.testing.assert_array_equal(peaks["upper integration limit"], mass + .5)
+        table = signal["metadata"]["Signal"]["peak_table"]
+        for row, item in zip(peaks, table, strict=True):
+            if (row["label"] != b"nominal" or item["label"] != "nominal" or
+                    any(row[k] != item[k.replace(" ", "_")] for k in
+                        ("mass", "lower integration limit", "upper integration limit"))):
+                raise ValueError("Peak limits differ")
+        step = float(file["FIBParams"].attrs["ViewField"][0]) * 1000 / data.shape[2]
+        depth, y, x, mz = signal["axes"]
+        for a, name, size, scale, unit in ((depth, "depth", 10, 1, "slice"),
+                                           (y, "y", 64, step, "µm"), (x, "x", 64, step, "µm")):
+            if (a["name"], a["size"], a["offset"], a["scale"], a["units"]) != (name, size, 0, scale, unit):
+                raise ValueError("Unexpected scan sampling")
+        if mz["name"] != "m/z" or mz["units"] != "Da" or not mz["is_binned"]:
+            raise ValueError("Expected nominal peaks in Da")
+        np.testing.assert_array_equal(mz["axis"], mass)
+        v = signal["data"]
+        if v.dtype != data.dtype or v.shape != data.shape:
+            raise ValueError("Wrong fibTOF signal shape or type")
+        for i in range(data.shape[0]):
+            np.testing.assert_array_equal(v[i], data[i])
+        selected, = file_reader(str(path), signal="nominal_peak_data", show_progressbar=False,
+                                depth_range=(1, 4), mz_range=(1.75, 3.1))
+        np.testing.assert_array_equal(selected["data"], v[1:4, :, :, 1:3])
+    axes = [dict(id="depth", length=10, coordinateType="index"),
+            axis("y", 64, step, "µm"), axis("x", 64, step, "µm"),
+            dict(id="mass", length=259, coordinateType="lookup", unit="Da", lookup=mass.tolist())]
+    np.testing.assert_array_equal(v[:, 7, 4, 0], [0, 0, .25, 0, 0, 0, 0, 0, 0, 0])
+    np.testing.assert_array_equal(v[:, 4, 7, 0], np.zeros(10))
+    # The same six nominal bins and 15 positions as run-hdf5-windows.ts.
+    ratio = peak_ratio("peaks", axes[:3], xy_selection(3, 6, 5, 3, depth=2), "mass", "Da",
+                       None, mass, v[2, 6:9, 3:8, :], [(1, 1), (4, 5), (2, 3), (6, 6)])
+    evidence = dict(implementation="rosettasciio", version=version("rosettasciio"),
+                    result="success", operation="acquisition_variants.py",
+                    canonicalOutputSha256=digest(ratio))
+    spatial = [*axes[:3], dict(id="mass", length=259, unit="Da")]
+    return dict(evidence=evidence, regions=[
+        region("peaks", axes, ["mass", "depth"], 0, 0, v[:, 7, 4, :3], x=4, y=7),
+        region("peaks", spatial, ["x", "y"], 3, 6, v[2, 6:9, 3:8, 0], depth=2, mass=0),
+        region("peaks", spatial, ["x", "y"], 6, 3, v[2, 3:6, 6:11, 0], depth=2, mass=0),
+        ratio])
+
+
 def reference(path, family, domain):
     if domain != "scientific":
         raise ValueError("Expected a scientific acquisition")
+    if family == "tofwerk":
+        return tofwerk(path)
     if family == "fit2d-mask":
         import fabio
         with fabio.open(str(path)) as image:

@@ -1,6 +1,6 @@
 # Corpus coverage
 
-Total cases: 729
+Total cases: 730
 
 ## discipline
 
@@ -16,7 +16,7 @@ Total cases: 729
 | medical | 21 |
 | microscopy | 175 |
 | planetary | 19 |
-| spectroscopy | 69 |
+| spectroscopy | 70 |
 | surfaces | 53 |
 | weather | 22 |
 
@@ -24,7 +24,7 @@ Total cases: 729
 
 | Value | Cases |
 | --- | ---: |
-| regions | 651 |
+| regions | 652 |
 | structural | 78 |
 
 ## numericalEvidence
@@ -32,7 +32,7 @@ Total cases: 729
 | Value | Cases |
 | --- | ---: |
 | published | 75 |
-| replay | 577 |
+| replay | 578 |
 
 ## numericalCasesByFamily
 
@@ -194,6 +194,7 @@ Total cases: 729
 | terragen | 1 |
 | tia-emi | 2 |
 | tia-ser | 2 |
+| tofwerk | 1 |
 | trivista | 9 |
 | tvips | 2 |
 | usgsdem | 1 |
@@ -387,6 +388,7 @@ Total cases: 729
 | tia-emi | 2 |
 | tia-ser | 2 |
 | tiff | 10 |
+| tofwerk | 1 |
 | trivista | 9 |
 | tvips | 2 |
 | usgsdem | 1 |
@@ -408,7 +410,7 @@ Total cases: 729
 | Value | Cases |
 | --- | ---: |
 | stac-offset-applied | 1 |
-| unspecified | 728 |
+| unspecified | 729 |
 
 ## layoutType
 
@@ -417,7 +419,7 @@ Total cases: 729
 | archive | 2 |
 | companion-set | 68 |
 | directory-tree | 18 |
-| single-file | 641 |
+| single-file | 642 |
 
 ## classification
 
@@ -425,7 +427,7 @@ Total cases: 729
 | --- | ---: |
 | invalid | 14 |
 | nonconformant | 1 |
-| valid | 714 |
+| valid | 715 |
 
 ## certification
 
@@ -433,7 +435,7 @@ Total cases: 729
 | --- | ---: |
 | generator-reviewed | 26 |
 | multi-oracle | 6 |
-| single-oracle | 645 |
+| single-oracle | 646 |
 | uncertified | 52 |
 
 ## bitDepth
@@ -443,7 +445,7 @@ Total cases: 729
 | 1 | 2 |
 | 8 | 24 |
 | 16 | 33 |
-| 32 | 8 |
+| 32 | 9 |
 | text | 1 |
 | unknown | 65 |
 
@@ -451,7 +453,7 @@ Total cases: 729
 
 | Value | Cases |
 | --- | ---: |
-| float | 11 |
+| float | 12 |
 | signed | 28 |
 | unknown | 65 |
 | unsigned | 34 |
@@ -473,7 +475,7 @@ Total cases: 729
 | Value | Cases |
 | --- | ---: |
 | ccitt-2dh | 1 |
-| deflate | 12 |
+| deflate | 13 |
 | gzip | 8 |
 | jpeg2000 | 1 |
 | lzw | 1 |
@@ -488,7 +490,7 @@ Total cases: 729
 | Value | Cases |
 | --- | ---: |
 | big | 25 |
-| little | 56 |
+| little | 57 |
 
 ## frameCount
 
@@ -518,21 +520,21 @@ Total cases: 729
 
 | Value | Cases |
 | --- | ---: |
-| no | 661 |
+| no | 662 |
 | yes | 68 |
 
 ## directoryTrees
 
 | Value | Cases |
 | --- | ---: |
-| no | 711 |
+| no | 712 |
 | yes | 18 |
 
 ## httpRange
 
 | Value | Cases |
 | --- | ---: |
-| no | 729 |
+| no | 730 |
 
 ## pureJsImageRegistration
 
@@ -652,6 +654,7 @@ Total cases: 729
 | tia-emi | 2 |
 | tia-ser | 2 |
 | tiff | 10 |
+| tofwerk | 1 |
 | velox-emd | 8 |
 | ventana | 1 |
 | vicar | 14 |

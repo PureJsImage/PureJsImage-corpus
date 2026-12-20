@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "cutoffBytes": 100000000,
   "external": {
-    "references": 937,
+    "references": 938,
     "members": {
-      "objects": 927,
-      "bytes": 14358198301
+      "objects": 928,
+      "bytes": 14362862419
     },
     "transports": {
-      "objects": 894,
-      "bytes": 13677271626
+      "objects": 895,
+      "bytes": 13681612933
     }
   },
   "belowCutoff": {
-    "references": 926,
+    "references": 927,
     "members": {
-      "objects": 916,
-      "bytes": 4588191525
+      "objects": 917,
+      "bytes": 4592855643
     },
     "transports": {
-      "objects": 884,
-      "bytes": 3929402965
+      "objects": 885,
+      "bytes": 3933744272
     }
   },
   "dispositions": {
@@ -37,8 +37,8 @@
       "bytes": 211804671
     },
     "upstream-only": {
-      "objects": 772,
-      "bytes": 11132769967
+      "objects": 773,
+      "bytes": 11137111274
     }
   },
   "soleExternalCases": [
@@ -95,6 +95,7 @@
     "scientific/sdt/tcspc-sdt",
     "scientific/sfrm/nacl-10-01-0009-sfrm",
     "scientific/smv/mb-lp-1-001-img",
+    "scientific/tofwerk/pfib-opened",
     "scientific/ventana/ventana-1-bif",
     "scientific/xsf/labr3-00001-xsf"
   ],
@@ -150,6 +151,7 @@
     "scientific/sdt/tcspc-sdt",
     "scientific/sfrm/nacl-10-01-0009-sfrm",
     "scientific/smv/mb-lp-1-001-img",
+    "scientific/tofwerk/pfib-opened",
     "scientific/xsf/labr3-00001-xsf"
   ],
   "objects": [
@@ -238,6 +240,22 @@
       ],
       "reasons": [
         "rights-unknown"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
+      "sha256": "02767df9f41a1d29e671442222e3e424464283f86196fee80f8dd8260f7e98b4",
+      "bytes": 4341307,
+      "references": [
+        {
+          "caseId": "scientific/tofwerk/pfib-opened",
+          "path": "pfib-tofwerk opened.h5",
+          "memberSha256": "6394265ba52fbdf01dfb7b3a073936940999e67223ee19c8eba947bf33aad6ae"
+        }
+      ],
+      "reasons": [
+        "rights-unknown",
+        "whole-archive-review"
       ],
       "disposition": "upstream-only"
     },

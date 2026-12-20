@@ -196,6 +196,7 @@ const FORMAT_DESCRIPTIONS: Record<string, string> = {
   'tia-emi': 'FEI/TIA metadata paired with SER microscopy data.',
   'tia-ser': 'FEI/TIA SER microscopy images and spectra.',
   tiff: 'Tagged Image File Format strips, compression, and sample layouts.',
+  tofwerk: 'Tofwerk fibTOF nominal peak intensities by sputter slice, position and mass.',
   'velox-emd': 'Thermo Fisher Velox electron-microscopy containers.',
   webp: 'Lossy, lossless, alpha, and animated WebP images.',
   x3p: 'OpenGPS XML plus binary surface-metrology archives.',

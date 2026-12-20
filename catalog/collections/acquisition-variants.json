@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "acquisition-variants",
   "title": "Additional instrument acquisitions",
-  "description": "Second cases for six scientific families and cross-checks on acquisition coordinates.",
+  "description": "Second cases for six scientific families, a processed fibTOF scan and cross-checks on acquisition coordinates.",
   "intendedUse": "Opt-in original input checks. Compare scan order, sampling, native type and orientation.",
   "networkPolicy": "optional",
   "maximumVendoredBytes": 0,
@@ -14,7 +14,8 @@
     "scientific/mib/quad-24",
     "scientific/mib/single-trigger",
     "scientific/tia-emi/diffraction-preview",
-    "scientific/tia-ser/descending-spectrum"
+    "scientific/tia-ser/descending-spectrum",
+    "scientific/tofwerk/pfib-opened"
   ],
   "selectors": [],
   "exclusions": []

@@ -1,4 +1,4 @@
-import type { Catalog, CaseAsset, CorpusCase } from '../catalog/types.js';
+import type { CaseAsset, Catalog, CorpusCase } from '../catalog/types.js';
 
 const cutoffBytes = 100_000_000;
 
@@ -25,7 +25,8 @@ function blockers(c: CorpusCase, a: CaseAsset) {
     (p.containsHumanData && p.reviewStatus !== 'passed')
   )
     reasons.push('privacy');
-  if (a.archive?.kind === 'zip') reasons.push('whole-archive-review');
+  if (a.archive?.kind === 'zip' || a.archive?.kind === 'gzip-slice')
+    reasons.push('whole-archive-review');
   return reasons;
 }
 

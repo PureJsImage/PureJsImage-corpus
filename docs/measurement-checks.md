@@ -277,15 +277,31 @@ to infer a 4 × 2 navigation shape. Check the raw trigger groups and all
 eight vertically flipped frames in acquisition order. Neither the filename
 nor the trigger grouping verifies a physical trajectory.
 
+## Stored fibTOF peaks
+
+The ninth [acquisition variant](../catalog/cases/scientific/scientific-tofwerk-pfib-opened.json)
+uses the processed pFIB scan from [NexusLIMS](../catalog/sources/datasophos-nexuslims-1ce2eff.json).
+The commands above also run this case. The 4,341,307-byte gzip stream expands
+to 406,750,720 bytes. Sync keeps only the 4,664,118-byte member starting at
+397,857,280 in the expanded stream. Verify both digests and the full expanded
+length. Do not mirror this archive or the scan. Asset rights are unconfirmed.
+
+The array has 10 slices, 64 rows, 64 columns and 259 peaks. h5py and
+RosettaSciIO read the same HDF5 data and count as one reference. Compare
+the full peak array, table fields, labels, mass limits and selected profiles.
+Slice 2 at (4, 7) has 0.25 in bin 0. Reversing the coordinates gives zero.
+The peak windows span six compressed chunks. The slice index has no calibrated
+depth unit. The raw event file does not contain this peak array.
+
 ## Change in coverage
 
-Relative to `4642ec24`, 713 logical cases became 729, 187 families became
-189, and 35 collections became 38. Scientific numerical cases rose from
-510 to 526. Locally replayable scientific recipes rose from 436 to 452
-after optional sync. Forty of 133 scientific families now have one case,
-including the new MLA pair. The 16 additions comprise three generated pairs
-and 13 external cases. Count the two Oxford encodings of 187-11_121 once
-to obtain 12 distinct external inputs, comprising 11 acquisition groups
+Relative to `4642ec24`, 713 logical cases became 730, 187 families became
+190, and 35 collections became 38. Scientific numerical cases rose from
+510 to 527. Locally replayable scientific recipes rose from 436 to 453
+after optional sync. 41 of 134 scientific families now have one case,
+including the new MLA and fibTOF records. The 17 additions comprise three
+generated pairs and 14 external cases. Count the two Oxford encodings of 187-11_121 once
+to obtain 13 distinct external inputs, comprising 12 acquisition groups
 plus a detector mask. This counts distinct recorded inputs. Specimen
 independence is unknown. Distinct vendored bytes grew from 2,948,503 to
 2,965,039. No original instrument data entered Git. The CLI experiments

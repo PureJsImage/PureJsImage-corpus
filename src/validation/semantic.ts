@@ -63,6 +63,15 @@ export function validArchiveSizes(
   archive: NonNullable<CaseAsset['archive']>,
   bytes: number,
 ): boolean {
+  if (
+    archive.kind === 'gzip-slice' &&
+    (!Number.isSafeInteger(archive.offset) ||
+      archive.offset < 0 ||
+      !Number.isSafeInteger(archive.expandedBytes) ||
+      archive.expandedBytes > 512 * 1024 * 1024 ||
+      archive.offset > archive.expandedBytes - bytes)
+  )
+    return false;
   const transport =
     (archive.kind === 'bzip2' ? 256 : archive.kind === 'zip' ? 128 : 32) * 1024 * 1024;
   const expanded =

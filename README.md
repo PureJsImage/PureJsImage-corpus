@@ -18,8 +18,8 @@
 
 <p>
   <a href="https://github.com/PureJsImage/PureJsImage-corpus/actions/workflows/ci.yml"><img alt="CI status" src="https://img.shields.io/github/actions/workflow/status/PureJsImage/PureJsImage-corpus/ci.yml?branch=main&amp;logo=githubactions&amp;logoColor=white&amp;label=CI&amp;labelColor=262a3e"></a>
-  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-729-d52677?labelColor=262a3e"></a>
-  <a href="generated/coverage.md"><img alt="Format families" src="https://img.shields.io/badge/format_families-189-0866cd?labelColor=262a3e"></a>
+  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-730-d52677?labelColor=262a3e"></a>
+  <a href="generated/coverage.md"><img alt="Format families" src="https://img.shields.io/badge/format_families-190-0866cd?labelColor=262a3e"></a>
   <a href="LICENSE"><img alt="Code license MIT" src="https://img.shields.io/badge/code_license-MIT-6b57e8?labelColor=262a3e"></a>
 </p>
 
@@ -353,6 +353,7 @@ generated; external files are checksum-checked downloads.
 | **`tia-emi`** | FEI/TIA metadata paired with SER microscopy data. | 2 | 4 | 0 | 4 | scientific | companion-set |
 | **`tia-ser`** | FEI/TIA SER microscopy images and spectra. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`tiff`** | Tagged Image File Format strips, compression, and sample layouts. | 10 | 10 | 3 | 7 | negative, ordinary | single-file |
+| **`tofwerk`** | Tofwerk fibTOF nominal peak intensities by sputter slice, position and mass. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`trivista`** | TriVista spectroscopy and line scans. | 9 | 9 | 0 | 9 | scientific | single-file |
 | **`tvips`** | TVIPS electron microscopy frame sequences. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`usgsdem`** | USGS DEM elevation profiles. | 1 | 1 | 0 | 1 | geo | single-file |
@@ -368,7 +369,7 @@ generated; external files are checksum-checked downloads.
 | **`xsf`** | XCrySDen XSF. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`zarr`** | Zarr. | 2 | 7 | 0 | 7 | scientific | directory-tree |
 | **`zspy`** | HyperSpy ZSpy. | 4 | 4 | 0 | 4 | scientific | single-file |
-| **Total: 189 formats** | Logical files, including shared references | **729** | **1100** | **163** | **937** | — | — |
+| **Total: 190 formats** | Logical files, including shared references | **730** | **1101** | **163** | **938** | — | — |
 
 ## Use the catalog in another tool
 

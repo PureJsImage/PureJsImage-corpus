@@ -5,7 +5,7 @@ import { mkdir, mkdtemp, open, readFile, rename, rm, stat, writeFile } from 'nod
 import { dirname, join } from 'node:path';
 import { Readable, Transform } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
-import { gunzipSync } from 'node:zlib';
+import { createGunzip, gunzipSync } from 'node:zlib';
 import { blobPath } from '../cache/paths.js';
 import type { CaseAsset, ZipMemberRange } from '../catalog/types.js';
 import { extractAllowedZip } from '../materialize/archive.js';
@@ -222,6 +222,37 @@ async function decodeBzip2(source: string, path: string, limit: number): Promise
     child.kill();
   }
 }
+
+// The exact archive and the selected bytes both have pinned hashes. Stream
+// past unrelated TAR members without interpreting names or writing them.
+async function gzipSlice(
+  source: string,
+  path: string,
+  offset: number,
+  length: number,
+  expandedBytes: number,
+) {
+  let position = 0;
+  const select = new Transform({
+    transform(chunk: Buffer, _encoding, callback) {
+      const start = position;
+      position += chunk.length;
+      if (position > expandedBytes)
+        return callback(new Error('Gzip expansion exceeds pinned length'));
+      const from = Math.max(0, offset - start);
+      const to = Math.min(chunk.length, offset + length - start);
+      callback(null, from < to ? chunk.subarray(from, to) : undefined);
+    },
+  });
+  await pipeline(
+    createReadStream(source),
+    createGunzip(),
+    select,
+    createWriteStream(path, { flags: 'wx' }),
+  );
+  if (position !== expandedBytes) throw new Error('Gzip expansion shorter than pinned length');
+}
+
 // The transport and the opened member have separate identities. Only hash-verified
 // archives can reach the extractor. Publish the member under its own cache lock.
 async function unpack(asset: CaseAsset, source: string, destination: string): Promise<void> {
@@ -242,6 +273,8 @@ async function unpack(asset: CaseAsset, source: string, destination: string): Pr
     } else {
       member = join(staging, 'payload');
       if (archive.kind === 'bzip2') await decodeBzip2(source, member, asset.bytes);
+      else if (archive.kind === 'gzip-slice')
+        await gzipSlice(source, member, archive.offset, asset.bytes, archive.expandedBytes);
       else
         await writeFile(
           member,

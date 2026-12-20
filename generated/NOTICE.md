@@ -514,6 +514,18 @@ Cases:
 
 ## Asset redistribution rights unconfirmed
 
+Evidence: https://github.com/datasophos/NexusLIMS/blob/1ce2effd1491891e0b1e0f0c350ce061711c7baa/LICENSE
+
+Attribution:
+
+- NexusLIMS contributors, Tofwerk pFIB TOF-SIMS test records
+
+Cases:
+
+- scientific/tofwerk/pfib-opened
+
+## Asset redistribution rights unconfirmed
+
 Evidence: https://github.com/ecmwf/cfgrib/tree/86cf6c29c4239b347162c900c3141df3d7557902
 
 Attribution:
