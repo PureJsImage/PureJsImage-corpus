@@ -1,0 +1,23 @@
+docs/measurement-checks.md
+  s_22743e60985eff::t_3f6c0f7bf2e47a 213-216,220-224
+  s_22743e60985eff::t_c83e9041673e21 236-237,333-351
+  s_22743e60985eff::t_6828ac8ff869b0 226-235
+  s_22743e60985eff::t_b3a191d19fbca9 212,217-219
+  s_22743e60985eff::t_ea5216e0e507bd 225,352
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bb2a81f1ee63ef75029d081ce6a50bc541bce2d6",
+  "prompts": {},
+  "sessions": {
+    "s_22743e60985eff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2911a-8933-7c80-98ba-5a1e174f6b0d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
