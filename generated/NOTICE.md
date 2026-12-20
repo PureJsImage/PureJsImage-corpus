@@ -1012,6 +1012,20 @@ Cases:
 
 ## Asset redistribution rights unconfirmed
 
+Evidence: https://github.com/hyperspy/rosettasciio/tree/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax
+
+Attribution:
+
+- RosettaSciIO EDAX test data contributors
+
+Cases:
+
+- scientific/edax/standalone
+- scientific/edax/team-map
+- scientific/edax/xrf-map
+
+## Asset redistribution rights unconfirmed
+
 Evidence: https://github.com/ilastik/webilastik/tree/b9b767570b3656afb984ada1feb4e92344941f88
 
 Attribution:
@@ -1760,6 +1774,18 @@ Cases:
 
 ## Asset redistribution rights unconfirmed
 
+Evidence: https://publish.illinois.edu/allendedata/sem-data/
+
+Attribution:
+
+- University of Illinois Allende project, 69-G
+
+Cases:
+
+- scientific/edax/allende-69-g
+
+## Asset redistribution rights unconfirmed
+
 Evidence: https://registry.opendata.aws/sentinel-1/
 
 Attribution:
@@ -1958,6 +1984,9 @@ Cases:
 - ordinary/tiff/gray-2x2
 - scientific/cbf/uint8-3x2
 - scientific/ebsd-text/two-phase-ang
+- scientific/edax/control-a
+- scientific/edax/control-b
+- scientific/edax/control-c
 - scientific/envi/bsq-int16
 - scientific/envi/signal-bil
 - scientific/envi/signal-bip
@@ -2048,6 +2077,18 @@ Attribution:
 Cases:
 
 - geo/sentinel2/t10seg-20240625
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://doi.org/10.14278/rodare.4896
+
+Attribution:
+
+- Kai Bachmann, Axel D. Renno, Solveig Pospiech and Alexandra Duckstein. SEM-based automated mineralogy analysis of various granodiorite samples from the Kindisch quarry (Upper Lusatia, Germany). Original X-Ray members, 10.14278/rodare.4896.
+
+Cases:
+
+- scientific/mla-xpoints/kindisch-3
 
 ## Creative Commons Attribution 4.0 International
 

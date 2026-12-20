@@ -18,8 +18,8 @@
 
 <p>
   <a href="https://github.com/PureJsImage/PureJsImage-corpus/actions/workflows/ci.yml"><img alt="CI status" src="https://img.shields.io/github/actions/workflow/status/PureJsImage/PureJsImage-corpus/ci.yml?branch=main&amp;logo=githubactions&amp;logoColor=white&amp;label=CI&amp;labelColor=262a3e"></a>
-  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-713-d52677?labelColor=262a3e"></a>
-  <a href="generated/coverage.md"><img alt="Format families" src="https://img.shields.io/badge/format_families-187-0866cd?labelColor=262a3e"></a>
+  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-721-d52677?labelColor=262a3e"></a>
+  <a href="generated/coverage.md"><img alt="Format families" src="https://img.shields.io/badge/format_families-189-0866cd?labelColor=262a3e"></a>
   <a href="LICENSE"><img alt="Code license MIT" src="https://img.shields.io/badge/code_license-MIT-6b57e8?labelColor=262a3e"></a>
 </p>
 
@@ -208,6 +208,7 @@ generated; external files are checksum-checked downloads.
 | **`dv`** | DeltaVision DV. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`ebsd-text`** | ANG/CTF orientation map. | 1 | 1 | 1 | 0 | scientific | single-file |
 | **`ebsp`** | Oxford EBSP. | 1 | 1 | 0 | 1 | scientific | single-file |
+| **`edax`** | EDAX SPD spectrum images and SPC spectra with explicit IPR calibration. | 7 | 23 | 12 | 11 | scientific | companion-set, single-file |
 | **`edf`** | ESRF EDF. | 12 | 12 | 0 | 12 | scientific | single-file |
 | **`eer`** | Cryo-EM EER. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`ehdr`** | ESRI labeled binary rasters and detached headers. | 2 | 5 | 0 | 5 | geo | companion-set |
@@ -280,6 +281,7 @@ generated; external files are checksum-checked downloads.
 | **`minc1`** | NetCDF-backed MINC volumes. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`minc2`** | MINC2. | 3 | 3 | 0 | 3 | scientific | single-file |
 | **`mirax`** | MIRAX MRXS. | 2 | 26 | 0 | 26 | scientific | directory-tree |
+| **`mla-xpoints`** | FEI and Thermo MLA xpoints observation spectra and JKF grain assignments. | 1 | 2 | 0 | 2 | scientific | companion-set |
 | **`mpa`** | Multi-parameter acquisition histogram. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`mrc`** | MRC/CCP4 microscopy volumes and maps. | 5 | 5 | 1 | 4 | scientific | single-file |
 | **`n5`** | N5. | 2 | 10 | 0 | 10 | scientific | directory-tree |
@@ -366,7 +368,7 @@ generated; external files are checksum-checked downloads.
 | **`xsf`** | XCrySDen XSF. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`zarr`** | Zarr. | 2 | 7 | 0 | 7 | scientific | directory-tree |
 | **`zspy`** | HyperSpy ZSpy. | 4 | 4 | 0 | 4 | scientific | single-file |
-| **Total: 187 formats** | Logical files, including shared references | **713** | **1064** | **151** | **913** | — | — |
+| **Total: 189 formats** | Logical files, including shared references | **721** | **1089** | **163** | **926** | — | — |
 
 ## Use the catalog in another tool
 

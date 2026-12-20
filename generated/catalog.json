@@ -845,6 +845,29 @@
     },
     {
       "schemaVersion": 1,
+      "id": "illinois-allende",
+      "project": "University of Illinois Allende SEM scans",
+      "homepage": "https://publish.illinois.edu/allendedata/sem-data/",
+      "sourceType": "http-index",
+      "pinnedRevision": "69-G, scan index April 2025",
+      "evidence": {
+        "sourceUrls": [
+          "https://publish.illinois.edu/allendedata/sem-data/",
+          "https://uofi.box.com/s/o4l6syakonhcxmjbx8rmdg6i40mp4mlh"
+        ],
+        "licenseUrls": [
+          "https://publish.illinois.edu/allendedata/sem-data/"
+        ]
+      },
+      "defaultRedistribution": "unknown",
+      "expectedStability": "unstable",
+      "updatePolicy": "Check the record, file sizes and hashes before accepting a new revision.",
+      "notes": [
+        "Use the published scan locations and file IDs. No asset reuse grant verified. Keep the originals and all instrument metadata local."
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "id": "imagingdatacommons-highdicom-94931a3",
       "project": "ImagingDataCommons/highdicom",
       "homepage": "https://github.com/ImagingDataCommons/highdicom",
@@ -2238,6 +2261,29 @@
       "updatePolicy": "Measure new bytes in a separate revision and review data rights and oracle results again.",
       "notes": [
         "The source index identifies the collection. No general redistribution grant is assumed for its test files."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "rodare-kindisch",
+      "project": "Kindisch SEM mineralogy data",
+      "homepage": "https://doi.org/10.14278/rodare.4896",
+      "sourceType": "archive",
+      "pinnedRevision": "10.14278/rodare.4896",
+      "evidence": {
+        "sourceUrls": [
+          "https://doi.org/10.14278/rodare.4896",
+          "https://rodare.hzdr.de/record/4896/files/Datenpublikation_RODARE.zip"
+        ],
+        "licenseUrls": [
+          "https://doi.org/10.14278/rodare.4896"
+        ]
+      },
+      "defaultRedistribution": "allowed",
+      "expectedStability": "immutable",
+      "updatePolicy": "Check the record, file sizes and hashes before accepting a new revision.",
+      "notes": [
+        "The DOI record lists CC BY 4.0. Keep the large archive external and request just the indexed X-ray entries."
       ]
     },
     {
@@ -82994,6 +83040,2189 @@
     },
     {
       "schemaVersion": 1,
+      "id": "scientific/edax/allende-69-g",
+      "caseRevision": 1,
+      "title": "Allende 69-G backscatter and X-rays",
+      "description": "The scan guide links both images to 69-G. The chosen landmarks and their checkpoints are test inputs. Equal dimensions do not establish registration.",
+      "domain": "scientific",
+      "format": {
+        "family": "edax",
+        "extensions": [
+          "bmp",
+          "ipr",
+          "spc",
+          "spd"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "companion-files",
+          "compression.none",
+          "discipline.spectroscopy",
+          "endian.little",
+          "format.edax",
+          "image.bit-depth.8",
+          "image.color.multiband",
+          "image.sample.unsigned",
+          "interleave.bip",
+          "layout.companion-set",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.edax"
+        ]
+      },
+      "layout": {
+        "kind": "companion-set",
+        "entrypoint": "69-G.spd",
+        "requiredPaths": [
+          "69-G.bmp",
+          "69-G.ipr",
+          "69-G.spc",
+          "69-G.spd"
+        ]
+      },
+      "assets": [
+        {
+          "path": "69-G.spd",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "illinois-allende",
+          "mediaType": "application/octet-stream",
+          "bytes": 1228801068,
+          "sha256": "859c4338c3ec92fae68d7dda0dd540260e99d483006d699bbd4a325e36f2df9e",
+          "sourcePath": "69-G/69-G.spd",
+          "resolvedUrl": "https://uofi.box.com/index.php?rm=box_download_shared_file&shared_name=o4l6syakonhcxmjbx8rmdg6i40mp4mlh&file_id=f_1789326616335"
+        },
+        {
+          "path": "69-G.spc",
+          "role": "sidecar",
+          "storage": "external",
+          "sourceId": "illinois-allende",
+          "mediaType": "application/octet-stream",
+          "bytes": 20994,
+          "sha256": "b4df346e1a7f9d57fb92ea0a312a284965ffa492d01e59268344629745337e17",
+          "sourcePath": "69-G/69-G.spc",
+          "resolvedUrl": "https://uofi.box.com/index.php?rm=box_download_shared_file&shared_name=o4l6syakonhcxmjbx8rmdg6i40mp4mlh&file_id=f_1789329253727"
+        },
+        {
+          "path": "69-G.ipr",
+          "role": "sidecar",
+          "storage": "external",
+          "sourceId": "illinois-allende",
+          "mediaType": "application/octet-stream",
+          "bytes": 264,
+          "sha256": "53b453651fc572843d8ef98d5323f6a0b79b1f52541fd2ee30744a45eee2e69a",
+          "sourcePath": "69-G/69-G.ipr",
+          "resolvedUrl": "https://uofi.box.com/index.php?rm=box_download_shared_file&shared_name=o4l6syakonhcxmjbx8rmdg6i40mp4mlh&file_id=f_1789326836572"
+        },
+        {
+          "path": "69-G.bmp",
+          "role": "sidecar",
+          "storage": "external",
+          "sourceId": "illinois-allende",
+          "mediaType": "application/octet-stream",
+          "bytes": 820278,
+          "sha256": "1db7cb6754ed1582de2906f410084f6b971db1c36d56cbdda3e08cf3caf94f54",
+          "sourcePath": "69-G/69-G.bmp",
+          "resolvedUrl": "https://uofi.box.com/index.php?rm=box_download_shared_file&shared_name=o4l6syakonhcxmjbx8rmdg6i40mp4mlh&file_id=f_1789325152676"
+        }
+      ],
+      "provenance": {
+        "sourceId": "illinois-allende",
+        "originalUrl": "https://uofi.box.com/s/o4l6syakonhcxmjbx8rmdg6i40mp4mlh",
+        "resolvedAt": "2026-12-20T02:35:00.000Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "licenseName": "Asset redistribution rights unconfirmed",
+        "evidenceUrl": "https://publish.illinois.edu/allendedata/sem-data/",
+        "attribution": "University of Illinois Allende project, 69-G",
+        "redistribution": "unknown"
+      },
+      "privacy": {
+        "reviewStatus": "not-required",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "none",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Nonclinical instrument data. Keep originals external and do not publish embedded paths or instrument metadata."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "rosettasciio",
+            "version": "0.16.0",
+            "result": "success",
+            "operation": "microanalysis.py"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "dataset": "map",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 1500,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.01,
+                  "unit": "keV"
+                },
+                {
+                  "id": "x",
+                  "length": 1024,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.06918317079544067,
+                  "unit": "µm"
+                },
+                {
+                  "id": "y",
+                  "length": 800,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.06859131902456284,
+                  "unit": "µm"
+                }
+              ],
+              "sampleType": "uint8",
+              "values": [
+                1,
+                0,
+                0,
+                2,
+                0,
+                1,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              "selection": {
+                "displayAxes": [
+                  "energy",
+                  "x"
+                ],
+                "x": 70,
+                "y": 3,
+                "width": 12,
+                "height": 3,
+                "fixedIndices": [
+                  {
+                    "axisId": "y",
+                    "index": 2
+                  }
+                ]
+              }
+            },
+            {
+              "dataset": "map",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 1500,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.01,
+                  "unit": "keV"
+                },
+                {
+                  "id": "x",
+                  "length": 1024,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.06918317079544067,
+                  "unit": "µm"
+                },
+                {
+                  "id": "y",
+                  "length": 800,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.06859131902456284,
+                  "unit": "µm"
+                }
+              ],
+              "sampleType": "uint8",
+              "values": [
+                4,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                0
+              ],
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 1021,
+                "y": 796,
+                "width": 3,
+                "height": 3,
+                "fixedIndices": [
+                  {
+                    "axisId": "energy",
+                    "index": 70
+                  }
+                ]
+              }
+            },
+            {
+              "dataset": "spectrum",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 4096,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.01,
+                  "unit": "keV"
+                }
+              ],
+              "sampleType": "uint32",
+              "values": [
+                331768,
+                348380,
+                334234,
+                295302,
+                248263,
+                206609,
+                179966,
+                165351,
+                159612,
+                158548,
+                160221,
+                162143
+              ],
+              "selection": {
+                "displayAxes": [
+                  "energy"
+                ],
+                "x": 70,
+                "y": 0,
+                "width": 12,
+                "height": 1,
+                "fixedIndices": []
+              }
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 45000,
+          "maxInputBytes": 1229642604,
+          "maxDecodedPixels": 57,
+          "maxFrames": 3,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "companion-files",
+          "compression.none",
+          "discipline.spectroscopy",
+          "endian.little",
+          "format.edax",
+          "image.bit-depth.8",
+          "image.color.multiband",
+          "image.sample.unsigned",
+          "interleave.bip",
+          "layout.companion-set",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.edax"
+        ],
+        "selectionReason": "Measure a real pair with a fitted offset, a renamed calibration and byte counts.",
+        "priority": "high"
+      },
+      "notes": [
+        "All listed paths are required for the reference checks. The reader can open the primary alone."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "scientific/edax/control-a",
+      "caseRevision": 1,
+      "title": "Registered microscope control A",
+      "description": "Generated 10 × 8 GSF field, 5 × 4 two-channel SPD, SPC and IPR.",
+      "domain": "scientific",
+      "format": {
+        "family": "edax",
+        "extensions": [
+          "gsf",
+          "ipr",
+          "spc",
+          "spd"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "companion-files",
+          "compression.none",
+          "discipline.spectroscopy",
+          "endian.little",
+          "format.edax",
+          "image.bit-depth.16",
+          "image.color.multiband",
+          "image.sample.unsigned",
+          "interleave.bip",
+          "layout.companion-set",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.edax"
+        ]
+      },
+      "layout": {
+        "kind": "companion-set",
+        "entrypoint": "map.spd",
+        "requiredPaths": [
+          "field.ipr",
+          "image.gsf",
+          "map.spc",
+          "map.spd"
+        ]
+      },
+      "assets": [
+        {
+          "path": "map.spd",
+          "role": "primary",
+          "storage": "generated",
+          "sourceId": "purejsimage-corpus-generated",
+          "mediaType": "application/octet-stream",
+          "bytes": 1148,
+          "sha256": "73c1e4deeaf7b556abd749a65ccf3bdb62cbd75cbf76f0ae2d88dc78a10d30e4",
+          "sourcePath": "recipes/generated/scientific-edax-control-a.json"
+        },
+        {
+          "path": "map.spc",
+          "role": "sidecar",
+          "storage": "generated",
+          "sourceId": "purejsimage-corpus-generated",
+          "mediaType": "application/octet-stream",
+          "bytes": 3848,
+          "sha256": "a50115dc152f0980ef853a8a29d8f1e2190712ded8093f621f8b3986e5f7a779",
+          "sourcePath": "recipes/generated/scientific-edax-control-a.json"
+        },
+        {
+          "path": "field.ipr",
+          "role": "sidecar",
+          "storage": "generated",
+          "sourceId": "purejsimage-corpus-generated",
+          "mediaType": "application/octet-stream",
+          "bytes": 264,
+          "sha256": "104878b852f6b8b9a51a7abbe676495bbf3aa34533cefa2856237e3cb8bca75f",
+          "sourcePath": "recipes/generated/scientific-edax-control-a.json"
+        },
+        {
+          "path": "image.gsf",
+          "role": "sidecar",
+          "storage": "generated",
+          "sourceId": "purejsimage-corpus-generated",
+          "mediaType": "application/octet-stream",
+          "bytes": 428,
+          "sha256": "cccd45daefaf516c4a3d6557e41dd858b7c8d0eb67324859eeb3c20544f5cb06",
+          "sourcePath": "recipes/generated/scientific-edax-control-a.json"
+        }
+      ],
+      "provenance": {
+        "sourceId": "purejsimage-corpus-generated",
+        "originalUrl": "https://github.com/PureJsImage/PureJsImage-corpus",
+        "resolvedAt": "2026-12-20T02:35:00.000Z",
+        "method": "generated"
+      },
+      "rights": {
+        "spdx": "CC0-1.0",
+        "licenseName": "CC0 1.0 Universal",
+        "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": "Generated by purejsimage-corpus",
+        "redistribution": "allowed"
+      },
+      "privacy": {
+        "reviewStatus": "not-required",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "none",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Synthetic fields without instrument metadata."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "numpy",
+            "version": "2.5.5",
+            "result": "success",
+            "operation": "microanalysis.py"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "dataset": "map",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 2,
+                  "coordinateType": "linear",
+                  "origin": 1,
+                  "step": 0.5,
+                  "unit": "keV"
+                },
+                {
+                  "id": "x",
+                  "length": 5,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 2,
+                  "unit": "µm"
+                },
+                {
+                  "id": "y",
+                  "length": 4,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 2,
+                  "unit": "µm"
+                }
+              ],
+              "sampleType": "uint16",
+              "values": [
+                111,
+                7,
+                121,
+                8,
+                131,
+                9
+              ],
+              "selection": {
+                "displayAxes": [
+                  "energy",
+                  "x"
+                ],
+                "x": 0,
+                "y": 1,
+                "width": 2,
+                "height": 3,
+                "fixedIndices": [
+                  {
+                    "axisId": "y",
+                    "index": 1
+                  }
+                ]
+              }
+            },
+            {
+              "dataset": "map",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 2,
+                  "coordinateType": "linear",
+                  "origin": 1,
+                  "step": 0.5,
+                  "unit": "keV"
+                },
+                {
+                  "id": "x",
+                  "length": 5,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 2,
+                  "unit": "µm"
+                },
+                {
+                  "id": "y",
+                  "length": 4,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 2,
+                  "unit": "µm"
+                }
+              ],
+              "sampleType": "uint16",
+              "values": [
+                21,
+                31,
+                41,
+                121,
+                131,
+                141,
+                221,
+                231,
+                241
+              ],
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 2,
+                "y": 0,
+                "width": 3,
+                "height": 3,
+                "fixedIndices": [
+                  {
+                    "axisId": "energy",
+                    "index": 0
+                  }
+                ]
+              }
+            },
+            {
+              "dataset": "spectrum",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 2,
+                  "coordinateType": "linear",
+                  "origin": 1,
+                  "step": 0.5,
+                  "unit": "keV"
+                }
+              ],
+              "sampleType": "uint32",
+              "values": [
+                3420,
+                210
+              ],
+              "selection": {
+                "displayAxes": [
+                  "energy"
+                ],
+                "x": 0,
+                "y": 0,
+                "width": 2,
+                "height": 1,
+                "fixedIndices": []
+              }
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 10000,
+          "maxInputBytes": 5688,
+          "maxDecodedPixels": 17,
+          "maxFrames": 3,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "companion-files",
+          "compression.none",
+          "discipline.spectroscopy",
+          "endian.little",
+          "format.edax",
+          "image.bit-depth.16",
+          "image.color.multiband",
+          "image.sample.unsigned",
+          "interleave.bip",
+          "layout.companion-set",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.edax"
+        ],
+        "selectionReason": "Check reflection, unequal grids, exact native selection and overlap ownership.",
+        "priority": "high"
+      },
+      "notes": [
+        "All listed paths are required for the reference checks. The reader can open the primary alone."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "scientific/edax/control-b",
+      "caseRevision": 1,
+      "title": "Registered microscope control B",
+      "description": "Generated 10 × 8 GSF field, 5 × 4 two-channel SPD, SPC and IPR.",
+      "domain": "scientific",
+      "format": {
+        "family": "edax",
+        "extensions": [
+          "gsf",
+          "ipr",
+          "spc",
+          "spd"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "companion-files",
+          "compression.none",
+          "discipline.spectroscopy",
+          "endian.little",
+          "format.edax",
+          "image.bit-depth.16",
+          "image.color.multiband",
+          "image.sample.unsigned",
+          "interleave.bip",
+          "layout.companion-set",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.edax"
+        ]
+      },
+      "layout": {
+        "kind": "companion-set",
+        "entrypoint": "map.spd",
+        "requiredPaths": [
+          "field.ipr",
+          "image.gsf",
+          "map.spc",
+          "map.spd"
+        ]
+      },
+      "assets": [
+        {
+          "path": "map.spd",
+          "role": "primary",
+          "storage": "generated",
+          "sourceId": "purejsimage-corpus-generated",
+          "mediaType": "application/octet-stream",
+          "bytes": 1148,
+          "sha256": "fb2bef5380cb72c408011c0eec755434ef09085cc502cfd52b8bab5bd2b70c76",
+          "sourcePath": "recipes/generated/scientific-edax-control-b.json"
+        },
+        {
+          "path": "map.spc",
+          "role": "sidecar",
+          "storage": "generated",
+          "sourceId": "purejsimage-corpus-generated",
+          "mediaType": "application/octet-stream",
+          "bytes": 3848,
+          "sha256": "ebc9e618319b631cf22bacff81b2d9a36315cfcb09b6f07021ac344e31620373",
+          "sourcePath": "recipes/generated/scientific-edax-control-b.json"
+        },
+        {
+          "path": "field.ipr",
+          "role": "sidecar",
+          "storage": "generated",
+          "sourceId": "purejsimage-corpus-generated",
+          "mediaType": "application/octet-stream",
+          "bytes": 264,
+          "sha256": "104878b852f6b8b9a51a7abbe676495bbf3aa34533cefa2856237e3cb8bca75f",
+          "sourcePath": "recipes/generated/scientific-edax-control-b.json"
+        },
+        {
+          "path": "image.gsf",
+          "role": "sidecar",
+          "storage": "generated",
+          "sourceId": "purejsimage-corpus-generated",
+          "mediaType": "application/octet-stream",
+          "bytes": 428,
+          "sha256": "a7efceeaeaf640f54e5a76e2d38c0bb06f1b43922875bb810b711ef2f08bde75",
+          "sourcePath": "recipes/generated/scientific-edax-control-b.json"
+        }
+      ],
+      "provenance": {
+        "sourceId": "purejsimage-corpus-generated",
+        "originalUrl": "https://github.com/PureJsImage/PureJsImage-corpus",
+        "resolvedAt": "2026-12-20T02:35:00.000Z",
+        "method": "generated"
+      },
+      "rights": {
+        "spdx": "CC0-1.0",
+        "licenseName": "CC0 1.0 Universal",
+        "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": "Generated by purejsimage-corpus",
+        "redistribution": "allowed"
+      },
+      "privacy": {
+        "reviewStatus": "not-required",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "none",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Synthetic fields without instrument metadata."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "numpy",
+            "version": "2.5.5",
+            "result": "success",
+            "operation": "microanalysis.py"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "dataset": "map",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 2,
+                  "coordinateType": "linear",
+                  "origin": 1,
+                  "step": 0.5,
+                  "unit": "keV"
+                },
+                {
+                  "id": "x",
+                  "length": 5,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 2,
+                  "unit": "µm"
+                },
+                {
+                  "id": "y",
+                  "length": 4,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 2,
+                  "unit": "µm"
+                }
+              ],
+              "sampleType": "uint16",
+              "values": [
+                112,
+                7,
+                122,
+                8,
+                132,
+                9
+              ],
+              "selection": {
+                "displayAxes": [
+                  "energy",
+                  "x"
+                ],
+                "x": 0,
+                "y": 1,
+                "width": 2,
+                "height": 3,
+                "fixedIndices": [
+                  {
+                    "axisId": "y",
+                    "index": 1
+                  }
+                ]
+              }
+            },
+            {
+              "dataset": "map",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 2,
+                  "coordinateType": "linear",
+                  "origin": 1,
+                  "step": 0.5,
+                  "unit": "keV"
+                },
+                {
+                  "id": "x",
+                  "length": 5,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 2,
+                  "unit": "µm"
+                },
+                {
+                  "id": "y",
+                  "length": 4,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 2,
+                  "unit": "µm"
+                }
+              ],
+              "sampleType": "uint16",
+              "values": [
+                22,
+                32,
+                42,
+                122,
+                132,
+                142,
+                222,
+                232,
+                242
+              ],
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 2,
+                "y": 0,
+                "width": 3,
+                "height": 3,
+                "fixedIndices": [
+                  {
+                    "axisId": "energy",
+                    "index": 0
+                  }
+                ]
+              }
+            },
+            {
+              "dataset": "spectrum",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 2,
+                  "coordinateType": "linear",
+                  "origin": 1,
+                  "step": 0.5,
+                  "unit": "keV"
+                }
+              ],
+              "sampleType": "uint32",
+              "values": [
+                3440,
+                210
+              ],
+              "selection": {
+                "displayAxes": [
+                  "energy"
+                ],
+                "x": 0,
+                "y": 0,
+                "width": 2,
+                "height": 1,
+                "fixedIndices": []
+              }
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 10000,
+          "maxInputBytes": 5688,
+          "maxDecodedPixels": 17,
+          "maxFrames": 3,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "companion-files",
+          "compression.none",
+          "discipline.spectroscopy",
+          "endian.little",
+          "format.edax",
+          "image.bit-depth.16",
+          "image.color.multiband",
+          "image.sample.unsigned",
+          "interleave.bip",
+          "layout.companion-set",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.edax"
+        ],
+        "selectionReason": "Reuse the same physical recipe after the first image center moves one micrometre.",
+        "priority": "high"
+      },
+      "notes": [
+        "All listed paths are required for the reference checks. The reader can open the primary alone.",
+        "The generated controls share identical calibration bytes."
+      ],
+      "relationships": [
+        {
+          "type": "derivative-of",
+          "caseId": "scientific/edax/control-a"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "scientific/edax/control-c",
+      "caseRevision": 1,
+      "title": "Registered microscope control C",
+      "description": "Generated 10 × 8 GSF field, 5 × 4 two-channel SPD, SPC and IPR.",
+      "domain": "scientific",
+      "format": {
+        "family": "edax",
+        "extensions": [
+          "gsf",
+          "ipr",
+          "spc",
+          "spd"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "companion-files",
+          "compression.none",
+          "discipline.spectroscopy",
+          "endian.little",
+          "format.edax",
+          "image.bit-depth.16",
+          "image.color.multiband",
+          "image.sample.unsigned",
+          "interleave.bip",
+          "layout.companion-set",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.edax"
+        ]
+      },
+      "layout": {
+        "kind": "companion-set",
+        "entrypoint": "map.spd",
+        "requiredPaths": [
+          "field.ipr",
+          "image.gsf",
+          "map.spc",
+          "map.spd"
+        ]
+      },
+      "assets": [
+        {
+          "path": "map.spd",
+          "role": "primary",
+          "storage": "generated",
+          "sourceId": "purejsimage-corpus-generated",
+          "mediaType": "application/octet-stream",
+          "bytes": 1148,
+          "sha256": "c9f3b96836d6ca009134ee9aba8b35d3cdd63f78a637a6c68765efcb03b9de3a",
+          "sourcePath": "recipes/generated/scientific-edax-control-c.json"
+        },
+        {
+          "path": "map.spc",
+          "role": "sidecar",
+          "storage": "generated",
+          "sourceId": "purejsimage-corpus-generated",
+          "mediaType": "application/octet-stream",
+          "bytes": 3848,
+          "sha256": "d6631242344f0c5fc144130f73eb59d40eeaedbb4867686de2ec5a9150465642",
+          "sourcePath": "recipes/generated/scientific-edax-control-c.json"
+        },
+        {
+          "path": "field.ipr",
+          "role": "sidecar",
+          "storage": "generated",
+          "sourceId": "purejsimage-corpus-generated",
+          "mediaType": "application/octet-stream",
+          "bytes": 264,
+          "sha256": "104878b852f6b8b9a51a7abbe676495bbf3aa34533cefa2856237e3cb8bca75f",
+          "sourcePath": "recipes/generated/scientific-edax-control-c.json"
+        },
+        {
+          "path": "image.gsf",
+          "role": "sidecar",
+          "storage": "generated",
+          "sourceId": "purejsimage-corpus-generated",
+          "mediaType": "application/octet-stream",
+          "bytes": 428,
+          "sha256": "82b0021f13553d9d4a11224831dc31759ecff6fcd6217949dc110615bb51c189",
+          "sourcePath": "recipes/generated/scientific-edax-control-c.json"
+        }
+      ],
+      "provenance": {
+        "sourceId": "purejsimage-corpus-generated",
+        "originalUrl": "https://github.com/PureJsImage/PureJsImage-corpus",
+        "resolvedAt": "2026-12-20T02:35:00.000Z",
+        "method": "generated"
+      },
+      "rights": {
+        "spdx": "CC0-1.0",
+        "licenseName": "CC0 1.0 Universal",
+        "evidenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": "Generated by purejsimage-corpus",
+        "redistribution": "allowed"
+      },
+      "privacy": {
+        "reviewStatus": "not-required",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "none",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Synthetic fields without instrument metadata."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "numpy",
+            "version": "2.5.5",
+            "result": "success",
+            "operation": "microanalysis.py"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "dataset": "map",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 2,
+                  "coordinateType": "linear",
+                  "origin": 1,
+                  "step": 0.5,
+                  "unit": "keV"
+                },
+                {
+                  "id": "x",
+                  "length": 5,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 2,
+                  "unit": "µm"
+                },
+                {
+                  "id": "y",
+                  "length": 4,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 2,
+                  "unit": "µm"
+                }
+              ],
+              "sampleType": "uint16",
+              "values": [
+                116,
+                7,
+                126,
+                8,
+                136,
+                9
+              ],
+              "selection": {
+                "displayAxes": [
+                  "energy",
+                  "x"
+                ],
+                "x": 0,
+                "y": 1,
+                "width": 2,
+                "height": 3,
+                "fixedIndices": [
+                  {
+                    "axisId": "y",
+                    "index": 1
+                  }
+                ]
+              }
+            },
+            {
+              "dataset": "map",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 2,
+                  "coordinateType": "linear",
+                  "origin": 1,
+                  "step": 0.5,
+                  "unit": "keV"
+                },
+                {
+                  "id": "x",
+                  "length": 5,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 2,
+                  "unit": "µm"
+                },
+                {
+                  "id": "y",
+                  "length": 4,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 2,
+                  "unit": "µm"
+                }
+              ],
+              "sampleType": "uint16",
+              "values": [
+                26,
+                36,
+                46,
+                126,
+                136,
+                146,
+                226,
+                236,
+                246
+              ],
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 2,
+                "y": 0,
+                "width": 3,
+                "height": 3,
+                "fixedIndices": [
+                  {
+                    "axisId": "energy",
+                    "index": 0
+                  }
+                ]
+              }
+            },
+            {
+              "dataset": "spectrum",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 2,
+                  "coordinateType": "linear",
+                  "origin": 1,
+                  "step": 0.5,
+                  "unit": "keV"
+                }
+              ],
+              "sampleType": "uint32",
+              "values": [
+                3520,
+                210
+              ],
+              "selection": {
+                "displayAxes": [
+                  "energy"
+                ],
+                "x": 0,
+                "y": 0,
+                "width": 2,
+                "height": 1,
+                "fixedIndices": []
+              }
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 10000,
+          "maxInputBytes": 5688,
+          "maxDecodedPixels": 17,
+          "maxFrames": 3,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "companion-files",
+          "compression.none",
+          "discipline.spectroscopy",
+          "endian.little",
+          "format.edax",
+          "image.bit-depth.16",
+          "image.color.multiband",
+          "image.sample.unsigned",
+          "interleave.bip",
+          "layout.companion-set",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.edax"
+        ],
+        "selectionReason": "Refuse spatial attribution on a same-sized unrelated field.",
+        "priority": "high"
+      },
+      "notes": [
+        "All listed paths are required for the reference checks. The reader can open the primary alone.",
+        "The generated controls share identical calibration bytes."
+      ],
+      "relationships": [
+        {
+          "type": "derivative-of",
+          "caseId": "scientific/edax/control-a"
+        },
+        {
+          "type": "derivative-of",
+          "caseId": "scientific/edax/control-b"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "scientific/edax/standalone",
+      "caseRevision": 1,
+      "title": "EDAX standalone SPC",
+      "description": "The 4,096-bin spectrum has no spatial evidence.",
+      "domain": "scientific",
+      "format": {
+        "family": "edax",
+        "extensions": [
+          "spc"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "calibration.linear",
+          "compression.none",
+          "discipline.spectroscopy",
+          "endian.little",
+          "format.edax",
+          "image.bit-depth.32",
+          "image.sample.unsigned",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.edax"
+        ]
+      },
+      "layout": {
+        "kind": "single-file",
+        "entrypoint": "single_spect.spc",
+        "requiredPaths": [
+          "single_spect.spc"
+        ]
+      },
+      "assets": [
+        {
+          "path": "single_spect.spc",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "rosettasciio",
+          "mediaType": "application/octet-stream",
+          "bytes": 20994,
+          "sha256": "ac990ce096a410043d35c26c6c45f4b67d9e8ac04c1ac4ebc153c00c4bf470e4",
+          "sourcePath": "edax/edax_files.zip/single_spect.spc",
+          "resolvedUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax/edax_files.zip",
+          "archive": {
+            "kind": "zip",
+            "member": "single_spect.spc",
+            "bytes": 36543564,
+            "sha256": "fdf845254df324cf421b75d319e8050f7904cf6ec9bbe81adad17ae5345cb580"
+          }
+        }
+      ],
+      "provenance": {
+        "sourceId": "rosettasciio",
+        "originalUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax/edax_files.zip",
+        "resolvedAt": "2026-12-20T02:35:00.000Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "licenseName": "Asset redistribution rights unconfirmed",
+        "evidenceUrl": "https://github.com/hyperspy/rosettasciio/tree/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax",
+        "attribution": "RosettaSciIO EDAX test data contributors",
+        "redistribution": "unknown"
+      },
+      "privacy": {
+        "reviewStatus": "not-required",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "none",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Nonclinical instrument data. Keep originals external and do not publish embedded paths or instrument metadata."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "rosettasciio",
+            "version": "0.16.0",
+            "result": "success",
+            "operation": "microanalysis.py"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "dataset": "spectrum",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 4096,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.01,
+                  "unit": "keV"
+                }
+              ],
+              "sampleType": "uint32",
+              "values": [
+                1803,
+                1430,
+                1111,
+                1008,
+                861,
+                844,
+                793,
+                795,
+                852,
+                839,
+                923,
+                1049
+              ],
+              "selection": {
+                "displayAxes": [
+                  "energy"
+                ],
+                "x": 70,
+                "y": 0,
+                "width": 12,
+                "height": 1,
+                "fixedIndices": []
+              }
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 45000,
+          "maxInputBytes": 20994,
+          "maxDecodedPixels": 12,
+          "maxFrames": 1,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "calibration.linear",
+          "compression.none",
+          "discipline.spectroscopy",
+          "endian.little",
+          "format.edax",
+          "image.bit-depth.32",
+          "image.sample.unsigned",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.edax"
+        ],
+        "selectionReason": "Check a held-out acquisition without SPD or IPR sidecars.",
+        "priority": "high"
+      },
+      "notes": [
+        "No spatial assignment. Treat this as a stored spectrum."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "scientific/edax/team-map",
+      "caseRevision": 1,
+      "title": "EDAX spectrum image with SPC 0.70 and IPR 334",
+      "description": "A 2,500-channel map with unequal X and Y spacing and a longer stored spectrum.",
+      "domain": "scientific",
+      "format": {
+        "family": "edax",
+        "extensions": [
+          "ipr",
+          "spc",
+          "spd"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "companion-files",
+          "compression.none",
+          "discipline.spectroscopy",
+          "endian.little",
+          "format.edax",
+          "image.bit-depth.16",
+          "image.color.multiband",
+          "image.sample.unsigned",
+          "interleave.bip",
+          "layout.companion-set",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.edax"
+        ]
+      },
+      "layout": {
+        "kind": "companion-set",
+        "entrypoint": "spd_map.spd",
+        "requiredPaths": [
+          "Live Map 2_Img.ipr",
+          "spd_map.spc",
+          "spd_map.spd"
+        ]
+      },
+      "assets": [
+        {
+          "path": "spd_map.spd",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "rosettasciio",
+          "mediaType": "application/octet-stream",
+          "bytes": 256001068,
+          "sha256": "d8513ddad21b251fac769bc1e68a85ade785b1959b30b89bb42e95aebbbedf07",
+          "sourcePath": "edax/edax_files.zip/spd_map.spd",
+          "resolvedUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax/edax_files.zip",
+          "archive": {
+            "kind": "zip",
+            "member": "spd_map.spd",
+            "bytes": 36543564,
+            "sha256": "fdf845254df324cf421b75d319e8050f7904cf6ec9bbe81adad17ae5345cb580",
+            "largeMember": true
+          }
+        },
+        {
+          "path": "spd_map.spc",
+          "role": "sidecar",
+          "storage": "external",
+          "sourceId": "rosettasciio",
+          "mediaType": "application/octet-stream",
+          "bytes": 20994,
+          "sha256": "4f97a5a7c70c816792c6ff14294d10f93ef658155bbbd73f436cf2b163d05308",
+          "sourcePath": "edax/edax_files.zip/spd_map.spc",
+          "resolvedUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax/edax_files.zip",
+          "archive": {
+            "kind": "zip",
+            "member": "spd_map.spc",
+            "bytes": 36543564,
+            "sha256": "fdf845254df324cf421b75d319e8050f7904cf6ec9bbe81adad17ae5345cb580"
+          }
+        },
+        {
+          "path": "Live Map 2_Img.ipr",
+          "role": "sidecar",
+          "storage": "external",
+          "sourceId": "rosettasciio",
+          "mediaType": "application/octet-stream",
+          "bytes": 264,
+          "sha256": "10e2b1b883aaab021f612a9f32f3bc0ff69daa8ff39c13f7ab0e9b86fd77bdc2",
+          "sourcePath": "edax/edax_files.zip/Live Map 2_Img.ipr",
+          "resolvedUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax/edax_files.zip",
+          "archive": {
+            "kind": "zip",
+            "member": "Live Map 2_Img.ipr",
+            "bytes": 36543564,
+            "sha256": "fdf845254df324cf421b75d319e8050f7904cf6ec9bbe81adad17ae5345cb580"
+          }
+        }
+      ],
+      "provenance": {
+        "sourceId": "rosettasciio",
+        "originalUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax/edax_files.zip",
+        "resolvedAt": "2026-12-20T02:35:00.000Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "licenseName": "Asset redistribution rights unconfirmed",
+        "evidenceUrl": "https://github.com/hyperspy/rosettasciio/tree/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax",
+        "attribution": "RosettaSciIO EDAX test data contributors",
+        "redistribution": "unknown"
+      },
+      "privacy": {
+        "reviewStatus": "not-required",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "none",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Nonclinical instrument data. Keep originals external and do not publish embedded paths or instrument metadata."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "rosettasciio",
+            "version": "0.16.0",
+            "result": "success",
+            "operation": "microanalysis.py"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "dataset": "map",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 2500,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.005,
+                  "unit": "keV"
+                },
+                {
+                  "id": "x",
+                  "length": 256,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.014235896058380604,
+                  "unit": "µm"
+                },
+                {
+                  "id": "y",
+                  "length": 200,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.014227345585823059,
+                  "unit": "µm"
+                }
+              ],
+              "sampleType": "uint16",
+              "values": [
+                1,
+                1,
+                1,
+                1,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0,
+                2,
+                0,
+                0,
+                0,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                3,
+                1,
+                2,
+                1,
+                1,
+                1,
+                0,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              "selection": {
+                "displayAxes": [
+                  "energy",
+                  "x"
+                ],
+                "x": 70,
+                "y": 3,
+                "width": 12,
+                "height": 3,
+                "fixedIndices": [
+                  {
+                    "axisId": "y",
+                    "index": 2
+                  }
+                ]
+              }
+            },
+            {
+              "dataset": "map",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 2500,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.005,
+                  "unit": "keV"
+                },
+                {
+                  "id": "x",
+                  "length": 256,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.014235896058380604,
+                  "unit": "µm"
+                },
+                {
+                  "id": "y",
+                  "length": 200,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.014227345585823059,
+                  "unit": "µm"
+                }
+              ],
+              "sampleType": "uint16",
+              "values": [
+                0,
+                2,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 253,
+                "y": 196,
+                "width": 3,
+                "height": 3,
+                "fixedIndices": [
+                  {
+                    "axisId": "energy",
+                    "index": 70
+                  }
+                ]
+              }
+            },
+            {
+              "dataset": "spectrum",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 4096,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.005,
+                  "unit": "keV"
+                }
+              ],
+              "sampleType": "uint32",
+              "values": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "selection": {
+                "displayAxes": [
+                  "energy"
+                ],
+                "x": 70,
+                "y": 0,
+                "width": 12,
+                "height": 1,
+                "fixedIndices": []
+              }
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 45000,
+          "maxInputBytes": 256022326,
+          "maxDecodedPixels": 57,
+          "maxFrames": 3,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "companion-files",
+          "compression.none",
+          "discipline.spectroscopy",
+          "endian.little",
+          "format.edax",
+          "image.bit-depth.16",
+          "image.color.multiband",
+          "image.sample.unsigned",
+          "interleave.bip",
+          "layout.companion-set",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.edax"
+        ],
+        "selectionReason": "Separate a zero stored spectrum from nonzero spatial spectra.",
+        "priority": "high"
+      },
+      "notes": [
+        "All listed paths are required for the reference checks. The reader can open the primary alone."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "scientific/edax/xrf-map",
+      "caseRevision": 1,
+      "title": "EDAX XRF with SPC 0.61 and IPR 333",
+      "description": "A 2,000-channel map with a 4,000-bin SPC and a 254-byte IPR.",
+      "domain": "scientific",
+      "format": {
+        "family": "edax",
+        "extensions": [
+          "ipr",
+          "spc",
+          "spd"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "companion-files",
+          "compression.none",
+          "discipline.spectroscopy",
+          "endian.little",
+          "format.edax",
+          "image.bit-depth.16",
+          "image.color.multiband",
+          "image.sample.unsigned",
+          "interleave.bip",
+          "layout.companion-set",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.edax"
+        ]
+      },
+      "layout": {
+        "kind": "companion-set",
+        "entrypoint": "spc0_61-ipr333_xrf.spd",
+        "requiredPaths": [
+          "Garnet1_Img.ipr",
+          "spc0_61-ipr333_xrf.spc",
+          "spc0_61-ipr333_xrf.spd"
+        ]
+      },
+      "assets": [
+        {
+          "path": "spc0_61-ipr333_xrf.spd",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "rosettasciio",
+          "mediaType": "application/octet-stream",
+          "bytes": 204801068,
+          "sha256": "319612452372c35a1ae2fd4b98392aa4b89302518d9ca4ec83e2e8cb3c45cf3a",
+          "sourcePath": "edax/edax_files.zip/spc0_61-ipr333_xrf.spd",
+          "resolvedUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax/edax_files.zip",
+          "archive": {
+            "kind": "zip",
+            "member": "spc0_61-ipr333_xrf.spd",
+            "bytes": 36543564,
+            "sha256": "fdf845254df324cf421b75d319e8050f7904cf6ec9bbe81adad17ae5345cb580",
+            "largeMember": true
+          }
+        },
+        {
+          "path": "spc0_61-ipr333_xrf.spc",
+          "role": "sidecar",
+          "storage": "external",
+          "sourceId": "rosettasciio",
+          "mediaType": "application/octet-stream",
+          "bytes": 20740,
+          "sha256": "3f3650eaafec2df5db12c2d7a155e0ea5ec506f21111daf12044e8aec5894de0",
+          "sourcePath": "edax/edax_files.zip/spc0_61-ipr333_xrf.spc",
+          "resolvedUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax/edax_files.zip",
+          "archive": {
+            "kind": "zip",
+            "member": "spc0_61-ipr333_xrf.spc",
+            "bytes": 36543564,
+            "sha256": "fdf845254df324cf421b75d319e8050f7904cf6ec9bbe81adad17ae5345cb580"
+          }
+        },
+        {
+          "path": "Garnet1_Img.ipr",
+          "role": "sidecar",
+          "storage": "external",
+          "sourceId": "rosettasciio",
+          "mediaType": "application/octet-stream",
+          "bytes": 254,
+          "sha256": "01d5278a904e5352cbae380fff8106ded3cb0051ac7ea5d64c54d8f458cd412d",
+          "sourcePath": "edax/edax_files.zip/Garnet1_Img.ipr",
+          "resolvedUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax/edax_files.zip",
+          "archive": {
+            "kind": "zip",
+            "member": "Garnet1_Img.ipr",
+            "bytes": 36543564,
+            "sha256": "fdf845254df324cf421b75d319e8050f7904cf6ec9bbe81adad17ae5345cb580"
+          }
+        }
+      ],
+      "provenance": {
+        "sourceId": "rosettasciio",
+        "originalUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax/edax_files.zip",
+        "resolvedAt": "2026-12-20T02:35:00.000Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "licenseName": "Asset redistribution rights unconfirmed",
+        "evidenceUrl": "https://github.com/hyperspy/rosettasciio/tree/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax",
+        "attribution": "RosettaSciIO EDAX test data contributors",
+        "redistribution": "unknown"
+      },
+      "privacy": {
+        "reviewStatus": "not-required",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "none",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Nonclinical instrument data. Keep originals external and do not publish embedded paths or instrument metadata."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "rosettasciio",
+            "version": "0.16.0",
+            "result": "success",
+            "operation": "microanalysis.py"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "dataset": "map",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 2000,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.01,
+                  "unit": "keV"
+                },
+                {
+                  "id": "x",
+                  "length": 256,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 565.1920166015625,
+                  "unit": "µm"
+                },
+                {
+                  "id": "y",
+                  "length": 200,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 565.1920166015625,
+                  "unit": "µm"
+                }
+              ],
+              "sampleType": "uint16",
+              "values": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              "selection": {
+                "displayAxes": [
+                  "energy",
+                  "x"
+                ],
+                "x": 70,
+                "y": 3,
+                "width": 12,
+                "height": 3,
+                "fixedIndices": [
+                  {
+                    "axisId": "y",
+                    "index": 2
+                  }
+                ]
+              }
+            },
+            {
+              "dataset": "map",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 2000,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.01,
+                  "unit": "keV"
+                },
+                {
+                  "id": "x",
+                  "length": 256,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 565.1920166015625,
+                  "unit": "µm"
+                },
+                {
+                  "id": "y",
+                  "length": 200,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 565.1920166015625,
+                  "unit": "µm"
+                }
+              ],
+              "sampleType": "uint16",
+              "values": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 253,
+                "y": 196,
+                "width": 3,
+                "height": 3,
+                "fixedIndices": [
+                  {
+                    "axisId": "energy",
+                    "index": 70
+                  }
+                ]
+              }
+            },
+            {
+              "dataset": "spectrum",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 4000,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 0.01,
+                  "unit": "keV"
+                }
+              ],
+              "sampleType": "uint32",
+              "values": [
+                2613,
+                2494,
+                2630,
+                2584,
+                2507,
+                2528,
+                2590,
+                2637,
+                2557,
+                2677,
+                2618,
+                2625
+              ],
+              "selection": {
+                "displayAxes": [
+                  "energy"
+                ],
+                "x": 70,
+                "y": 0,
+                "width": 12,
+                "height": 1,
+                "fixedIndices": []
+              }
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 45000,
+          "maxInputBytes": 204822062,
+          "maxDecodedPixels": 57,
+          "maxFrames": 3,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "companion-files",
+          "compression.none",
+          "discipline.spectroscopy",
+          "endian.little",
+          "format.edax",
+          "image.bit-depth.16",
+          "image.color.multiband",
+          "image.sample.unsigned",
+          "interleave.bip",
+          "layout.companion-set",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.edax"
+        ],
+        "selectionReason": "Check an older calibration pair at a much larger physical step.",
+        "priority": "high"
+      },
+      "notes": [
+        "All listed paths are required for the reference checks. The reader can open the primary alone."
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "id": "scientific/edf/a0009-edf",
       "caseRevision": 1,
       "title": "ESRF EDF / a0009.edf",
@@ -112197,6 +114426,557 @@
         "priority": "medium"
       },
       "notes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "scientific/mla-xpoints/kindisch-3",
+      "caseRevision": 1,
+      "title": "Kindisch sample 3 X-Ray observations",
+      "description": "2,981 observations with 2,000 uint8 bins each. Keep index coordinates until an acquisition calibration is established.",
+      "domain": "scientific",
+      "format": {
+        "family": "mla-xpoints",
+        "extensions": [
+          "jkf",
+          "xpoints"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "companion-files",
+          "discipline.microscopy",
+          "endian.little",
+          "format.mla-xpoints",
+          "image.bit-depth.8",
+          "image.sample.unsigned",
+          "layout.companion-set",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.mla-xpoints"
+        ]
+      },
+      "layout": {
+        "kind": "companion-set",
+        "entrypoint": "3_test_X-Ray.xpoints",
+        "requiredPaths": [
+          "3_test_X-Ray.jkf",
+          "3_test_X-Ray.xpoints"
+        ]
+      },
+      "assets": [
+        {
+          "path": "3_test_X-Ray.xpoints",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "rodare-kindisch",
+          "mediaType": "application/octet-stream",
+          "bytes": 6200480,
+          "sha256": "32bd4ed3fdc31ef4977fe8a8060138c6bbe0cfffee84ffed8b518024d542ae2e",
+          "sourcePath": "Samples/3/Measurements/test/Processing Stages/X-Ray/3_test_X-Ray.xpoints",
+          "resolvedUrl": "https://rodare.hzdr.de/record/4896/files/Datenpublikation_RODARE.zip",
+          "archive": {
+            "kind": "zip",
+            "member": "Samples/3/Measurements/test/Processing Stages/X-Ray/3_test_X-Ray.xpoints",
+            "range": {
+              "offset": 6686695736,
+              "objectBytes": 15821751662
+            },
+            "bytes": 1631506,
+            "sha256": "b114499c11326bc507ead0d6b349f75fcaae77a661b5e9b5fd8548c3adbf18e3"
+          }
+        },
+        {
+          "path": "3_test_X-Ray.jkf",
+          "role": "sidecar",
+          "storage": "external",
+          "sourceId": "rodare-kindisch",
+          "mediaType": "application/octet-stream",
+          "bytes": 259933,
+          "sha256": "85433176831a0fc760dc5f922f4cb535b5703f57966ac2fa416c46f9447ba64b",
+          "sourcePath": "Samples/3/Measurements/test/Processing Stages/X-Ray/3_test_X-Ray.jkf",
+          "resolvedUrl": "https://rodare.hzdr.de/record/4896/files/Datenpublikation_RODARE.zip",
+          "archive": {
+            "kind": "zip",
+            "member": "Samples/3/Measurements/test/Processing Stages/X-Ray/3_test_X-Ray.jkf",
+            "range": {
+              "offset": 6686632072,
+              "objectBytes": 15821751662
+            },
+            "bytes": 63664,
+            "sha256": "63c1b80099066f2224a2958f8bc14631a28e9092093b8546f12046811357d4b2"
+          }
+        }
+      ],
+      "provenance": {
+        "sourceId": "rodare-kindisch",
+        "originalUrl": "https://doi.org/10.14278/rodare.4896",
+        "resolvedAt": "2026-12-20T02:35:00.000Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "spdx": "CC-BY-4.0",
+        "licenseName": "Creative Commons Attribution 4.0 International",
+        "evidenceUrl": "https://doi.org/10.14278/rodare.4896",
+        "attribution": "Kai Bachmann, Axel D. Renno, Solveig Pospiech and Alexandra Duckstein. SEM-based automated mineralogy analysis of various granodiorite samples from the Kindisch quarry (Upper Lusatia, Germany). Original X-Ray members, 10.14278/rodare.4896.",
+        "redistribution": "allowed"
+      },
+      "privacy": {
+        "reviewStatus": "not-required",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "none",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Nonclinical instrument data. Keep originals external and do not publish embedded paths or instrument metadata."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "rosettasciio",
+            "version": "0.16.0",
+            "result": "success",
+            "operation": "microanalysis.py"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "dataset": "points",
+              "axes": [
+                {
+                  "id": "field",
+                  "length": 12
+                },
+                {
+                  "id": "record",
+                  "length": 2981
+                }
+              ],
+              "sampleType": "float64",
+              "values": [
+                68,
+                363,
+                1,
+                1,
+                81,
+                0.75,
+                121,
+                364,
+                1,
+                1,
+                85,
+                0.5
+              ],
+              "selection": {
+                "displayAxes": [
+                  "field",
+                  "record"
+                ],
+                "x": 0,
+                "y": 0,
+                "width": 6,
+                "height": 2,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "points",
+              "axes": [
+                {
+                  "id": "field",
+                  "length": 12
+                },
+                {
+                  "id": "record",
+                  "length": 2981
+                }
+              ],
+              "sampleType": "float64",
+              "values": [
+                151,
+                1,
+                2,
+                151,
+                1,
+                6
+              ],
+              "selection": {
+                "displayAxes": [
+                  "field",
+                  "record"
+                ],
+                "x": 9,
+                "y": 0,
+                "width": 3,
+                "height": 2,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "spectra",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 2000
+                },
+                {
+                  "id": "record",
+                  "length": 2981
+                }
+              ],
+              "sampleType": "uint16",
+              "values": [
+                13,
+                20,
+                31,
+                28,
+                32,
+                31,
+                37,
+                24,
+                12,
+                7,
+                8,
+                4,
+                3,
+                1,
+                0,
+                1,
+                17,
+                21,
+                37,
+                43,
+                40,
+                46,
+                38,
+                38,
+                28,
+                18,
+                17,
+                5,
+                5,
+                1,
+                2,
+                1
+              ],
+              "selection": {
+                "displayAxes": [
+                  "energy",
+                  "record"
+                ],
+                "x": 48,
+                "y": 0,
+                "width": 16,
+                "height": 2,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "points",
+              "axes": [
+                {
+                  "id": "field",
+                  "length": 12
+                },
+                {
+                  "id": "record",
+                  "length": 2981
+                }
+              ],
+              "sampleType": "float64",
+              "values": [
+                295,
+                345,
+                10,
+                10,
+                88,
+                0.11299999803304672,
+                325,
+                345,
+                10,
+                10,
+                88,
+                0.11299999803304672
+              ],
+              "selection": {
+                "displayAxes": [
+                  "field",
+                  "record"
+                ],
+                "x": 0,
+                "y": 2111,
+                "width": 6,
+                "height": 2,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "points",
+              "axes": [
+                {
+                  "id": "field",
+                  "length": 12
+                },
+                {
+                  "id": "record",
+                  "length": 2981
+                }
+              ],
+              "sampleType": "float64",
+              "values": [
+                151,
+                8,
+                3,
+                151,
+                8,
+                3
+              ],
+              "selection": {
+                "displayAxes": [
+                  "field",
+                  "record"
+                ],
+                "x": 9,
+                "y": 2111,
+                "width": 3,
+                "height": 2,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "spectra",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 2000
+                },
+                {
+                  "id": "record",
+                  "length": 2981
+                }
+              ],
+              "sampleType": "uint16",
+              "values": [
+                19,
+                29,
+                29,
+                36,
+                36,
+                31,
+                32,
+                28,
+                29,
+                16,
+                7,
+                6,
+                4,
+                3,
+                2,
+                2,
+                17,
+                24,
+                26,
+                30,
+                43,
+                34,
+                44,
+                37,
+                30,
+                15,
+                7,
+                5,
+                5,
+                2,
+                1,
+                2
+              ],
+              "selection": {
+                "displayAxes": [
+                  "energy",
+                  "record"
+                ],
+                "x": 48,
+                "y": 2111,
+                "width": 16,
+                "height": 2,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "points",
+              "axes": [
+                {
+                  "id": "field",
+                  "length": 12
+                },
+                {
+                  "id": "record",
+                  "length": 2981
+                }
+              ],
+              "sampleType": "float64",
+              "values": [
+                310,
+                498,
+                10,
+                10,
+                86,
+                0.2849999964237213,
+                32,
+                499,
+                10,
+                10,
+                158,
+                0.1420000046491623
+              ],
+              "selection": {
+                "displayAxes": [
+                  "field",
+                  "record"
+                ],
+                "x": 0,
+                "y": 2979,
+                "width": 6,
+                "height": 2,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "points",
+              "axes": [
+                {
+                  "id": "field",
+                  "length": 12
+                },
+                {
+                  "id": "record",
+                  "length": 2981
+                }
+              ],
+              "sampleType": "float64",
+              "values": [
+                151,
+                9,
+                210,
+                151,
+                9,
+                214
+              ],
+              "selection": {
+                "displayAxes": [
+                  "field",
+                  "record"
+                ],
+                "x": 9,
+                "y": 2979,
+                "width": 3,
+                "height": 2,
+                "fixedIndices": []
+              }
+            },
+            {
+              "dataset": "spectra",
+              "axes": [
+                {
+                  "id": "energy",
+                  "length": 2000
+                },
+                {
+                  "id": "record",
+                  "length": 2981
+                }
+              ],
+              "sampleType": "uint16",
+              "values": [
+                22,
+                27,
+                34,
+                48,
+                35,
+                44,
+                40,
+                34,
+                16,
+                13,
+                9,
+                8,
+                0,
+                1,
+                3,
+                1,
+                9,
+                11,
+                21,
+                17,
+                21,
+                23,
+                16,
+                14,
+                12,
+                9,
+                6,
+                4,
+                2,
+                3,
+                3,
+                2
+              ],
+              "selection": {
+                "displayAxes": [
+                  "energy",
+                  "record"
+                ],
+                "x": 48,
+                "y": 2979,
+                "width": 16,
+                "height": 2,
+                "fixedIndices": []
+              }
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 45000,
+          "maxInputBytes": 6460413,
+          "maxDecodedPixels": 150,
+          "maxFrames": 9,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "companion-files",
+          "discipline.microscopy",
+          "endian.little",
+          "format.mla-xpoints",
+          "image.bit-depth.8",
+          "image.sample.unsigned",
+          "layout.companion-set",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.mla-xpoints"
+        ],
+        "selectionReason": "Check spatially sparse measurements, record order and particle and grain joins.",
+        "priority": "high"
+      },
+      "notes": [
+        "All listed paths are required for the reference checks. The reader can open the primary alone."
+      ]
     },
     {
       "schemaVersion": 1,
@@ -150498,6 +153278,51 @@
     },
     {
       "schemaVersion": 1,
+      "id": "registered-measurements",
+      "title": "Registered measurements and microanalysis",
+      "description": "Offline controls, Bruker containers, EDAX acquisitions and one original MLA pair.",
+      "intendedUse": "Verify native samples and replay selected registrations and patch results.",
+      "networkPolicy": "optional",
+      "maximumVendoredBytes": 32768,
+      "caseIds": [
+        "scientific/bcf/bruker-16x16-12bit-packed-8bit-bcf",
+        "scientific/bcf/bruker-30x30-instructively-packed-16bit-compressed-bcf",
+        "scientific/bcf/bruker-bcf-edx-ebsd-bcf",
+        "scientific/bcf/bruker-bcf-v2-50x50px-bcf",
+        "scientific/bcf/bruker-hitachi-tm3030plus-bcf",
+        "scientific/bcf/bruker-over16bit-bcf",
+        "scientific/bcf/bruker-p45-the-default-job-bcf",
+        "scientific/bcf/bruker-test-tem-bcf",
+        "scientific/edax/allende-69-g",
+        "scientific/edax/control-a",
+        "scientific/edax/control-b",
+        "scientific/edax/control-c",
+        "scientific/edax/standalone",
+        "scientific/edax/team-map",
+        "scientific/edax/xrf-map",
+        "scientific/mla-xpoints/kindisch-3"
+      ],
+      "selectors": [],
+      "exclusions": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "registered-measurements-smoke",
+      "title": "Registered measurement controls",
+      "description": "Two calibrated controls and one unrelated pair.",
+      "intendedUse": "Verify native samples and replay selected registrations and patch results.",
+      "networkPolicy": "offline",
+      "maximumVendoredBytes": 32768,
+      "caseIds": [
+        "scientific/edax/control-a",
+        "scientific/edax/control-b",
+        "scientific/edax/control-c"
+      ],
+      "selectors": [],
+      "exclusions": []
+    },
+    {
+      "schemaVersion": 1,
       "id": "satellite-acquisitions",
       "title": "Satellite acquisitions",
       "description": "Radar, optical, vegetation and thermal satellite windows with independent numerical references.",
@@ -151016,6 +153841,7 @@
       "format.dv",
       "format.ebsd-text",
       "format.ebsp",
+      "format.edax",
       "format.edf",
       "format.eer",
       "format.ehdr",
@@ -151088,6 +153914,7 @@
       "format.minc1",
       "format.minc2",
       "format.mirax",
+      "format.mla-xpoints",
       "format.mpa",
       "format.mrc",
       "format.n5",
@@ -151252,6 +154079,7 @@
       "purejsimage.reader.dv",
       "purejsimage.reader.ebsd-text",
       "purejsimage.reader.ebsp",
+      "purejsimage.reader.edax",
       "purejsimage.reader.edf",
       "purejsimage.reader.eer",
       "purejsimage.reader.eiger",
@@ -151297,6 +154125,7 @@
       "purejsimage.reader.micro-manager",
       "purejsimage.reader.minc2",
       "purejsimage.reader.mirax",
+      "purejsimage.reader.mla-xpoints",
       "purejsimage.reader.mrc",
       "purejsimage.reader.n5",
       "purejsimage.reader.nanonis-3ds",
@@ -151399,6 +154228,7 @@
       "dv",
       "ebsd-text",
       "ebsp",
+      "edax",
       "edf",
       "eer",
       "ehdr",
@@ -151471,6 +154301,7 @@
       "minc1",
       "minc2",
       "mirax",
+      "mla-xpoints",
       "mpa",
       "mrc",
       "n5",

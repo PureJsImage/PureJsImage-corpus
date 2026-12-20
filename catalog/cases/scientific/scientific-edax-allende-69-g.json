@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/edax/allende-69-g",
+  "caseRevision": 1,
+  "title": "Allende 69-G backscatter and X-rays",
+  "description": "The scan guide links both images to 69-G. The chosen landmarks and their checkpoints are test inputs. Equal dimensions do not establish registration.",
+  "domain": "scientific",
+  "format": {
+    "family": "edax",
+    "extensions": ["bmp", "ipr", "spc", "spd"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "companion-files",
+      "compression.none",
+      "discipline.spectroscopy",
+      "endian.little",
+      "format.edax",
+      "image.bit-depth.8",
+      "image.color.multiband",
+      "image.sample.unsigned",
+      "interleave.bip",
+      "layout.companion-set",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.edax"
+    ]
+  },
+  "layout": {
+    "kind": "companion-set",
+    "entrypoint": "69-G.spd",
+    "requiredPaths": ["69-G.bmp", "69-G.ipr", "69-G.spc", "69-G.spd"]
+  },
+  "assets": [
+    {
+      "path": "69-G.spd",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "illinois-allende",
+      "mediaType": "application/octet-stream",
+      "bytes": 1228801068,
+      "sha256": "859c4338c3ec92fae68d7dda0dd540260e99d483006d699bbd4a325e36f2df9e",
+      "sourcePath": "69-G/69-G.spd",
+      "resolvedUrl": "https://uofi.box.com/index.php?rm=box_download_shared_file&shared_name=o4l6syakonhcxmjbx8rmdg6i40mp4mlh&file_id=f_1789326616335"
+    },
+    {
+      "path": "69-G.spc",
+      "role": "sidecar",
+      "storage": "external",
+      "sourceId": "illinois-allende",
+      "mediaType": "application/octet-stream",
+      "bytes": 20994,
+      "sha256": "b4df346e1a7f9d57fb92ea0a312a284965ffa492d01e59268344629745337e17",
+      "sourcePath": "69-G/69-G.spc",
+      "resolvedUrl": "https://uofi.box.com/index.php?rm=box_download_shared_file&shared_name=o4l6syakonhcxmjbx8rmdg6i40mp4mlh&file_id=f_1789329253727"
+    },
+    {
+      "path": "69-G.ipr",
+      "role": "sidecar",
+      "storage": "external",
+      "sourceId": "illinois-allende",
+      "mediaType": "application/octet-stream",
+      "bytes": 264,
+      "sha256": "53b453651fc572843d8ef98d5323f6a0b79b1f52541fd2ee30744a45eee2e69a",
+      "sourcePath": "69-G/69-G.ipr",
+      "resolvedUrl": "https://uofi.box.com/index.php?rm=box_download_shared_file&shared_name=o4l6syakonhcxmjbx8rmdg6i40mp4mlh&file_id=f_1789326836572"
+    },
+    {
+      "path": "69-G.bmp",
+      "role": "sidecar",
+      "storage": "external",
+      "sourceId": "illinois-allende",
+      "mediaType": "application/octet-stream",
+      "bytes": 820278,
+      "sha256": "1db7cb6754ed1582de2906f410084f6b971db1c36d56cbdda3e08cf3caf94f54",
+      "sourcePath": "69-G/69-G.bmp",
+      "resolvedUrl": "https://uofi.box.com/index.php?rm=box_download_shared_file&shared_name=o4l6syakonhcxmjbx8rmdg6i40mp4mlh&file_id=f_1789325152676"
+    }
+  ],
+  "provenance": {
+    "sourceId": "illinois-allende",
+    "originalUrl": "https://uofi.box.com/s/o4l6syakonhcxmjbx8rmdg6i40mp4mlh",
+    "resolvedAt": "2026-12-20T02:35:00.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Asset redistribution rights unconfirmed",
+    "evidenceUrl": "https://publish.illinois.edu/allendedata/sem-data/",
+    "attribution": "University of Illinois Allende project, 69-G",
+    "redistribution": "unknown"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Nonclinical instrument data. Keep originals external and do not publish embedded paths or instrument metadata."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "rosettasciio",
+        "version": "0.16.0",
+        "result": "success",
+        "operation": "microanalysis.py"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "map",
+          "axes": [
+            {
+              "id": "energy",
+              "length": 1500,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.01,
+              "unit": "keV"
+            },
+            {
+              "id": "x",
+              "length": 1024,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.06918317079544067,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 800,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.06859131902456284,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [
+            1, 0, 0, 2, 0, 1, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0,
+            0, 0, 0, 0, 1, 1, 0
+          ],
+          "selection": {
+            "displayAxes": ["energy", "x"],
+            "x": 70,
+            "y": 3,
+            "width": 12,
+            "height": 3,
+            "fixedIndices": [
+              {
+                "axisId": "y",
+                "index": 2
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "map",
+          "axes": [
+            {
+              "id": "energy",
+              "length": 1500,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.01,
+              "unit": "keV"
+            },
+            {
+              "id": "x",
+              "length": 1024,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.06918317079544067,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 800,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.06859131902456284,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [4, 0, 0, 0, 1, 0, 0, 1, 0],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 1021,
+            "y": 796,
+            "width": 3,
+            "height": 3,
+            "fixedIndices": [
+              {
+                "axisId": "energy",
+                "index": 70
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "spectrum",
+          "axes": [
+            {
+              "id": "energy",
+              "length": 4096,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.01,
+              "unit": "keV"
+            }
+          ],
+          "sampleType": "uint32",
+          "values": [
+            331768, 348380, 334234, 295302, 248263, 206609, 179966, 165351, 159612, 158548, 160221,
+            162143
+          ],
+          "selection": {
+            "displayAxes": ["energy"],
+            "x": 70,
+            "y": 0,
+            "width": 12,
+            "height": 1,
+            "fixedIndices": []
+          }
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 45000,
+      "maxInputBytes": 1229642604,
+      "maxDecodedPixels": 57,
+      "maxFrames": 3,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "companion-files",
+      "compression.none",
+      "discipline.spectroscopy",
+      "endian.little",
+      "format.edax",
+      "image.bit-depth.8",
+      "image.color.multiband",
+      "image.sample.unsigned",
+      "interleave.bip",
+      "layout.companion-set",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.edax"
+    ],
+    "selectionReason": "Measure a real pair with a fitted offset, a renamed calibration and byte counts.",
+    "priority": "high"
+  },
+  "notes": [
+    "All listed paths are required for the reference checks. The reader can open the primary alone."
+  ]
+}

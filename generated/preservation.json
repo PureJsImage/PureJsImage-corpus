@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "cutoffBytes": 100000000,
   "external": {
-    "references": 913,
+    "references": 926,
     "members": {
-      "objects": 903,
-      "bytes": 12611366670
+      "objects": 916,
+      "bytes": 14308335069
     },
     "transports": {
-      "objects": 878,
-      "bytes": 12360570409
+      "objects": 885,
+      "bytes": 13628451747
     }
   },
   "belowCutoff": {
-    "references": 903,
+    "references": 915,
     "members": {
-      "objects": 893,
-      "bytes": 4070160962
+      "objects": 905,
+      "bytes": 4538328293
     },
     "transports": {
-      "objects": 869,
-      "bytes": 3841502816
+      "objects": 875,
+      "bytes": 3880583086
     }
   },
   "dispositions": {
@@ -37,8 +37,8 @@
       "bytes": 211804671
     },
     "upstream-only": {
-      "objects": 756,
-      "bytes": 9816068750
+      "objects": 763,
+      "bytes": 11083950088
     }
   },
   "soleExternalCases": [
@@ -82,6 +82,7 @@
     "scientific/mi/mi-1-mi",
     "scientific/mib/merlin-4x2-roi",
     "scientific/micro-manager/mmstack-pos0-ome-tif",
+    "scientific/mla-xpoints/kindisch-3",
     "scientific/mpa/mpa-test-mpa",
     "scientific/nanonis-3ds/bias-spectroscopy-3ds",
     "scientific/neuroglancer/cells-info",
@@ -1632,6 +1633,21 @@
           "caseId": "scientific/chgcar/chgcar-nospin",
           "path": "CHGCAR.nospin",
           "memberSha256": "b58e1fb93dedfa746c3f5d1efe033a0560938b375adddd6ff40ef932a73a3c3a"
+        }
+      ],
+      "reasons": [
+        "rights-unknown"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
+      "sha256": "1db7cb6754ed1582de2906f410084f6b971db1c36d56cbdda3e08cf3caf94f54",
+      "bytes": 820278,
+      "references": [
+        {
+          "caseId": "scientific/edax/allende-69-g",
+          "path": "69-G.bmp",
+          "memberSha256": "1db7cb6754ed1582de2906f410084f6b971db1c36d56cbdda3e08cf3caf94f54"
         }
       ],
       "reasons": [
@@ -4368,6 +4384,21 @@
       "disposition": "upstream-only"
     },
     {
+      "sha256": "53b453651fc572843d8ef98d5323f6a0b79b1f52541fd2ee30744a45eee2e69a",
+      "bytes": 264,
+      "references": [
+        {
+          "caseId": "scientific/edax/allende-69-g",
+          "path": "69-G.ipr",
+          "memberSha256": "53b453651fc572843d8ef98d5323f6a0b79b1f52541fd2ee30744a45eee2e69a"
+        }
+      ],
+      "reasons": [
+        "rights-unknown"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
       "sha256": "541c1911c1d15589309b721f14400aeac78f5a6d5cd48aaf8e09dfc961dfada0",
       "bytes": 44,
       "references": [
@@ -5199,6 +5230,21 @@
       ],
       "reasons": [
         "rights-unknown"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
+      "sha256": "63c1b80099066f2224a2958f8bc14631a28e9092093b8546f12046811357d4b2",
+      "bytes": 63664,
+      "references": [
+        {
+          "caseId": "scientific/mla-xpoints/kindisch-3",
+          "path": "3_test_X-Ray.jkf",
+          "memberSha256": "85433176831a0fc760dc5f922f4cb535b5703f57966ac2fa416c46f9447ba64b"
+        }
+      ],
+      "reasons": [
+        "whole-archive-review"
       ],
       "disposition": "upstream-only"
     },
@@ -7178,6 +7224,21 @@
       ],
       "reasons": [
         "privacy",
+        "rights-unknown"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
+      "sha256": "859c4338c3ec92fae68d7dda0dd540260e99d483006d699bbd4a325e36f2df9e",
+      "bytes": 1228801068,
+      "references": [
+        {
+          "caseId": "scientific/edax/allende-69-g",
+          "path": "69-G.spd",
+          "memberSha256": "859c4338c3ec92fae68d7dda0dd540260e99d483006d699bbd4a325e36f2df9e"
+        }
+      ],
+      "reasons": [
         "rights-unknown"
       ],
       "disposition": "upstream-only"
@@ -9449,6 +9510,21 @@
       "disposition": "upstream-only"
     },
     {
+      "sha256": "b114499c11326bc507ead0d6b349f75fcaae77a661b5e9b5fd8548c3adbf18e3",
+      "bytes": 1631506,
+      "references": [
+        {
+          "caseId": "scientific/mla-xpoints/kindisch-3",
+          "path": "3_test_X-Ray.xpoints",
+          "memberSha256": "32bd4ed3fdc31ef4977fe8a8060138c6bbe0cfffee84ffed8b518024d542ae2e"
+        }
+      ],
+      "reasons": [
+        "whole-archive-review"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
       "sha256": "b135c6bb2e5443940233a75c6fbea37bb0cd1556d8fd09dbd102f79e6093467f",
       "bytes": 4468,
       "references": [
@@ -9709,6 +9785,21 @@
           "caseId": "geo/geotiff/cint16-tif",
           "path": "cint16.tif",
           "memberSha256": "b4b60961818d2386f19d43c15dcc7fc0a46c6eac83a3c02478e120213fb2916b"
+        }
+      ],
+      "reasons": [
+        "rights-unknown"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
+      "sha256": "b4df346e1a7f9d57fb92ea0a312a284965ffa492d01e59268344629745337e17",
+      "bytes": 20994,
+      "references": [
+        {
+          "caseId": "scientific/edax/allende-69-g",
+          "path": "69-G.spc",
+          "memberSha256": "b4df346e1a7f9d57fb92ea0a312a284965ffa492d01e59268344629745337e17"
         }
       ],
       "reasons": [
@@ -13177,6 +13268,52 @@
       ],
       "reasons": [
         "rights-unknown"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
+      "sha256": "fdf845254df324cf421b75d319e8050f7904cf6ec9bbe81adad17ae5345cb580",
+      "bytes": 36543564,
+      "references": [
+        {
+          "caseId": "scientific/edax/standalone",
+          "path": "single_spect.spc",
+          "memberSha256": "ac990ce096a410043d35c26c6c45f4b67d9e8ac04c1ac4ebc153c00c4bf470e4"
+        },
+        {
+          "caseId": "scientific/edax/team-map",
+          "path": "spd_map.spd",
+          "memberSha256": "d8513ddad21b251fac769bc1e68a85ade785b1959b30b89bb42e95aebbbedf07"
+        },
+        {
+          "caseId": "scientific/edax/team-map",
+          "path": "spd_map.spc",
+          "memberSha256": "4f97a5a7c70c816792c6ff14294d10f93ef658155bbbd73f436cf2b163d05308"
+        },
+        {
+          "caseId": "scientific/edax/team-map",
+          "path": "Live Map 2_Img.ipr",
+          "memberSha256": "10e2b1b883aaab021f612a9f32f3bc0ff69daa8ff39c13f7ab0e9b86fd77bdc2"
+        },
+        {
+          "caseId": "scientific/edax/xrf-map",
+          "path": "spc0_61-ipr333_xrf.spd",
+          "memberSha256": "319612452372c35a1ae2fd4b98392aa4b89302518d9ca4ec83e2e8cb3c45cf3a"
+        },
+        {
+          "caseId": "scientific/edax/xrf-map",
+          "path": "spc0_61-ipr333_xrf.spc",
+          "memberSha256": "3f3650eaafec2df5db12c2d7a155e0ea5ec506f21111daf12044e8aec5894de0"
+        },
+        {
+          "caseId": "scientific/edax/xrf-map",
+          "path": "Garnet1_Img.ipr",
+          "memberSha256": "01d5278a904e5352cbae380fff8106ded3cb0051ac7ea5d64c54d8f458cd412d"
+        }
+      ],
+      "reasons": [
+        "rights-unknown",
+        "whole-archive-review"
       ],
       "disposition": "upstream-only"
     },

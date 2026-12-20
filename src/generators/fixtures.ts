@@ -1,7 +1,8 @@
-import { volume, orientationMap } from './volumes.js';
 import { createHash } from 'node:crypto';
 import { deflateSync } from 'node:zlib';
 import { strToU8, zipSync } from 'fflate';
+import { registeredFixture } from './registered.js';
+import { orientationMap, volume } from './volumes.js';
 
 export interface GeneratedFile {
   path: string;
@@ -621,6 +622,8 @@ export function generateFixture(
   parameters: Record<string, unknown>,
 ): GeneratedFile[] {
   switch (generator) {
+    case 'registered-pair':
+      return registeredFixture(parameters.variant);
     case 'calibrated-volume':
       return volume(parameters);
     case 'orientation-map':

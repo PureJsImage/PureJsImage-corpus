@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/edax/standalone",
+  "caseRevision": 1,
+  "title": "EDAX standalone SPC",
+  "description": "The 4,096-bin spectrum has no spatial evidence.",
+  "domain": "scientific",
+  "format": {
+    "family": "edax",
+    "extensions": ["spc"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "calibration.linear",
+      "compression.none",
+      "discipline.spectroscopy",
+      "endian.little",
+      "format.edax",
+      "image.bit-depth.32",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.edax"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "single_spect.spc",
+    "requiredPaths": ["single_spect.spc"]
+  },
+  "assets": [
+    {
+      "path": "single_spect.spc",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "rosettasciio",
+      "mediaType": "application/octet-stream",
+      "bytes": 20994,
+      "sha256": "ac990ce096a410043d35c26c6c45f4b67d9e8ac04c1ac4ebc153c00c4bf470e4",
+      "sourcePath": "edax/edax_files.zip/single_spect.spc",
+      "resolvedUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax/edax_files.zip",
+      "archive": {
+        "kind": "zip",
+        "member": "single_spect.spc",
+        "bytes": 36543564,
+        "sha256": "fdf845254df324cf421b75d319e8050f7904cf6ec9bbe81adad17ae5345cb580"
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "rosettasciio",
+    "originalUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax/edax_files.zip",
+    "resolvedAt": "2026-12-20T02:35:00.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Asset redistribution rights unconfirmed",
+    "evidenceUrl": "https://github.com/hyperspy/rosettasciio/tree/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/edax",
+    "attribution": "RosettaSciIO EDAX test data contributors",
+    "redistribution": "unknown"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Nonclinical instrument data. Keep originals external and do not publish embedded paths or instrument metadata."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "rosettasciio",
+        "version": "0.16.0",
+        "result": "success",
+        "operation": "microanalysis.py"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "spectrum",
+          "axes": [
+            {
+              "id": "energy",
+              "length": 4096,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.01,
+              "unit": "keV"
+            }
+          ],
+          "sampleType": "uint32",
+          "values": [1803, 1430, 1111, 1008, 861, 844, 793, 795, 852, 839, 923, 1049],
+          "selection": {
+            "displayAxes": ["energy"],
+            "x": 70,
+            "y": 0,
+            "width": 12,
+            "height": 1,
+            "fixedIndices": []
+          }
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 45000,
+      "maxInputBytes": 20994,
+      "maxDecodedPixels": 12,
+      "maxFrames": 1,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "calibration.linear",
+      "compression.none",
+      "discipline.spectroscopy",
+      "endian.little",
+      "format.edax",
+      "image.bit-depth.32",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.edax"
+    ],
+    "selectionReason": "Check a held-out acquisition without SPD or IPR sidecars.",
+    "priority": "high"
+  },
+  "notes": ["No spatial assignment. Treat this as a stored spectrum."]
+}

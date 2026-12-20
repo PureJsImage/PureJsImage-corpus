@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "registered-measurements-smoke",
+  "title": "Registered measurement controls",
+  "description": "Two calibrated controls and one unrelated pair.",
+  "intendedUse": "Verify native samples and replay selected registrations and patch results.",
+  "networkPolicy": "offline",
+  "maximumVendoredBytes": 32768,
+  "caseIds": [
+    "scientific/edax/control-a",
+    "scientific/edax/control-b",
+    "scientific/edax/control-c"
+  ],
+  "selectors": [],
+  "exclusions": []
+}

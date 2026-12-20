@@ -535,7 +535,26 @@ async function runScientific(request: PureJsImageWorkerRequest): Promise<PureJsI
           ? { arrayPath: comparison.regions[0]?.dataset }
           : comparison.processing;
     let candidates: Reader[];
-    if (processing) {
+    const { assets, format, layout } = request.corpusCase;
+    if (
+      format.family === 'mla-xpoints' ||
+      (format.family === 'edax' && layout.entrypoint.endsWith('.spd'))
+    ) {
+      const companion = (suffix: string) => {
+        const matches = assets.filter((item) => item.path.endsWith(suffix));
+        if (matches.length > 1) throw new Error('Ambiguous companion');
+        const [item] = matches;
+        return item && { name: item.path, sha256: item.sha256 };
+      };
+      const mla = format.family === 'mla-xpoints';
+      const factory = mla ? 'createMlaXpointsReader' : 'createEdaxReader';
+      if (typeof module[factory] !== 'function')
+        throw new Error('UNSUPPORTED_OPERATION: Missing configured reader');
+      const options = mla
+        ? { sha256: companion('.xpoints')?.sha256, jkf: companion('.jkf') }
+        : { spectrum: companion('.spc'), imageParameters: companion('.ipr') };
+      candidates = readersFromModule({ reader: callable(module[factory], factory)(options) });
+    } else if (processing) {
       const factories = new Map([
         ['astro-zarr', 'createAstroZarrReader'],
         ['afni', 'createAfniReader'],

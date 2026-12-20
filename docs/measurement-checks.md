@@ -133,3 +133,40 @@ After merge, pin a compatible commit on the library main branch. For a
 released build, pin the corresponding source commit so the site, examples
 and evaluation tests remain available. Keep this independent of the
 published 0.17 baseline. No reciprocal corpus commit pin is required.
+
+## Registered measurements
+
+Use a local sibling build. Keep the original pinned workflow on its own
+8 and 29 case selections. The three new controls are independent,
+transparent CC0 writers for a GSF field, an SPD map, an SPC spectrum
+and IPR spacing. The full set adds five real acquisitions and reuses all
+eight original BCFs. It contains 16 logical cases, 33 paths, 31 distinct
+blobs and 49 numerical regions. The new vendored bytes total 16,536.
+The optional sync can fetch 1,274,812,939 transport bytes after reuse.
+Allow several GB for working files. No instrument bytes are vendored.
+
+```sh
+npm run corpus -- sync --offline --collection registered-measurements-smoke
+.cache/oracles/bin/python -B oracles/regions.py --collection registered-measurements-smoke
+npm run corpus -- sync --collection registered-measurements
+npm run corpus -- verify --offline --collection registered-measurements
+.cache/oracles/bin/python -B oracles/regions.py --collection registered-measurements
+npm run report:purejsimage -- --library ../PureJsImage --offline --collection registered-measurements --output .cache/registered-results
+```
+
+Run only the first two commands for the offline controls. The [case records](../catalog/cases/scientific)
+list every required member, digest, size and selection. Rights on each
+case apply to all of its assets. Keep the external inputs, embedded paths
+and reports private.
+
+| Input | Independent evidence and limits |
+| --- | --- |
+| Two [EDAX maps and a held-out SPC](../catalog/sources/rosettasciio.json) | RosettaSciIO 0.16.0 and explicit NumPy little-endian reads agree on Y, X and bin order. Compare the spatial samples and the stored spectrum separately. The 0.70 map has a zero SPC. The 0.61 map has twice as many stored channels as spatial bins. |
+| [Kindisch sample 3](../catalog/sources/rodare-kindisch.json) | Kai Bachmann, Axel D. Renno, Solveig Pospiech and Alexandra Duckstein, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Two complete local ZIP records cover both X-Ray members. Compare six observations, including JKF assignments. Leave axes in index space when only software defaults are known. |
+| [Allende 69-G](../catalog/sources/illinois-allende.json) | Use the [scan guide](https://publish.illinois.edu/allendedata/how-to-use-this-website/) and the four file IDs in the case. Pin the renamed IPR. A scan association alone supplies no transform. |
+| Bruker BCF | Keep missing spatial records, invalid planes and independent stored spectra visible. A forced test reflection on the complete maps tests computation only. |
+
+The two large EDAX ZIP members opt in to streamed expansion up to 256 MiB.
+The usual limit and maximum transport remain 128 MiB. Both transport and
+member have exact sizes and hashes. A server that ignores the Kindisch
+range request is rejected before materializing the 15.8 GB archive.
