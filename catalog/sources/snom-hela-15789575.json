@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "snom-hela-15789575",
+  "project": "Infrared nano-spectroscopy of single cell sections at the ultrastructural level -- Dataset",
+  "homepage": "https://zenodo.org/records/15789575",
+  "sourceType": "archive",
+  "trackingRef": "https://zenodo.org/records/15789575",
+  "pinnedRevision": "10.5281/zenodo.15789575",
+  "evidence": {
+    "sourceUrls": [
+      "https://zenodo.org/records/15789575",
+      "https://doi.org/10.5281/zenodo.15789575",
+      "https://zenodo.org/api/records/15789575",
+      "https://gwyddion.net/documentation/user-guide-en/gsf.html"
+    ],
+    "licenseUrls": [
+      "https://zenodo.org/records/15789575",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Check the record, license, file checksums and native samples before admitting another version.",
+  "notes": [
+    "The record identifies Z raw.gsf as topography. The selected GSF declares both XYUnits=m and ZUnits=m. Convert metres to nanometres for display.",
+    "The central directory lists 13,213 entries with no separate license or README. A byte range selects only the complete ZIP record for one Z channel. The Zenodo MD5 covers the whole archive and was not verified by this range read."
+  ]
+}

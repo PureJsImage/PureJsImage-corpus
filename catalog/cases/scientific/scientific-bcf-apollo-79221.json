@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/bcf/apollo-79221",
+  "caseRevision": 1,
+  "title": "Apollo soil 79221, merrillite context",
+  "description": "A 452 × 464 STEM image and a stored 2,048-bin EDS spectrum. The map omits spatial records in every row.",
+  "domain": "scientific",
+  "format": {
+    "family": "bcf",
+    "extensions": ["bcf"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "discipline.spectroscopy",
+      "format.bcf",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.bcf"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "FigS3_merrillite_context.bcf",
+    "requiredPaths": ["FigS3_merrillite_context.bcf"]
+  },
+  "assets": [
+    {
+      "path": "FigS3_merrillite_context.bcf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "apollo-soil-8403583",
+      "sourcePath": "FigS3_merrillite_context.bcf",
+      "resolvedUrl": "https://zenodo.org/api/records/8403583/files/FigS3_merrillite_context.bcf/content",
+      "bytes": 4755736,
+      "sha256": "4212213188f9b67bcd6458cc19d1cd2e59c7616fcc2cc6227a1ad39721980d22"
+    }
+  ],
+  "provenance": {
+    "sourceId": "apollo-soil-8403583",
+    "originalUrl": "https://zenodo.org/api/records/8403583/files/FigS3_merrillite_context.bcf/content",
+    "resolvedAt": "2026-12-20T20:44:53.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://zenodo.org/records/8403583",
+    "attribution": "Katherine D. Burgess, Brittany A. Cymes and Rhonda M. Stoud. Hydrogen-bearing vesicles in space weathered lunar calcium-phosphates. Zenodo, v1 (2023). https://doi.org/10.5281/zenodo.8403583 (CC BY 4.0).",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Lunar mineral. The reviewed micrograph has no burned-in text or people. Keep the instrument XML and overlay settings with the external original."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "rosettasciio",
+        "version": "0.16.0",
+        "operation": "real_demos.py",
+        "result": "success",
+        "canonicalOutputSha256": "3ec8646a17ba5e4defb789a6f0f65ae3651187b8825017d4bdde886e9ca95c75"
+      },
+      {
+        "implementation": "rosettasciio",
+        "version": "0.16.0",
+        "operation": "real_demos.py",
+        "result": "success",
+        "canonicalOutputSha256": "3f56561ce06c507d18af3a9c7f1a8053a41b261f6c3a395b6f4803d0be130ec2"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "image/0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 452,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 464,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint16",
+          "values": [19912],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 81,
+            "y": 144,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "image/0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 452,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 464,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint16",
+          "values": [16730],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 144,
+            "y": 81,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "image/0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 452,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 464,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 452,
+            "height": 464,
+            "fixedIndices": []
+          },
+          "sha256": "3ec8646a17ba5e4defb789a6f0f65ae3651187b8825017d4bdde886e9ca95c75"
+        },
+        {
+          "dataset": "SpectrumData0",
+          "axes": [
+            {
+              "id": "energy",
+              "length": 2048,
+              "coordinateType": "linear",
+              "origin": -0.472597255,
+              "step": 0.010001,
+              "unit": "keV"
+            }
+          ],
+          "sampleType": "uint32",
+          "selection": {
+            "displayAxes": ["energy"],
+            "x": 0,
+            "y": 0,
+            "width": 2048,
+            "height": 1,
+            "fixedIndices": []
+          },
+          "sha256": "3f56561ce06c507d18af3a9c7f1a8053a41b261f6c3a395b6f4803d0be130ec2"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 30000,
+      "maxInputBytes": 4755736,
+      "maxDecodedPixels": 211778,
+      "maxFrames": 4,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "discipline.spectroscopy",
+      "format.bcf",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.bcf"
+    ],
+    "selectionReason": "Check the complete image and recorded spectrum while preserving the difference between missing spectra and measured zeros.",
+    "priority": "high"
+  },
+  "notes": [
+    "The stored spectrum has 126,948 counts. The 464 sparse rows omit 114,485 detector positions. No dense map, registration or chemical identification is inferred."
+  ]
+}

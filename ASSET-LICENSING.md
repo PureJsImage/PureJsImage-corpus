@@ -12,3 +12,9 @@ third-party test data. Public download access is not a redistribution grant.
 The current external scientific seed is intentionally conservative: RosettaSciIO, OpenSlide, and
 pydicom-data files remain external where asset-level rights are not established. The pydicom case
 also remains privacy-pending.
+
+The [scientific demo originals](docs/ORACLES.md#original-demo-files) stay external.
+The [Eagle Nebula FITS](catalog/sources/esahubble-eagle-wfpc2.json) contains a primary
+image and an ASCII table. [ESA/Hubble](https://esahubble.org/copyright/) covers the
+image under CC BY 4.0. Redistribution of the complete file remains unknown because
+the review found no separate grant for the table.

@@ -565,7 +565,9 @@ def verify(case, root):
             if path.stat().st_size != a["bytes"] or hashlib.file_digest(stream, "sha256").hexdigest() != a["sha256"]:
                 raise ValueError(f"Input mismatch for {path}")
     options = {}
-    if any(e["operation"] == "ome_stack.py" for e in case["certification"]["evidence"]):
+    if any(e["operation"] == "real_demos.py" for e in case["certification"]["evidence"]):
+        from real_demos import reference as measure_case
+    elif any(e["operation"] == "ome_stack.py" for e in case["certification"]["evidence"]):
         from ome_stack import reference as measure_case
     elif any(e["operation"] == "stac_control.py" for e in case["certification"]["evidence"]):
         from stac_control import reference as measure_case
@@ -594,6 +596,9 @@ def verify(case, root):
         options["rpc_only"] = "geo.rpc-only" in case["coverage"]["features"]
         options["c1"] = "compression.ccitt-2dh" in case["coverage"]["features"]
     result = measure_case(root / case["layout"]["entrypoint"], case["format"]["family"], case["domain"], **options)
+    if (result["evidence"]["operation"] == "real_demos.py"
+            and result["checks"] != case["certification"]["evidence"]):
+        raise ValueError("Demo measurement digest or package version changed")
     for item in case["certification"]["evidence"]:
         if item["operation"] == result["evidence"]["operation"]:
             continue
@@ -696,8 +701,9 @@ if __name__ == "__main__":
     args = parser.parse_args()
     total = 0
     catalog = json.loads(Path("generated/catalog.json").read_text())
-    scripts = {"acquisition_variants.py", "microanalysis.py", "regions.py", "additional.py", "satellites.py", "mission_products.py",
-               "weather.py", "cloud_zarr.py", "instrument_maps.py", "hdf5_windows.py", "stac_control.py", "ome_stack.py"}
+    scripts = {"real_demos.py", "acquisition_variants.py", "microanalysis.py", "regions.py",
+               "additional.py", "satellites.py", "mission_products.py", "weather.py", "cloud_zarr.py",
+               "instrument_maps.py", "hdf5_windows.py", "stac_control.py", "ome_stack.py"}
     for case in selected_cases(catalog, args.case, args.collection):
         if args.local and any(a["storage"] == "external" for a in case["assets"]):
             continue

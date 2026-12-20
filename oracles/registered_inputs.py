@@ -116,7 +116,10 @@ class Input:
 def gsf(path):
     raw = path.read_bytes()
     header, _, _ = raw.partition(b"\0")
-    fields = dict(s.split(" = ") for s in header.decode("ascii").splitlines()[1:])
+    fields = {}
+    for line in header.decode("ascii").splitlines()[1:]:
+        key, value = line.split("=", 1)
+        fields[key.strip()] = value.strip()
     w, h = int(fields["XRes"]), int(fields["YRes"])
     image = np.frombuffer(raw, offset=(len(header)//4+1)*4, dtype="<f4").reshape(h, w)
     # Gwyddion 2.67 gsffile.c imports edge offsets. xyzexport.c writes each

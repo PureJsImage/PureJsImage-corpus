@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/gsf/hela-z",
+  "caseRevision": 1,
+  "title": "HeLa section topography in metres",
+  "description": "One unmodified Z field from a 25 × 25 µm s-SNOM scan. The physical origins are the first sample centers.",
+  "domain": "scientific",
+  "format": {
+    "family": "gsf",
+    "extensions": ["gsf"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "compression.none",
+      "discipline.surfaces",
+      "endian.little",
+      "format.gsf",
+      "frames.single",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.gsf"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "hela-z.gsf",
+    "requiredPaths": ["hela-z.gsf"]
+  },
+  "assets": [
+    {
+      "path": "hela-z.gsf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "snom-hela-15789575",
+      "sourcePath": "SNOM - HeLa.zip",
+      "resolvedUrl": "https://zenodo.org/records/15789575/files/SNOM%20-%20HeLa.zip?download=1",
+      "bytes": 360324,
+      "sha256": "78606caae4d42d2d9cdb00ff7f84251f5f6f9b8cabc0851354dcb9028a2968a8",
+      "archive": {
+        "kind": "zip",
+        "member": "SNOM - HeLa/Hela1/SNOM/1660wavenumber/2021-10-26 153525 PH cellfound/2021-10-26 153525 PH cellfound Z raw.gsf",
+        "bytes": 247061,
+        "sha256": "d90f526342ee15e3b4de6d03d3708558bdc26903fe7d829ca93859ff335c1be1",
+        "range": {
+          "offset": 226757905,
+          "objectBytes": 1018979977
+        }
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "snom-hela-15789575",
+    "originalUrl": "https://zenodo.org/records/15789575/files/SNOM%20-%20HeLa.zip?download=1",
+    "resolvedAt": "2026-12-20T20:44:53.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://zenodo.org/records/15789575",
+    "attribution": "Florina Marxer, Carlos Sanchez-Cano, Marta Gallego, Tomasz Wrobel, Wolfgang J. Parak, Rainer Hillenbrand and Martin Schnell. Infrared nano-spectroscopy of single cell sections at the ultrastructural level -- Dataset. Zenodo, v1 (2025). https://doi.org/10.5281/zenodo.15789575 (CC BY 4.0).",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": true,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "HeLa cell line section. The Z header contains instrument settings and offsets. Visual inspection shows surface measurements and no person, annotation or identifying information."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "operation": "real_demos.py",
+        "result": "success",
+        "canonicalOutputSha256": "60d7b04902b82a2937c715073ec974b5f0e3dabe814f3c5d39656cdcde33fc81"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "surface",
+          "axes": [
+            {
+              "id": "x",
+              "length": 300,
+              "coordinateType": "linear",
+              "origin": 3.912166666666697e-5,
+              "step": 8.333333333333334e-8,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 300,
+              "coordinateType": "linear",
+              "origin": 2.6911666666666367e-5,
+              "step": 8.333333333333334e-8,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [1.3661323237101897e-6],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 144,
+            "y": 81,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "surface",
+          "axes": [
+            {
+              "id": "x",
+              "length": 300,
+              "coordinateType": "linear",
+              "origin": 3.912166666666697e-5,
+              "step": 8.333333333333334e-8,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 300,
+              "coordinateType": "linear",
+              "origin": 2.6911666666666367e-5,
+              "step": 8.333333333333334e-8,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [1.3583223790192278e-6],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 81,
+            "y": 144,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "surface",
+          "axes": [
+            {
+              "id": "x",
+              "length": 300,
+              "coordinateType": "linear",
+              "origin": 3.912166666666697e-5,
+              "step": 8.333333333333334e-8,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 300,
+              "coordinateType": "linear",
+              "origin": 2.6911666666666367e-5,
+              "step": 8.333333333333334e-8,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float32",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 300,
+            "height": 300,
+            "fixedIndices": []
+          },
+          "sha256": "60d7b04902b82a2937c715073ec974b5f0e3dabe814f3c5d39656cdcde33fc81"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 30000,
+      "maxInputBytes": 360324,
+      "maxDecodedPixels": 90002,
+      "maxFrames": 3,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "compression.none",
+      "discipline.surfaces",
+      "endian.little",
+      "format.gsf",
+      "frames.single",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.gsf"
+    ],
+    "selectionReason": "Check nonzero field offsets, a compact GSF header, two asymmetric heights and all 90,000 float32 samples.",
+    "priority": "high"
+  },
+  "notes": [
+    "The original ZIP member is named hela-z.gsf locally. Its CRC32 is 57a14f54. The transport ends immediately before the next ZIP header.",
+    "Compare raw metres in native row order. No baseline correction, rescaling or rotation is applied."
+  ]
+}

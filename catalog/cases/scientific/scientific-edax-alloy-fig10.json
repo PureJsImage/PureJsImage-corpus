@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/edax/alloy-fig10",
+  "caseRevision": 1,
+  "title": "As-sintered AlTiNbMoCr detector map and spectrum",
+  "description": "The Figure 10 SPD holds 200 rows of 256 detector pixels with 1,100 uint8 bins each. Compare the matched SPC and four window sums on a native 64 × 64 crop.",
+  "domain": "scientific",
+  "format": {
+    "family": "edax",
+    "extensions": ["spc", "spd"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "companion-files",
+      "compression.none",
+      "discipline.spectroscopy",
+      "endian.little",
+      "format.edax",
+      "image.bit-depth.8",
+      "image.color.multiband",
+      "image.sample.unsigned",
+      "interleave.bip",
+      "layout.companion-set",
+      "operation.spectral-reduction",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.edax"
+    ]
+  },
+  "layout": {
+    "kind": "companion-set",
+    "entrypoint": "Fig10_EDS_AlTiNbMoCr_as-sintered.spd",
+    "requiredPaths": [
+      "Fig10_EDS_AlTiNbMoCr_as-sintered.spd",
+      "Fig10_EDS_AlTiNbMoCr_as-sintered.spc"
+    ]
+  },
+  "assets": [
+    {
+      "path": "Fig10_EDS_AlTiNbMoCr_as-sintered.spd",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "alloy-eds-13834660",
+      "sourcePath": "Fig10_EDS_AlTiNbMoCr_as-sintered.spd",
+      "resolvedUrl": "https://zenodo.org/api/records/13834660/files/Fig10_EDS_AlTiNbMoCr_as-sintered.spd/content",
+      "bytes": 56321068,
+      "sha256": "1b106fa2a4e1ad0b3cb9df4c16e2303b586359c2368b05ce36233f07a1adc8b7"
+    },
+    {
+      "path": "Fig10_EDS_AlTiNbMoCr_as-sintered.spc",
+      "role": "sidecar",
+      "storage": "external",
+      "sourceId": "alloy-eds-13834660",
+      "sourcePath": "Fig10_EDS_AlTiNbMoCr_as-sintered.spc",
+      "resolvedUrl": "https://zenodo.org/api/records/13834660/files/Fig10_EDS_AlTiNbMoCr_as-sintered.spc/content",
+      "bytes": 20994,
+      "sha256": "12d8c0ff9d0cc0ec82232fa91a47ce1b954f8e3827065d617fd39b35407c6c65"
+    }
+  ],
+  "provenance": {
+    "sourceId": "alloy-eds-13834660",
+    "originalUrl": "https://zenodo.org/api/records/13834660/files/Fig10_EDS_AlTiNbMoCr_as-sintered.spd/content",
+    "resolvedAt": "2026-12-20T20:44:53.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://zenodo.org/records/13834660",
+    "attribution": "Jiří Kozlík. Experimental data related to the publication: \"Phase Composition of AlTiNbMoV, AlTiNbTaZr and AlTiNbMoCr Refractory Complex Concentrated Alloys: A Correlation of Predictions and Experiment\". Zenodo, v1 (2024). https://doi.org/10.5281/zenodo.13834660 (CC BY 4.0).",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Alloy measurements. The instrument headers include an image filename and a workstation path. Keep originals external and omit those strings from derivatives."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "operation": "real_demos.py",
+        "result": "success",
+        "canonicalOutputSha256": "98a5c3cc3c6132f33c157730419f56fe5fafeafd1245a112a1cdeafccab0551a"
+      },
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "operation": "real_demos.py",
+        "result": "success",
+        "canonicalOutputSha256": "3ab4bf9011531339f06c18c6a7740810d207d1cb5fdf7a956602caba2f2a3638"
+      },
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "operation": "real_demos.py",
+        "result": "success",
+        "canonicalOutputSha256": "96f5c2d7767f187a672a8aacc75648aa969660b6bfe5dd7ffddad4926c038ce1"
+      },
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "operation": "real_demos.py",
+        "result": "success",
+        "canonicalOutputSha256": "eff3d83752d447a5bec91085ba53d65ea4a52466353a9261c956720ba72bfe5d"
+      },
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "operation": "real_demos.py",
+        "result": "success",
+        "canonicalOutputSha256": "47f43361d7b88136ad13fa34686fe5bd89a241ecb16c35a8bf67e1f7658bbf26"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "spectrum",
+          "axes": [
+            {
+              "id": "energy",
+              "length": 1100,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.01,
+              "unit": "keV"
+            }
+          ],
+          "sampleType": "uint32",
+          "selection": {
+            "displayAxes": ["energy"],
+            "x": 0,
+            "y": 0,
+            "width": 1100,
+            "height": 1,
+            "fixedIndices": []
+          },
+          "sha256": "98a5c3cc3c6132f33c157730419f56fe5fafeafd1245a112a1cdeafccab0551a"
+        },
+        {
+          "dataset": "map",
+          "axes": [
+            {
+              "id": "energy",
+              "length": 1100,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.01,
+              "unit": "keV"
+            },
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 200,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [
+            0, 1, 3, 2, 1, 2, 3, 5, 9, 2, 2, 3, 8, 3, 7, 3, 9, 0, 2, 2, 2, 0, 1, 0, 0, 1, 5, 0, 4,
+            4, 3, 1, 11, 3, 4, 5, 1, 3, 3, 4, 1, 4, 0, 0, 0, 1, 0, 4, 4, 6, 6, 5, 0, 4, 3, 3, 3, 1,
+            1, 4, 3, 0, 5
+          ],
+          "selection": {
+            "displayAxes": ["energy", "x"],
+            "x": 207,
+            "y": 193,
+            "width": 21,
+            "height": 3,
+            "fixedIndices": [
+              {
+                "axisId": "y",
+                "index": 71
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "map",
+          "axes": [
+            {
+              "id": "energy",
+              "length": 1100,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.01,
+              "unit": "keV"
+            },
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 200,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [3, 1, 3, 0, 4, 1, 1, 1, 4, 4, 3, 1, 6, 5, 1],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 191,
+            "y": 73,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": [
+              {
+                "axisId": "energy",
+                "index": 212
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "map",
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 200,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "float64",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 184,
+            "y": 64,
+            "width": 64,
+            "height": 64,
+            "fixedIndices": []
+          },
+          "sha256": "3ab4bf9011531339f06c18c6a7740810d207d1cb5fdf7a956602caba2f2a3638",
+          "reduction": {
+            "spectralAxis": "energy",
+            "from": 1.395,
+            "to": 1.595,
+            "reduction": "sum"
+          }
+        },
+        {
+          "dataset": "map",
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 200,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "float64",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 184,
+            "y": 64,
+            "width": 64,
+            "height": 64,
+            "fixedIndices": []
+          },
+          "sha256": "96f5c2d7767f187a672a8aacc75648aa969660b6bfe5dd7ffddad4926c038ce1",
+          "reduction": {
+            "spectralAxis": "energy",
+            "from": 2.065,
+            "to": 2.275,
+            "reduction": "sum"
+          }
+        },
+        {
+          "dataset": "map",
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 200,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "float64",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 184,
+            "y": 64,
+            "width": 64,
+            "height": 64,
+            "fixedIndices": []
+          },
+          "sha256": "eff3d83752d447a5bec91085ba53d65ea4a52466353a9261c956720ba72bfe5d",
+          "reduction": {
+            "spectralAxis": "energy",
+            "from": 4.345,
+            "to": 4.645,
+            "reduction": "sum"
+          }
+        },
+        {
+          "dataset": "map",
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 200,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "float64",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 184,
+            "y": 64,
+            "width": 64,
+            "height": 64,
+            "fixedIndices": []
+          },
+          "sha256": "47f43361d7b88136ad13fa34686fe5bd89a241ecb16c35a8bf67e1f7658bbf26",
+          "reduction": {
+            "spectralAxis": "energy",
+            "from": 5.295,
+            "to": 5.495,
+            "reduction": "sum"
+          }
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 30000,
+      "maxInputBytes": 56342062,
+      "maxDecodedPixels": 17562,
+      "maxFrames": 7,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "companion-files",
+      "compression.none",
+      "discipline.spectroscopy",
+      "endian.little",
+      "format.edax",
+      "image.bit-depth.8",
+      "image.color.multiband",
+      "image.sample.unsigned",
+      "interleave.bip",
+      "layout.companion-set",
+      "operation.spectral-reduction",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.edax"
+    ],
+    "selectionReason": "Check a measured 8-bit EDAX map with exact agreement between every spatially summed bin and an independently stored spectrum.",
+    "priority": "high"
+  },
+  "notes": [
+    "For this pair, the stored spectrum and detector sum both total 6,944,974. The 64 × 64 window at (184, 64) contains 566,976 counts over all bins.",
+    "The SPC calibrates energy only. Use detector indices for X and Y. No image alignment, physical pitch or composition follows from these counts."
+  ]
+}

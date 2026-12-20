@@ -1,9 +1,13 @@
 # Scientific coverage and next measurements
 
-The catalog has 614 scientific and geospatial datasets in 168 format families.
-Each has independent numerical evidence. The current catalog has 610 single-oracle
-cases and four [cases with multiple oracles](ORACLES.md). The Zarr array, the
-RPC-only GeoTIFF and the NITF 2DH image have pixel checks without a verified affine grid.
+The [current coverage report](../generated/coverage.md) lists the scientific
+and geospatial datasets by family. Each has independent numerical evidence.
+For the [original demo files](ORACLES.md#original-demo-files), compare
+heights, intensities, labels and counts on eight external cases. The
+[case records](../catalog/cases/scientific) include source credits and the
+scope of each check. The Zarr array, the RPC-only GeoTIFF and the NITF 2DH
+image have pixel checks without a verified affine grid.
+
 The table below records the original expansion.
 Start with the 58 offline cases in `numeric-smoke`. For real acquisitions, pick a
 discipline from the [collection list](../README.md#scientific-collections).
@@ -36,18 +40,18 @@ numerical gaps by family. Storage counts each SHA-256 once per category.
 The 17,355 added Git fixture bytes are deterministic CC0 examples. The other
 532 new cases use external data. No new third-party file is stored in Git.
 
-The later [NGFF fixture revision](ORACLES.md#scientific-regions) adds 829 bytes
-of generated metadata. Git now holds 93 distinct fixture objects totaling
-2,919,668 bytes. Case counts, families and external storage are unchanged.
+The later [NGFF fixture revision](ORACLES.md#scientific-regions) added 829 bytes
+of generated metadata. At that revision Git held 93 distinct fixture objects
+totaling 2,919,668 bytes. Case counts, families and external storage were unchanged.
 
-The [satellite acquisitions](ORACLES.md#satellite-acquisitions) add ten cases,
-two format families and 79 unique downloads. The catalog now has 692 cases
+The [satellite acquisitions](ORACLES.md#satellite-acquisitions) added ten cases,
+two format families and 79 unique downloads. That revision had 692 cases
 in 187 families from 101 sources. The external files take 12,073,076,448 bytes
 to download and 12,292,203,417 bytes after extraction, counting each hash once.
 The satellite cases add no fixture bytes to Git.
 
-The [oracle instructions](ORACLES.md) separate 539 locally replayed cases from
-75 published-reference cases. Across 168 families there are 798 selections,
+At that revision, 539 cases had local [oracle replay](ORACLES.md) and 75 used
+published references. Across 168 families there were 798 selections,
 including 52 one-dimensional series, 106 selections with linear calibration,
 226 affine transforms, 178 validity masks and five spectral reductions. Of the
 masks, 68 contain invalid pixels. The local script recreates the independent expectation.

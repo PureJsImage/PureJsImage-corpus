@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "esahubble-eagle-wfpc2",
+  "project": "ESA/Hubble FITS Liberator, The Eagle Nebula",
+  "homepage": "https://esahubble.org/projects/fits_liberator/eagledata/",
+  "sourceType": "archive",
+  "trackingRef": "https://esahubble.org/static/projects/fits_liberator/datasets/eagle/656nmos.zip",
+  "pinnedRevision": "sha256:55a6f5f751220980e2307fae9f98d680c9e884898a48a4d0c40b687eaa91ba83",
+  "evidence": {
+    "sourceUrls": [
+      "https://esahubble.org/projects/fits_liberator/eagledata/",
+      "https://esahubble.org/projects/fits_liberator/datasets/",
+      "https://esahubble.org/images/opo9544a/",
+      "https://esahubble.org/static/projects/fits_liberator/datasets/eagle/656nmos.zip"
+    ],
+    "licenseUrls": [
+      "https://esahubble.org/copyright/",
+      "https://esahubble.org/images/opo9544a/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "unstable",
+  "updatePolicy": "Recheck the ZIP, HDUs, credit line and policy for a changed image.",
+  "notes": [
+    "ESA/Hubble identifies the WFPC2 FITS files as images under CC BY 4.0. Keep the complete original external. This review does not extend the image grant to the appended ASCII table.",
+    "Keep the full credit visible with active links to https://www.nasa.gov/ and https://www.esa.int/ and state any changes."
+  ]
+}

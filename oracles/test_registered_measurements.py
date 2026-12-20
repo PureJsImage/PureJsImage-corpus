@@ -61,6 +61,18 @@ class RegisteredMeasurements(unittest.TestCase):
         np.testing.assert_array_equal(indices, [1, 2, 3, 4, 6, 7, 8, 9])
         np.testing.assert_array_equal(mask, [[0, 1, 1, 1, 1]]*2)
 
+    def test_gsf_compact_header_keeps_axis_offsets_and_sample_order(self):
+        with TemporaryDirectory() as root:
+            path = Path(root)/"surface.gsf"
+            header = (b"Gwyddion Simple Field 1.0\nXRes=     2\nYRes=2\nXReal=5e-6\nYReal=1e-6\n"
+                      b"XOffset=3e-6\nYOffset=2e-6\nXYUnits=m\nZUnits=m\n")
+            values = np.array([[1, 2], [4, 8]], dtype="<f4")
+            path.write_bytes(header + bytes(4-len(header)%4) + values.tobytes())
+            image, (x, y) = gsf(path)
+        np.testing.assert_array_equal(image, values)
+        self.assertEqual(x, axis("x", 2, 2.5e-6, "m", 4.25e-6))
+        self.assertEqual(y, axis("y", 2, .5e-6, "m", 2.25e-6))
+
     def test_gsf_negative_and_default_offsets_on_a_nanometre_grid(self):
         with TemporaryDirectory() as root:
             path = Path(root)/"small.gsf"

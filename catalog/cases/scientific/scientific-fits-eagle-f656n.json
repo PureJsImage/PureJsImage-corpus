@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/fits/eagle-f656n",
+  "caseRevision": 1,
+  "title": "Pillars of Creation, WFPC2 F656N",
+  "description": "Native float32 image of the Eagle Nebula. An ASCII table follows the primary image in the original FITS file.",
+  "domain": "scientific",
+  "format": {
+    "family": "fits",
+    "extensions": ["fits"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "discipline.astronomy",
+      "endian.big",
+      "format.fits",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.fits"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "656nmos.fits",
+    "requiredPaths": ["656nmos.fits"]
+  },
+  "assets": [
+    {
+      "path": "656nmos.fits",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "esahubble-eagle-wfpc2",
+      "sourcePath": "656nmos.zip",
+      "resolvedUrl": "https://esahubble.org/static/projects/fits_liberator/datasets/eagle/656nmos.zip",
+      "bytes": 10298880,
+      "sha256": "9c1c87da9e992cbaa784edca8d480afed504374ef9b7b8cc3632281427f06fe4",
+      "archive": {
+        "kind": "zip",
+        "member": "656nmos.fits",
+        "bytes": 6389965,
+        "sha256": "55a6f5f751220980e2307fae9f98d680c9e884898a48a4d0c40b687eaa91ba83"
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "esahubble-eagle-wfpc2",
+    "originalUrl": "https://esahubble.org/static/projects/fits_liberator/datasets/eagle/656nmos.zip",
+    "resolvedAt": "2026-12-20T20:44:53.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0 for the primary image. Separate table rights unconfirmed.",
+    "evidenceUrl": "https://esahubble.org/copyright/",
+    "attribution": "Jeff Hester and Paul Scowen (Arizona State University), and NASA/ESA",
+    "redistribution": "unknown"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Astronomical data. Reviewed the headers and image. No people or identifying overlay."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "astropy",
+        "version": "8.0.3",
+        "operation": "real_demos.py",
+        "result": "success",
+        "canonicalOutputSha256": "fef62f914cd5fdc7c59bfe0e14e369210b187550f4134c4e57940d7b093824e5"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "hdu-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1600,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 1600,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [121.8614273071289],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 871,
+            "y": 728,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "hdu-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1600,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 1600,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [55.2872200012207],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 728,
+            "y": 871,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "hdu-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1600,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 1600,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "float32",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 1600,
+            "height": 1600,
+            "fixedIndices": []
+          },
+          "sha256": "fef62f914cd5fdc7c59bfe0e14e369210b187550f4134c4e57940d7b093824e5"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 30000,
+      "maxInputBytes": 10298880,
+      "maxDecodedPixels": 2560002,
+      "maxFrames": 3,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "discipline.astronomy",
+      "endian.big",
+      "format.fits",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.fits"
+    ],
+    "selectionReason": "Check the full 1600 × 1600 WFPC2 exposure and asymmetric probes in stored row order, with a non-image extension after HDU 0.",
+    "priority": "high"
+  },
+  "notes": [
+    "The reference uses only the numerical primary image. No display stretch, row flip, color composition or WCS projection is applied.",
+    "For the image, use the full credit with links as described in the source record. The ASCII table remains outside the reuse review."
+  ]
+}

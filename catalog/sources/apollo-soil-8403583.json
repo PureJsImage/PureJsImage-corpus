@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "apollo-soil-8403583",
+  "project": "Hydrogen-bearing vesicles in space weathered lunar calcium-phosphates",
+  "homepage": "https://zenodo.org/records/8403583",
+  "sourceType": "archive",
+  "trackingRef": "https://zenodo.org/records/8403583",
+  "pinnedRevision": "10.5281/zenodo.8403583",
+  "evidence": {
+    "sourceUrls": [
+      "https://zenodo.org/records/8403583",
+      "https://doi.org/10.5281/zenodo.8403583",
+      "https://zenodo.org/api/records/8403583",
+      "https://doi.org/10.1038/s43247-023-01060-5"
+    ],
+    "licenseUrls": [
+      "https://zenodo.org/records/8403583",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Check the record, license, file checksums and native samples before admitting another version.",
+  "notes": [
+    "The third author appears as Rhonda M. Stoud on the data record and Rhonda M. Stroud in the linked paper. Preserve both references.",
+    "The record covers STEM data from lunar soil 79221. No separate license file or README is listed. This selection uses the original Figure S3 BCF only."
+  ]
+}
