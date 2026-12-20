@@ -1,0 +1,37 @@
+oracles/registered_measurements.py
+  s_22743e60985eff::t_64cb39ffe126eb 1-152
+  s_22743e60985eff::t_431fb22ea81c09 153-324
+test/measurement-gate.test.ts
+  s_22743e60985eff::t_f9fcf093ea07e8 10-11,29-41
+  s_22743e60985eff::t_42b90160e30ffd 42-43
+docs/measurement-checks.md
+  s_22743e60985eff::t_dd902d8f6511da 173-186
+  s_22743e60985eff::t_22e6f3a9fda3d3 187-231
+src/purejsimage/check-measurements.ts
+  s_22743e60985eff::t_f9fcf093ea07e8 11-18,25,69-75,166-187
+oracles/registered_inputs.py
+  s_22743e60985eff::t_dd902d8f6511da 1-58,60-166,168-182
+  s_22743e60985eff::t_ba9b84b4f031ce 59,167
+src/purejsimage/measurement-gate.ts
+  s_22743e60985eff::t_f9fcf093ea07e8 8-23,25,27-28,30,49,54-55
+oracles/check_registered.py
+  s_22743e60985eff::t_8449136011106b 1-102
+oracles/test_registered_measurements.py
+  s_22743e60985eff::t_fa78fdf0bec59a 1-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1b9aa6f426cf0685abc7cb445fdcc442807a62dc",
+  "prompts": {},
+  "sessions": {
+    "s_22743e60985eff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2911a-8933-7c80-98ba-5a1e174f6b0d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
