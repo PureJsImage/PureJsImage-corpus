@@ -215,8 +215,11 @@ offline and 16 full cases in both implementations, 15 full CLI experiments,
 60 Python tests and four evaluation tests. The earlier eight offline and
 29 full cases also passed in both implementations. Compiled library SHA-256
 was `29097070f30bc4e57f49f97721ee06fb365077eb53cef3c4de534ba93f08be98`.
-The hosted pin still points to the previous public revision. Wait until
-the library branch is pushed and checked before changing it.
+The [hosted comparison](../.github/workflows/measurements.yml) pins this
+[implementation](https://github.com/PureJsImage/PureJsImage/commit/13226d4a1f28fa7118c7467afcbf00fb988f8748)
+from [PureJsImage #107](https://github.com/PureJsImage/PureJsImage/pull/107).
+Later checklist edits keep the same compiled library. The registered
+comparisons remain opt-in.
 
 We independently replayed A from the installed CLI, Chromium, Firefox,
 WebKit and the local Science app. All ten files matched. For 69-G, the
