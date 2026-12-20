@@ -1,0 +1,100 @@
+generated/cases.jsonl
+  s_22743e60985eff::t_43e536d33351b4 333-339,505
+recipes/generated/scientific-edax-control-b.json
+  s_22743e60985eff::t_6ade9deb754239 1-11
+catalog/cases/scientific/scientific-edax-xrf-map.json
+  s_22743e60985eff::t_6ade9deb754239 1-9,12-32,34-126,128-160,163-164,166-206,208,210-234,236,238-280
+  s_22743e60985eff::t_43e536d33351b4 10-11,33,127,161-162,165,207,209,235,237
+docs/ORACLES.md
+  s_22743e60985eff::t_0ddc1a549047fd 1005,1010
+catalog/cases/scientific/scientific-edax-allende-69-g.json
+  s_22743e60985eff::t_43e536d33351b4 10-11,33,119,153-154,157,199,201,228,232
+  s_22743e60985eff::t_6ade9deb754239 1-9,12-32,34-118,120-152,155-156,158-198,200,202-227,229-231,233-275
+catalog/cases/scientific/scientific-edax-standalone.json
+  s_22743e60985eff::t_6ade9deb754239 1-9,12-28,30-87,89-104,106,108-142,144
+  s_22743e60985eff::t_43e536d33351b4 10-11,29,88,105,107,143
+recipes/generated/scientific-edax-control-c.json
+  s_22743e60985eff::t_6ade9deb754239 1-11
+catalog/sources/rodare-kindisch.json
+  s_22743e60985eff::t_6ade9deb754239 1-12,14-21
+  s_22743e60985eff::t_43e536d33351b4 13
+catalog/cases/scientific/scientific-edax-control-b.json
+  s_22743e60985eff::t_43e536d33351b4 10-11,33,98,114,147,149,191,193,219,221
+  s_22743e60985eff::t_6ade9deb754239 1-9,12-32,34-97,99-113,115-146,148,150-190,192,194-218,220,222-271
+catalog/sources/illinois-allende.json
+  s_22743e60985eff::t_43e536d33351b4 13
+  s_22743e60985eff::t_6ade9deb754239 1-12,14-21
+generated/coverage.json
+  s_22743e60985eff::t_43e536d33351b4 3-4,6-7,11-12,15-16,19-20,24-28,46,48,53,58,88,155,262,335,425,429,431,436,441,446-448,456,461,473,481,488,494-495,498,502,524,570
+generated/coverage.md
+  s_22743e60985eff::t_43e536d33351b4 3,17,19,27,35,68,135,245,318,411,418,420,428,436,444-446,457,465,480,491,504,521-522,528,535,560,606
+recipes/generated/scientific-edax-control-a.json
+  s_22743e60985eff::t_6ade9deb754239 1-11
+src/generators/registered.ts
+  s_22743e60985eff::t_645c576518f47f 1-10,20,22-75
+  s_22743e60985eff::t_691c7f9271f8bd 11-19,21
+catalog/collections/registered-measurements.json
+  s_22743e60985eff::t_6ade9deb754239 1-29
+catalog/collections/registered-measurements-smoke.json
+  s_22743e60985eff::t_6ade9deb754239 1-16
+src/generators/fixtures.ts
+  s_22743e60985eff::t_645c576518f47f 625-626
+  s_22743e60985eff::t_691c7f9271f8bd 4-5
+catalog/taxonomy/formats.json
+  s_22743e60985eff::t_43e536d33351b4 33,107
+generated/NOTICE.md
+  s_22743e60985eff::t_43e536d33351b4 1015-1028,1777-1788,1987-1989,2083-2091
+  s_22743e60985eff::t_06e4efc13bd248 2092-2094
+src/purejsimage/worker.ts
+  s_22743e60985eff::t_691c7f9271f8bd 538-557
+catalog/cases/scientific/scientific-edax-control-a.json
+  s_22743e60985eff::t_6ade9deb754239 1-9,12-32,34-97,99-113,115-146,148,150-190,192,194-218,220,222-264
+  s_22743e60985eff::t_43e536d33351b4 10-11,33,98,114,147,149,191,193,219,221
+oracles/microanalysis.py
+  s_22743e60985eff::t_cedfe0eebb9295 15,19
+  s_22743e60985eff::t_691c7f9271f8bd 1-14,16-18,20-118
+generated/checksums.sha256
+  s_22743e60985eff::t_43e536d33351b4 9,79,86,102-103,123,126,131,144,154
+catalog/cases/scientific/scientific-edax-control-c.json
+  s_22743e60985eff::t_43e536d33351b4 10-11,33,98,114,147,149,191,193,219,221
+  s_22743e60985eff::t_6ade9deb754239 1-9,12-32,34-97,99-113,115-146,148,150-190,192,194-218,220,222-275
+catalog/taxonomy/features.json
+  s_22743e60985eff::t_6ade9deb754239 64,137,302,348
+catalog/cases/scientific/scientific-mla-xpoints-kindisch-3.json
+  s_22743e60985eff::t_43e536d33351b4 10-11,28,113,130,132,153,155,177-178,181,203,207,228,230,252-253,256,278,282,303,305,327-328,331
+  s_22743e60985eff::t_6ade9deb754239 1-9,12-27,29-112,114-129,131,133-152,154,156-176,179-180,182-202,204-206,208-227,229,231-251,254-255,257-277,279-281,283-302,304,306-326,329-330,332-369
+test/spectral-measurements.test.ts
+  s_22743e60985eff::t_0ddc1a549047fd 9,15-20,139
+oracles/regions.py
+  s_22743e60985eff::t_691c7f9271f8bd 575-576
+  s_22743e60985eff::t_b9df9fddcc2322 697
+generated/preservation.json
+  s_22743e60985eff::t_43e536d33351b4 5,7-8,11-12,16,18-19,22-23,40-41,85,1643-1657,4386-4400,5236-5250,7231-7245,9512-9526,9795-9809,13274-13319
+catalog/cases/scientific/scientific-edax-team-map.json
+  s_22743e60985eff::t_6ade9deb754239 1-9,12-32,34-126,128-160,163-164,166-206,208,210-234,236,238-280
+  s_22743e60985eff::t_43e536d33351b4 10-11,33,127,161-162,165,207,209,235,237
+README.md
+  s_22743e60985eff::t_7d38897526cc0e 21-22,211,284,371
+docs/measurement-checks.md
+  s_22743e60985eff::t_1651395c03ce71 136-172
+generated/catalog.json
+  s_22743e60985eff::t_11025a20fc052e 846-868,2266-2288,83041-85223,114430-114980,153279-153323,153844,153917,154082,154128,154231,154304
+src/reporting/index.ts
+  s_22743e60985eff::t_773376b97c82af 33,173
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "705d2a00649415bd456c3c863aa35061c98b7c25",
+  "prompts": {},
+  "sessions": {
+    "s_22743e60985eff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2911a-8933-7c80-98ba-5a1e174f6b0d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
