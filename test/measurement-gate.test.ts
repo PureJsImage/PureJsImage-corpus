@@ -7,6 +7,8 @@ import {
   evaluationCount,
   full,
   measurementCases,
+  registeredFull,
+  registeredSmoke,
   smoke,
 } from '../src/purejsimage/measurement-gate.js';
 
@@ -22,6 +24,21 @@ describe('companion measurement checks', () => {
       expect(all).toContain(item);
       expect(item.assets.every((asset) => asset.storage !== 'external')).toBe(true);
     }
+  });
+
+  it('isolates paired controls and opt-in originals from the existing gate', () => {
+    const local = measurementCases(catalog, registeredSmoke);
+    const all = measurementCases(catalog, registeredFull);
+    expect(local).toHaveLength(3);
+    expect(all).toHaveLength(16);
+    expect(
+      all.filter((item) => item.assets.every((asset) => asset.storage !== 'external')),
+    ).toEqual(local);
+    const edited = structuredClone(catalog);
+    const input = edited.cases.find((c) => c.id === 'scientific/edax/allende-69-g')?.assets[0];
+    assert(input);
+    input.bytes *= 2;
+    expect(() => measurementCases(edited, registeredFull)).toThrow();
   });
 
   it('refuses to silently narrow a comparison or download an input for a smoke test', () => {

@@ -170,3 +170,62 @@ The two large EDAX ZIP members opt in to streamed expansion up to 256 MiB.
 The usual limit and maximum transport remain 128 MiB. Both transport and
 member have exact sizes and hashes. A server that ignores the Kindisch
 range request is rejected before materializing the 15.8 GB archive.
+
+### Numerical criteria
+
+The replay receives original inputs, chosen landmarks, directed test
+transforms, ROI definitions, requested windows and predictor parameters.
+These are stipulated inputs. A reported fit, inverse, bounds, pixel list,
+mask or channel selection cannot supply a reference. Compute the fit with
+NumPy least squares. Compare coordinates, scale, residuals and RMS within
+1e-9 absolute detector pixels or stated axis units. Snap reference values
+within 1e-12 of exact integers for the rational controls. For resampled
+float32 intensities allow 1e-5 absolute plus 1e-6 relative error to cover
+rounding. Require exact shapes, indices, masks, validity, labels, native
+identity, integer bins, counts, window inclusion and overlap denominators.
+Compare each field independently. Altered or missing outputs must fail.
+
+### Compare a CLI job or a browser export
+
+```sh
+npm run check:measurements -- --library ../PureJsImage --registered
+npm run check:measurements -- --library ../PureJsImage --registered --full
+.cache/oracles/bin/python -B oracles/check_registered.py --bundle "/path/to/unpacked/job" --case A
+```
+
+Use the first command offline. It runs three raw comparisons and six
+experiments. The second uses the full cached collection. It checks 16
+inputs and 15 experiments. The last command reopens the threshold example
+with the original four A assets in the cache. Change the case to B or
+69-G for those examples. Unpack the job into one directory first.
+
+The [experiment inputs](../oracles/registered_inputs.py) specify what to
+measure. The [oracle](../oracles/registered_measurements.py) enumerates the
+full small detector plane and compares individual exported files. It uses
+SciPy for bilinear interpolation and compares predictions with the complete
+small image and a separate reconstruction. It checks file receipts and
+selected descriptors. Use the CLI for the full project and integrity checks.
+The pair ID is an opaque token from inspection. No computed geometry or
+window membership is supplied by the library.
+
+The run on library `5fadb904ebc06dcbef89e5dc7a0abad4aeb9345d` passed
+both 16-case comparisons, 15 CLI experiments, 53 Python tests and three
+evaluation tests. Compiled SHA-256 was
+`17e22e8224621efe37b2a3028c553c62c8d37e05677247fdc55308a9666dfbda`.
+
+| Selection | Included native positions | Observed result |
+| --- | ---: | --- |
+| Generated A and B | 4 each | 704/44 and 708/44. Shifted B uses its own transform. |
+| Generated C | none attributed | MISSING_ALIGNMENT on stderr, empty stdout |
+| Axis swap and clipped polygon | 13 | 2,053 and 127 |
+| No SPC | 4 | Both bins total 748. A keV request fails. |
+| A with bilinear spacing | 4 | 748 and matching mean overlap denominators |
+| Bruker 16, 30, 50 and P45 | 16 each | 1,345, 330,596, 6,070 and 458 |
+| Bruker over16bit | 2 | 29,675,809. Clipped to a 4 × 3 field. |
+| TEM, Hitachi and EDX/EBSD | 13, 60,630 and 8,680 positions missing | MISSING_SPATIAL_COUNTS. Only the independent aggregate is available for spectroscopy. |
+| Allende 69-G | 313 | 94,393 with 24,298 and 1,368 in the two windows. Registration remains unverified. |
+
+The original Bruker map records have explicit X positions. A dense reference
+can fill absent cells with zeros. The separate occupancy check walks each
+record before using a hypermap and rejects the three incomplete acquisitions.
+We do not substitute the aggregate, including when some or all bins agree.

@@ -5,12 +5,29 @@ import type { Catalog } from '../catalog/types.js';
 export const smoke = 'verified-measurements-smoke';
 export const full = 'verified-measurements';
 
+export const registeredSmoke = 'registered-measurements-smoke';
+export const registeredFull = 'registered-measurements';
+
+const budgets = {
+  [smoke]: { expected: 8, paths: 105, members: 2 * 1024 ** 2, downloads: 0 },
+  [full]: { expected: 29, paths: 105, members: 768 * 1024 ** 2, downloads: 512 * 1024 ** 2 },
+  [registeredSmoke]: { expected: 3, paths: 12, members: 32768, downloads: 0 },
+  // Count shared ZIP transport once per member for a conservative upper bound.
+  [registeredFull]: {
+    expected: 16,
+    paths: 33,
+    members: 1640 * 1024 ** 2,
+    downloads: 1440 * 1024 ** 2,
+  },
+};
+
 // A collection change needs a review of its network, privacy and storage budgets.
-export function measurementCases(catalog: Catalog, name: typeof smoke | typeof full) {
+export function measurementCases(catalog: Catalog, name: keyof typeof budgets) {
   const definition = catalog.collections.find((item) => item.id === name);
-  const expected = name === smoke ? 8 : 29;
+  const budget = budgets[name];
+  const { expected } = budget;
   assert(definition && !definition.selectors.length && !definition.exclusions.length);
-  assert.equal(definition.networkPolicy, name === smoke ? 'offline' : 'optional');
+  assert.equal(definition.networkPolicy, budget.downloads ? 'optional' : 'offline');
   const cases = selectCollection(catalog, name);
   assert.equal(definition.caseIds.length, expected);
   assert.equal(cases.length, expected);
@@ -29,13 +46,13 @@ export function measurementCases(catalog: Catalog, name: typeof smoke | typeof f
         assert.equal(rights.redistribution, 'allowed');
         continue;
       }
-      assert.equal(name, full, 'Smoke cases must be self-contained');
+      assert(budget.downloads, 'Smoke cases must be self-contained');
       assert(asset.resolvedUrl?.startsWith('https://') && !asset.mirrors?.length);
       downloads += asset.archive?.bytes ?? asset.bytes;
     }
   }
-  assert(paths <= 105 && members <= (name === smoke ? 2 : 768) * 1024 ** 2);
-  assert(downloads <= 512 * 1024 ** 2);
+  assert(paths <= budget.paths && members <= budget.members);
+  assert(downloads <= budget.downloads);
   return cases;
 }
 
