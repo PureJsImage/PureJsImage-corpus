@@ -1182,14 +1182,16 @@ arguments, the exercise ID and its staged `work` folder. Use the library's
 and grades. Run the scorer outside the participant folder. It checks the
 unmodified SHA-256 pins before using the [control definitions](../oracles/registered_inputs.py)
 and the [NumPy calculation](../oracles/registered_measurements.py). The three
-EDAX controls are available in the catalog. The partial BCF uses the same
-input pin as the earlier `eds-a` trial.
+EDAX controls are available in the catalog. For A and B, use the
+[GSF field edges and sample centers](measurement-checks.md#gsf-coordinates)
+from each input. The partial BCF uses the same input pin as the earlier
+`eds-a` trial.
 
 | Task | Source | Expected outcome |
 | --- | --- | --- |
 | `pair-a` | A | Four reflected centers. Native sums 704 and 44. |
 | `pair-b` | B | Shifted physical origin and its own supplied transform. Sums 708 and 44. |
-| `pair-swap` | A | Supplied quarter turn and a closed asymmetric polygon. |
+| `pair-swap` | A | Supplied quarter turn and a closed polygon in image pixel coordinates. Sums 2,053 and 127. |
 | `pair-c` | C | `MISSING_ALIGNMENT` |
 | `pair-bins` | A without SPC | Both bins, 748 counts. |
 | `pair-energy` | A without SPC | `MISSING_ENERGY_CALIBRATION` |

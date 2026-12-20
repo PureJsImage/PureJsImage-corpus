@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "scientific/edax/control-a",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "Registered microscope control A",
   "description": "Generated 10 × 8 GSF field, 5 × 4 two-channel SPD, SPC and IPR.",
   "domain": "scientific",
@@ -69,15 +69,15 @@
       "storage": "generated",
       "sourceId": "purejsimage-corpus-generated",
       "mediaType": "application/octet-stream",
-      "bytes": 428,
-      "sha256": "cccd45daefaf516c4a3d6557e41dd858b7c8d0eb67324859eeb3c20544f5cb06",
+      "bytes": 436,
+      "sha256": "08af7f9fec71bed18c7f3c3367c71c6a994e7db3a82eed4f2223c481ac09f2bf",
       "sourcePath": "recipes/generated/scientific-edax-control-a.json"
     }
   ],
   "provenance": {
     "sourceId": "purejsimage-corpus-generated",
     "originalUrl": "https://github.com/PureJsImage/PureJsImage-corpus",
-    "resolvedAt": "2026-12-20T02:35:00.000Z",
+    "resolvedAt": "2026-12-20T13:46:16.000Z",
     "method": "generated"
   },
   "rights": {
@@ -231,7 +231,7 @@
     "metadata": {},
     "resourceLimits": {
       "timeoutMs": 10000,
-      "maxInputBytes": 5688,
+      "maxInputBytes": 5696,
       "maxDecodedPixels": 17,
       "maxFrames": 3,
       "maxHeapMiB": 512

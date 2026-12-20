@@ -83735,7 +83735,7 @@
     {
       "schemaVersion": 1,
       "id": "scientific/edax/control-a",
-      "caseRevision": 1,
+      "caseRevision": 2,
       "title": "Registered microscope control A",
       "description": "Generated 10 × 8 GSF field, 5 × 4 two-channel SPD, SPC and IPR.",
       "domain": "scientific",
@@ -83815,15 +83815,15 @@
           "storage": "generated",
           "sourceId": "purejsimage-corpus-generated",
           "mediaType": "application/octet-stream",
-          "bytes": 428,
-          "sha256": "cccd45daefaf516c4a3d6557e41dd858b7c8d0eb67324859eeb3c20544f5cb06",
+          "bytes": 436,
+          "sha256": "08af7f9fec71bed18c7f3c3367c71c6a994e7db3a82eed4f2223c481ac09f2bf",
           "sourcePath": "recipes/generated/scientific-edax-control-a.json"
         }
       ],
       "provenance": {
         "sourceId": "purejsimage-corpus-generated",
         "originalUrl": "https://github.com/PureJsImage/PureJsImage-corpus",
-        "resolvedAt": "2026-12-20T02:35:00.000Z",
+        "resolvedAt": "2026-12-20T13:46:16.000Z",
         "method": "generated"
       },
       "rights": {
@@ -84010,7 +84010,7 @@
         "metadata": {},
         "resourceLimits": {
           "timeoutMs": 10000,
-          "maxInputBytes": 5688,
+          "maxInputBytes": 5696,
           "maxDecodedPixels": 17,
           "maxFrames": 3,
           "maxHeapMiB": 512
@@ -84044,7 +84044,7 @@
     {
       "schemaVersion": 1,
       "id": "scientific/edax/control-b",
-      "caseRevision": 1,
+      "caseRevision": 2,
       "title": "Registered microscope control B",
       "description": "Generated 10 × 8 GSF field, 5 × 4 two-channel SPD, SPC and IPR.",
       "domain": "scientific",
@@ -84124,15 +84124,15 @@
           "storage": "generated",
           "sourceId": "purejsimage-corpus-generated",
           "mediaType": "application/octet-stream",
-          "bytes": 428,
-          "sha256": "a7efceeaeaf640f54e5a76e2d38c0bb06f1b43922875bb810b711ef2f08bde75",
+          "bytes": 436,
+          "sha256": "9b872b87f378ced8be351bebd6f0aa0defa4fe31f0d4622fe7a96f218f554a9b",
           "sourcePath": "recipes/generated/scientific-edax-control-b.json"
         }
       ],
       "provenance": {
         "sourceId": "purejsimage-corpus-generated",
         "originalUrl": "https://github.com/PureJsImage/PureJsImage-corpus",
-        "resolvedAt": "2026-12-20T02:35:00.000Z",
+        "resolvedAt": "2026-12-20T13:46:16.000Z",
         "method": "generated"
       },
       "rights": {
@@ -84319,7 +84319,7 @@
         "metadata": {},
         "resourceLimits": {
           "timeoutMs": 10000,
-          "maxInputBytes": 5688,
+          "maxInputBytes": 5696,
           "maxDecodedPixels": 17,
           "maxFrames": 3,
           "maxHeapMiB": 512
@@ -84360,7 +84360,7 @@
     {
       "schemaVersion": 1,
       "id": "scientific/edax/control-c",
-      "caseRevision": 1,
+      "caseRevision": 2,
       "title": "Registered microscope control C",
       "description": "Generated 10 × 8 GSF field, 5 × 4 two-channel SPD, SPC and IPR.",
       "domain": "scientific",
@@ -84440,15 +84440,15 @@
           "storage": "generated",
           "sourceId": "purejsimage-corpus-generated",
           "mediaType": "application/octet-stream",
-          "bytes": 428,
-          "sha256": "82b0021f13553d9d4a11224831dc31759ecff6fcd6217949dc110615bb51c189",
+          "bytes": 436,
+          "sha256": "971efa35f4f233cc3d79340d96c24f0e0427bb6c69fbd6f742897d6395507afc",
           "sourcePath": "recipes/generated/scientific-edax-control-c.json"
         }
       ],
       "provenance": {
         "sourceId": "purejsimage-corpus-generated",
         "originalUrl": "https://github.com/PureJsImage/PureJsImage-corpus",
-        "resolvedAt": "2026-12-20T02:35:00.000Z",
+        "resolvedAt": "2026-12-20T13:46:16.000Z",
         "method": "generated"
       },
       "rights": {
@@ -84635,7 +84635,7 @@
         "metadata": {},
         "resourceLimits": {
           "timeoutMs": 10000,
-          "maxInputBytes": 5688,
+          "maxInputBytes": 5696,
           "maxDecodedPixels": 17,
           "maxFrames": 3,
           "maxHeapMiB": 512

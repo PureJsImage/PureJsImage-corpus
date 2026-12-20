@@ -11,11 +11,12 @@ export function registeredFixture(variant: unknown): GeneratedFile[] {
     'Gwyddion Simple Field 1.0',
     'XRes = 10',
     'YRes = 8',
-    'XReal = 10',
-    'YReal = 8',
-    `XOffset = ${shift + 0.5}`,
-    'YOffset = 0.5',
-    'XYUnits = um',
+    // GSF offsets locate the field edges. Write the 1 µm sample pitch in metres.
+    'XReal = 1e-5',
+    'YReal = 8e-6',
+    `XOffset = ${shift ? '1.5e-6' : '5e-7'}`,
+    'YOffset = 5e-7',
+    'XYUnits = m',
     '',
   ].join('\n');
   const start = header.length + 4 - (header.length % 4);

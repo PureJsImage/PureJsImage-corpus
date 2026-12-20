@@ -141,7 +141,7 @@ Use a local sibling build. Keep the original pinned workflow on its own
 transparent CC0 writers for a GSF field, an SPD map, an SPC spectrum
 and IPR spacing. The full set adds five real acquisitions and reuses all
 eight original BCFs. It contains 16 logical cases, 33 paths, 31 distinct
-blobs and 49 numerical regions. The new vendored bytes total 16,536.
+blobs and 49 numerical regions. The new vendored bytes total 16,560.
 The optional sync can fetch 1,274,812,939 transport bytes after reuse.
 Allow several GB for working files. No instrument bytes are vendored.
 
@@ -171,15 +171,56 @@ The usual limit and maximum transport remain 128 MiB. Both transport and
 member have exact sizes and hashes. A server that ignores the Kindisch
 range request is rejected before materializing the 15.8 GB archive.
 
+### GSF coordinates
+
+The [GSF specification](https://gwyddion.net/documentation/user-guide-en/gsf.html)
+requires unprefixed units. Revision 2 of controls A, B and C stores the
+same 80 float32 samples per image and expresses all lengths in metres.
+The [Gwyddion 2.67 importer](https://gwyddion.net/download/2.67/)
+in `modules/file/gsffile.c` copies the file offsets to the field.
+The XYZ exporter in `modules/file/xyzexport.c` adds a half step when
+locating each sample. This agrees with Gwyddion’s
+[pixel coordinate conversions](https://gwyddion.net/documentation/libgwyprocess/GwyDataField.php#gwy-data-field-jtor).
+For column `j`, use `XOffset + (j + 0.5) × XReal / XRes`. The same rule
+applies to rows. An omitted offset is zero.
+
+For an independent check, we read A, B, C and the 3 × 2 GSF with
+Gwyddion 2.67 and [snpl’s GSF reader](https://github.com/shntrnkgw/snpl/blob/c4678df6deed6d89fd16ae17f5719a01b6fea8df/src/snpl/afm.py#L129-L139).
+Across all 246 samples, every value agreed exactly with the Python
+reference and every coordinate differed by less than 3.4 × 10⁻²¹ m.
+
+The [reference](../oracles/registered_inputs.py) reads the decimal header
+values before converting to sample centers. A and C start at the field
+edge (0.5, 0.5) µm and their first center is (1, 1) µm. B shifts both
+the X edge and the first X center by 1 µm. The shared physical rectangle
+is [2.5, 6.5) µm on each axis. A and B select native detector positions
+7, 8, 12 and 13 using their own transforms. C has no alignment evidence.
+
+For a sensitive check on A, use [2, 5.25) × [2, 6) µm. The reflected
+detector columns 3 and 2 land at 3.5 and 5.5 µm. Only column 3 qualifies.
+Positions 8 and 13 give [131, 9] and [231, 14], totaling 362 and 23.
+Treating the raw offsets as centers would have included both columns
+and returned 704 and 44. Run the [regression](../oracles/test_registered_measurements.py)
+with `.cache/oracles/bin/python -B -m unittest discover -s oracles -p test_registered_measurements.py`.
+
+The CLI can still verify an embedded revision 1 subset from its saved
+samples and mask. This does not confirm the physical alignment. Replaying
+against the old files with the corrected reader fails the calibration
+check. The revision 2 files have different digests and pair IDs. Inspect
+the new pair and create a new plan to rerun the measurement.
+
 ### Numerical criteria
 
 The replay receives original inputs, chosen landmarks, directed test
 transforms, ROI definitions, requested windows and predictor parameters.
 These are stipulated inputs. A reported fit, inverse, bounds, pixel list,
 mask or channel selection cannot supply a reference. Compute the fit with
-NumPy least squares. Compare coordinates, scale, residuals and RMS within
-1e-9 absolute detector pixels or stated axis units. Snap reference values
-within 1e-12 of exact integers for the rational controls. For resampled
+NumPy least squares. Allow 1e-9 absolute error in detector coordinates,
+transform coefficients, residuals and RMS. Compare linear origins and
+steps to within 1e-9 times the absolute reference step. Round rational
+control vertices within 1e-12 pixel of an integer before computing bounds.
+Count native centers inside the ROI but outside the image separately
+from candidates outside the ROI. For resampled
 float32 intensities allow 1e-5 absolute plus 1e-6 relative error to cover
 rounding. Require exact shapes, indices, masks, validity, labels, native
 identity, integer bins, counts, window inclusion and overlap denominators.
@@ -209,22 +250,24 @@ both source identities and the pair ID from the pinned resources and
 reader identities. No computed geometry or window membership is supplied
 by the library. Use the CLI to check the full project and its integrity.
 
-The local run on library `13226d4a1f28fa7118c7467afcbf00fb988f8748`
-and corpus `bb2a81f1ee63ef75029d081ce6a50bc541bce2d6` passed the three
-offline and 16 full cases in both implementations, 15 full CLI experiments,
-60 Python tests and four evaluation tests. The earlier eight offline and
-29 full cases also passed in both implementations. Compiled library SHA-256
-was `29097070f30bc4e57f49f97721ee06fb365077eb53cef3c4de534ba93f08be98`.
-The [hosted comparison](../.github/workflows/measurements.yml) pins this
-[implementation](https://github.com/PureJsImage/PureJsImage/commit/13226d4a1f28fa7118c7467afcbf00fb988f8748)
+The [measurement workflow](../.github/workflows/measurements.yml) pins
+[PureJsImage 87484ecb](https://github.com/PureJsImage/PureJsImage/commit/87484ecbb94283c62320bfefcd0ae1347201e626)
 from [PureJsImage #107](https://github.com/PureJsImage/PureJsImage/pull/107).
-Later checklist edits keep the same compiled library. The registered
-comparisons remain opt-in.
+The compiled library SHA-256 is
+`c737ac3c0e9a1116be0a967426a641cc072b634d0c64a7c367e131072607ba0d`.
+Later checklist edits keep the same compiled library.
+
+On that revision, the library and Python each passed the three offline
+and 16 full registered cases. The CLI passed six offline and 15 full
+experiments, including the expected refusals. The original eight offline
+and 29 full cases passed in both implementations. All 63 Python tests
+and four companion evaluation tests passed. The PR workflow runs the
+original eight cases. The registered comparisons remain opt-in.
 
 We independently replayed A from the installed CLI, Chromium, Firefox,
-WebKit and the local Science app. All ten files matched. For 69-G, the
-three offline browser exports also matched the CLI and passed the
-independent check. Physical registration is unverified.
+WebKit and the local Science app. All ten files matched. For 69-G, an earlier
+run on the original files matched the CLI in all three browsers and passed
+the independent check. Physical registration is unverified.
 
 For a second offline browser check, use the first two windows from
 `experiment("30", 30)` in [registered_inputs.py](../oracles/registered_inputs.py).
@@ -330,7 +373,7 @@ generated pairs and 14 external cases. Count the two Oxford encodings of 187-11_
 to obtain 13 distinct external inputs, comprising 12 acquisition groups
 plus a detector mask. This counts distinct recorded inputs. Specimen
 independence is unknown. Distinct vendored bytes grew from 2,948,503 to
-2,965,039. No original instrument data entered Git. The CLI experiments
+2,965,063. No original instrument data entered Git. The CLI experiments
 check four refused registrations and one additional refused keV operation.
 
 ### Compare the complete cached catalog
@@ -342,7 +385,7 @@ npm run report:purejsimage -- --library ../PureJsImage --offline --jobs 2 --outp
 .cache/oracles/bin/python -B oracles/regions.py
 ```
 
-The local build above passed 729 of 730. The existing
+The earlier library build `13226d4a` passed 729 of 730 before the GSF correction. The existing
 `geo/gsc/gsc-fakegsc-gsc` remained unsupported. No comparisons failed,
 timed out, crashed or lacked an input. The two-worker comparison with
 library `4f75bb68f216b7e728dcd71269fc5f3e9a863c26` used the same

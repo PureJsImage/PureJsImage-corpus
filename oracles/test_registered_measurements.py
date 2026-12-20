@@ -6,10 +6,10 @@ import unittest
 import numpy as np
 
 from microanalysis import axis
-from registered_inputs import Input, ROOT, acquisition, experiment, polygon
+from registered_inputs import Input, ROOT, acquisition, experiment, gsf, polygon
 from score_registered_outcome import (IncorrectRefusal, IncorrectValues, InputChanged, InvalidFormat,
                                       reference, score)
-from registered_measurements import (check_footprint, check_patches, check_sources, coefficients,
+from registered_measurements import (check_axis, check_footprint, check_patches, check_sources, coefficients,
                                      contains, inventory, native_region, read_json, same, slices)
 
 
@@ -17,7 +17,7 @@ class RegisteredMeasurements(unittest.TestCase):
     def setUp(self):
         y, x = np.indices((4, 5))
         self.case = Input("A", {}, {}, np.dstack((100*y+10*x+1, 1+x+5*y)), [],
-                          np.zeros((8, 10)), [axis("x", 10, 1, "um", .5), axis("y", 8, 1, "um", .5)])
+                          np.zeros((8, 10)), [axis("x", 10, 1e-6, "m", 1e-6), axis("y", 8, 1e-6, "m", 1e-6)])
         self.request = self.case.request
         self.roi = self.request["recipe"]["roi"]
         self.matrix = coefficients(self.request["alignment"])
@@ -42,20 +42,58 @@ class RegisteredMeasurements(unittest.TestCase):
         self.assertFalse(np.array_equal(right, left))
 
     def test_descending_origin_and_partial_overlap(self):
-        self.case.image_axes[1] = axis("y", 8, -2, "um", 15)
-        self.roi["geometry"].update(y=4, height=8)
+        self.case.image_axes[1] = axis("y", 8, -2e-6, "m", 15e-6)
+        self.roi["geometry"].update(y=4e-6, height=8e-6)
         _, indices, _, _ = native_region(self.case, self.roi, self.matrix)
         np.testing.assert_array_equal(indices, [7, 8, 12, 13])
-        self.roi["geometry"].update(y=12, height=8)
+        self.roi["geometry"].update(y=12e-6, height=8e-6)
         region, indices, _, _ = native_region(self.case, self.roi, self.matrix)
         self.assertTrue(region["clipped"])
         np.testing.assert_array_equal(indices, [2, 3])
 
+    def test_image_clipping_can_occur_entirely_inside_the_detector(self):
+        roi = dict(coordinateSpace="pixel", geometry=dict(kind="rectangle", x=-2, y=0, width=10, height=4))
+        matrix = np.array([[.5, 0, 1], [0, .5, 0], [0, 0, 1]])
+        region, indices, mask, _ = native_region(self.case, roi, matrix)
+        # Detector column zero maps to image x = -1, inside the ROI but outside the image.
+        self.assertTrue(region["clipped"])
+        self.assertEqual((region["outsideOverlap"], region["outsideRoi"]), (2, 0))
+        np.testing.assert_array_equal(indices, [1, 2, 3, 4, 6, 7, 8, 9])
+        np.testing.assert_array_equal(mask, [[0, 1, 1, 1, 1]]*2)
+
+    def test_gsf_negative_and_default_offsets_on_a_nanometre_grid(self):
+        with TemporaryDirectory() as root:
+            path = Path(root)/"small.gsf"
+            header = (b"Gwyddion Simple Field 1.0\nXRes = 3\nYRes = 2\nXReal = 3e-9\nYReal = 4e-9\n"
+                      b"XOffset = -2e-9\nXYUnits = m\n")
+            path.write_bytes(header + bytes(4-len(header)%4) + bytes(6*4))
+            _, (x, y) = gsf(path)
+            header = b"Gwyddion Simple Field 1.0\nXRes = 3\nYRes = 2\nYOffset = -1\n"
+            path.write_bytes(header + bytes(4-len(header)%4) + bytes(6*4))
+            _, (_, unitless) = gsf(path)
+        self.assertEqual(unitless, axis("y", 2, .5, None, -.75))
+        self.assertEqual(x, axis("x", 3, 1e-9, "m", -1.5e-9))
+        self.assertEqual(y, axis("y", 2, 2e-9, "m", 1e-9))
+        saved = dict(id="x", length=3, kind="space", unit="m",
+                     coordinates=dict(type="linear", origin=-1.5e-9, step=1e-9),
+                     calibration=dict(kind="derived", resourceId="image",
+                                      locator="gsf:header:XReal,XRes,XOffset,XYUnits"))
+        check_axis(saved, x, "gsf")
+        saved["coordinates"]["origin"] = -2e-9
+        with self.assertRaisesRegex(AssertionError, "origin/step"):
+            check_axis(saved, x, "gsf")
+
     def test_swapped_axes_boundary_and_odd_overlap(self):
         req = experiment("swap", 10)
+        self.assertEqual(req["recipe"]["roi"]["coordinateSpace"], "pixel")
         region, _, _, counts = native_region(self.case, req["recipe"]["roi"], coefficients(req["alignment"]))
         self.assertTrue(region["clipped"])
         np.testing.assert_array_equal(counts.sum(axis=0), [2053, 127])
+        # A second polygon in metres has center 11 exactly on the sloping edge.
+        self.roi["geometry"] = polygon((1e-6, 1e-6), (9e-6, 1e-6), (7e-6, 5e-6), (1e-6, 7e-6))
+        _, ids, _, counts = native_region(self.case, self.roi, coefficients(req["alignment"]))
+        np.testing.assert_array_equal(ids, [1, 2, 3, 6, 7, 8, 11, 12, 13, 17, 18])
+        np.testing.assert_array_equal(counts.sum(axis=0), [1741, 109])
         shape = polygon((1, 1), (5, 1), (1, 5))
         np.testing.assert_array_equal(contains(shape, np.array([1, 3, 4]), np.array([1, 3, 3])),
                                       [True, True, False])
@@ -136,6 +174,17 @@ class RegisteredOutcomes(unittest.TestCase):
         self.expected = reference(acquisition("A", self.folder))
         self.out.write_text(json.dumps(self.expected))
 
+    def test_fractional_rectangle_uses_gsf_edges(self):
+        case = acquisition("A", self.folder)
+        req = case.request
+        roi = req["recipe"]["roi"]
+        roi["geometry"].update(x=2e-6, y=2e-6, width=3.25e-6, height=4e-6)
+        _, indices, _, counts = native_region(case, roi, coefficients(req["alignment"]))
+        # Reflected detector columns 3 and 2 map to 3.5 and 5.5 µm. Only 3.5 is below 5.25.
+        np.testing.assert_array_equal(indices, [8, 13])
+        np.testing.assert_array_equal(counts, [[131, 9], [231, 14]])
+        np.testing.assert_array_equal(counts.sum(axis=0), [362, 23])
+
     def test_source_assignments_axis_order_and_sample_type(self):
         case = acquisition("A", self.folder)
 
@@ -159,12 +208,12 @@ class RegisteredOutcomes(unittest.TestCase):
             return dict(id=key, kind="spectral" if key == "energy" else "space", length=n, unit=unit,
                         calibration=calibration, coordinates=dict(type="linear", origin=start, step=step))
 
-        image = [linear("x", 10, "um", .5, 1, "image", "gsf:header:XReal,XRes,XOffset,XYUnits"),
-                 linear("y", 8, "um", .5, 1, "image", "gsf:header:YReal,YRes,YOffset,XYUnits")]
+        image = [linear("x", 10, "m", 1e-6, 1e-6, "image", "gsf:header:XReal,XRes,XOffset,XYUnits"),
+                 linear("y", 8, "m", 1e-6, 1e-6, "image", "gsf:header:YReal,YRes,YOffset,XYUnits")]
         detector = [linear("energy", 2, "keV", 1, .5, "spectrum", "SPC/startEnergy,evPerChan"),
                     linear("x", 5, "µm", 0, 2, "parameters", "IPR/mppX"),
                     linear("y", 4, "µm", 0, 2, "parameters", "IPR/mppY")]
-        pair = "5fbb217fc60bfa9c6cb74695f4e5777ac808432fb561a76572098cf8d5d8967a"
+        pair = "11302024e6fca1c3e0e61a2b48fb896f1187dcc1f086b3158afe77a96b286e6a"
         job = dict(image=plane("surface", "gsf", "float32", ["image"], image),
                    detector=plane("map", "edax", "uint16", ["detector", "parameters", "spectrum"], detector),
                    request=dict(alignment=dict(pairId=pair)))

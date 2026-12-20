@@ -136,28 +136,37 @@ def native_region(case, roi, matrix):
             same(a["unit"], roi["units"][i], "physical unit")
             physical[i, i] = a["step"]
             physical[i, 2] = a["origin"] - .5*a["step"]
-    vertices = (matrix @ np.linalg.inv(physical) @
-                np.column_stack([corners, np.ones(len(corners))]).T)[:2].T
+    image_corners = np.linalg.solve(physical, np.column_stack([corners, np.ones(len(corners))]).T)
+    # The metre-valued control edges are exact decimal multiples of the pitch.
+    # Remove roundoff before rounding outwards. Membership still uses the original ROI.
+    if roi["coordinateSpace"] == "physical":
+        nearest = np.rint(image_corners)
+        image_corners = np.where(np.abs(nearest-image_corners) < 1e-12, nearest, image_corners)
+    vertices = (matrix @ image_corners)[:2].T
     h, w, _ = case.detector.shape
     start = np.floor(vertices.min(axis=0)).astype(int)
     stop = np.ceil(vertices.max(axis=0)).astype(int)
-    x0, y0 = np.maximum(start, 0)
-    x1, y1 = np.minimum(stop, (w, h))
+    (x0, y0), (x1, y1) = np.clip([start, stop], 0, (w, h))
     bounds = dict(x=int(x0), y=int(y0), width=int(x1-x0), height=int(y1-y0))
-    clipped = bool(np.any(start < 0) or np.any(stop > (w, h)))
+    source = image_corners[:2].T
+    clipped = bool(np.any(start < 0) or np.any(stop > (w, h))
+                   or np.any(source < 0) or np.any(source > case.image.shape[::-1]))
     # Enumerate the full small detector grid independently of the candidate bounds.
     yy, xx = np.indices((h, w))
     homogeneous = np.stack((xx.ravel()+.5, yy.ravel()+.5, np.ones(h*w)))
     raw = np.linalg.solve(matrix, homogeneous)
     valid = (raw[0] >= 0) & (raw[0] < case.image.shape[1]) & (raw[1] >= 0) & (raw[1] < case.image.shape[0])
     a, b, _ = physical @ raw
-    chosen = (valid & contains(geom, a, b)).reshape(h, w)
+    inside = contains(geom, a, b)
+    outside_overlap = int(np.count_nonzero(inside & ~valid))
+    chosen = (valid & inside).reshape(h, w)
     indices = np.flatnonzero(chosen)
     mask = chosen[y0:y1, x0:x1].astype("uint8")
     same(int(mask.sum()), len(indices), "conservative bounds")
     values = case.detector[chosen].astype(">u4")
     return (dict(vertices=[dict(x=x, y=y) for x, y in vertices], selected=len(indices),
-                 bounds=bounds, clipped=clipped), indices, mask, values)
+                 bounds=bounds, clipped=clipped, outsideOverlap=outside_overlap,
+                 outsideRoi=mask.size-len(indices)-outside_overlap), indices, mask, values)
 
 
 def calibration_source(reader, key):
@@ -181,8 +190,10 @@ def check_axis(axis, expected, reader):
     coords = axis["coordinates"]
     same(coords["type"], expected.get("coordinateType", "index"), axis["id"]+" coordinates")
     if "step" in expected:
-        close([coords["origin"], coords["step"]], [expected["origin"], expected["step"]],
-              axis["id"]+" origin/step")
+        np.testing.assert_allclose([coords["origin"], coords["step"]],
+                                   [expected["origin"], expected["step"]],
+                                   rtol=0, atol=abs(expected["step"])*1e-9,
+                                   err_msg=axis["id"]+" origin/step")
         cal = axis["calibration"]
         same((cal["kind"], cal["resourceId"], cal["locator"]), calibration_source(reader, axis["id"]),
              axis["id"]+" calibration source")
@@ -287,6 +298,7 @@ def check_patches(folder, case, grid, saved):
     spacing = grid["spacing"]
     dx, dy = spacing["x"], spacing["y"]
     if spacing["unit"] != "pixel":
+        same([a["unit"] for a in case.image_axes], [spacing["unit"]]*2, "patch spacing units")
         dx /= abs(case.image_axes[0]["step"])
         dy /= abs(case.image_axes[1]["step"])
     extent = grid.get("extent", dict(x=0, y=0, width=case.image.shape[1], height=case.image.shape[0]))
@@ -417,7 +429,7 @@ def verify(folder, case):
     check_fit(job["alignment"], req["alignment"], matrix)
     check_footprint(case, matrix, job["alignment"]["footprint"])
     region, ids, mask, samples = native_region(case, req["recipe"]["roi"], matrix)
-    for field in ("bounds", "selected", "clipped"):
+    for field in ("bounds", "selected", "clipped", "outsideOverlap"):
         same(job["region"][field], region[field], field)
     close(points(job["region"]["vertices"]), points(region["vertices"]), "detector vertices")
     spectrum = samples.sum(axis=0, dtype=np.uint64)
@@ -435,7 +447,9 @@ def verify(folder, case):
     summary = dict(schemaVersion=1, operation="registered-spectrum", unit="counts", channels=len(spectrum),
                    total=int(spectrum.sum()), included=len(ids), bounds=region["bounds"], windows=sums,
                    status="partial" if region["clipped"] else "complete", invalid=0, missingCoverage=0,
-                   outsideRoi=mask.size-len(ids), physicalAlignment="unverified", subset=True, patches=patches)
+                   outsideRoi=region["outsideRoi"], physicalAlignment="unverified", subset=True, patches=patches)
+    if region["outsideOverlap"]:
+        summary["outsideOverlap"] = region["outsideOverlap"]
     same(read_json(folder/"summary.json"), summary, "result summary")
 
     def check_file(filename, record):

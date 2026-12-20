@@ -1,5 +1,6 @@
 """Acquisition and experiment choices. No library output is used as numerical truth."""
 from dataclasses import dataclass
+from decimal import Decimal
 import hashlib
 import json
 from pathlib import Path
@@ -73,18 +74,20 @@ def experiment(name, width):
         recipe["windows"] = [window("low", "keV", 1.595, 1.895), window("high", "keV", 6.195, 6.595)]
         grid.update(size=[24, 24], halo=2, overlap=[5, 5], extent=dict(x=510, y=259, width=41, height=27))
     else:
-        roi.update(coordinateSpace="physical", units=["um", "um"])
+        if name != "swap":
+            roi.update(coordinateSpace="physical", units=["m", "m"],
+                       geometry=dict(kind="rectangle", x=2.5e-6, y=2.5e-6, width=4e-6, height=4e-6))
         if name == "B":
             req["alignment"] = supplied([-.5, 0, 4.5, 0, .5, 0], "Generated B, origin shifted by 1 um")
         elif name == "swap":
-            req["alignment"] = supplied([0, -.5, 4, .5, 0, 0], "Quarter turn about the field")
             roi.update(geometry=polygon((1, 1), (9, 1), (7, 5), (1, 7)))
+            req["alignment"] = supplied([0, -.5, 4, .5, 0, 0], "Quarter turn about the field")
         elif name != "C":
             req["alignment"] = landmarks([(0, 0, 5, 0), (10, 0, 0, 0), (0, 8, 5, 4),
                                            (10, 8, 0, 4), (2, 2, 4, 1)], "affine", True, 1)
         if name == "mean":
             grid.update(overlap=[1, 1], sampling="bilinear", layout="CHW", policy="mean",
-                        spacing=dict(x=1.3, y=1.25, unit="um"))
+                        spacing=dict(x=1.3e-6, y=1.25e-6, unit="m"))
         else:
             grid.update(threshold=128)
         if name == "uncalibrated":
@@ -116,8 +119,14 @@ def gsf(path):
     fields = dict(s.split(" = ") for s in header.decode("ascii").splitlines()[1:])
     w, h = int(fields["XRes"]), int(fields["YRes"])
     image = np.frombuffer(raw, offset=(len(header)//4+1)*4, dtype="<f4").reshape(h, w)
-    axes = [axis(a.lower(), n, float(fields[a+"Real"])/n, fields["XYUnits"], fields[a+"Offset"])
-            for a, n in (("X", w), ("Y", h))]
+    # Gwyddion 2.67 gsffile.c imports edge offsets. xyzexport.c writes each
+    # sample at offset + (index + 0.5) * pitch. Keep the header decimals exact
+    # until the conversion to the descriptor's first sample center.
+    axes = []
+    for key, n in (("X", w), ("Y", h)):
+        pitch = Decimal(fields.get(key+"Real", "1")) / n
+        edge = Decimal(fields.get(key+"Offset", "0"))
+        axes.append(axis(key.lower(), n, pitch, fields.get("XYUnits"), edge + pitch/2))
     return image, axes
 
 
