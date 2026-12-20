@@ -209,10 +209,32 @@ both source identities and the pair ID from the pinned resources and
 reader identities. No computed geometry or window membership is supplied
 by the library. Use the CLI to check the full project and its integrity.
 
-The run on library `5fadb904ebc06dcbef89e5dc7a0abad4aeb9345d` passed
-both 16-case comparisons, 15 CLI experiments, 53 Python tests and three
-evaluation tests. Compiled SHA-256 was
-`17e22e8224621efe37b2a3028c553c62c8d37e05677247fdc55308a9666dfbda`.
+The local run on library `806825de4414d66977a5be8e9e486ba64c6b1183`
+and corpus `b97d4c931618f922cbfa85b65f6927804d1e058a` passed the three
+offline and 16 full cases in both implementations, 15 full CLI experiments,
+60 Python tests and four evaluation tests. The earlier eight offline and
+29 full cases also passed in both implementations. Compiled library SHA-256
+was `0f45e576b96ae19fde23b756094b313e0cffc833e8ea6ccaf0fba73b27e777c6`.
+The hosted pin still points to the previous public revision. Wait until
+the library branch is pushed and checked before changing it.
+
+We independently replayed A from the installed CLI, Chromium, Firefox,
+WebKit and the local Science app. All ten files matched. For 69-G, the
+three offline browser exports also matched the CLI and passed the
+independent check. Physical registration is unverified.
+
+For a second offline browser check, use the first two windows from
+`experiment("30", 30)` in [registered_inputs.py](../oracles/registered_inputs.py).
+The editor accepts two windows. Keep the same test reflection and rectangle.
+Independent reconstruction found 16 spectra, 330,596 total counts and
+48,899 and 10,823 in the overlapping windows. All eight files agreed
+across the three engines and the installed CLI. The ordinary corpus gate
+still checks all three windows.
+
+Node 22.21.1 and 26.15.0 passed `npm run check` and deterministic
+regeneration. The offline 0.17.0 check reproduced the recorded 42 passes
+and three Geo ENVI int16 failures (BIL, BIP and BSQ). The new build
+passes all three.
 
 | Selection | Included native positions | Observed result |
 | --- | ---: | --- |
@@ -307,6 +329,26 @@ plus a detector mask. This counts distinct recorded inputs. Specimen
 independence is unknown. Distinct vendored bytes grew from 2,948,503 to
 2,965,039. No original instrument data entered Git. The CLI experiments
 check four refused registrations and one additional refused keV operation.
+
+### Compare the complete cached catalog
+
+After syncing the inputs, run these commands in the corpus checkout.
+
+```sh
+npm run report:purejsimage -- --library ../PureJsImage --offline --jobs 2 --output .cache/all
+.cache/oracles/bin/python -B oracles/regions.py
+```
+
+The local build above passed 729 of 730. The existing
+`geo/gsc/gsc-fakegsc-gsc` remained unsupported. No comparisons failed,
+timed out, crashed or lacked an input. The two-worker comparison with
+library `4f75bb68f216b7e728dcd71269fc5f3e9a863c26` used the same
+execution settings. Its compiled SHA-256 was
+`50be133655836c4421e8d92894fea1f2bad88f87ce41e78ff24b75fc333e1a2f`.
+Every one of the original 713 records matched, including 362 output
+hashes. We compared records by case ID, excluding only elapsed time and
+worker peak RSS. All 17 new cases passed. The Python run independently
+checked all 453 scientific and 125 geo measurements with replay recipes.
 
 From the built sibling library, exercise the [paired task pack](ORACLES.md#paired-microscope-and-eds-exercises)
 with `PUREJSIMAGE_EVAL_CORPUS=../PureJsImage-corpus node_modules/.bin/vitest run tests/measurement-eval.test.ts`.
