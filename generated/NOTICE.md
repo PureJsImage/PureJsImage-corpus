@@ -384,10 +384,14 @@ Evidence: https://github.com/cljdevitre/Kamaehu_evo_2025/tree/7670d1cb18bff325fb
 
 Attribution:
 
+- cljdevitre/Kamaehu_evo_2025 contributors
 - cljdevitre/Kamaehu_evo_2025 contributors, kamaehu.h5oina
 
 Cases:
 
+- scientific/ebsd-text/kam-187-11-121
+- scientific/h5oina/kam-186-9-101
+- scientific/h5oina/kam-187-11-121
 - scientific/h5oina/kamaehu-h5oina
 
 ## Asset redistribution rights unconfirmed
@@ -1009,6 +1013,21 @@ Cases:
 - scientific/zspy/zspy-signal1d-10x100-model-zspy
 - scientific/zspy/zspy-signal2d-20x10x10-ragged-markers-unicode-zspy
 - scientific/zspy/zspy-signal2d-20x10x10-ragged-markers-zspy
+
+## Asset redistribution rights unconfirmed
+
+Evidence: https://github.com/hyperspy/rosettasciio/tree/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/
+
+Attribution:
+
+- RosettaSciIO test data contributors
+
+Cases:
+
+- scientific/mib/quad-24
+- scientific/mib/single-trigger
+- scientific/tia-emi/diffraction-preview
+- scientific/tia-ser/descending-spectrum
 
 ## Asset redistribution rights unconfirmed
 
@@ -1840,6 +1859,7 @@ Evidence: https://www.silx.org/pub/
 
 Attribution:
 
+- FabIO and pyFAI detector test images contributors
 - FabIO and pyFAI detector test images contributors, 200Hz_0.1dpf_1_master.h5
 - FabIO and pyFAI detector test images contributors, F2K_Seb_Lyso0675.edf
 - FabIO and pyFAI detector test images contributors, Fe3O4_023_101.mar2560
@@ -1885,6 +1905,7 @@ Cases:
 - scientific/edf/sucrose-1s-0000-edf
 - scientific/eiger/200hz-0-1dpf-1-master-h5
 - scientific/fit2d-mask/fit2d-click-msk
+- scientific/fit2d-mask/pilatus-1m
 - scientific/fit2d/fit2d-2-f2d
 - scientific/fit2d/fit2d-f2d
 - scientific/ge-detector/ge-image-1frame-intact-header-ge

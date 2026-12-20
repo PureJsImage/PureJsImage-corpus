@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/tia-ser/descending-spectrum",
+  "caseRevision": 1,
+  "title": "TIA descending spectrum raster",
+  "description": "The 25 spectra are identically zero. The calibration and position tags are the useful observations.",
+  "domain": "scientific",
+  "format": {
+    "family": "tia-ser",
+    "extensions": ["ser"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "calibration.linear",
+      "discipline.diffraction",
+      "format.tia-ser",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.tia-ser"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "16x16-spectrum_image_5x5x4000-not_square_1.ser",
+    "requiredPaths": ["16x16-spectrum_image_5x5x4000-not_square_1.ser"]
+  },
+  "assets": [
+    {
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "rosettasciio",
+      "path": "16x16-spectrum_image_5x5x4000-not_square_1.ser",
+      "mediaType": "application/octet-stream",
+      "bytes": 401776,
+      "sha256": "6d90a6a3ac1fc015b5d16bac564f7849874d32d928e1fc21a5140845c0d5f2f5",
+      "sourcePath": "tia/new/16x16-spectrum_image_5x5x4000-not_square_1.ser",
+      "resolvedUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/tia/new/16x16-spectrum_image_5x5x4000-not_square_1.ser"
+    }
+  ],
+  "provenance": {
+    "sourceId": "rosettasciio",
+    "originalUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/tia/new/16x16-spectrum_image_5x5x4000-not_square_1.ser",
+    "resolvedAt": "2026-12-20T02:51:00.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Asset redistribution rights unconfirmed",
+    "evidenceUrl": "https://github.com/hyperspy/rosettasciio/tree/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/",
+    "attribution": "RosettaSciIO test data contributors",
+    "redistribution": "unknown"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "unknown",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Nonmedical scientific instrument files. Keep originals and embedded identifiers external."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "rosettasciio",
+        "version": "0.16.0",
+        "result": "success",
+        "operation": "acquisition_variants.py"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "spectra",
+          "axes": [
+            {
+              "id": "x",
+              "length": 5,
+              "coordinateType": "linear",
+              "origin": -3.735974149839966e-9,
+              "step": 1.985914203270287e-9,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 5,
+              "coordinateType": "linear",
+              "origin": 7.000375725331568e-9,
+              "step": -4.258193731308559e-9,
+              "unit": "m"
+            },
+            {
+              "id": "energy",
+              "length": 4000,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 5.0,
+              "unit": "eV"
+            }
+          ],
+          "sampleType": "uint32",
+          "values": [
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+          ],
+          "selection": {
+            "displayAxes": ["energy", "x"],
+            "x": 120,
+            "y": 1,
+            "width": 16,
+            "height": 3,
+            "fixedIndices": [
+              {
+                "axisId": "y",
+                "index": 3
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "spectra",
+          "axes": [
+            {
+              "id": "x",
+              "length": 5,
+              "coordinateType": "linear",
+              "origin": -3.735974149839966e-9,
+              "step": 1.985914203270287e-9,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 5,
+              "coordinateType": "linear",
+              "origin": 7.000375725331568e-9,
+              "step": -4.258193731308559e-9,
+              "unit": "m"
+            },
+            {
+              "id": "energy",
+              "length": 4000,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 5.0,
+              "unit": "eV"
+            }
+          ],
+          "sampleType": "uint32",
+          "values": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 1,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": [
+              {
+                "axisId": "energy",
+                "index": 22
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 15000,
+      "maxInputBytes": 401776,
+      "maxDecodedPixels": 63,
+      "maxFrames": 2,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "calibration.linear",
+      "discipline.diffraction",
+      "format.tia-ser",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.tia-ser"
+    ],
+    "selectionReason": "Check signed Y spacing, unequal X and Y steps and per-record positions in a spectral grid.",
+    "priority": "high"
+  },
+  "notes": [
+    "See oracles/acquisition_variants.py for the independent reference. All paths are required to repeat this comparison."
+  ]
+}

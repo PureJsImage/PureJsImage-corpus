@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "totalCases": 721,
+  "totalCases": 729,
   "families": 189,
   "research": {
-    "cases": 643,
+    "cases": 651,
     "families": 170
   },
   "uniqueStorage": {
@@ -12,20 +12,20 @@
       "bytes": 2965039
     },
     "externalMembers": {
-      "objects": 916,
-      "bytes": 14308335069
+      "objects": 927,
+      "bytes": 14358198301
     },
     "externalDownloads": {
-      "objects": 885,
-      "bytes": 13628451747
+      "objects": 894,
+      "bytes": 13677271626
     }
   },
   "numerical": {
-    "cases": 643,
+    "cases": 651,
     "families": 170,
-    "regions": 965,
+    "regions": 983,
     "series": 69,
-    "calibrated": 171,
+    "calibrated": 184,
     "transforms": 288,
     "masks": 260,
     "reductions": 15,
@@ -39,7 +39,7 @@
       "astronomy": 31,
       "cameras": 6,
       "chemistry": 7,
-      "diffraction": 31,
+      "diffraction": 39,
       "earth": 14,
       "geo": 115,
       "medical": 21,
@@ -50,12 +50,12 @@
       "weather": 22
     },
     "comparison": {
-      "regions": 643,
+      "regions": 651,
       "structural": 78
     },
     "numericalEvidence": {
       "published": 75,
-      "replay": 569
+      "replay": 577
     },
     "numericalCasesByFamily": {
       "afni": 2,
@@ -83,7 +83,7 @@
       "dsn6": 2,
       "dted": 2,
       "dv": 2,
-      "ebsd-text": 1,
+      "ebsd-text": 2,
       "ebsp": 1,
       "edax": 7,
       "edf": 12,
@@ -98,7 +98,7 @@
       "esri-ascii-grid": 7,
       "evt3": 1,
       "fit2d": 2,
-      "fit2d-mask": 1,
+      "fit2d-mask": 2,
       "fits": 20,
       "flir": 1,
       "frt": 2,
@@ -115,7 +115,7 @@
       "gtx": 1,
       "gwy": 3,
       "gxf": 2,
-      "h5oina": 1,
+      "h5oina": 3,
       "hamamatsu-img": 5,
       "hdf5": 11,
       "hfa": 5,
@@ -147,7 +147,7 @@
       "metropro": 2,
       "mgh": 2,
       "mi": 1,
-      "mib": 1,
+      "mib": 3,
       "micro-manager": 1,
       "minc1": 2,
       "minc2": 3,
@@ -212,8 +212,8 @@
       "srtm-hgt": 1,
       "surfer": 3,
       "terragen": 1,
-      "tia-emi": 1,
-      "tia-ser": 1,
+      "tia-emi": 2,
+      "tia-ser": 2,
       "trivista": 9,
       "tvips": 2,
       "usgsdem": 1,
@@ -257,7 +257,7 @@
       "dsn6": 2,
       "dted": 2,
       "dv": 2,
-      "ebsd-text": 1,
+      "ebsd-text": 2,
       "ebsp": 1,
       "edax": 7,
       "edf": 12,
@@ -272,7 +272,7 @@
       "esri-ascii-grid": 7,
       "evt3": 1,
       "fit2d": 2,
-      "fit2d-mask": 1,
+      "fit2d-mask": 2,
       "fits": 20,
       "flir": 1,
       "frt": 2,
@@ -290,7 +290,7 @@
       "gtx": 1,
       "gwy": 3,
       "gxf": 2,
-      "h5oina": 1,
+      "h5oina": 3,
       "hamamatsu-img": 5,
       "hdf5": 11,
       "heic": 4,
@@ -327,7 +327,7 @@
       "metropro": 2,
       "mgh": 2,
       "mi": 1,
-      "mib": 1,
+      "mib": 3,
       "micro-manager": 1,
       "minc1": 2,
       "minc2": 3,
@@ -401,8 +401,8 @@
       "surfer": 3,
       "terragen": 1,
       "tga": 1,
-      "tia-emi": 1,
-      "tia-ser": 1,
+      "tia-emi": 2,
+      "tia-ser": 2,
       "tiff": 10,
       "trivista": 9,
       "tvips": 2,
@@ -422,23 +422,23 @@
     },
     "dialect": {
       "stac-offset-applied": 1,
-      "unspecified": 720
+      "unspecified": 728
     },
     "layoutType": {
       "archive": 2,
-      "companion-set": 65,
+      "companion-set": 68,
       "directory-tree": 18,
-      "single-file": 636
+      "single-file": 641
     },
     "classification": {
       "invalid": 14,
       "nonconformant": 1,
-      "valid": 706
+      "valid": 714
     },
     "certification": {
       "generator-reviewed": 26,
       "multi-oracle": 6,
-      "single-oracle": 637,
+      "single-oracle": 645,
       "uncertified": 52
     },
     "bitDepth": {
@@ -491,15 +491,15 @@
     "tiling": {},
     "pyramids": {},
     "companionFiles": {
-      "no": 656,
-      "yes": 65
+      "no": 661,
+      "yes": 68
     },
     "directoryTrees": {
-      "no": 703,
+      "no": 711,
       "yes": 18
     },
     "httpRange": {
-      "no": 721
+      "no": 729
     },
     "pureJsImageRegistration": {
       "afni": 2,
@@ -519,7 +519,7 @@
       "digital-surf": 12,
       "dsn6": 2,
       "dv": 2,
-      "ebsd-text": 1,
+      "ebsd-text": 2,
       "ebsp": 1,
       "edax": 7,
       "edf": 12,
@@ -540,7 +540,7 @@
       "grib2": 16,
       "gsf": 1,
       "gwy": 3,
-      "h5oina": 1,
+      "h5oina": 3,
       "hdf5": 11,
       "heic": 4,
       "hspy": 9,
@@ -563,7 +563,7 @@
       "meta-image": 3,
       "metropro": 2,
       "mgh": 2,
-      "mib": 1,
+      "mib": 3,
       "micro-manager": 1,
       "minc2": 3,
       "mirax": 2,
@@ -613,8 +613,8 @@
       "spe": 2,
       "srtm-hgt": 2,
       "tga": 1,
-      "tia-emi": 1,
-      "tia-ser": 1,
+      "tia-emi": 2,
+      "tia-ser": 2,
       "tiff": 10,
       "velox-emd": 8,
       "ventana": 1,

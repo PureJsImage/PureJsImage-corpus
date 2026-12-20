@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/mib/quad-24",
+  "caseRevision": 1,
+  "title": "Merlin quad 24-bit counters",
+  "description": "One 512 × 512 detector frame combines four chips. Select a nonuniform block and verify the flip against raw bytes.",
+  "domain": "scientific",
+  "format": {
+    "family": "mib",
+    "extensions": ["hdr", "mib"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "companion-files",
+      "discipline.diffraction",
+      "format.mib",
+      "layout.companion-set",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.mib"
+    ]
+  },
+  "layout": {
+    "kind": "companion-set",
+    "entrypoint": "Quad_1_Frame_CounterDepth_24_Rows_256.mib",
+    "requiredPaths": [
+      "Quad_1_Frame_CounterDepth_24_Rows_256.hdr",
+      "Quad_1_Frame_CounterDepth_24_Rows_256.mib"
+    ]
+  },
+  "assets": [
+    {
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "rosettasciio",
+      "path": "Quad_1_Frame_CounterDepth_24_Rows_256.mib",
+      "mediaType": "application/octet-stream",
+      "bytes": 1049344,
+      "sha256": "cff0b4853155fba1e1e0350dfc6070dc034f616a4f7b5e996ab28f2c9b6fa1e6",
+      "archive": {
+        "kind": "zip",
+        "member": "Quad_1_Frame_CounterDepth_24_Rows_256.mib",
+        "bytes": 337635,
+        "sha256": "38cc7f4f580502c591e4b83c25e15b2e50cdc7e678881698dcd9b17ff5096048"
+      },
+      "sourcePath": "quantumdetector/Merlin_Single_Quad.zip",
+      "resolvedUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/quantumdetector/Merlin_Single_Quad.zip"
+    },
+    {
+      "role": "sidecar",
+      "storage": "external",
+      "sourceId": "rosettasciio",
+      "path": "Quad_1_Frame_CounterDepth_24_Rows_256.hdr",
+      "mediaType": "application/octet-stream",
+      "bytes": 2048,
+      "sha256": "9050271c0c8f4ffd4e852732f27b8a79d416ae37de3b2468a0276b887c55ac50",
+      "archive": {
+        "kind": "zip",
+        "member": "Quad_1_Frame_CounterDepth_24_Rows_256.hdr",
+        "bytes": 337635,
+        "sha256": "38cc7f4f580502c591e4b83c25e15b2e50cdc7e678881698dcd9b17ff5096048"
+      },
+      "sourcePath": "quantumdetector/Merlin_Single_Quad.zip",
+      "resolvedUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/quantumdetector/Merlin_Single_Quad.zip"
+    }
+  ],
+  "provenance": {
+    "sourceId": "rosettasciio",
+    "originalUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/quantumdetector/Merlin_Single_Quad.zip",
+    "resolvedAt": "2026-12-20T02:51:00.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Asset redistribution rights unconfirmed",
+    "evidenceUrl": "https://github.com/hyperspy/rosettasciio/tree/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/",
+    "attribution": "RosettaSciIO test data contributors",
+    "redistribution": "unknown"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "unknown",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Nonmedical scientific instrument files. Keep originals and embedded identifiers external."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "rosettasciio",
+        "version": "0.16.0",
+        "result": "success",
+        "operation": "acquisition_variants.py"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "axes": [
+            {
+              "id": "kx",
+              "length": 512
+            },
+            {
+              "id": "ky",
+              "length": 512
+            },
+            {
+              "id": "frame",
+              "length": 1
+            }
+          ],
+          "sampleType": "uint32",
+          "selection": {
+            "displayAxes": ["kx", "ky"],
+            "fixedIndices": [
+              {
+                "axisId": "frame",
+                "index": 0
+              }
+            ],
+            "x": 345,
+            "y": 322,
+            "width": 5,
+            "height": 3
+          },
+          "dataset": "diffraction",
+          "values": [0, 0, 0, 0, 0, 0, 0, 4095, 1939, 0, 0, 0, 0, 0, 0]
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 15000,
+      "maxInputBytes": 1051392,
+      "maxDecodedPixels": 15,
+      "maxFrames": 1,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "companion-files",
+      "discipline.diffraction",
+      "format.mib",
+      "layout.companion-set",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.mib"
+    ],
+    "selectionReason": "Exercise big-endian U32 storage and a 768-byte frame header.",
+    "priority": "high"
+  },
+  "notes": [
+    "See oracles/acquisition_variants.py for the independent reference. All paths are required to repeat this comparison."
+  ]
+}

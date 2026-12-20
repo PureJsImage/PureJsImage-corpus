@@ -25,7 +25,11 @@ file's size and SHA-256 on the asset and the upstream transport's size, SHA-256
 and kind in `asset.archive`. The resolved URL and all mirrors serve the transport.
 For ZIP add `member` with its exact safe relative path. Gzip and bzip2 select
 one stream. Bound both input and output to 128 MiB for streamed ZIP, 32 MiB for gzip and 256 MiB
-for bzip2. Keep compressed files intact when the reader opens them directly.
+for bzip2. For an explicitly reviewed ZIP member over 128 MiB set
+`archive.largeMember` to true. This allows at most 256 MiB of output
+and keeps the 128 MiB transport cap. For example, the two EDAX SPD maps
+expand to 204,801,068 and 256,001,068 bytes.
+Keep compressed files intact when the reader opens them directly.
 See the [preservation policy](PRESERVATION.md) before considering any mirror.
 
 For a large remote ZIP, a complete local record can be the transport.

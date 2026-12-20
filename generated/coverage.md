@@ -1,6 +1,6 @@
 # Corpus coverage
 
-Total cases: 721
+Total cases: 729
 
 ## discipline
 
@@ -10,7 +10,7 @@ Total cases: 721
 | astronomy | 31 |
 | cameras | 6 |
 | chemistry | 7 |
-| diffraction | 31 |
+| diffraction | 39 |
 | earth | 14 |
 | geo | 115 |
 | medical | 21 |
@@ -24,7 +24,7 @@ Total cases: 721
 
 | Value | Cases |
 | --- | ---: |
-| regions | 643 |
+| regions | 651 |
 | structural | 78 |
 
 ## numericalEvidence
@@ -32,7 +32,7 @@ Total cases: 721
 | Value | Cases |
 | --- | ---: |
 | published | 75 |
-| replay | 569 |
+| replay | 577 |
 
 ## numericalCasesByFamily
 
@@ -63,7 +63,7 @@ Total cases: 721
 | dsn6 | 2 |
 | dted | 2 |
 | dv | 2 |
-| ebsd-text | 1 |
+| ebsd-text | 2 |
 | ebsp | 1 |
 | edax | 7 |
 | edf | 12 |
@@ -78,7 +78,7 @@ Total cases: 721
 | esri-ascii-grid | 7 |
 | evt3 | 1 |
 | fit2d | 2 |
-| fit2d-mask | 1 |
+| fit2d-mask | 2 |
 | fits | 20 |
 | flir | 1 |
 | frt | 2 |
@@ -95,7 +95,7 @@ Total cases: 721
 | gtx | 1 |
 | gwy | 3 |
 | gxf | 2 |
-| h5oina | 1 |
+| h5oina | 3 |
 | hamamatsu-img | 5 |
 | hdf5 | 11 |
 | hfa | 5 |
@@ -127,7 +127,7 @@ Total cases: 721
 | metropro | 2 |
 | mgh | 2 |
 | mi | 1 |
-| mib | 1 |
+| mib | 3 |
 | micro-manager | 1 |
 | minc1 | 2 |
 | minc2 | 3 |
@@ -192,8 +192,8 @@ Total cases: 721
 | srtm-hgt | 1 |
 | surfer | 3 |
 | terragen | 1 |
-| tia-emi | 1 |
-| tia-ser | 1 |
+| tia-emi | 2 |
+| tia-ser | 2 |
 | trivista | 9 |
 | tvips | 2 |
 | usgsdem | 1 |
@@ -240,7 +240,7 @@ Total cases: 721
 | dsn6 | 2 |
 | dted | 2 |
 | dv | 2 |
-| ebsd-text | 1 |
+| ebsd-text | 2 |
 | ebsp | 1 |
 | edax | 7 |
 | edf | 12 |
@@ -255,7 +255,7 @@ Total cases: 721
 | esri-ascii-grid | 7 |
 | evt3 | 1 |
 | fit2d | 2 |
-| fit2d-mask | 1 |
+| fit2d-mask | 2 |
 | fits | 20 |
 | flir | 1 |
 | frt | 2 |
@@ -273,7 +273,7 @@ Total cases: 721
 | gtx | 1 |
 | gwy | 3 |
 | gxf | 2 |
-| h5oina | 1 |
+| h5oina | 3 |
 | hamamatsu-img | 5 |
 | hdf5 | 11 |
 | heic | 4 |
@@ -310,7 +310,7 @@ Total cases: 721
 | metropro | 2 |
 | mgh | 2 |
 | mi | 1 |
-| mib | 1 |
+| mib | 3 |
 | micro-manager | 1 |
 | minc1 | 2 |
 | minc2 | 3 |
@@ -384,8 +384,8 @@ Total cases: 721
 | surfer | 3 |
 | terragen | 1 |
 | tga | 1 |
-| tia-emi | 1 |
-| tia-ser | 1 |
+| tia-emi | 2 |
+| tia-ser | 2 |
 | tiff | 10 |
 | trivista | 9 |
 | tvips | 2 |
@@ -408,16 +408,16 @@ Total cases: 721
 | Value | Cases |
 | --- | ---: |
 | stac-offset-applied | 1 |
-| unspecified | 720 |
+| unspecified | 728 |
 
 ## layoutType
 
 | Value | Cases |
 | --- | ---: |
 | archive | 2 |
-| companion-set | 65 |
+| companion-set | 68 |
 | directory-tree | 18 |
-| single-file | 636 |
+| single-file | 641 |
 
 ## classification
 
@@ -425,7 +425,7 @@ Total cases: 721
 | --- | ---: |
 | invalid | 14 |
 | nonconformant | 1 |
-| valid | 706 |
+| valid | 714 |
 
 ## certification
 
@@ -433,7 +433,7 @@ Total cases: 721
 | --- | ---: |
 | generator-reviewed | 26 |
 | multi-oracle | 6 |
-| single-oracle | 637 |
+| single-oracle | 645 |
 | uncertified | 52 |
 
 ## bitDepth
@@ -518,21 +518,21 @@ Total cases: 721
 
 | Value | Cases |
 | --- | ---: |
-| no | 656 |
-| yes | 65 |
+| no | 661 |
+| yes | 68 |
 
 ## directoryTrees
 
 | Value | Cases |
 | --- | ---: |
-| no | 703 |
+| no | 711 |
 | yes | 18 |
 
 ## httpRange
 
 | Value | Cases |
 | --- | ---: |
-| no | 721 |
+| no | 729 |
 
 ## pureJsImageRegistration
 
@@ -555,7 +555,7 @@ Total cases: 721
 | digital-surf | 12 |
 | dsn6 | 2 |
 | dv | 2 |
-| ebsd-text | 1 |
+| ebsd-text | 2 |
 | ebsp | 1 |
 | edax | 7 |
 | edf | 12 |
@@ -576,7 +576,7 @@ Total cases: 721
 | grib2 | 16 |
 | gsf | 1 |
 | gwy | 3 |
-| h5oina | 1 |
+| h5oina | 3 |
 | hdf5 | 11 |
 | heic | 4 |
 | hspy | 9 |
@@ -599,7 +599,7 @@ Total cases: 721
 | meta-image | 3 |
 | metropro | 2 |
 | mgh | 2 |
-| mib | 1 |
+| mib | 3 |
 | micro-manager | 1 |
 | minc2 | 3 |
 | mirax | 2 |
@@ -649,8 +649,8 @@ Total cases: 721
 | spe | 2 |
 | srtm-hgt | 2 |
 | tga | 1 |
-| tia-emi | 1 |
-| tia-ser | 1 |
+| tia-emi | 2 |
+| tia-ser | 2 |
 | tiff | 10 |
 | velox-emd | 8 |
 | ventana | 1 |

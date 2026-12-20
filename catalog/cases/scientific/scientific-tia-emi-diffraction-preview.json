@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/tia-emi/diffraction-preview",
+  "caseRevision": 1,
+  "title": "TIA reciprocal diffraction preview",
+  "description": "Five int32 images have separate SER element offsets. Compare the first and last with vertically normalized detector coordinates.",
+  "domain": "scientific",
+  "format": {
+    "family": "tia-emi",
+    "extensions": ["emi", "ser"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "calibration.linear",
+      "companion-files",
+      "discipline.diffraction",
+      "format.tia-emi",
+      "layout.companion-set",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.tia-emi"
+    ]
+  },
+  "layout": {
+    "kind": "companion-set",
+    "entrypoint": "128x128x5-diffraction_preview.emi",
+    "requiredPaths": ["128x128x5-diffraction_preview.emi", "128x128x5-diffraction_preview_1.ser"]
+  },
+  "assets": [
+    {
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "rosettasciio",
+      "path": "128x128x5-diffraction_preview.emi",
+      "mediaType": "application/octet-stream",
+      "bytes": 73605,
+      "sha256": "4e450eca753cc05af99333251c8b95637d926e81b38c4a89d79f936fa317c1dc",
+      "sourcePath": "tia/new/128x128x5-diffraction_preview.emi",
+      "resolvedUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/tia/new/128x128x5-diffraction_preview.emi"
+    },
+    {
+      "role": "sidecar",
+      "storage": "external",
+      "sourceId": "rosettasciio",
+      "path": "128x128x5-diffraction_preview_1.ser",
+      "mediaType": "application/octet-stream",
+      "bytes": 328122,
+      "sha256": "a605aae2e51ba2507e4c5e3af409677e4a178b1139016077c45d42646c224f27",
+      "sourcePath": "tia/new/128x128x5-diffraction_preview_1.ser",
+      "resolvedUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/tia/new/128x128x5-diffraction_preview_1.ser"
+    }
+  ],
+  "provenance": {
+    "sourceId": "rosettasciio",
+    "originalUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/tia/new/128x128x5-diffraction_preview.emi",
+    "resolvedAt": "2026-12-20T02:51:00.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Asset redistribution rights unconfirmed",
+    "evidenceUrl": "https://github.com/hyperspy/rosettasciio/tree/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/",
+    "attribution": "RosettaSciIO test data contributors",
+    "redistribution": "unknown"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "unknown",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Nonmedical scientific instrument files. Keep originals and embedded identifiers external."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "rosettasciio",
+        "version": "0.16.0",
+        "result": "success",
+        "operation": "acquisition_variants.py"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "ser-1/images",
+          "axes": [
+            {
+              "id": "element",
+              "length": 5
+            },
+            {
+              "id": "x",
+              "length": 128,
+              "coordinateType": "linear",
+              "origin": -2717704615.2139454,
+              "step": 42464134.612716675,
+              "unit": "1/m"
+            },
+            {
+              "id": "y",
+              "length": 128,
+              "coordinateType": "linear",
+              "origin": -2717704615.2139454,
+              "step": 42464134.612716675,
+              "unit": "1/m"
+            }
+          ],
+          "sampleType": "int32",
+          "values": [-61, 62, 0, 0, 0, 123, 0, 122, 122, 179, -121, -254, 63, 0, 189],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 60,
+            "y": 67,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": [
+              {
+                "axisId": "element",
+                "index": 0
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "ser-1/images",
+          "axes": [
+            {
+              "id": "element",
+              "length": 5
+            },
+            {
+              "id": "x",
+              "length": 128,
+              "coordinateType": "linear",
+              "origin": -2717704615.2139454,
+              "step": 42464134.612716675,
+              "unit": "1/m"
+            },
+            {
+              "id": "y",
+              "length": 128,
+              "coordinateType": "linear",
+              "origin": -2717704615.2139454,
+              "step": 42464134.612716675,
+              "unit": "1/m"
+            }
+          ],
+          "sampleType": "int32",
+          "values": [123, 123, -62, 0, 60, 185, 63, 61, 243, 60, 121, 63, 125, -60, 189],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 60,
+            "y": 67,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": [
+              {
+                "axisId": "element",
+                "index": 4
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 15000,
+      "maxInputBytes": 401727,
+      "maxDecodedPixels": 30,
+      "maxFrames": 2,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "calibration.linear",
+      "companion-files",
+      "discipline.diffraction",
+      "format.tia-emi",
+      "layout.companion-set",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.tia-emi"
+    ],
+    "selectionReason": "Read multiple frames and distinguish reciprocal length from real-space distance using the EMI.",
+    "priority": "high"
+  },
+  "notes": [
+    "See oracles/acquisition_variants.py for the independent reference. All paths are required to repeat this comparison."
+  ]
+}

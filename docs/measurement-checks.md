@@ -229,3 +229,64 @@ The original Bruker map records have explicit X positions. A dense reference
 can fill absent cells with zeros. The separate occupancy check walks each
 record before using a hypermap and rejects the three incomplete acquisitions.
 We do not substitute the aggregate, including when some or all bins agree.
+
+## Review of single-case families
+
+At the starting revision 45 of 131 scientific families had one case.
+We ranked the following ten by the consequence of an undetected coordinate
+or sample-type error. Eight new checks in six families passed both readers.
+
+| Rank | Family | Attempt and disposition |
+| ---: | --- | --- |
+| 1 | H5OINA | Two original Oxford 6.0 acquisitions from [Kāmāʻehuakanaloa](../catalog/sources/cljdevitre-kamaehu-evo-2025-7670d1c.json). Different 10 and 20 µm steps exposed padded allocator metadata. |
+| 2 | EBSD text | Original CTF from the same 187-11_121 scan as one H5OINA. Check phases and rotations alongside ANG. |
+| 3 | TIA SER | [RosettaSciIO](../catalog/sources/rosettasciio.json) descending Y, anisotropic sampling and per-element tags. The signal is all zero. Use it for coordinate checks only. |
+| 4 | TIA EMI | Five-frame diffraction SER. The EMI establishes reciprocal units. Verify first and last image and normalized row direction. |
+| 5 | MIB | Single-frame triggers with U08 and quad U32 counters. Verify orientation, trigger order and 384 versus 768 header bytes. |
+| 6 | Aperio SVS | The [OpenSlide Aperio index](https://openslide.cs.cmu.edu/download/openslide-testdata/Aperio/) timed out on both attempts. Use the cached CMU small region for tiled measurements. A second slide still needs source, privacy and license review. |
+| 7 | EMPAD | Three XMLs under `empad/` in the pinned RosettaSciIO registry. No matching original RAW bytes there. A header alone cannot check scan geometry. |
+| 8 | PTU | [PhasorPy](../catalog/sources/phasorpy-phasorpy-data-e3e5dcf.json) also lists the filtered derivative of the existing FLIM scan. No second independent acquisition in that set. |
+| 9 | ScanImage | The pinned [ScanImageTiffIO tree](../catalog/sources/rhayman-scanimagetiffio-54fe886.json) has only test_file1.tif. Seek different channel and frame layout. |
+| 10 | FIT2D mask | [FabIO](../catalog/sources/silx-detectors-20261217.json) Pilatus 1M. A 981-wide detector gap tests row padding and bit order. |
+
+```sh
+npm run corpus -- sync --collection acquisition-variants
+npm run corpus -- verify --offline --collection acquisition-variants
+.cache/oracles/bin/python -B oracles/regions.py --collection acquisition-variants
+.cache/oracles/bin/python -B oracles/acquisition_variants.py
+npm run report:purejsimage -- --library ../PureJsImage --offline --collection acquisition-variants --output .cache/variants
+```
+
+The two Oxford exports agree on all 25,704 positions, phase, bands, contrast
+and slope. Convert H5OINA float32 radians to degrees before comparing CTF
+angles to 0.0001 degree. Observed CTF and H5OINA error-code pairs were
+(0,1), (3,2) and (5,0). Preserve each original code. No universal conversion
+is inferred.
+
+On the TIA spectrum raster the RosettaSciIO axis offset uses the dimension
+header. The per-element XY tags give first center (−3.735974, 7.000376) nm
+and steps (1.985914, −4.258194) nm. The stored Y calibration refers to
+element 5. After accounting for that offset the header describes the edge.
+Use all 25 tags for center positions. On the diffraction preview RosettaSciIO
+reports a reciprocal step only when given the EMI. Read its SER payload
+with the paired EMI and compare to the raw row reversal.
+
+The 6-bit Merlin HDR has eight frames and one frame per trigger. The largest
+gap after frame four exceeds the others by 21 µs. RosettaSciIO uses timing
+to infer a 4 × 2 navigation shape. Check the raw trigger groups and all
+eight vertically flipped frames in acquisition order. Neither the filename
+nor the trigger grouping verifies a physical trajectory.
+
+## Change in coverage
+
+Relative to `4642ec24`, 713 logical cases became 729, 187 families became
+189, and 35 collections became 38. Scientific numerical cases rose from
+510 to 526. Locally replayable scientific recipes rose from 436 to 452
+after optional sync. Forty of 133 scientific families now have one case,
+including the new MLA pair. The 16 additions comprise three generated pairs
+and 13 external cases. Count the two Oxford encodings of 187-11_121 once
+to obtain 12 distinct external inputs, comprising 11 acquisition groups
+plus a detector mask. This counts distinct recorded inputs. Specimen
+independence is unknown. Distinct vendored bytes grew from 2,948,503 to
+2,965,039. No original instrument data entered Git. The CLI experiments
+check four refused registrations and one additional refused keV operation.

@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/mib/single-trigger",
+  "caseRevision": 1,
+  "title": "Merlin single-frame triggers",
+  "description": "Eight trigger groups have one frame each. The scan indices denote trigger grouping only. Timing can suggest a different physical scan.",
+  "domain": "scientific",
+  "format": {
+    "family": "mib",
+    "extensions": ["hdr", "mib"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "companion-files",
+      "discipline.diffraction",
+      "format.mib",
+      "layout.companion-set",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.mib"
+    ]
+  },
+  "layout": {
+    "kind": "companion-set",
+    "entrypoint": "001_4x2_6bit.mib",
+    "requiredPaths": ["001_4x2_6bit.hdr", "001_4x2_6bit.mib"]
+  },
+  "assets": [
+    {
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "rosettasciio",
+      "path": "001_4x2_6bit.mib",
+      "mediaType": "application/octet-stream",
+      "bytes": 527360,
+      "sha256": "fa5ab05f3909ba8f579cc908129450e593282ed6200cdf3ef69ac72203ab5fe7",
+      "archive": {
+        "kind": "zip",
+        "member": "001_4x2_6bit.mib",
+        "bytes": 329436,
+        "sha256": "bde0830c13d1885d822c1df81a26ef20169b84124c372cfa7f7709be0efe78af"
+      },
+      "sourcePath": "quantumdetector/Merlin_navigation4x2_ROI.zip",
+      "resolvedUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/quantumdetector/Merlin_navigation4x2_ROI.zip"
+    },
+    {
+      "role": "sidecar",
+      "storage": "external",
+      "sourceId": "rosettasciio",
+      "path": "001_4x2_6bit.hdr",
+      "mediaType": "application/octet-stream",
+      "bytes": 2048,
+      "sha256": "e4cd3ee4c216f04250953a362a9690ef9442f164535d333ebbdc7ec000234ef7",
+      "archive": {
+        "kind": "zip",
+        "member": "001_4x2_6bit.hdr",
+        "bytes": 329436,
+        "sha256": "bde0830c13d1885d822c1df81a26ef20169b84124c372cfa7f7709be0efe78af"
+      },
+      "sourcePath": "quantumdetector/Merlin_navigation4x2_ROI.zip",
+      "resolvedUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/quantumdetector/Merlin_navigation4x2_ROI.zip"
+    }
+  ],
+  "provenance": {
+    "sourceId": "rosettasciio",
+    "originalUrl": "https://raw.githubusercontent.com/hyperspy/rosettasciio/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/quantumdetector/Merlin_navigation4x2_ROI.zip",
+    "resolvedAt": "2026-12-20T02:51:00.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Asset redistribution rights unconfirmed",
+    "evidenceUrl": "https://github.com/hyperspy/rosettasciio/tree/bc254db14cd7d4d23169b11aeb622a0a7eac1fbe/rsciio/tests/data/",
+    "attribution": "RosettaSciIO test data contributors",
+    "redistribution": "unknown"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "unknown",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Nonmedical scientific instrument files. Keep originals and embedded identifiers external."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "rosettasciio",
+        "version": "0.16.0",
+        "result": "success",
+        "operation": "acquisition_variants.py"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "diffraction",
+          "axes": [
+            {
+              "id": "kx",
+              "length": 256
+            },
+            {
+              "id": "ky",
+              "length": 256
+            },
+            {
+              "id": "scanX",
+              "length": 1
+            },
+            {
+              "id": "scanY",
+              "length": 8
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [31, 37, 35, 27, 35, 34, 26, 36, 28, 26, 31, 32, 31, 16, 20],
+          "selection": {
+            "displayAxes": ["kx", "ky"],
+            "x": 71,
+            "y": 107,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": [
+              {
+                "axisId": "scanX",
+                "index": 0
+              },
+              {
+                "axisId": "scanY",
+                "index": 1
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "diffraction",
+          "axes": [
+            {
+              "id": "kx",
+              "length": 256
+            },
+            {
+              "id": "ky",
+              "length": 256
+            },
+            {
+              "id": "scanX",
+              "length": 1
+            },
+            {
+              "id": "scanY",
+              "length": 8
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [41, 41, 48, 29, 24, 44, 38, 39, 24, 29, 36, 37, 48, 29, 29],
+          "selection": {
+            "displayAxes": ["kx", "ky"],
+            "x": 71,
+            "y": 107,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": [
+              {
+                "axisId": "scanX",
+                "index": 0
+              },
+              {
+                "axisId": "scanY",
+                "index": 4
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "diffraction",
+          "axes": [
+            {
+              "id": "kx",
+              "length": 256
+            },
+            {
+              "id": "ky",
+              "length": 256
+            },
+            {
+              "id": "scanX",
+              "length": 1
+            },
+            {
+              "id": "scanY",
+              "length": 8
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [40, 33, 58, 54, 32, 35, 37, 34, 33, 23, 25, 18, 20, 13, 18],
+          "selection": {
+            "displayAxes": ["kx", "ky"],
+            "x": 71,
+            "y": 107,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": [
+              {
+                "axisId": "scanX",
+                "index": 0
+              },
+              {
+                "axisId": "scanY",
+                "index": 7
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 15000,
+      "maxInputBytes": 529408,
+      "maxDecodedPixels": 45,
+      "maxFrames": 3,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "companion-files",
+      "discipline.diffraction",
+      "format.mib",
+      "layout.companion-set",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.mib"
+    ],
+    "selectionReason": "Compare six-bit counters, frame order and vertical orientation without assuming a trajectory from the filename.",
+    "priority": "high"
+  },
+  "notes": [
+    "See oracles/acquisition_variants.py for the independent reference. All paths are required to repeat this comparison."
+  ]
+}
