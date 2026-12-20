@@ -209,12 +209,12 @@ both source identities and the pair ID from the pinned resources and
 reader identities. No computed geometry or window membership is supplied
 by the library. Use the CLI to check the full project and its integrity.
 
-The local run on library `806825de4414d66977a5be8e9e486ba64c6b1183`
-and corpus `b97d4c931618f922cbfa85b65f6927804d1e058a` passed the three
+The local run on library `13226d4a1f28fa7118c7467afcbf00fb988f8748`
+and corpus `bb2a81f1ee63ef75029d081ce6a50bc541bce2d6` passed the three
 offline and 16 full cases in both implementations, 15 full CLI experiments,
 60 Python tests and four evaluation tests. The earlier eight offline and
 29 full cases also passed in both implementations. Compiled library SHA-256
-was `0f45e576b96ae19fde23b756094b313e0cffc833e8ea6ccaf0fba73b27e777c6`.
+was `29097070f30bc4e57f49f97721ee06fb365077eb53cef3c4de534ba93f08be98`.
 The hosted pin still points to the previous public revision. Wait until
 the library branch is pushed and checked before changing it.
 
@@ -347,8 +347,10 @@ execution settings. Its compiled SHA-256 was
 `50be133655836c4421e8d92894fea1f2bad88f87ce41e78ff24b75fc333e1a2f`.
 Every one of the original 713 records matched, including 362 output
 hashes. We compared records by case ID, excluding only elapsed time and
-worker peak RSS. All 17 new cases passed. The Python run independently
-checked all 453 scientific and 125 geo measurements with replay recipes.
+worker peak RSS. All 17 new cases passed. Repeating the comparison after
+the empty-region fix preserved all 730 outcomes and outputs. The Python
+run independently checked all 453 scientific and 125 geo measurements
+with replay recipes.
 
 From the built sibling library, exercise the [paired task pack](ORACLES.md#paired-microscope-and-eds-exercises)
 with `PUREJSIMAGE_EVAL_CORPUS=../PureJsImage-corpus node_modules/.bin/vitest run tests/measurement-eval.test.ts`.
