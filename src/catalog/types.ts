@@ -59,7 +59,7 @@ export interface CaseAsset {
   archive?: { bytes: number; sha256: string } & (
     | { kind: 'gzip' }
     | { kind: 'bzip2' }
-    | { kind: 'zip'; member: string; range?: ZipMemberRange }
+    | { kind: 'zip'; member: string; range?: ZipMemberRange; largeMember?: true }
   );
 }
 

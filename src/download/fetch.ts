@@ -9,7 +9,7 @@ import { gunzipSync } from 'node:zlib';
 import { blobPath } from '../cache/paths.js';
 import type { CaseAsset, ZipMemberRange } from '../catalog/types.js';
 import { extractAllowedZip } from '../materialize/archive.js';
-import { validZipRange } from '../validation/semantic.js';
+import { validArchiveSizes, validZipRange } from '../validation/semantic.js';
 
 export interface DownloadOptions {
   cacheRoot: string;
@@ -195,10 +195,6 @@ async function fetchOnce(
   }
 }
 
-function archiveLimit(kind: 'gzip' | 'zip' | 'bzip2'): number {
-  return (kind === 'bzip2' ? 256 : kind === 'zip' ? 128 : 32) * 1024 * 1024;
-}
-
 // Large FabIO acquisitions use the system bzip2 command only during opt-in sync.
 async function decodeBzip2(source: string, path: string, limit: number): Promise<void> {
   const child = spawn('bzip2', ['-dc'], { stdio: ['pipe', 'pipe', 'ignore'], timeout: 120000 });
@@ -230,11 +226,7 @@ async function decodeBzip2(source: string, path: string, limit: number): Promise
 // archives can reach the extractor. Publish the member under its own cache lock.
 async function unpack(asset: CaseAsset, source: string, destination: string): Promise<void> {
   const archive = asset.archive;
-  if (
-    !archive ||
-    archive.bytes > archiveLimit(archive.kind) ||
-    asset.bytes > archiveLimit(archive.kind)
-  )
+  if (!archive || !validArchiveSizes(archive, asset.bytes))
     throw new Error('Archive exceeds extraction budget');
   const staging = await mkdtemp(`${destination}.tmp-`);
   try {
@@ -271,8 +263,7 @@ export async function fetchAsset(asset: CaseAsset, options: DownloadOptions): Pr
     const range = archive.kind === 'zip' ? archive.range : undefined;
     if (
       archive.sha256 === asset.sha256 ||
-      archive.bytes > archiveLimit(archive.kind) ||
-      asset.bytes > archiveLimit(archive.kind) ||
+      !validArchiveSizes(archive, asset.bytes) ||
       (range && !validZipRange(range, archive.bytes))
     )
       throw new Error('Invalid archive bounds or identity');

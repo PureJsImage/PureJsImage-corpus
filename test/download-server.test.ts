@@ -349,3 +349,29 @@ describe('range-selected ZIP transport', () => {
     },
   );
 });
+
+it('admits large streamed members only by opt-in and preserves the ZIP transport limit', async () => {
+  const cacheRoot = await mkdtemp(`${tmpdir()}/corpus-large-member-`);
+  cleanup.push(async () => rm(cacheRoot, { recursive: true }));
+  const archive = { kind: 'zip', member: 'map.spd', bytes: 8192, sha256: 'a'.repeat(64) } as const;
+  const asset: CaseAsset = {
+    path: archive.member,
+    role: 'primary',
+    sourceId: 'test',
+    storage: 'external',
+    bytes: 256 * 1024 * 1024,
+    sha256: 'b'.repeat(64),
+    archive,
+    resolvedUrl: 'https://example.org/map.zip',
+  };
+  const offline = { cacheRoot, offline: true };
+  await expect(fetchAsset(asset, offline)).rejects.toThrow('Invalid archive bounds');
+  const large = { ...archive, largeMember: true } as const;
+  await expect(fetchAsset({ ...asset, archive: large }, offline)).rejects.toThrow(/offline/i);
+  await expect(
+    fetchAsset({ ...asset, archive: large, bytes: asset.bytes + 1 }, offline),
+  ).rejects.toThrow('Invalid archive bounds');
+  await expect(
+    fetchAsset({ ...asset, archive: { ...large, bytes: 134217729 } }, offline),
+  ).rejects.toThrow('Invalid archive bounds');
+});
