@@ -13,7 +13,7 @@ permissions:
 
 env:
   # Set this to the reviewed library commit. See docs/measurement-checks.md.
-  COMPANION_REVISION: 87484ecbb94283c62320bfefcd0ae1347201e626
+  COMPANION_REVISION: 6d2f5420e309438f9fbaf61ecd9009bee4a7eab0
   ASTRO_TELEMETRY_DISABLED: '1'
 
 jobs:
@@ -85,15 +85,7 @@ jobs:
           PUREJSIMAGE_MEASUREMENT_EXPORTS: ${{ runner.temp }}/measurement-exports
         run: |
           mkdir "$PUREJSIMAGE_MEASUREMENT_EXPORTS"
-          (
-            cd ../library
-            npm run docs:build
-            # Two WebKit workers intermittently time out on the registered measurement page.
-            result=0
-            npm run test:measurement-site -- --project=chromium --project=firefox || result=$?
-            npm run test:measurement-site -- --project=webkit --workers=1 || result=$?
-            exit "$result"
-          )
+          (cd ../library && npm run docs:build && npm run test:measurement-site)
           fixtures="$GITHUB_WORKSPACE/library/tests/fixtures/scientific-containers"
           for browser in chromium firefox webkit; do
             out="$PUREJSIMAGE_MEASUREMENT_EXPORTS/$browser"

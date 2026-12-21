@@ -65,8 +65,7 @@ export PUREJSIMAGE_MEASUREMENT_EXPORTS=$(mktemp -d)
 (
   cd "$library"
   npm run docs:build
-  CI=true npm run test:measurement-site -- --project=chromium --project=firefox
-  CI=true npm run test:measurement-site -- --project=webkit --workers=1
+  CI=true npm run test:measurement-site
 )
 fixtures="$library/tests/fixtures/scientific-containers"
 for browser in chromium firefox webkit; do
@@ -76,10 +75,20 @@ for browser in chromium firefox webkit; do
 done
 ```
 
-WebKit runs with one worker. Two parallel workers intermittently timed
-out on the registered measurement page. Chromium and Firefox retain the
-default two workers. The workflow checks all three browsers with the
-same assertions and timeouts.
+All three engines use the normal two workers. In the earlier build, WebKit
+could send a pointer move at unchanged screen coordinates as the image
+scrolled under the pointer. That replaced the keyboard selection. The
+library now keeps it until the pointer actually moves. The coordinate
+assertions and timeouts still apply on desktop and mobile.
+
+The [workflow](../.github/workflows/measurements.yml) pins the reviewed
+library revision from [PureJsImage #112](https://github.com/PureJsImage/PureJsImage/pull/112).
+Its compiled tree has SHA-256
+`c85af5d85ba5ceb03dfb33d9d4a290086b873e19ecfced876346db7cb40b2889`.
+The local run used Chrome, Firefox and WebKit with two workers and no
+retries. All 108 tests passed, including the stationary pointer check.
+The six independent export checks passed. The previous pin ran 93 tests.
+The extra cases come from using the current library suite in the same job.
 
 The [Raman check](../oracles/verify_measurement.py) compares embedded
 samples, values and masks with the WDF. The [Leica check](../oracles/verify_ome_export.py)
@@ -260,12 +269,11 @@ both source identities and the pair ID from the pinned resources and
 reader identities. No computed geometry or window membership is supplied
 by the library. Use the CLI to check the full project and its integrity.
 
-The [measurement workflow](../.github/workflows/measurements.yml) pins
+The previous [measurement workflow](../.github/workflows/measurements.yml) used
 [PureJsImage 87484ecb](https://github.com/PureJsImage/PureJsImage/commit/87484ecbb94283c62320bfefcd0ae1347201e626)
 from [PureJsImage #107](https://github.com/PureJsImage/PureJsImage/pull/107).
-The compiled library SHA-256 is
+Its compiled library SHA-256 was
 `c737ac3c0e9a1116be0a967426a641cc072b634d0c64a7c367e131072607ba0d`.
-Later checklist edits keep the same compiled library.
 
 On that revision, the library and Python each passed the three offline
 and 16 full registered cases. The CLI passed six offline and 15 full

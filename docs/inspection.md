@@ -4,8 +4,9 @@ The [offline cases](../catalog/collections/inspection-smoke.json) work from
 this checkout alone. To check the inspection CLI, use the linked PureJsImage
 change or its unpacked npm archive. A version string alone cannot identify
 an unreleased build. Use the commits in the review and keep the generated
-reports in `.cache`. No CI job or pinned comparison needs this checkout of
-the library.
+reports in `.cache`. The [measurement workflow](../.github/workflows/measurements.yml)
+checks out the exact companion commit. Normal corpus checks work without
+a sibling library.
 
 ## Offline comparison
 
@@ -87,7 +88,7 @@ The Zenodo records license these data under [CC BY 4.0](https://creativecommons.
 | Padded microscopy data | [Thabault et al.](https://zenodo.org/records/20758452) identify mouse tissue. Use h5py to compare the active IMS image (1484 × 1491) inside 1536 × 2048 storage. Check a chunk boundary and the last pixels of this level and both smaller levels (742 × 745 and 371 × 372). One time, channel and Z plane. |
 | Two images of equal size | In [Messmer and Groos](https://zenodo.org/records/7692542), Pillow reads 11 FLIR segments. The FFF 101 directory points to little-endian detector codes. (414, 151) gives 2811 and (151, 414) gives 2873. Both images are 640 × 512. No temperature conversion. The ZIP digest covers one local record only. Keep the GPS data private. |
 | Unlabeled row direction | [Rankl](https://zenodo.org/records/60434) supplies two different MI scans and their previews. Scale the signed 32-bit grid and 16-bit capacitance sample by their individual ranges. After subtracting a Gaussian blur with sigma 8, only bottom-up order correlates above 0.999 with both author previews. SurfaceTopography 1.31 rejects the missing `xLength`. An exploratory copy with added geometry cannot establish a physical pitch. Keep lateral axes in pixels. |
-| Event wrap and display scaling | In [Wetzker](https://zenodo.org/records/7656540), decode [PicoHarp T3](https://github.com/PicoQuant/PicoQuant-Time-Tagged-File-Format-Demos/blob/master/doc/apx_tttrrecords.html) events line by line. The 512 × 512 frame has 81 ticks per pixel and 324 clock overflows. Check intensity (274 at 144, 81) and delay bin 10. The published TIFF correlates at 0.999526 but sums to 17,322,556 versus 13,993,988 detected events. Use it only for orientation. The CLI needs an explicit `--limits` JSON file containing `{"maxMetadataBytes":67108864}` for this PTU. |
+| Event wrap and display scaling | In [Wetzker](https://zenodo.org/records/7656540), decode [PicoHarp T3](https://github.com/PicoQuant/PicoQuant-Time-Tagged-File-Format-Demos/blob/master/doc/apx_tttrrecords.html) events line by line. The 512 × 512 frame has 81 ticks per pixel and 324 clock overflows. Check intensity (274 at 144, 81) and delay bin 10. The published TIFF correlates at 0.999526 but sums to 17,322,556 versus 13,993,988 detected events. Use it only for orientation. Opening this PTU takes 55,991,588 bytes across 56 reads. The inspector’s 64 MiB metadata allowance covers it. `purejsimage extract 2a_FLIM_single_image.ptu --dataset 0 --point 144,81` reads 238,516 more bytes and returns 274. |
 | Radar masks and offsets | For [NOAA KDMX](https://registry.opendata.aws/noaa-nexrad/) at 00:03:03 UTC on 21 May 2024, read the [message 31 tables](https://www.roc.noaa.gov/public-documents/icds/2620002W.pdf). Check the 52-byte version 3 volume block, the first 720 rays of reflectivity and zero masks. Gate 46 at ray 118 gives code 114 at 13,625 m and 193.23028564453125°. |
 | Opposite grid order | Check big-endian HGT and GTX nodes, masks and coordinates with NumPy and rasterio. [S03E037](../catalog/sources/srtmgl1-s03e037.json) starts in the north. The ESA mirror has a different ZIP size from the NASA catalog. Only the mirror is pinned. [EGM96](../catalog/sources/osgeo-egm96-b6593c9.json) starts in the south. The OSGeo download and pinned Git bytes agree. Count this public-domain model separately from acquisitions. |
 
@@ -151,6 +152,8 @@ The full local comparison passed 744 cases. The 56-byte GDAL
 `geo/gsc/gsc-fakegsc-gsc` sample still has no reader, as in the
 [earlier report](../expectations/purejsimage/c155168.json).
 There were no mismatches, timeouts, crashes or unavailable inputs.
-The replay used the local development build. The review records its exact
-commit and compiled digest. The routine offline smoke checks, measurement
-workflow pin and older reports stay independent of that build.
+The replay used [PureJsImage 949fb9f8](https://github.com/PureJsImage/PureJsImage/commit/949fb9f8ad3865e0b9560035482bc1ce932d6553).
+The [browser comparison](measurement-checks.md) pins the subsequent
+checklist update. The two builds have the same compiled digest and
+byte-for-byte identical npm archives. The offline smoke checks and
+published package baselines remain independent.
