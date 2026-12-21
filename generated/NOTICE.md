@@ -2176,6 +2176,18 @@ Cases:
 
 ## Creative Commons Attribution 4.0 International
 
+Evidence: https://zenodo.org/records/18155452
+
+Attribution:
+
+- Conrado R. M. Afonso, Jozef Veselý, Peter Minárik and Michal Knapek. Experimental data related to "Tailoring in-situ TiC-reinforced laser 3D printed β Ti–Nb alloy with graphite additions for biomedical implants" – Figures 8–10. Zenodo, v1 (2026). https://doi.org/10.5281/zenodo.18155452 (CC BY 4.0). Unmodified archive member with a shorter local name.
+
+Cases:
+
+- scientific/velox-emd/ti-haadf
+
+## Creative Commons Attribution 4.0 International
+
 Evidence: https://zenodo.org/records/20675391
 
 Attribution:

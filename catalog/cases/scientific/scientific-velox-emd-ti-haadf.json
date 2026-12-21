@@ -1,0 +1,451 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/velox-emd/ti-haadf",
+  "caseRevision": 1,
+  "title": "Ti–Nb HAADF image stack with a rectangular scan",
+  "description": "Stored image from the 180 kx HAADF-BF acquisition. Check unequal image dimensions and separate spatial and temporal indices.",
+  "domain": "scientific",
+  "format": {
+    "family": "velox-emd",
+    "extensions": ["emd"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "discipline.microscopy",
+      "format.velox-emd",
+      "frames.multiple",
+      "image.bit-depth.16",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.velox-emd"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "ti-haadf.emd",
+    "requiredPaths": ["ti-haadf.emd"]
+  },
+  "assets": [
+    {
+      "path": "ti-haadf.emd",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "afonso-velox-18155452",
+      "sourcePath": "Fig_8&9_STEM_TEM images.zip",
+      "resolvedUrl": "https://zenodo.org/records/18155452/files/Fig_8%269_STEM_TEM%20images.zip?download=1",
+      "sha256": "1b56287875befc9400da37bfb4c4122d7c945d511bf0fd4281bb936d3c1e4c25",
+      "bytes": 260558908,
+      "archive": {
+        "kind": "zip",
+        "largeMember": true,
+        "member": "Fig_8&9_STEM_TEM images/0049 - Ti42Nb05c 180 kx HAADF-BF.emd",
+        "bytes": 76346777,
+        "sha256": "8467338e5026f1151aaebed9e0cc838897d773a49d2630643bd31fff2119c335",
+        "range": {
+          "offset": 41737203,
+          "objectBytes": 118456968
+        }
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "afonso-velox-18155452",
+    "originalUrl": "https://zenodo.org/records/18155452/files/Fig_8%269_STEM_TEM%20images.zip?download=1",
+    "resolvedAt": "2026-12-21T14:12:12.215Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "spdx": "CC-BY-4.0",
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "evidenceUrl": "https://zenodo.org/records/18155452",
+    "attribution": "Conrado R. M. Afonso, Jozef Veselý, Peter Minárik and Michal Knapek. Experimental data related to \"Tailoring in-situ TiC-reinforced laser 3D printed β Ti–Nb alloy with graphite additions for biomedical implants\" – Figures 8–10. Zenodo, v1 (2026). https://doi.org/10.5281/zenodo.18155452 (CC BY 4.0). Unmodified archive member with a shorter local name.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "unknown",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Materials microscopy of a metal alloy. No human subject. Keep the large file and embedded acquisition metadata external."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "h5py",
+        "version": "3.16.0",
+        "operation": "instrument_maps.py",
+        "result": "success"
+      },
+      {
+        "implementation": "rosettasciio",
+        "version": "0.16.0",
+        "operation": "instrument_maps.ti_haadf",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "d942b70566854ee898a16c2cb3fb3ab9",
+          "axes": [
+            {
+              "id": "x",
+              "length": 467,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.088614971321871e-9,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 420,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.088614971321871e-9,
+              "unit": "m"
+            },
+            {
+              "id": "frame",
+              "length": 77,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 3.0870125,
+              "unit": "s"
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 144,
+            "y": 81,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "frame",
+                "index": 0
+              }
+            ]
+          },
+          "values": [27419]
+        },
+        {
+          "dataset": "d942b70566854ee898a16c2cb3fb3ab9",
+          "axes": [
+            {
+              "id": "x",
+              "length": 467,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.088614971321871e-9,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 420,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.088614971321871e-9,
+              "unit": "m"
+            },
+            {
+              "id": "frame",
+              "length": 77,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 3.0870125,
+              "unit": "s"
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 81,
+            "y": 144,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "frame",
+                "index": 0
+              }
+            ]
+          },
+          "values": [24757]
+        },
+        {
+          "dataset": "d942b70566854ee898a16c2cb3fb3ab9",
+          "axes": [
+            {
+              "id": "x",
+              "length": 467,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.088614971321871e-9,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 420,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.088614971321871e-9,
+              "unit": "m"
+            },
+            {
+              "id": "frame",
+              "length": 77,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 3.0870125,
+              "unit": "s"
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 143,
+            "y": 81,
+            "width": 3,
+            "height": 2,
+            "fixedIndices": [
+              {
+                "axisId": "frame",
+                "index": 0
+              }
+            ]
+          },
+          "values": [27632, 27419, 27493, 26991, 26951, 26992]
+        },
+        {
+          "dataset": "d942b70566854ee898a16c2cb3fb3ab9",
+          "axes": [
+            {
+              "id": "x",
+              "length": 467,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.088614971321871e-9,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 420,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.088614971321871e-9,
+              "unit": "m"
+            },
+            {
+              "id": "frame",
+              "length": 77,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 3.0870125,
+              "unit": "s"
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 143,
+            "y": 81,
+            "width": 3,
+            "height": 2,
+            "fixedIndices": [
+              {
+                "axisId": "frame",
+                "index": 76
+              }
+            ]
+          },
+          "values": [27592, 27598, 27802, 27304, 26751, 26833]
+        },
+        {
+          "dataset": "d942b70566854ee898a16c2cb3fb3ab9",
+          "axes": [
+            {
+              "id": "x",
+              "length": 467,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.088614971321871e-9,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 420,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.088614971321871e-9,
+              "unit": "m"
+            },
+            {
+              "id": "frame",
+              "length": 77,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 3.0870125,
+              "unit": "s"
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 466,
+            "y": 419,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "frame",
+                "index": 76
+              }
+            ]
+          },
+          "values": [22597]
+        },
+        {
+          "dataset": "d942b70566854ee898a16c2cb3fb3ab9",
+          "axes": [
+            {
+              "id": "x",
+              "length": 467,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.088614971321871e-9,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 420,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.088614971321871e-9,
+              "unit": "m"
+            },
+            {
+              "id": "frame",
+              "length": 77,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 3.0870125,
+              "unit": "s"
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["frame"],
+            "x": 0,
+            "y": 0,
+            "width": 2,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "x",
+                "index": 144
+              },
+              {
+                "axisId": "y",
+                "index": 81
+              }
+            ]
+          },
+          "values": [27419, 27574]
+        },
+        {
+          "dataset": "d942b70566854ee898a16c2cb3fb3ab9",
+          "axes": [
+            {
+              "id": "x",
+              "length": 467,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.088614971321871e-9,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 420,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.088614971321871e-9,
+              "unit": "m"
+            },
+            {
+              "id": "frame",
+              "length": 77,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 3.0870125,
+              "unit": "s"
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["frame"],
+            "x": 0,
+            "y": 0,
+            "width": 2,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "x",
+                "index": 81
+              },
+              {
+                "axisId": "y",
+                "index": 144
+              }
+            ]
+          },
+          "values": [24757, 24646]
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 90000,
+      "maxInputBytes": 260558908,
+      "maxFrames": 77,
+      "maxDecodedPixels": 19,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "discipline.microscopy",
+      "format.velox-emd",
+      "frames.multiple",
+      "image.bit-depth.16",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.velox-emd"
+    ],
+    "selectionReason": "Distinguish X and Y by two transposed points, a rectangular crop on two frames and two native frame series.",
+    "priority": "high"
+  },
+  "notes": [
+    "The measured scan area spans columns [12,479) and rows [45,465) of a 512 × 512 raster. Compare Data/Image[y,x,frame] with RosettaSciIO [frame,y,x] across all 77 frames.",
+    "Image and SpectrumStream dimensions alone do not establish registration. The samples are stored intensities."
+  ]
+}

@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "cutoffBytes": 100000000,
   "external": {
-    "references": 945,
+    "references": 946,
     "members": {
-      "objects": 935,
-      "bytes": 14437767221
+      "objects": 936,
+      "bytes": 14698326129
     },
     "transports": {
-      "objects": 901,
-      "bytes": 13802879638
+      "objects": 902,
+      "bytes": 13879226415
     }
   },
   "belowCutoff": {
-    "references": 934,
+    "references": 935,
     "members": {
-      "objects": 924,
-      "bytes": 4667760445
+      "objects": 925,
+      "bytes": 4928319353
     },
     "transports": {
-      "objects": 891,
-      "bytes": 4055010977
+      "objects": 892,
+      "bytes": 4131357754
     }
   },
   "dispositions": {
@@ -37,8 +37,8 @@
       "bytes": 211804671
     },
     "upstream-only": {
-      "objects": 776,
-      "bytes": 11197280181
+      "objects": 777,
+      "bytes": 11273626958
     }
   },
   "soleExternalCases": [
@@ -7278,6 +7278,21 @@
       ],
       "reasons": [
         "rights-unknown"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
+      "sha256": "8467338e5026f1151aaebed9e0cc838897d773a49d2630643bd31fff2119c335",
+      "bytes": 76346777,
+      "references": [
+        {
+          "caseId": "scientific/velox-emd/ti-haadf",
+          "path": "ti-haadf.emd",
+          "memberSha256": "1b56287875befc9400da37bfb4c4122d7c945d511bf0fd4281bb936d3c1e4c25"
+        }
+      ],
+      "reasons": [
+        "whole-archive-review"
       ],
       "disposition": "upstream-only"
     },

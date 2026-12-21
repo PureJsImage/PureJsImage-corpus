@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "scientific/velox-emd/emd-fei-example-complex-fft-emd",
-  "caseRevision": 2,
+  "caseRevision": 3,
   "title": "FEI/Thermo Velox EMD / fei_example_complex_fft.emd",
   "description": "FEI/Thermo Velox EMD (emd/fei_example_complex_fft.emd). Exercise the single file layout from RosettaSciIO test data.",
   "domain": "scientific",
@@ -79,11 +79,11 @@
           "axes": [
             {
               "id": "x",
-              "length": 3
+              "length": 4
             },
             {
               "id": "y",
-              "length": 4
+              "length": 3
             },
             {
               "id": "frame",
@@ -101,14 +101,15 @@
             ],
             "x": 0,
             "y": 0,
-            "width": 3,
+            "width": 4,
             "height": 3
           },
           "dataset": "127c4de271cd4bbe93cf30a3ba2a9989",
           "values": [
-            1075972736.0, -2.0, 4416991.0, 5043133.0, -3661529.5, -2775066.0, -6432275.0,
-            -3521356.5, 3843952.0, 6317418.0, -1210374.375, 2766943.0, 916342.0, -8037859.0,
-            -3544622.25, -2628890.0, 356399.5625, -1509323.25
+            1075972736.0, -2.0, -6432275.0, -3521356.5, 916342.0, -8037859.0, 1674487.5, 1957962.0,
+            4416991.0, 5043133.0, 3843952.0, 6317418.0, -3544622.25, -2628890.0, 2655015.0,
+            868804.5625, -3661529.5, -2775066.0, -1210374.375, 2766943.0, 356399.5625, -1509323.25,
+            -535030.625, 12459.50390625
           ]
         }
       ]
@@ -131,8 +132,10 @@
       "oracle.replay",
       "purejsimage.reader.velox-emd"
     ],
-    "selectionReason": "Exercise emd/fei_example_complex_fft.emd in the RosettaSciIO test data velox-emd series. Compare a 3 × 3 window with h5py.",
+    "selectionReason": "Read a 4 × 3 window from fei_example_complex_fft.emd in the stored row and column order with h5py.",
     "priority": "medium"
   },
-  "notes": []
+  "notes": [
+    "Revision 3 uses Data/Image[row, column, frame]. The earlier NumPy transpose reversed all three axes. See the Velox coordinate check in docs/ORACLES.md."
+  ]
 }

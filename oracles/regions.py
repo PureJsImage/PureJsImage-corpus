@@ -596,9 +596,9 @@ def verify(case, root):
         options["rpc_only"] = "geo.rpc-only" in case["coverage"]["features"]
         options["c1"] = "compression.ccitt-2dh" in case["coverage"]["features"]
     result = measure_case(root / case["layout"]["entrypoint"], case["format"]["family"], case["domain"], **options)
-    if (result["evidence"]["operation"] == "real_demos.py"
+    if ((result["evidence"]["operation"] == "real_demos.py" or "checks" in result)
             and result["checks"] != case["certification"]["evidence"]):
-        raise ValueError("Demo measurement digest or package version changed")
+        raise ValueError("Measurement digest or package version changed")
     for item in case["certification"]["evidence"]:
         if item["operation"] == result["evidence"]["operation"]:
             continue

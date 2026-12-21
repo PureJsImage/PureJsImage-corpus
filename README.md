@@ -18,7 +18,7 @@
 
 <p>
   <a href="https://github.com/PureJsImage/PureJsImage-corpus/actions/workflows/ci.yml"><img alt="CI status" src="https://img.shields.io/github/actions/workflow/status/PureJsImage/PureJsImage-corpus/ci.yml?branch=main&amp;logo=githubactions&amp;logoColor=white&amp;label=CI&amp;labelColor=262a3e"></a>
-  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-736-d52677?labelColor=262a3e"></a>
+  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-737-d52677?labelColor=262a3e"></a>
   <a href="generated/coverage.md"><img alt="Format families" src="https://img.shields.io/badge/format_families-190-0866cd?labelColor=262a3e"></a>
   <a href="LICENSE"><img alt="Code license MIT" src="https://img.shields.io/badge/code_license-MIT-6b57e8?labelColor=262a3e"></a>
 </p>
@@ -358,7 +358,7 @@ generated; external files are checksum-checked downloads.
 | **`trivista`** | TriVista spectroscopy and line scans. | 9 | 9 | 0 | 9 | scientific | single-file |
 | **`tvips`** | TVIPS electron microscopy frame sequences. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`usgsdem`** | USGS DEM elevation profiles. | 1 | 1 | 0 | 1 | geo | single-file |
-| **`velox-emd`** | Thermo Fisher Velox electron-microscopy containers. | 8 | 8 | 0 | 8 | scientific | archive, single-file |
+| **`velox-emd`** | Thermo Fisher Velox electron-microscopy containers. | 9 | 9 | 0 | 9 | scientific | archive, single-file |
 | **`ventana`** | Ventana BIF. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`vicar`** | VICAR. | 14 | 14 | 0 | 14 | scientific | single-file |
 | **`vk`** | Keyence VK laser microscopy across generations. | 3 | 3 | 0 | 3 | scientific | single-file |
@@ -370,7 +370,7 @@ generated; external files are checksum-checked downloads.
 | **`xsf`** | XCrySDen XSF. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`zarr`** | Zarr. | 2 | 7 | 0 | 7 | scientific | directory-tree |
 | **`zspy`** | HyperSpy ZSpy. | 4 | 4 | 0 | 4 | scientific | single-file |
-| **Total: 190 formats** | Logical files, including shared references | **736** | **1108** | **163** | **945** | — | — |
+| **Total: 190 formats** | Logical files, including shared references | **737** | **1109** | **163** | **946** | — | — |
 
 ## Use the catalog in another tool
 

@@ -1,6 +1,6 @@
 # Corpus coverage
 
-Total cases: 736
+Total cases: 737
 
 ## discipline
 
@@ -14,7 +14,7 @@ Total cases: 736
 | earth | 14 |
 | geo | 115 |
 | medical | 21 |
-| microscopy | 177 |
+| microscopy | 178 |
 | planetary | 19 |
 | spectroscopy | 72 |
 | surfaces | 54 |
@@ -24,7 +24,7 @@ Total cases: 736
 
 | Value | Cases |
 | --- | ---: |
-| regions | 658 |
+| regions | 659 |
 | structural | 78 |
 
 ## numericalEvidence
@@ -32,7 +32,7 @@ Total cases: 736
 | Value | Cases |
 | --- | ---: |
 | published | 75 |
-| replay | 584 |
+| replay | 585 |
 
 ## numericalCasesByFamily
 
@@ -199,7 +199,7 @@ Total cases: 736
 | trivista | 9 |
 | tvips | 2 |
 | usgsdem | 1 |
-| velox-emd | 8 |
+| velox-emd | 9 |
 | ventana | 1 |
 | vicar | 14 |
 | vk | 3 |
@@ -393,7 +393,7 @@ Total cases: 736
 | trivista | 9 |
 | tvips | 2 |
 | usgsdem | 1 |
-| velox-emd | 8 |
+| velox-emd | 9 |
 | ventana | 1 |
 | vicar | 14 |
 | vk | 3 |
@@ -411,7 +411,7 @@ Total cases: 736
 | Value | Cases |
 | --- | ---: |
 | stac-offset-applied | 1 |
-| unspecified | 735 |
+| unspecified | 736 |
 
 ## layoutType
 
@@ -420,7 +420,7 @@ Total cases: 736
 | archive | 2 |
 | companion-set | 69 |
 | directory-tree | 18 |
-| single-file | 647 |
+| single-file | 648 |
 
 ## classification
 
@@ -428,14 +428,14 @@ Total cases: 736
 | --- | ---: |
 | invalid | 14 |
 | nonconformant | 1 |
-| valid | 721 |
+| valid | 722 |
 
 ## certification
 
 | Value | Cases |
 | --- | ---: |
 | generator-reviewed | 26 |
-| multi-oracle | 6 |
+| multi-oracle | 7 |
 | single-oracle | 652 |
 | uncertified | 52 |
 
@@ -445,7 +445,7 @@ Total cases: 736
 | --- | ---: |
 | 1 | 2 |
 | 8 | 26 |
-| 16 | 34 |
+| 16 | 35 |
 | 32 | 11 |
 | text | 1 |
 | unknown | 65 |
@@ -457,7 +457,7 @@ Total cases: 736
 | float | 14 |
 | signed | 28 |
 | unknown | 65 |
-| unsigned | 37 |
+| unsigned | 38 |
 
 ## colorModel
 
@@ -497,14 +497,14 @@ Total cases: 736
 
 | Value | Cases |
 | --- | ---: |
-| multiple | 4 |
+| multiple | 5 |
 | single | 117 |
 
 ## dimensionalityAndAxes
 
 | Value | Cases |
 | --- | ---: |
-| xy | 148 |
+| xy | 149 |
 | xyz | 36 |
 
 ## tiling
@@ -521,21 +521,21 @@ Total cases: 736
 
 | Value | Cases |
 | --- | ---: |
-| no | 667 |
+| no | 668 |
 | yes | 69 |
 
 ## directoryTrees
 
 | Value | Cases |
 | --- | ---: |
-| no | 718 |
+| no | 719 |
 | yes | 18 |
 
 ## httpRange
 
 | Value | Cases |
 | --- | ---: |
-| no | 736 |
+| no | 737 |
 
 ## pureJsImageRegistration
 
@@ -656,7 +656,7 @@ Total cases: 736
 | tia-ser | 2 |
 | tiff | 12 |
 | tofwerk | 1 |
-| velox-emd | 8 |
+| velox-emd | 9 |
 | ventana | 1 |
 | vicar | 14 |
 | vti | 2 |

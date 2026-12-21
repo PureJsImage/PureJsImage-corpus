@@ -72,6 +72,33 @@
     },
     {
       "schemaVersion": 1,
+      "id": "afonso-velox-18155452",
+      "project": "Experimental data related to \"Tailoring in-situ TiC-reinforced laser 3D printed β Ti–Nb alloy with graphite additions for biomedical implants\" – Figures 8–10",
+      "homepage": "https://zenodo.org/records/18155452",
+      "sourceType": "archive",
+      "trackingRef": "https://zenodo.org/records/18155452",
+      "pinnedRevision": "10.5281/zenodo.18155452",
+      "evidence": {
+        "sourceUrls": [
+          "https://zenodo.org/records/18155452",
+          "https://doi.org/10.5281/zenodo.18155452",
+          "https://zenodo.org/records/18155452/files/ReadMe.txt",
+          "https://zenodo.org/api/records/18155452"
+        ],
+        "licenseUrls": [
+          "https://zenodo.org/records/18155452",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "defaultRedistribution": "allowed",
+      "expectedStability": "release",
+      "updatePolicy": "Check the record, license, file checksums and native samples before admitting another version.",
+      "notes": [
+        "Version 1. The archive MD5 matches the record. The README identifies the microscopy acquisition at Charles University. No separate license was found for the EMD member."
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "id": "alexriss-spmgrids-jl-7944222",
       "project": "alexriss/SpmGrids.jl",
       "homepage": "https://github.com/alexriss/SpmGrids.jl",
@@ -146786,7 +146813,7 @@
     {
       "schemaVersion": 1,
       "id": "scientific/velox-emd/emd-fei-example-complex-fft-emd",
-      "caseRevision": 2,
+      "caseRevision": 3,
       "title": "FEI/Thermo Velox EMD / fei_example_complex_fft.emd",
       "description": "FEI/Thermo Velox EMD (emd/fei_example_complex_fft.emd). Exercise the single file layout from RosettaSciIO test data.",
       "domain": "scientific",
@@ -146876,11 +146903,11 @@
               "axes": [
                 {
                   "id": "x",
-                  "length": 3
+                  "length": 4
                 },
                 {
                   "id": "y",
-                  "length": 4
+                  "length": 3
                 },
                 {
                   "id": "frame",
@@ -146901,29 +146928,35 @@
                 ],
                 "x": 0,
                 "y": 0,
-                "width": 3,
+                "width": 4,
                 "height": 3
               },
               "dataset": "127c4de271cd4bbe93cf30a3ba2a9989",
               "values": [
                 1075972736,
                 -2,
-                4416991,
-                5043133,
-                -3661529.5,
-                -2775066,
                 -6432275,
                 -3521356.5,
-                3843952,
-                6317418,
-                -1210374.375,
-                2766943,
                 916342,
                 -8037859,
+                1674487.5,
+                1957962,
+                4416991,
+                5043133,
+                3843952,
+                6317418,
                 -3544622.25,
                 -2628890,
+                2655015,
+                868804.5625,
+                -3661529.5,
+                -2775066,
+                -1210374.375,
+                2766943,
                 356399.5625,
-                -1509323.25
+                -1509323.25,
+                -535030.625,
+                12459.50390625
               ]
             }
           ]
@@ -146946,15 +146979,17 @@
           "oracle.replay",
           "purejsimage.reader.velox-emd"
         ],
-        "selectionReason": "Exercise emd/fei_example_complex_fft.emd in the RosettaSciIO test data velox-emd series. Compare a 3 × 3 window with h5py.",
+        "selectionReason": "Read a 4 × 3 window from fei_example_complex_fft.emd in the stored row and column order with h5py.",
         "priority": "medium"
       },
-      "notes": []
+      "notes": [
+        "Revision 3 uses Data/Image[row, column, frame]. The earlier NumPy transpose reversed all three axes. See the Velox coordinate check in docs/ORACLES.md."
+      ]
     },
     {
       "schemaVersion": 1,
       "id": "scientific/velox-emd/emd-fei-example-dpc-titles-emd",
-      "caseRevision": 2,
+      "caseRevision": 3,
       "title": "FEI/Thermo Velox EMD / fei_example_dpc_titles.emd",
       "description": "FEI/Thermo Velox EMD (emd/fei_example_dpc_titles.emd). Exercise the single file layout from RosettaSciIO test data.",
       "domain": "scientific",
@@ -147075,8 +147110,8 @@
               "dataset": "15c7bc815fc74329b0dbe36f041c17ed",
               "values": [
                 -1170,
-                -2038,
                 -1072,
+                -2038,
                 -2208
               ]
             }
@@ -147100,15 +147135,17 @@
           "oracle.replay",
           "purejsimage.reader.velox-emd"
         ],
-        "selectionReason": "Exercise emd/fei_example_dpc_titles.emd in the RosettaSciIO test data velox-emd series. Compare a 2 × 2 window with h5py.",
+        "selectionReason": "Read a 2 × 2 window from fei_example_dpc_titles.emd in the stored row and column order with h5py.",
         "priority": "medium"
       },
-      "notes": []
+      "notes": [
+        "Revision 3 uses Data/Image[row, column, frame]. The earlier NumPy transpose reversed all three axes. See the Velox coordinate check in docs/ORACLES.md."
+      ]
     },
     {
       "schemaVersion": 1,
       "id": "scientific/velox-emd/emd-fei-example-tem-stack-emd",
-      "caseRevision": 2,
+      "caseRevision": 3,
       "title": "FEI/Thermo Velox EMD / fei_example_tem_stack.emd",
       "description": "FEI/Thermo Velox EMD (emd/fei_example_tem_stack.emd). Exercise the single file layout from RosettaSciIO test data.",
       "domain": "scientific",
@@ -147229,13 +147266,13 @@
               "dataset": "26f60320a61d4f66a73efd8cde34ffa9",
               "values": [
                 1,
-                7,
-                13,
                 3,
-                9,
-                15,
                 5,
+                7,
+                9,
                 11,
+                13,
+                15,
                 17
               ]
             }
@@ -147259,15 +147296,17 @@
           "oracle.replay",
           "purejsimage.reader.velox-emd"
         ],
-        "selectionReason": "Exercise emd/fei_example_tem_stack.emd in the RosettaSciIO test data velox-emd series. Compare a 3 × 3 window with h5py.",
+        "selectionReason": "Read a 3 × 3 window from fei_example_tem_stack.emd in the stored row and column order with h5py.",
         "priority": "medium"
       },
-      "notes": []
+      "notes": [
+        "Revision 3 uses Data/Image[row, column, frame]. The earlier NumPy transpose reversed all three axes. See the Velox coordinate check in docs/ORACLES.md."
+      ]
     },
     {
       "schemaVersion": 1,
       "id": "scientific/velox-emd/emd-fftcomplexeven-emd",
-      "caseRevision": 2,
+      "caseRevision": 3,
       "title": "FEI/Thermo Velox EMD / FFTComplexEven.emd",
       "description": "FEI/Thermo Velox EMD (emd/FFTComplexEven.emd). Exercise the single file layout from RosettaSciIO test data.",
       "domain": "scientific",
@@ -147357,11 +147396,11 @@
               "axes": [
                 {
                   "id": "x",
-                  "length": 70
+                  "length": 36
                 },
                 {
                   "id": "y",
-                  "length": 36
+                  "length": 70
                 },
                 {
                   "id": "frame",
@@ -147380,41 +147419,41 @@
                     "index": 0
                   }
                 ],
-                "x": 26,
-                "y": 14,
+                "x": 12,
+                "y": 28,
                 "width": 5,
                 "height": 3
               },
               "dataset": "734b684418e64dc7aa7d6f12404c90f8",
               "values": [
-                33033.69921875,
-                11200.55078125,
-                16165.62109375,
-                25044.5703125,
+                -61670.671875,
+                24878.484375,
+                3408.7275390625,
+                26699.314453125,
                 34536.11328125,
                 -20385.408203125,
-                3091.5234375,
-                17148.67578125,
-                -74659.828125,
-                -24019.18359375,
-                31612.18359375,
-                -15464.484375,
-                -8963.50390625,
-                3159.28515625,
                 -15297.3369140625,
                 -84498.96875,
-                21211.37890625,
-                -56607.3515625,
-                22804.68359375,
-                57869.98828125,
-                -47622.6953125,
-                -46735.13671875,
-                -26765.87109375,
-                -26011.46484375,
                 8728.041015625,
                 -33457.75,
+                -48170.40625,
+                105201.78125,
+                -21774.458984375,
+                64766.578125,
+                3091.5234375,
+                17148.67578125,
+                21211.37890625,
+                -56607.3515625,
                 45975.953125,
                 8146.046875,
+                -75464.953125,
+                109576.5859375,
+                -3735.12890625,
+                13319.0625,
+                -74659.828125,
+                -24019.18359375,
+                22804.68359375,
+                57869.98828125,
                 15036.546875,
                 -13432.07421875
               ]
@@ -147439,15 +147478,17 @@
           "oracle.replay",
           "purejsimage.reader.velox-emd"
         ],
-        "selectionReason": "Exercise emd/FFTComplexEven.emd in the RosettaSciIO test data velox-emd series. Compare a 5 × 3 window with h5py.",
+        "selectionReason": "Read a 5 × 3 window from FFTComplexEven.emd in the stored row and column order with h5py.",
         "priority": "medium"
       },
-      "notes": []
+      "notes": [
+        "Revision 3 uses Data/Image[row, column, frame]. The earlier NumPy transpose reversed all three axes. See the Velox coordinate check in docs/ORACLES.md."
+      ]
     },
     {
       "schemaVersion": 1,
       "id": "scientific/velox-emd/emd-fftcomplexodd-emd",
-      "caseRevision": 2,
+      "caseRevision": 3,
       "title": "FEI/Thermo Velox EMD / FFTComplexOdd.emd",
       "description": "FEI/Thermo Velox EMD (emd/FFTComplexOdd.emd). Exercise the single file layout from RosettaSciIO test data.",
       "domain": "scientific",
@@ -147537,11 +147578,11 @@
               "axes": [
                 {
                   "id": "x",
-                  "length": 64
+                  "length": 32
                 },
                 {
                   "id": "y",
-                  "length": 32
+                  "length": 64
                 },
                 {
                   "id": "frame",
@@ -147560,43 +147601,43 @@
                     "index": 0
                   }
                 ],
-                "x": 23,
-                "y": 12,
+                "x": 10,
+                "y": 26,
                 "width": 5,
                 "height": 3
               },
               "dataset": "734b684418e64dc7aa7d6f12404c90f8",
               "values": [
-                -29047.67578125,
-                -8762.337890625,
-                11983.677734375,
-                -61605.6875,
-                51174.00390625,
-                -8311.46875,
+                -22894.1640625,
+                15675.84375,
+                47941.3203125,
+                4512.611328125,
                 22566.119140625,
                 -2682.935546875,
-                -42541.85546875,
-                -20902.7890625,
-                34649.1328125,
-                -31349.71875,
-                -1715.4052734375,
-                -33416.2734375,
-                13552.0703125,
-                -13795.8125,
                 31437.0234375,
                 40794.4765625,
-                -5264.146484375,
-                67111.9375,
-                7021.9765625,
-                -25735.60546875,
-                -5620.904296875,
-                14652.064453125,
-                -9442.330078125,
-                17938.53515625,
                 35992.74609375,
                 -4980.630859375,
+                41135.66015625,
+                -5223.8798828125,
+                18282.4609375,
+                -4916.5078125,
+                -42541.85546875,
+                -20902.7890625,
+                -5264.146484375,
+                67111.9375,
                 16564.0625,
-                -60456.08984375
+                -60456.08984375,
+                19587.27734375,
+                793.375,
+                -43591.453125,
+                -18587.9375,
+                -12835.67578125,
+                -17051.234375,
+                -17201.921875,
+                -51478.0859375,
+                8795.9873046875,
+                -12300.9375
               ]
             }
           ]
@@ -147619,10 +147660,12 @@
           "oracle.replay",
           "purejsimage.reader.velox-emd"
         ],
-        "selectionReason": "Exercise emd/FFTComplexOdd.emd in the RosettaSciIO test data velox-emd series. Compare a 5 × 3 window with h5py.",
+        "selectionReason": "Read a 5 × 3 window from FFTComplexOdd.emd in the stored row and column order with h5py.",
         "priority": "medium"
       },
-      "notes": []
+      "notes": [
+        "Revision 3 uses Data/Image[row, column, frame]. The earlier NumPy transpose reversed all three axes. See the Velox coordinate check in docs/ORACLES.md."
+      ]
     },
     {
       "schemaVersion": 1,
@@ -147790,6 +147833,511 @@
       },
       "notes": [
         "h5py and NumPy also check the entire stored aggregate against the event histogram. The expectation requires index coordinates."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "scientific/velox-emd/ti-haadf",
+      "caseRevision": 1,
+      "title": "Ti–Nb HAADF image stack with a rectangular scan",
+      "description": "Stored image from the 180 kx HAADF-BF acquisition. Check unequal image dimensions and separate spatial and temporal indices.",
+      "domain": "scientific",
+      "format": {
+        "family": "velox-emd",
+        "extensions": [
+          "emd"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "discipline.microscopy",
+          "format.velox-emd",
+          "frames.multiple",
+          "image.bit-depth.16",
+          "image.sample.unsigned",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.velox-emd"
+        ]
+      },
+      "layout": {
+        "kind": "single-file",
+        "entrypoint": "ti-haadf.emd",
+        "requiredPaths": [
+          "ti-haadf.emd"
+        ]
+      },
+      "assets": [
+        {
+          "path": "ti-haadf.emd",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "afonso-velox-18155452",
+          "sourcePath": "Fig_8&9_STEM_TEM images.zip",
+          "resolvedUrl": "https://zenodo.org/records/18155452/files/Fig_8%269_STEM_TEM%20images.zip?download=1",
+          "sha256": "1b56287875befc9400da37bfb4c4122d7c945d511bf0fd4281bb936d3c1e4c25",
+          "bytes": 260558908,
+          "archive": {
+            "kind": "zip",
+            "largeMember": true,
+            "member": "Fig_8&9_STEM_TEM images/0049 - Ti42Nb05c 180 kx HAADF-BF.emd",
+            "bytes": 76346777,
+            "sha256": "8467338e5026f1151aaebed9e0cc838897d773a49d2630643bd31fff2119c335",
+            "range": {
+              "offset": 41737203,
+              "objectBytes": 118456968
+            }
+          }
+        }
+      ],
+      "provenance": {
+        "sourceId": "afonso-velox-18155452",
+        "originalUrl": "https://zenodo.org/records/18155452/files/Fig_8%269_STEM_TEM%20images.zip?download=1",
+        "resolvedAt": "2026-12-21T14:12:12.215Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "spdx": "CC-BY-4.0",
+        "licenseName": "Creative Commons Attribution 4.0 International",
+        "evidenceUrl": "https://zenodo.org/records/18155452",
+        "attribution": "Conrado R. M. Afonso, Jozef Veselý, Peter Minárik and Michal Knapek. Experimental data related to \"Tailoring in-situ TiC-reinforced laser 3D printed β Ti–Nb alloy with graphite additions for biomedical implants\" – Figures 8–10. Zenodo, v1 (2026). https://doi.org/10.5281/zenodo.18155452 (CC BY 4.0). Unmodified archive member with a shorter local name.",
+        "redistribution": "allowed"
+      },
+      "privacy": {
+        "reviewStatus": "not-required",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "unknown",
+        "gps": "unknown",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Materials microscopy of a metal alloy. No human subject. Keep the large file and embedded acquisition metadata external."
+        ]
+      },
+      "certification": {
+        "status": "multi-oracle",
+        "evidence": [
+          {
+            "implementation": "h5py",
+            "version": "3.16.0",
+            "operation": "instrument_maps.py",
+            "result": "success"
+          },
+          {
+            "implementation": "rosettasciio",
+            "version": "0.16.0",
+            "operation": "instrument_maps.ti_haadf",
+            "result": "success"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "dataset": "d942b70566854ee898a16c2cb3fb3ab9",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 467,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 1.088614971321871e-9,
+                  "unit": "m"
+                },
+                {
+                  "id": "y",
+                  "length": 420,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 1.088614971321871e-9,
+                  "unit": "m"
+                },
+                {
+                  "id": "frame",
+                  "length": 77,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 3.0870125,
+                  "unit": "s"
+                }
+              ],
+              "sampleType": "uint16",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 144,
+                "y": 81,
+                "width": 1,
+                "height": 1,
+                "fixedIndices": [
+                  {
+                    "axisId": "frame",
+                    "index": 0
+                  }
+                ]
+              },
+              "values": [
+                27419
+              ]
+            },
+            {
+              "dataset": "d942b70566854ee898a16c2cb3fb3ab9",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 467,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 1.088614971321871e-9,
+                  "unit": "m"
+                },
+                {
+                  "id": "y",
+                  "length": 420,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 1.088614971321871e-9,
+                  "unit": "m"
+                },
+                {
+                  "id": "frame",
+                  "length": 77,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 3.0870125,
+                  "unit": "s"
+                }
+              ],
+              "sampleType": "uint16",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 81,
+                "y": 144,
+                "width": 1,
+                "height": 1,
+                "fixedIndices": [
+                  {
+                    "axisId": "frame",
+                    "index": 0
+                  }
+                ]
+              },
+              "values": [
+                24757
+              ]
+            },
+            {
+              "dataset": "d942b70566854ee898a16c2cb3fb3ab9",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 467,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 1.088614971321871e-9,
+                  "unit": "m"
+                },
+                {
+                  "id": "y",
+                  "length": 420,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 1.088614971321871e-9,
+                  "unit": "m"
+                },
+                {
+                  "id": "frame",
+                  "length": 77,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 3.0870125,
+                  "unit": "s"
+                }
+              ],
+              "sampleType": "uint16",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 143,
+                "y": 81,
+                "width": 3,
+                "height": 2,
+                "fixedIndices": [
+                  {
+                    "axisId": "frame",
+                    "index": 0
+                  }
+                ]
+              },
+              "values": [
+                27632,
+                27419,
+                27493,
+                26991,
+                26951,
+                26992
+              ]
+            },
+            {
+              "dataset": "d942b70566854ee898a16c2cb3fb3ab9",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 467,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 1.088614971321871e-9,
+                  "unit": "m"
+                },
+                {
+                  "id": "y",
+                  "length": 420,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 1.088614971321871e-9,
+                  "unit": "m"
+                },
+                {
+                  "id": "frame",
+                  "length": 77,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 3.0870125,
+                  "unit": "s"
+                }
+              ],
+              "sampleType": "uint16",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 143,
+                "y": 81,
+                "width": 3,
+                "height": 2,
+                "fixedIndices": [
+                  {
+                    "axisId": "frame",
+                    "index": 76
+                  }
+                ]
+              },
+              "values": [
+                27592,
+                27598,
+                27802,
+                27304,
+                26751,
+                26833
+              ]
+            },
+            {
+              "dataset": "d942b70566854ee898a16c2cb3fb3ab9",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 467,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 1.088614971321871e-9,
+                  "unit": "m"
+                },
+                {
+                  "id": "y",
+                  "length": 420,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 1.088614971321871e-9,
+                  "unit": "m"
+                },
+                {
+                  "id": "frame",
+                  "length": 77,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 3.0870125,
+                  "unit": "s"
+                }
+              ],
+              "sampleType": "uint16",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "x": 466,
+                "y": 419,
+                "width": 1,
+                "height": 1,
+                "fixedIndices": [
+                  {
+                    "axisId": "frame",
+                    "index": 76
+                  }
+                ]
+              },
+              "values": [
+                22597
+              ]
+            },
+            {
+              "dataset": "d942b70566854ee898a16c2cb3fb3ab9",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 467,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 1.088614971321871e-9,
+                  "unit": "m"
+                },
+                {
+                  "id": "y",
+                  "length": 420,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 1.088614971321871e-9,
+                  "unit": "m"
+                },
+                {
+                  "id": "frame",
+                  "length": 77,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 3.0870125,
+                  "unit": "s"
+                }
+              ],
+              "sampleType": "uint16",
+              "selection": {
+                "displayAxes": [
+                  "frame"
+                ],
+                "x": 0,
+                "y": 0,
+                "width": 2,
+                "height": 1,
+                "fixedIndices": [
+                  {
+                    "axisId": "x",
+                    "index": 144
+                  },
+                  {
+                    "axisId": "y",
+                    "index": 81
+                  }
+                ]
+              },
+              "values": [
+                27419,
+                27574
+              ]
+            },
+            {
+              "dataset": "d942b70566854ee898a16c2cb3fb3ab9",
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 467,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 1.088614971321871e-9,
+                  "unit": "m"
+                },
+                {
+                  "id": "y",
+                  "length": 420,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 1.088614971321871e-9,
+                  "unit": "m"
+                },
+                {
+                  "id": "frame",
+                  "length": 77,
+                  "coordinateType": "linear",
+                  "origin": 0,
+                  "step": 3.0870125,
+                  "unit": "s"
+                }
+              ],
+              "sampleType": "uint16",
+              "selection": {
+                "displayAxes": [
+                  "frame"
+                ],
+                "x": 0,
+                "y": 0,
+                "width": 2,
+                "height": 1,
+                "fixedIndices": [
+                  {
+                    "axisId": "x",
+                    "index": 81
+                  },
+                  {
+                    "axisId": "y",
+                    "index": 144
+                  }
+                ]
+              },
+              "values": [
+                24757,
+                24646
+              ]
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 90000,
+          "maxInputBytes": 260558908,
+          "maxFrames": 77,
+          "maxDecodedPixels": 19,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "axes.xy",
+          "calibration.linear",
+          "discipline.microscopy",
+          "format.velox-emd",
+          "frames.multiple",
+          "image.bit-depth.16",
+          "image.sample.unsigned",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.velox-emd"
+        ],
+        "selectionReason": "Distinguish X and Y by two transposed points, a rectangular crop on two frames and two native frame series.",
+        "priority": "high"
+      },
+      "notes": [
+        "The measured scan area spans columns [12,479) and rows [45,465) of a 512 × 512 raster. Compare Data/Image[y,x,frame] with RosettaSciIO [frame,y,x] across all 77 frames.",
+        "Image and SpectrumStream dimensions alone do not establish registration. The samples are stored intensities."
       ]
     },
     {
@@ -148077,7 +148625,7 @@
     {
       "schemaVersion": 1,
       "id": "scientific/velox-emd/version11-archive",
-      "caseRevision": 2,
+      "caseRevision": 3,
       "title": "Velox EMD version 11 archive",
       "description": "Velox EMD version 11 archive, pinned by SHA-256 and exact upstream revision where available.",
       "domain": "scientific",
@@ -148203,21 +148751,21 @@
               },
               "dataset": "3997ddbe7d8c448e97ed660387f5ac44",
               "values": [
+                0.444444477558136,
+                0.444444477558136,
+                0.222222238779068,
                 0.222222238779068,
                 0.444444477558136,
                 0.444444477558136,
-                0.888888955116272,
-                0.888888955116272,
-                0.222222238779068,
-                0.222222238779068,
+                0.444444477558136,
                 0.4444444477558136,
-                0.8888888955116272,
-                1.1111111640930176,
-                0.222222238779068,
-                0.222222238779068,
                 0.5555555820465088,
+                0.5555555820465088,
+                0.5555555820465088,
+                0.888888955116272,
                 0.8888888955116272,
-                1
+                0.8888888955116272,
+                0.6666666865348816
               ]
             }
           ]
@@ -148245,11 +148793,12 @@
           "oracle.replay",
           "purejsimage.reader.velox-emd"
         ],
-        "selectionReason": "Exercises the real velox-emd reader with independently hashed upstream bytes. Compare a 5 × 3 window with h5py.",
+        "selectionReason": "Read a 5 × 3 window from velox_emd_version11.zip in the stored row and column order with h5py.",
         "priority": "high"
       },
       "notes": [
-        "External because asset-level redistribution rights are not established."
+        "External because asset-level redistribution rights are not established.",
+        "Revision 3 uses Data/Image[row, column, frame]. The earlier NumPy transpose reversed all three axes. See the Velox coordinate check in docs/ORACLES.md."
       ]
     },
     {
@@ -158765,6 +159314,28 @@
         "scientific/ome-zarr/int16-2x3",
         "scientific/rpl/uint16-3x2",
         "scientific/x3p/float32-3x2"
+      ],
+      "selectors": [],
+      "exclusions": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "velox-coordinates",
+      "title": "Velox image and detector coordinates",
+      "description": "Compare image rows, columns and frames independently of dense spectra and detector events.",
+      "intendedUse": "Opt in to check physical axes, complex samples, image corners and the two frame series.",
+      "networkPolicy": "optional",
+      "maximumVendoredBytes": 0,
+      "caseIds": [
+        "scientific/velox-emd/emd-fei-example-complex-fft-emd",
+        "scientific/velox-emd/emd-fei-example-dpc-titles-emd",
+        "scientific/velox-emd/emd-fei-example-tem-stack-emd",
+        "scientific/velox-emd/emd-fftcomplexeven-emd",
+        "scientific/velox-emd/emd-fftcomplexodd-emd",
+        "scientific/velox-emd/superx-unbound-spectrum",
+        "scientific/velox-emd/ti-haadf",
+        "scientific/velox-emd/ultrax-eels-eds",
+        "scientific/velox-emd/version11-archive"
       ],
       "selectors": [],
       "exclusions": []

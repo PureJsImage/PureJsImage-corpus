@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "scientific/velox-emd/emd-fei-example-dpc-titles-emd",
-  "caseRevision": 2,
+  "caseRevision": 3,
   "title": "FEI/Thermo Velox EMD / fei_example_dpc_titles.emd",
   "description": "FEI/Thermo Velox EMD (emd/fei_example_dpc_titles.emd). Exercise the single file layout from RosettaSciIO test data.",
   "domain": "scientific",
@@ -105,7 +105,7 @@
             "height": 2
           },
           "dataset": "15c7bc815fc74329b0dbe36f041c17ed",
-          "values": [-1170.0, -2038.0, -1072.0, -2208.0]
+          "values": [-1170.0, -1072.0, -2038.0, -2208.0]
         }
       ]
     },
@@ -127,8 +127,10 @@
       "oracle.replay",
       "purejsimage.reader.velox-emd"
     ],
-    "selectionReason": "Exercise emd/fei_example_dpc_titles.emd in the RosettaSciIO test data velox-emd series. Compare a 2 × 2 window with h5py.",
+    "selectionReason": "Read a 2 × 2 window from fei_example_dpc_titles.emd in the stored row and column order with h5py.",
     "priority": "medium"
   },
-  "notes": []
+  "notes": [
+    "Revision 3 uses Data/Image[row, column, frame]. The earlier NumPy transpose reversed all three axes. See the Velox coordinate check in docs/ORACLES.md."
+  ]
 }

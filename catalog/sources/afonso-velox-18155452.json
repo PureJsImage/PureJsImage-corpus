@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "afonso-velox-18155452",
+  "project": "Experimental data related to \"Tailoring in-situ TiC-reinforced laser 3D printed β Ti–Nb alloy with graphite additions for biomedical implants\" – Figures 8–10",
+  "homepage": "https://zenodo.org/records/18155452",
+  "sourceType": "archive",
+  "trackingRef": "https://zenodo.org/records/18155452",
+  "pinnedRevision": "10.5281/zenodo.18155452",
+  "evidence": {
+    "sourceUrls": [
+      "https://zenodo.org/records/18155452",
+      "https://doi.org/10.5281/zenodo.18155452",
+      "https://zenodo.org/records/18155452/files/ReadMe.txt",
+      "https://zenodo.org/api/records/18155452"
+    ],
+    "licenseUrls": [
+      "https://zenodo.org/records/18155452",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Check the record, license, file checksums and native samples before admitting another version.",
+  "notes": [
+    "Version 1. The archive MD5 matches the record. The README identifies the microscopy acquisition at Charles University. No separate license was found for the EMD member."
+  ]
+}
