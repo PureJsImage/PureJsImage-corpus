@@ -1,0 +1,95 @@
+catalog/cases/scientific/scientific-ims-mouse-pyramid.json
+  s_04e387c976f880::t_9632bc9fa52931 1-251
+docs/ORACLES.md
+  s_04e387c976f880::t_9632bc9fa52931 14-16
+catalog/cases/scientific/scientific-flir-vue-pro-r-glacier.json
+  s_04e387c976f880::t_9632bc9fa52931 1-198
+README.template.md
+  s_04e387c976f880::t_9632bc9fa52931 102-105
+catalog/collections/inspection-photo.json
+  s_04e387c976f880::t_e9e354ae9387cc 9
+  s_04e387c976f880::t_2a0f86936dc1a1 1-8,10-12
+generated/coverage.md
+  s_04e387c976f880::t_e9e354ae9387cc 3,11,15,17,19-21,27,35,83,95,105,129,149,176,192,262,275,287,314,334,367,385,414,423,431,438-439,448,458,467,483,493,501,507,524,531,538,573,589,622,639,653
+oracles/inspection_variants.py
+  s_04e387c976f880::t_b11d1c7d6d7a54 126-127,136
+  s_04e387c976f880::t_114c034172919e 142-198,242
+  s_04e387c976f880::t_7c0ea259dceac2 1-125,128-135,137-141,199-241,243-250
+generated/cases.jsonl
+  s_04e387c976f880::t_e9e354ae9387cc 58,121,507-508,559
+  s_04e387c976f880::t_9632bc9fa52931 408,469,639
+catalog/collections/inspection-smoke.json
+  s_04e387c976f880::t_2d2ad32ba019d2 1-25
+generated/coverage.json
+  s_04e387c976f880::t_e9e354ae9387cc 3,6,15-16,19-20,24,26,28-30,40,44,46,48-50,53,58,103,115,125,149,169,196,212,279,292,304,331,351,384,402,428,434,439,443-444,450,457,463,476,483,488,491,497,501,505,537,553,586,603,617
+expectations/purejsimage/inspection.json
+  s_04e387c976f880::t_e9e354ae9387cc 9-10,17,24-26,33-35,42,49-51,58-59,66-68,75-77,84-86,93-95,102-104,111-113,120-122,129,136
+  s_04e387c976f880::t_2d2ad32ba019d2 1-8,11-16,18-23,27-32,36-41,43-48,52-57,60-65,69-74,78-83,87-92,96-101,105-110,114-119,123-128,130-135,137-139
+generated/preservation.json
+  s_04e387c976f880::t_e9e354ae9387cc 5,7-8,11-12,16,18-19,22-23,32-33,40-41,7257-7269,7330-7344,7735-7760,10650-10662,11432-11444,11772-11784,12371-12383,13271-13285,13568-13593
+catalog/sources/srtmgl1-s03e037.json
+  s_04e387c976f880::t_42efdf44b601f4 1-27
+README.md
+  s_04e387c976f880::t_9632bc9fa52931 102-105
+  s_04e387c976f880::t_e9e354ae9387cc 21,231,244,256,283,303,336,354,377
+generated/NOTICE.md
+  s_04e387c976f880::t_9632bc9fa52931 2219,2256,2280
+  s_04e387c976f880::t_e9e354ae9387cc 2215-2218,2220-2239,2252-2255,2257-2263,2276-2279,2281-2287,2447-2470,2535-2545
+  s_04e387c976f880::t_4f7c275f3e4206 2546
+docs/inspection.md
+  s_04e387c976f880::t_10b029d207042c 1-156
+catalog/cases/scientific/scientific-ptu-hazel-single-frame.json
+  s_04e387c976f880::t_9632bc9fa52931 1-349
+oracles/check_inspection.py
+  s_04e387c976f880::t_e756a438f8b516 102-103,129
+  s_04e387c976f880::t_d1113888e70666 138-143
+  s_04e387c976f880::t_2a0f86936dc1a1 1-101,104-128,130-137,144-243
+catalog/cases/geo/geo-gtx-egm96-15.json
+  s_04e387c976f880::t_eac702b1633b6c 1-251
+catalog/cases/geo/geo-srtm-hgt-s03e037-3601.json
+  s_04e387c976f880::t_1c3af23310d368 1-264
+catalog/cases/scientific/scientific-mi-keysight-capacitance.json
+  s_04e387c976f880::t_409f255faad78c 1-218
+catalog/cases/scientific/scientific-mi-keysight-grid.json
+  s_04e387c976f880::t_5c0d548d1b3eae 1-218
+catalog/cases/scientific/scientific-nexrad-level2-kdmx-20240521.json
+  s_04e387c976f880::t_0a57ab94d35364 1-242
+catalog/collections/inspection-acquisitions.json
+  s_04e387c976f880::t_eac3be2b9e7de2 1-21
+catalog/sources/messmer-glacier-7692542.json
+  s_04e387c976f880::t_3e9ae50333189f 1-26
+catalog/sources/noaa-kdmx-20240521.json
+  s_04e387c976f880::t_bc5a3cdc9fecbf 1-23
+catalog/sources/osgeo-egm96-b6593c9.json
+  s_04e387c976f880::t_f9ec3dca7f03ee 1-25
+catalog/sources/rankl-afm-60434.json
+  s_04e387c976f880::t_70464c8fe99494 1-26
+catalog/sources/thabault-mouse-20758452.json
+  s_04e387c976f880::t_9400c92009b5ec 1-26
+catalog/sources/wetzker-hazel-7656540.json
+  s_04e387c976f880::t_c9cf103352b50a 1-26
+generated/catalog.json
+  s_04e387c976f880::t_59b83d76f949d9 1478-1503,1688-1712,1993-2017,2455-2480,2694-2720,2772-2797,2890-2915,19311-19314,19335,19337,19342,19344-19349,19353-19355,19359-19362,19365,19368-19369,19373,19377,19383-19389,19407,19411,19414,19420-19422,19424,19426-19481,19483-19493,19495-19509,19511,19520-19523,19529-19578,19580-19596,19598,19600,19602-19603,19611-19614,19627,19630-19632,19636-19639,19642,19644,19651,19660,19662,19667-19670,19673,19679,19686-19867,50514-50860,99174-99431,110055-110390,116274-116811,126021-126330,140220-140691,160856-160915
+oracles/regions.py
+  s_04e387c976f880::t_828b2b132fd303 577-578,706
+src/validation/semantic.ts
+  s_04e387c976f880::t_2fd717486ca4b7 462-466
+test/regions.test.ts
+  s_04e387c976f880::t_2d0e37a1796c2e 598-617
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0cce870446c7d760d81ae0239112904f465926ae",
+  "prompts": {},
+  "sessions": {
+    "s_04e387c976f880": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298e9-8045-7ab2-9fb5-cd695b50fd1a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
