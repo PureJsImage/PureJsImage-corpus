@@ -11,6 +11,9 @@ not independent implementation evidence. `single-oracle`, `multi-oracle`,
 `upstream-conformance-vector`, and `spec-derived` require recorded evidence. Exact comparison
 hashes must be backed by evidence carrying the same canonical-output SHA-256.
 
+See the [inspection comparisons](inspection.md) for grouping, previews, native
+exports, the acquisition review and coverage changes.
+
 ## Original demo files
 
 The [real-scientific-demos collection](../catalog/collections/real-scientific-demos.json)
@@ -1278,3 +1281,37 @@ on the whole small source. The 12 patches must give the seam point (3,3)
 exactly one owner, patch 5. Tests change locations while preserving totals,
 swap spectra, change seam ownership and send a correct refusal to the wrong
 stream. No submitted code is run.
+
+## Velox image coordinates
+
+The [Ti–Nb acquisition](../catalog/cases/scientific/scientific-velox-emd-ti-haadf.json)
+is from [Afonso, Veselý, Minárik and Knapek](https://zenodo.org/records/18155452)
+under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The external
+118,456,968-byte archive has SHA-256
+`0fe977d94a217370c9ea975a5ae1dbdc14761b865df5f82bc722ade3e072cfbc`.
+Its published MD5 matches. Sync only the 76,346,777-byte record at offset
+41,737,203. The case pins the compressed record and the 260,558,908-byte
+member separately. Keep the detector and instrument metadata local.
+
+For image `d942b70566854ee898a16c2cb3fb3ab9`, h5py reads rows, columns,
+then frames. The 512 × 512 scan spans X [12,479) and Y [45,465).
+RosettaSciIO 0.16.0 agrees for all 77 stored planes. At (144,81) and
+(81,144) the native uint16 values are 27,419 and 24,757 in frame 0
+and 27,574 and 24,646 in frame 1. The replay includes both 3 × 2 crops
+at (143,81), on frames 0 and 76, and the bottom right pixel. Matching
+image and detector dimensions do not prove physical registration.
+
+At corpus revision `54e2e38`, six Velox image cases used NumPy `.T`,
+which moved the frame axis and also exchanged the spatial axes. This
+matched the 0.28.0 error in [#109](https://github.com/PureJsImage/PureJsImage/issues/109).
+Revision 3 of those records moves only the frame axis. This changes
+rectangular FFT dimensions and also affects samples on square arrays.
+The two previous spectrum checks and historical reports are unchanged.
+Library `23980075` passed all nine comparisons.
+
+```sh
+npm run corpus -- sync --collection velox-coordinates
+npm run corpus -- verify --offline --collection velox-coordinates
+.cache/oracles/bin/python -B oracles/regions.py --collection velox-coordinates
+npm run report:purejsimage -- --library ../PureJsImage --collection velox-coordinates --offline --output .cache/velox
+```

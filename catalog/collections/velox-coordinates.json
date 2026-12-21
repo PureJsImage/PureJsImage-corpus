@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "velox-coordinates",
+  "title": "Velox image and detector coordinates",
+  "description": "Compare image rows, columns and frames independently of dense spectra and detector events.",
+  "intendedUse": "Opt in to check physical axes, complex samples, image corners and the two frame series.",
+  "networkPolicy": "optional",
+  "maximumVendoredBytes": 0,
+  "caseIds": [
+    "scientific/velox-emd/emd-fei-example-complex-fft-emd",
+    "scientific/velox-emd/emd-fei-example-dpc-titles-emd",
+    "scientific/velox-emd/emd-fei-example-tem-stack-emd",
+    "scientific/velox-emd/emd-fftcomplexeven-emd",
+    "scientific/velox-emd/emd-fftcomplexodd-emd",
+    "scientific/velox-emd/superx-unbound-spectrum",
+    "scientific/velox-emd/ti-haadf",
+    "scientific/velox-emd/ultrax-eels-eds",
+    "scientific/velox-emd/version11-archive"
+  ],
+  "selectors": [],
+  "exclusions": []
+}

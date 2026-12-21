@@ -18,7 +18,7 @@
 
 <p>
   <a href="https://github.com/PureJsImage/PureJsImage-corpus/actions/workflows/ci.yml"><img alt="CI status" src="https://img.shields.io/github/actions/workflow/status/PureJsImage/PureJsImage-corpus/ci.yml?branch=main&amp;logo=githubactions&amp;logoColor=white&amp;label=CI&amp;labelColor=262a3e"></a>
-  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-736-d52677?labelColor=262a3e"></a>
+  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-745-d52677?labelColor=262a3e"></a>
   <a href="generated/coverage.md"><img alt="Format families" src="https://img.shields.io/badge/format_families-190-0866cd?labelColor=262a3e"></a>
   <a href="LICENSE"><img alt="Code license MIT" src="https://img.shields.io/badge/code_license-MIT-6b57e8?labelColor=262a3e"></a>
 </p>
@@ -99,6 +99,10 @@ follow [Test PureJsImage](#test-purejsimage).
 | Collection | Purpose |
 | --- | --- |
 | `numeric-smoke` | Check local datasets including NPY storage order, NRRD spacing, ENVI layouts, ND2 positions and EBSD phase columns. |
+| [`inspection-smoke`](docs/inspection.md#offline-comparison) | Check file grouping, missing companions, previews and native crops offline. |
+| [`inspection-photo`](docs/inspection.md#optional-photo) | Compare an oriented JPEG with Pillow after resizing. |
+| [`inspection-acquisitions`](docs/inspection.md#independent-measurements) | Verify two atomic force microscope scans, a thermal image, a microscopy pyramid, photon events, radar and two grids. |
+| [`velox-coordinates`](docs/ORACLES.md#velox-image-coordinates) | Check rectangular images and frame order separately from spectra. |
 | `extended-science` | Run all scientific and geospatial cases, including unsupported profiles. |
 | `oracle-replay` | Replay local Python measurements after sync. |
 | [`real-scientific-demos`](docs/ORACLES.md#original-demo-files) | Check cell heights, apple spectra, a Leica stack, labeled microscopy, detector counts and an Eagle Nebula image against the original files. |
@@ -224,7 +228,7 @@ generated; external files are checksum-checked downloads.
 | **`fit2d`** | Fit2D diffraction arrays. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`fit2d-mask`** | Fit2D detector mask bits. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`fits`** | Astronomy images and arrays in FITS containers. | 21 | 21 | 1 | 20 | scientific | single-file |
-| **`flir`** | FLIR radiometric JPEG. | 1 | 1 | 0 | 1 | scientific | single-file |
+| **`flir`** | FLIR radiometric JPEG. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`frt`** | FRT surface topography. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`gaussian-cube`** | Gaussian Cube. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`ge-detector`** | GE flat panel detector exposures. | 1 | 1 | 0 | 1 | scientific | single-file |
@@ -237,7 +241,7 @@ generated; external files are checksum-checked downloads.
 | **`grib2`** | GRIB2. | 16 | 16 | 0 | 16 | scientific | single-file |
 | **`gsc`** | GSC binary grids. | 1 | 1 | 0 | 1 | geo | single-file |
 | **`gsf`** | Gwyddion Simple Field surface data. | 2 | 2 | 1 | 1 | scientific | single-file |
-| **`gtx`** | NOAA vertical datum shift grids. | 1 | 1 | 0 | 1 | geo | single-file |
+| **`gtx`** | NOAA vertical datum shift grids. | 2 | 2 | 0 | 2 | geo | single-file |
 | **`gwy`** | Gwyddion GWY. | 3 | 3 | 0 | 3 | scientific | single-file |
 | **`gxf`** | Geosoft Grid Exchange Format. | 2 | 2 | 0 | 2 | geo | single-file |
 | **`h5oina`** | Oxford H5OINA. | 3 | 3 | 0 | 3 | scientific | single-file |
@@ -249,7 +253,7 @@ generated; external files are checksum-checked downloads.
 | **`ico`** | Windows icon containers with bitmap or PNG images. | 1 | 1 | 1 | 0 | ordinary | single-file |
 | **`igor-binary-wave`** | Igor Binary Wave v5. | 5 | 5 | 0 | 5 | scientific | single-file |
 | **`image-world-file`** | Ordinary images paired with affine world files. | 3 | 6 | 6 | 0 | geo, negative | companion-set |
-| **`ims`** | Imaris IMS. | 1 | 1 | 0 | 1 | scientific | single-file |
+| **`ims`** | Imaris IMS. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`imzml`** | imzML + IBD. | 2 | 4 | 0 | 4 | scientific | companion-set |
 | **`iris`** | Vaisala IRIS radar data. | 1 | 1 | 0 | 1 | geo | single-file |
 | **`isg`** | International Service for the Geoid grids. | 1 | 1 | 0 | 1 | geo | single-file |
@@ -276,7 +280,7 @@ generated; external files are checksum-checked downloads.
 | **`meta-image`** | MetaImage headers with embedded or detached arrays. | 3 | 5 | 5 | 0 | negative, scientific | companion-set |
 | **`metropro`** | Zygo MetroPro DAT. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`mgh`** | FreeSurfer MGH / MGZ. | 2 | 2 | 0 | 2 | scientific | single-file |
-| **`mi`** | Molecular Imaging scanning probe measurements. | 1 | 1 | 0 | 1 | scientific | single-file |
+| **`mi`** | Molecular Imaging scanning probe measurements. | 3 | 5 | 0 | 5 | scientific | single-file |
 | **`mib`** | Quantum Detectors Merlin MIB. | 3 | 6 | 0 | 6 | scientific | companion-set |
 | **`micro-manager`** | Micro-Manager multipage TIFF. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`minc1`** | NetCDF-backed MINC volumes. | 2 | 2 | 0 | 2 | scientific | single-file |
@@ -296,7 +300,7 @@ generated; external files are checksum-checked downloads.
 | **`netcdf-cf`** | NetCDF datasets using Climate and Forecast metadata. | 1 | 1 | 1 | 0 | geo | single-file |
 | **`netcdf-classic`** | Classic NetCDF multidimensional arrays. | 10 | 10 | 1 | 9 | geo | single-file |
 | **`neuroglancer`** | Neuroglancer precomputed. | 1 | 7 | 0 | 7 | scientific | directory-tree |
-| **`nexrad-level2`** | NEXRAD Level II. | 1 | 1 | 0 | 1 | scientific | single-file |
+| **`nexrad-level2`** | NEXRAD Level II. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`nexus`** | NeXus NXdata. | 6 | 6 | 0 | 6 | scientific | single-file |
 | **`nid`** | Nanosurf NID. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`nifti`** | NIfTI-1 and NIfTI-2 neuroimaging volumes. | 7 | 7 | 2 | 5 | scientific | single-file |
@@ -329,7 +333,7 @@ generated; external files are checksum-checked downloads.
 | **`plux`** | Sensofar PLUX surface archives. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`png`** | Lossless portable images, palettes, alpha, and animation. | 3 | 3 | 0 | 3 | ordinary | single-file |
 | **`ppm`** | Netpbm RGB images. | 1 | 1 | 1 | 0 | ordinary | single-file |
-| **`ptu`** | PicoQuant PTU. | 1 | 1 | 0 | 1 | scientific | single-file |
+| **`ptu`** | PicoQuant PTU. | 2 | 3 | 0 | 3 | scientific | single-file |
 | **`qoi`** | Quite OK Image streams and bounded parser failures. | 8 | 8 | 8 | 0 | negative, ordinary | single-file |
 | **`radiance-hdr`** | RGBE high-dynamic-range images. | 1 | 1 | 1 | 0 | ordinary | single-file |
 | **`rmf`** | Raster Matrix Format maps and elevations. | 6 | 6 | 0 | 6 | geo | single-file |
@@ -347,7 +351,7 @@ generated; external files are checksum-checked downloads.
 | **`smv`** | ADSC SMV. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`spe`** | Princeton Instruments SPE 3. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`spx`** | Bruker SPX X-ray spectra. | 2 | 2 | 0 | 2 | scientific | single-file |
-| **`srtm-hgt`** | SRTM elevation tiles encoded as signed big-endian samples. | 2 | 2 | 2 | 0 | geo, negative | single-file |
+| **`srtm-hgt`** | SRTM elevation tiles encoded as signed big-endian samples. | 3 | 3 | 2 | 1 | geo, negative | single-file |
 | **`surfer`** | Golden Software Surfer ASCII and binary grids. | 3 | 3 | 0 | 3 | geo | single-file |
 | **`terragen`** | Terragen floating-point elevations. | 1 | 1 | 0 | 1 | geo | single-file |
 | **`tga`** | Truevision TGA raster images. | 1 | 1 | 1 | 0 | ordinary | single-file |
@@ -358,7 +362,7 @@ generated; external files are checksum-checked downloads.
 | **`trivista`** | TriVista spectroscopy and line scans. | 9 | 9 | 0 | 9 | scientific | single-file |
 | **`tvips`** | TVIPS electron microscopy frame sequences. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`usgsdem`** | USGS DEM elevation profiles. | 1 | 1 | 0 | 1 | geo | single-file |
-| **`velox-emd`** | Thermo Fisher Velox electron-microscopy containers. | 8 | 8 | 0 | 8 | scientific | archive, single-file |
+| **`velox-emd`** | Thermo Fisher Velox electron-microscopy containers. | 9 | 9 | 0 | 9 | scientific | archive, single-file |
 | **`ventana`** | Ventana BIF. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`vicar`** | VICAR. | 14 | 14 | 0 | 14 | scientific | single-file |
 | **`vk`** | Keyence VK laser microscopy across generations. | 3 | 3 | 0 | 3 | scientific | single-file |
@@ -370,7 +374,7 @@ generated; external files are checksum-checked downloads.
 | **`xsf`** | XCrySDen XSF. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`zarr`** | Zarr. | 2 | 7 | 0 | 7 | scientific | directory-tree |
 | **`zspy`** | HyperSpy ZSpy. | 4 | 4 | 0 | 4 | scientific | single-file |
-| **Total: 190 formats** | Logical files, including shared references | **736** | **1108** | **163** | **945** | — | — |
+| **Total: 190 formats** | Logical files, including shared references | **745** | **1120** | **163** | **957** | — | — |
 
 ## Use the catalog in another tool
 

@@ -193,6 +193,44 @@ def ultrax(source):
     return regions
 
 
+def ti_haadf(source):
+    """Check the stored image independently of the SpectrumStream raster."""
+    from rsciio.emd._emd_velox import _read_image_data
+
+    key = "d942b70566854ee898a16c2cb3fb3ab9"
+    group = source["Data/Image"][key]
+    data = group["Data"]
+    meta = metadata(group)
+    signal, scan = meta["BinaryResult"], meta["Scan"]
+    size, area = scan["ScanSize"], scan["ScanArea"]
+    left, right = (int(size["width"]) * float(area[k]) for k in ("left", "right"))
+    top, bottom = (int(size["height"]) * float(area[k]) for k in ("top", "bottom"))
+    if (signal["Detector"] != "HAADF" or (left, right, top, bottom) != (12, 479, 45, 465)
+            or data.shape != (bottom-top, right-left, 77) or data.dtype != np.dtype("<u2")
+            or (signal["PixelUnitX"], signal["PixelUnitY"]) != ("m", "m")):
+        raise ValueError("Unexpected HAADF storage or scan geometry")
+    frames = _read_image_data(data, read_stack=True)
+    np.testing.assert_array_equal(group["FrameLookupTable"][...], np.arange(77))
+    for i in range(77):
+        np.testing.assert_array_equal(data[:, :, i], frames[i])
+    axes = [
+        linear("x", data.shape[1], signal["Offset"]["x"], signal["PixelSize"]["width"], "m"),
+        linear("y", data.shape[0], signal["Offset"]["y"], signal["PixelSize"]["height"], "m"),
+        linear("frame", data.shape[2], 0, scan["FrameTime"], "s"),
+    ]
+    regions = []
+    for x, y, w, h, i in ((144, 81, 1, 1, 0), (81, 144, 1, 1, 0),
+                          (143, 81, 3, 2, 0), (143, 81, 3, 2, 76), (466, 419, 1, 1, 76)):
+        regions.append(dict(dataset=key, axes=axes, sampleType="uint16",
+                            selection=xy_selection(x, y, w, h, frame=i),
+                            values=data[y:y+h, x:x+w, i].ravel().tolist()))
+    for x, y in ((144, 81), (81, 144)):
+        regions.append(dict(dataset=key, axes=axes, sampleType="uint16",
+                            selection=series("frame", 0, 2, x=x, y=y),
+                            values=data[y, x, :2].tolist()))
+    return regions
+
+
 def unbound_spectrum(source):
     (name,) = source["Data/Spectrum"]
     spectrum = source["Data/Spectrum"][name]
@@ -212,6 +250,7 @@ def unbound_spectrum(source):
 
 
 def reference(path, family, domain):
+    checks = []
     if domain != "scientific":
         raise ValueError("Expected an instrument file")
     if family == "wdf" and path.name == "Delignified_SE-acetylated_map.wdf":
@@ -226,6 +265,10 @@ def reference(path, family, domain):
                 regions = ultrax(source)
             elif path.name == "fei_emd_spectrum.emd":
                 regions = unbound_spectrum(source)
+            elif path.name == "ti-haadf.emd":
+                regions = ti_haadf(source)
+                checks = [dict(implementation="rosettasciio", version=version("rosettasciio"),
+                               operation="instrument_maps.ti_haadf", result="success")]
             else:
                 raise ValueError("No recipe for this Velox acquisition")
     else:
@@ -235,4 +278,7 @@ def reference(path, family, domain):
     for region in regions:
         if "sha256" in region:
             evidence["canonicalOutputSha256"] = region["sha256"]
-    return dict(evidence=evidence, regions=regions)
+    result = dict(evidence=evidence, regions=regions)
+    if checks:
+        result["checks"] = [evidence, *checks]
+    return result

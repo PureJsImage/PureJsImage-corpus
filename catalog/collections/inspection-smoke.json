@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "inspection-smoke",
+  "title": "Offline file discovery and selection",
+  "description": "Small generated controls for companion binding, shared containers, numeric selections and bounded refusals.",
+  "intendedUse": "Materialize the original inputs offline, then run the optional inspection comparison against a built library.",
+  "networkPolicy": "offline",
+  "maximumVendoredBytes": 16384,
+  "caseIds": [
+    "geo/geotiff/wgs84-2x2",
+    "geo/geozarr/int16-2x3",
+    "geo/world-file/png-affine",
+    "negative/png/bad-checksum",
+    "negative/srtm-hgt/wrong-size",
+    "negative/tiff/bad-ifd-offset",
+    "ordinary/tiff/gray-2x2",
+    "scientific/envi/bsq-int16",
+    "scientific/fits/int16-3x2",
+    "scientific/gsf/float32-3x2",
+    "scientific/ome-tiff/uint8-2x2",
+    "scientific/ome-zarr/int16-2x3"
+  ],
+  "selectors": [],
+  "exclusions": []
+}

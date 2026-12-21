@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "thabault-mouse-20758452",
+  "project": "Dataset for Thabault et al. - Age-dependent reorganization of behavioral and striatal function in Cntnap2 knockout mice [Neuronal Morphology]",
+  "homepage": "https://zenodo.org/records/20758452",
+  "sourceType": "archive",
+  "trackingRef": "https://zenodo.org/records/20758452",
+  "pinnedRevision": "10.5281/zenodo.20758452",
+  "evidence": {
+    "sourceUrls": [
+      "https://zenodo.org/records/20758452",
+      "https://doi.org/10.5281/zenodo.20758452",
+      "https://zenodo.org/api/records/20758452"
+    ],
+    "licenseUrls": [
+      "https://zenodo.org/records/20758452",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Review the source revision, exact hashes, attribution and measurements before replacing any file.",
+  "notes": [
+    "The authors identify these files as mouse neuronal morphology data and license the record under CC BY 4.0. The selected IMS hash also agrees with the published MD5."
+  ]
+}

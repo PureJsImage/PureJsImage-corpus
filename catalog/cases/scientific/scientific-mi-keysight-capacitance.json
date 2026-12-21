@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/mi/keysight-capacitance",
+  "caseRevision": 1,
+  "title": "Keysight microwave calibration sample",
+  "description": "Six 16-bit buffers, starting with topography of a capacitance calibration sample.",
+  "domain": "scientific",
+  "format": {
+    "family": "mi",
+    "extensions": ["mi"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "discipline.surfaces",
+      "format.mi",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "image_12.mi",
+    "requiredPaths": ["image_12.mi"]
+  },
+  "assets": [
+    {
+      "path": "image_12.mi",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "rankl-afm-60434",
+      "sourcePath": "image_12.mi",
+      "resolvedUrl": "https://zenodo.org/records/60434/files/image_12.mi?download=1",
+      "sha256": "83a890f10bdc5a561a4a63af9a0242ffefa87832b9f77b0fb024d150158d4082",
+      "bytes": 787067
+    },
+    {
+      "path": "image_12.png",
+      "role": "expected-output",
+      "storage": "external",
+      "sourceId": "rankl-afm-60434",
+      "sourcePath": "image_12.png",
+      "resolvedUrl": "https://zenodo.org/records/60434/files/image_12.png?download=1",
+      "sha256": "fd5df7db8fdc3f81595bce07b5dcc7b4253070bf9d13c128801a15d6f3e3ce63",
+      "bytes": 27438
+    }
+  ],
+  "provenance": {
+    "sourceId": "rankl-afm-60434",
+    "originalUrl": "https://zenodo.org/records/60434/files/image_12.mi?download=1",
+    "resolvedAt": "2026-12-21T15:59:00.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "spdx": "CC-BY-4.0",
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "evidenceUrl": "https://zenodo.org/records/60434",
+    "attribution": "Christian Rankl. Atomic Force Microscopy Images of Various Specimens. Zenodo (2016). https://doi.org/10.5281/zenodo.60434 (CC BY 4.0). Unmodified files. The sample selections are independent measurements.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Instrument calibration material and a published preview. No human subject or patient information."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "result": "success",
+        "operation": "inspection_variants.py"
+      },
+      {
+        "implementation": "pillow",
+        "version": "13.0.0",
+        "result": "success",
+        "operation": "inspection_variants.py"
+      },
+      {
+        "implementation": "scipy",
+        "version": "1.18.1",
+        "result": "success",
+        "operation": "inspection_variants.py"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 256,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "float64",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [],
+            "x": 144,
+            "y": 81,
+            "width": 5,
+            "height": 3
+          },
+          "dataset": "height",
+          "values": [
+            0.19217987060546876, 0.207021484375, 0.21520339965820315, 0.21815269470214846,
+            0.21948463439941407, 0.19094306945800782, 0.20578468322753907, 0.21415687561035157,
+            0.21815269470214846, 0.22024574279785158, 0.19094306945800782, 0.20645065307617189,
+            0.21406173706054688, 0.21701103210449219, 0.2192943572998047
+          ]
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 256,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "float64",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [],
+            "x": 81,
+            "y": 144,
+            "width": 5,
+            "height": 3
+          },
+          "dataset": "height",
+          "values": [
+            0.07658653259277344, 0.07554000854492188, 0.07458862304687501, 0.07344696044921875,
+            0.0723052978515625, 0.077633056640625, 0.07601570129394532, 0.07458862304687501,
+            0.07297126770019531, 0.07135391235351562, 0.07867958068847657, 0.07753791809082032,
+            0.07630111694335938, 0.07515945434570313, 0.07392265319824219
+          ]
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 256,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "float64",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [],
+            "x": 0,
+            "y": 253,
+            "width": 5,
+            "height": 3
+          },
+          "dataset": "height",
+          "values": [
+            0.26315322875976566, 0.2643900299072266, 0.26515113830566406, 0.2657219696044922,
+            0.2657219696044922, 0.3104370880126953, 0.31157875061035156, 0.31186416625976565,
+            0.31195930480957035, 0.312054443359375, 0.31167388916015626, 0.30615585327148437,
+            0.3014940643310547, 0.29892532348632816, 0.296832275390625
+          ]
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 30000,
+      "maxInputBytes": 814505,
+      "maxFrames": 3,
+      "maxDecodedPixels": 45,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "discipline.surfaces",
+      "format.mi",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay"
+    ],
+    "selectionReason": "Verify the first height buffer, signed scale and row direction in compact MI without physical field size.",
+    "priority": "high"
+  },
+  "notes": [
+    "The PNG is evidence for orientation only. It is not a required input to the MI reader. Heights use signed little-endian words multiplied by bufferRange divided by two to the power of the bit depth minus one. The axes are indices.",
+    "Subtract a Gaussian blur with sigma 8 from the first plane and the author preview. Only a vertical flip gives Pearson correlation above 0.999."
+  ]
+}

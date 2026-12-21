@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "id": "geo/srtm-hgt/s03e037-3601",
+  "caseRevision": 1,
+  "title": "SRTMGL1 tile S03E037",
+  "description": "One arc second elevation nodes including both degree boundaries. Check signed big-endian values and masks.",
+  "domain": "geo",
+  "format": {
+    "family": "srtm-hgt",
+    "extensions": ["hgt"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "endian.big",
+      "format.srtm-hgt",
+      "frames.single",
+      "geo.affine",
+      "geo.filename-location",
+      "image.bit-depth.16",
+      "image.color.gray",
+      "image.sample.signed",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.srtm-hgt"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "S03E037.hgt",
+    "requiredPaths": ["S03E037.hgt"]
+  },
+  "assets": [
+    {
+      "path": "S03E037.hgt",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "srtmgl1-s03e037",
+      "sourcePath": "S03E037.SRTMGL1.hgt.zip",
+      "resolvedUrl": "https://step.esa.int/auxdata/dem/SRTMGL1/S03E037.SRTMGL1.hgt.zip",
+      "sha256": "8d400436dc2dbda368c46fbd4b9e300cc6af298c4901841db6a3161f5d9679ba",
+      "bytes": 25934402,
+      "archive": {
+        "kind": "zip",
+        "member": "S03E037.hgt",
+        "sha256": "84ee6adb9500896d329917830189591576a4425c90a8f1879f7f834085fa87dc",
+        "bytes": 9492779
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "srtmgl1-s03e037",
+    "originalUrl": "https://step.esa.int/auxdata/dem/SRTMGL1/S03E037.SRTMGL1.hgt.zip",
+    "resolvedAt": "2026-12-21T15:59:00.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "NASA LP DAAC unrestricted data reuse",
+    "evidenceUrl": "https://forum.earthdata.nasa.gov/viewtopic.php?t=6107",
+    "attribution": "NASA JPL (2013). NASA Shuttle Radar Topography Mission Global 1 arc second. NASA EOSDIS Land Processes Distributed Active Archive Center. https://doi.org/10.5067/MEaSUREs/SRTM/SRTMGL1.003. Accessed 2026-12-21 through the ESA STEP mirror. Unmodified tile.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Public terrain grid. Geographic coordinates identify the tile. No personal location data."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "rasterio",
+        "version": "1.5.2",
+        "result": "success",
+        "operation": "inspection_variants.py"
+      },
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "result": "success",
+        "operation": "inspection_variants.py"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 3601
+            },
+            {
+              "id": "y",
+              "length": 3601
+            }
+          ],
+          "sampleType": "int16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [],
+            "x": 0,
+            "y": 0,
+            "width": 5,
+            "height": 3
+          },
+          "values": [
+            1552, 1550, 1547, 1544, 1544, 1550, 1547, 1542, 1539, 1542, 1550, 1547, 1543, 1543, 1545
+          ],
+          "noData": -32768.0,
+          "validMask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixelToWorld": [0.0002777777777777778, 0.0, 37.0, 0.0, -0.0002777777777777778, -2.0],
+          "pixelRegistration": "pixel-is-point"
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 3601
+            },
+            {
+              "id": "y",
+              "length": 3601
+            }
+          ],
+          "sampleType": "int16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [],
+            "x": 978,
+            "y": 354,
+            "width": 5,
+            "height": 3
+          },
+          "values": [
+            1388, 1388, 1390, 1393, 1393, 1385, 1387, 1390, 1392, 1393, 1383, 1386, 1388, 1391, 1392
+          ],
+          "noData": -32768.0,
+          "validMask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixelToWorld": [0.0002777777777777778, 0.0, 37.0, 0.0, -0.0002777777777777778, -2.0],
+          "pixelRegistration": "pixel-is-point"
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 3601
+            },
+            {
+              "id": "y",
+              "length": 3601
+            }
+          ],
+          "sampleType": "int16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [],
+            "x": 3596,
+            "y": 3598,
+            "width": 5,
+            "height": 3
+          },
+          "values": [714, 711, 709, 706, 704, 712, 710, 709, 707, 704, 711, 709, 707, 706, 704],
+          "noData": -32768.0,
+          "validMask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixelToWorld": [0.0002777777777777778, 0.0, 37.0, 0.0, -0.0002777777777777778, -2.0],
+          "pixelRegistration": "pixel-is-point"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 30000,
+      "maxInputBytes": 25934402,
+      "maxFrames": 3,
+      "maxDecodedPixels": 45,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "endian.big",
+      "format.srtm-hgt",
+      "frames.single",
+      "geo.affine",
+      "geo.filename-location",
+      "image.bit-depth.16",
+      "image.color.gray",
+      "image.sample.signed",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.srtm-hgt"
+    ],
+    "selectionReason": "Compare northern and southern edges and an interior window against independent node coordinates in a real 3,601 × 3,601 tile.",
+    "priority": "high"
+  },
+  "notes": [
+    "Rasterio returns an area transform around each sample. Compare pixel centers to (37, −2) and (38, −3). NumPy reads the original big-endian int16 rows. The SRTM product can include filled voids."
+  ]
+}

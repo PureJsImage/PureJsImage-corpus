@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/ptu/hazel-single-frame",
+  "caseRevision": 1,
+  "title": "Hazel flower photon timing",
+  "description": "A 512 × 512 confocal plane with 81 sync ticks per pixel. Compare raw photon counts and a delay plane.",
+  "domain": "scientific",
+  "format": {
+    "family": "ptu",
+    "extensions": ["ptu"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "discipline.spectroscopy",
+      "format.ptu",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.ptu"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "2a_FLIM_single_image.ptu",
+    "requiredPaths": ["2a_FLIM_single_image.ptu"]
+  },
+  "assets": [
+    {
+      "path": "2a_FLIM_single_image.ptu",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "wetzker-hazel-7656540",
+      "sourcePath": "2a_FLIM_single_image.ptu",
+      "resolvedUrl": "https://zenodo.org/records/7656540/files/2a_FLIM_single_image.ptu?download=1",
+      "sha256": "db7654315adf233028966fb3c6a754470a3e44d0427ee78f18f051eb4383ceea",
+      "bytes": 55985916
+    },
+    {
+      "path": "2b_FLIM_single_image_intensity.tif",
+      "role": "expected-output",
+      "storage": "external",
+      "sourceId": "wetzker-hazel-7656540",
+      "sourcePath": "2b_FLIM_single_image_intensity.tif",
+      "resolvedUrl": "https://zenodo.org/records/7656540/files/2b_FLIM_single_image_intensity.tif?download=1",
+      "sha256": "fd6163c8beecff3dce09d4c1ee9cd23af83d995d1fc330b23fc4ab342f0666dc",
+      "bytes": 524718
+    }
+  ],
+  "provenance": {
+    "sourceId": "wetzker-hazel-7656540",
+    "originalUrl": "https://zenodo.org/records/7656540/files/2a_FLIM_single_image.ptu?download=1",
+    "resolvedAt": "2026-12-21T15:59:00.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "spdx": "CC-BY-4.0",
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "evidenceUrl": "https://zenodo.org/records/7656540",
+    "attribution": "Cornelia Wetzker. Example of Fluorescence Lifetime Imaging Microscopy (FLIM) image stack in .ptu format. Zenodo (2023). https://doi.org/10.5281/zenodo.7656540 (CC BY 4.0). Unmodified files. The sample selections are independent measurements.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Plant microscopy. No human tissue. Acquisition metadata and the original scan remain external."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "result": "success",
+        "operation": "inspection_variants.py"
+      },
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12",
+        "result": "success",
+        "operation": "inspection_variants.py"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "unit": "µm",
+              "origin": 0,
+              "step": 0.07756093933000001
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "unit": "µm",
+              "origin": 0,
+              "step": 0.07756093933000001
+            }
+          ],
+          "sampleType": "uint32",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [],
+            "x": 144,
+            "y": 81,
+            "width": 5,
+            "height": 3
+          },
+          "dataset": "intensity",
+          "values": [274, 232, 270, 251, 264, 237, 254, 271, 262, 279, 278, 266, 245, 249, 279]
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "unit": "µm",
+              "origin": 0,
+              "step": 0.07756093933000001
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "unit": "µm",
+              "origin": 0,
+              "step": 0.07756093933000001
+            }
+          ],
+          "sampleType": "uint32",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [],
+            "x": 81,
+            "y": 144,
+            "width": 5,
+            "height": 3
+          },
+          "dataset": "intensity",
+          "values": [203, 135, 109, 89, 77, 168, 126, 101, 92, 66, 157, 127, 102, 78, 79]
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "unit": "µm",
+              "origin": 0,
+              "step": 0.07756093933000001
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "unit": "µm",
+              "origin": 0,
+              "step": 0.07756093933000001
+            }
+          ],
+          "sampleType": "uint32",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [],
+            "x": 469,
+            "y": 21,
+            "width": 5,
+            "height": 3
+          },
+          "dataset": "intensity",
+          "values": [362, 381, 388, 381, 367, 376, 394, 424, 332, 392, 391, 387, 370, 377, 382]
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "unit": "µm",
+              "origin": 0,
+              "step": 0.07756093933000001
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "unit": "µm",
+              "origin": 0,
+              "step": 0.07756093933000001
+            },
+            {
+              "id": "delay",
+              "length": 273,
+              "coordinateType": "linear",
+              "unit": "ns",
+              "origin": 0,
+              "step": 0.09696969696999999
+            }
+          ],
+          "sampleType": "uint32",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [
+              {
+                "axisId": "delay",
+                "index": 10
+              }
+            ],
+            "x": 144,
+            "y": 81,
+            "width": 5,
+            "height": 3
+          },
+          "dataset": "decay",
+          "values": [12, 7, 7, 13, 7, 12, 9, 15, 17, 12, 14, 6, 7, 7, 13]
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "unit": "µm",
+              "origin": 0,
+              "step": 0.07756093933000001
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "unit": "µm",
+              "origin": 0,
+              "step": 0.07756093933000001
+            },
+            {
+              "id": "delay",
+              "length": 273,
+              "coordinateType": "linear",
+              "unit": "ns",
+              "origin": 0,
+              "step": 0.09696969696999999
+            }
+          ],
+          "sampleType": "uint32",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [
+              {
+                "axisId": "delay",
+                "index": 10
+              }
+            ],
+            "x": 81,
+            "y": 144,
+            "width": 5,
+            "height": 3
+          },
+          "dataset": "decay",
+          "values": [7, 2, 7, 5, 4, 3, 9, 16, 11, 6, 5, 5, 4, 5, 8]
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "unit": "µm",
+              "origin": 0,
+              "step": 0.07756093933000001
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "unit": "µm",
+              "origin": 0,
+              "step": 0.07756093933000001
+            },
+            {
+              "id": "delay",
+              "length": 273,
+              "coordinateType": "linear",
+              "unit": "ns",
+              "origin": 0,
+              "step": 0.09696969696999999
+            }
+          ],
+          "sampleType": "uint32",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [
+              {
+                "axisId": "delay",
+                "index": 10
+              }
+            ],
+            "x": 469,
+            "y": 21,
+            "width": 5,
+            "height": 3
+          },
+          "dataset": "decay",
+          "values": [11, 12, 9, 6, 12, 12, 10, 11, 14, 19, 19, 12, 12, 10, 6]
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 30000,
+      "maxInputBytes": 56510634,
+      "maxFrames": 6,
+      "maxDecodedPixels": 90,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "discipline.spectroscopy",
+      "format.ptu",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.ptu"
+    ],
+    "selectionReason": "Select an intensity maximum, an asymmetric coordinate pair and the same three regions at delay bin 10.",
+    "priority": "high"
+  },
+  "notes": [
+    "Use the PicoHarp T3 layout to count 13,993,988 detector events across 512 line pairs. Each delay-zero special record wraps the counter by 65,536. The 324 wraps are excluded from the photon count.",
+    "The author TIFF has 17,322,556 summed intensities and correlates with counts above 0.999. It only confirms orientation. Its intensities are not the stored counts and it is not required by the reader."
+  ]
+}

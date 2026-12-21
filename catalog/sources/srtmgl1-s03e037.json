@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "srtmgl1-s03e037",
+  "project": "NASA Shuttle Radar Topography Mission Global 1 arc second, S03E037",
+  "homepage": "https://step.esa.int/auxdata/dem/SRTMGL1/",
+  "sourceType": "archive",
+  "trackingRef": "https://step.esa.int/auxdata/dem/SRTMGL1/",
+  "pinnedRevision": "ESA STEP S03E037.SRTMGL1.hgt.zip sha256:84ee6adb9500896d329917830189591576a4425c90a8f1879f7f834085fa87dc",
+  "evidence": {
+    "sourceUrls": [
+      "https://step.esa.int/auxdata/dem/SRTMGL1/",
+      "https://doi.org/10.5067/MEaSUREs/SRTM/SRTMGL1.003",
+      "https://cmr.earthdata.nasa.gov/search/concepts/G2821062154-LPCLOUD/1.umm_json",
+      "https://step.esa.int/auxdata/dem/SRTMGL1/S03E037.SRTMGL1.hgt.zip"
+    ],
+    "licenseUrls": [
+      "https://forum.earthdata.nasa.gov/viewtopic.php?t=6107",
+      "https://doi.org/10.5067/MEaSUREs/SRTM/SRTMGL1.003"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Review the source revision, exact hashes, attribution and measurements before replacing any file.",
+  "notes": [
+    "NASA CMR identifies the S03E037 granule. The LP DAAC permits data reuse. Both hashes here describe the ESA STEP copy. Its ZIP size differs from the NASA listing, so the two archives have no demonstrated byte identity."
+  ]
+}

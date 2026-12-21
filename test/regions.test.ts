@@ -595,25 +595,26 @@ it('compares large integers using the complete big-endian word', () => {
   expect(compareSamples(wide, data)).toContain('digest mismatch');
 });
 
-it('allows one validity bit per GRIB2 sample and rejects extra values or missing flags', async () => {
-  const catalog = await loadCatalog();
-  const c = catalog.cases.find(
-    (item) => item.id === 'scientific/grib2/minimum-temperature-spatial',
-  );
-  if (!c || c.expected.comparison.method !== 'regions') throw Error('No forecast');
-  const edge = c.expected.comparison.regions[1];
-  if (!edge?.validMask || !('values' in edge)) throw Error('Missing forecast edge');
-  const check = async () =>
-    (await validateSemantics({ ...catalog, cases: [c], collections: [] }, process.cwd())).filter(
-      (issue) => issue.message === 'invalid scalar mask',
-    );
-  expect(await check()).toHaveLength(0);
-  edge.validMask.pop();
-  expect(await check()).toHaveLength(1);
-  edge.validMask.push(true);
-  edge.values.push(...edge.values);
-  expect(await check()).toHaveLength(1);
-});
+it.each(['scientific/grib2/minimum-temperature-spatial', 'scientific/nexrad-level2/kdmx-20240521'])(
+  'requires one validity flag and value per scalar sample in %s',
+  async (id) => {
+    const catalog = await loadCatalog();
+    const c = catalog.cases.find((item) => item.id === id);
+    if (!c || c.expected.comparison.method !== 'regions') throw Error('No weather data');
+    const edge = c.expected.comparison.regions[1];
+    if (!edge?.validMask || !('values' in edge)) throw Error('Missing forecast edge');
+    const check = async () =>
+      (await validateSemantics({ ...catalog, cases: [c], collections: [] }, process.cwd())).filter(
+        (issue) => issue.message === 'invalid scalar mask',
+      );
+    expect(await check()).toHaveLength(0);
+    edge.validMask.pop();
+    expect(await check()).toHaveLength(1);
+    edge.validMask.push(true);
+    edge.values.push(...edge.values);
+    expect(await check()).toHaveLength(1);
+  },
+);
 
 it('uses the selected Zarr overview and checks exact time, unit and CRS independently of the samples', async () => {
   const c = (await loadCatalog()).cases.find(

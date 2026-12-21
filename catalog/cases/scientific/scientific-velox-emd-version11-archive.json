@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "scientific/velox-emd/version11-archive",
-  "caseRevision": 2,
+  "caseRevision": 3,
   "title": "Velox EMD version 11 archive",
   "description": "Velox EMD version 11 archive, pinned by SHA-256 and exact upstream revision where available.",
   "domain": "scientific",
@@ -112,10 +112,10 @@
           },
           "dataset": "3997ddbe7d8c448e97ed660387f5ac44",
           "values": [
-            0.222222238779068, 0.444444477558136, 0.444444477558136, 0.888888955116272,
-            0.888888955116272, 0.222222238779068, 0.222222238779068, 0.4444444477558136,
-            0.8888888955116272, 1.1111111640930176, 0.222222238779068, 0.222222238779068,
-            0.5555555820465088, 0.8888888955116272, 1.0
+            0.444444477558136, 0.444444477558136, 0.222222238779068, 0.222222238779068,
+            0.444444477558136, 0.444444477558136, 0.444444477558136, 0.4444444477558136,
+            0.5555555820465088, 0.5555555820465088, 0.5555555820465088, 0.888888955116272,
+            0.8888888955116272, 0.8888888955116272, 0.6666666865348816
           ]
         }
       ]
@@ -143,8 +143,11 @@
       "oracle.replay",
       "purejsimage.reader.velox-emd"
     ],
-    "selectionReason": "Exercises the real velox-emd reader with independently hashed upstream bytes. Compare a 5 × 3 window with h5py.",
+    "selectionReason": "Read a 5 × 3 window from velox_emd_version11.zip in the stored row and column order with h5py.",
     "priority": "high"
   },
-  "notes": ["External because asset-level redistribution rights are not established."]
+  "notes": [
+    "External because asset-level redistribution rights are not established.",
+    "Revision 3 uses Data/Image[row, column, frame]. The earlier NumPy transpose reversed all three axes. See the Velox coordinate check in docs/ORACLES.md."
+  ]
 }

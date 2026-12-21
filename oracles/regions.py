@@ -574,6 +574,8 @@ def verify(case, root):
     elif {e["operation"] for e in case["certification"]["evidence"]
           if not e["version"].startswith("reference-")} == {"hdf5_windows.py"}:
         from hdf5_windows import reference as measure_case
+    elif any(e["operation"] == "inspection_variants.py" for e in case["certification"]["evidence"]):
+        from inspection_variants import reference as measure_case
     elif any(e["operation"] == "acquisition_variants.py" for e in case["certification"]["evidence"]):
         from acquisition_variants import reference as measure_case
     elif any(e["operation"] == "microanalysis.py" for e in case["certification"]["evidence"]):
@@ -596,9 +598,9 @@ def verify(case, root):
         options["rpc_only"] = "geo.rpc-only" in case["coverage"]["features"]
         options["c1"] = "compression.ccitt-2dh" in case["coverage"]["features"]
     result = measure_case(root / case["layout"]["entrypoint"], case["format"]["family"], case["domain"], **options)
-    if (result["evidence"]["operation"] == "real_demos.py"
+    if ((result["evidence"]["operation"] == "real_demos.py" or "checks" in result)
             and result["checks"] != case["certification"]["evidence"]):
-        raise ValueError("Demo measurement digest or package version changed")
+        raise ValueError("Measurement digest or package version changed")
     for item in case["certification"]["evidence"]:
         if item["operation"] == result["evidence"]["operation"]:
             continue
@@ -701,7 +703,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     total = 0
     catalog = json.loads(Path("generated/catalog.json").read_text())
-    scripts = {"real_demos.py", "acquisition_variants.py", "microanalysis.py", "regions.py",
+    scripts = {"inspection_variants.py", "real_demos.py", "acquisition_variants.py", "microanalysis.py", "regions.py",
                "additional.py", "satellites.py", "mission_products.py", "weather.py", "cloud_zarr.py",
                "instrument_maps.py", "hdf5_windows.py", "stac_control.py", "ome_stack.py"}
     for case in selected_cases(catalog, args.case, args.collection):

@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/flir/vue-pro-r-glacier",
+  "caseRevision": 1,
+  "title": "FLIR Vue Pro R over glacier debris",
+  "description": "Two 640 × 512 images in one JPEG. Compare detector codes in the thermal image only.",
+  "domain": "scientific",
+  "format": {
+    "family": "flir",
+    "extensions": ["jpg"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "discipline.cameras",
+      "format.flir",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.flir"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "20210928_143343_R.jpg",
+    "requiredPaths": ["20210928_143343_R.jpg"]
+  },
+  "assets": [
+    {
+      "path": "20210928_143343_R.jpg",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "messmer-glacier-7692542",
+      "sourcePath": "Messmer_&_Groos_2023_The_Cryosphere.zip",
+      "resolvedUrl": "https://zenodo.org/records/7692542/files/Messmer_%26_Groos_2023_The_Cryosphere.zip?download=1",
+      "sha256": "4e275ae3856af6c853d8b9bead3a9f51ac06816b125e4a44d32bf0ac39c25f01",
+      "bytes": 816254,
+      "archive": {
+        "kind": "zip",
+        "member": "thermal_images/radiometric/20210928_143343_R.jpg",
+        "range": {
+          "offset": 488174412,
+          "objectBytes": 1141523347
+        },
+        "sha256": "f5f5619dbe49ffba146804bc284adddac16f3ae0b3eb0313b827327a4edf59f4",
+        "bytes": 592820
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "messmer-glacier-7692542",
+    "originalUrl": "https://zenodo.org/records/7692542/files/Messmer_%26_Groos_2023_The_Cryosphere.zip?download=1",
+    "resolvedAt": "2026-12-21T15:59:00.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "spdx": "CC-BY-4.0",
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "evidenceUrl": "https://zenodo.org/records/7692542",
+    "attribution": "Jérôme Messmer and Alexander R. Groos. A low-cost and open-source approach for supraglacial debris thickness mapping using UAV-based infrared thermography. Zenodo (2023). https://doi.org/10.5281/zenodo.7692542 (CC BY 4.0). Unmodified files. The sample selections are independent measurements.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "present",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Glacier survey from a drone. The image includes acquisition GPS. Keep the original external and omit location metadata from reports."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "pillow",
+        "version": "13.0.0",
+        "result": "success",
+        "operation": "inspection_variants.py"
+      },
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "result": "success",
+        "operation": "inspection_variants.py"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 640
+            },
+            {
+              "id": "y",
+              "length": 512
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [],
+            "x": 414,
+            "y": 151,
+            "width": 5,
+            "height": 3
+          },
+          "dataset": "thermal",
+          "values": [
+            2811, 2768, 2835, 2839, 2712, 2798, 2823, 2831, 2777, 2695, 2796, 2769, 2731, 2680, 2782
+          ]
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 640
+            },
+            {
+              "id": "y",
+              "length": 512
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [],
+            "x": 151,
+            "y": 414,
+            "width": 5,
+            "height": 3
+          },
+          "dataset": "thermal",
+          "values": [
+            2873, 2865, 2919, 2915, 2883, 2870, 2855, 2880, 2915, 2896, 2884, 2863, 2846, 2895, 2888
+          ]
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 640
+            },
+            {
+              "id": "y",
+              "length": 512
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [],
+            "x": 635,
+            "y": 509,
+            "width": 5,
+            "height": 3
+          },
+          "dataset": "thermal",
+          "values": [
+            2733, 2735, 2748, 2729, 2738, 2725, 2742, 2759, 2761, 2748, 2745, 2757, 2758, 2749, 2741
+          ]
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 30000,
+      "maxInputBytes": 816254,
+      "maxFrames": 3,
+      "maxDecodedPixels": 45,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "discipline.cameras",
+      "format.flir",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.flir"
+    ],
+    "selectionReason": "Separate camera display pixels from the embedded version 101 thermal record at swapped coordinates and the last row.",
+    "priority": "high"
+  },
+  "notes": [
+    "Pillow reads the APP1 segments in sequence. NumPy reads little-endian uint16 values at byte 544 of the concatenated FFF data. No temperature conversion or spatial registration is assumed."
+  ]
+}

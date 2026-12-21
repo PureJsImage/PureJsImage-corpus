@@ -26,7 +26,9 @@ def hierarchy(path, family):
         elif family == "velox-emd":
             key = sorted(h["Data/Image"])[0]
             data = h["Data/Image"][key]["Data"][...]
-            result = samples(data.T, ["frame", "y", "x"], dataset=key)
+            # Only move frame to the front. Reversing all three dimensions
+            # also exchanges rows and columns, even for square images.
+            result = samples(np.moveaxis(data, 2, 0), ["frame", "y", "x"], dataset=key)
         elif family == "mat":
             result = samples(h["A"][...], ["column", "row"], dataset="A")
         elif family == "minc2":

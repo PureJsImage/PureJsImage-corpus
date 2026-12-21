@@ -1,6 +1,6 @@
 # Corpus coverage
 
-Total cases: 736
+Total cases: 745
 
 ## discipline
 
@@ -8,23 +8,23 @@ Total cases: 736
 | --- | ---: |
 | arrays | 57 |
 | astronomy | 32 |
-| cameras | 6 |
+| cameras | 7 |
 | chemistry | 7 |
 | diffraction | 39 |
 | earth | 14 |
-| geo | 115 |
+| geo | 116 |
 | medical | 21 |
-| microscopy | 177 |
+| microscopy | 179 |
 | planetary | 19 |
-| spectroscopy | 72 |
-| surfaces | 54 |
-| weather | 22 |
+| spectroscopy | 73 |
+| surfaces | 56 |
+| weather | 23 |
 
 ## comparison
 
 | Value | Cases |
 | --- | ---: |
-| regions | 658 |
+| regions | 667 |
 | structural | 78 |
 
 ## numericalEvidence
@@ -32,7 +32,7 @@ Total cases: 736
 | Value | Cases |
 | --- | ---: |
 | published | 75 |
-| replay | 584 |
+| replay | 593 |
 
 ## numericalCasesByFamily
 
@@ -80,7 +80,7 @@ Total cases: 736
 | fit2d | 2 |
 | fit2d-mask | 2 |
 | fits | 21 |
-| flir | 1 |
+| flir | 2 |
 | frt | 2 |
 | gaussian-cube | 2 |
 | ge-detector | 1 |
@@ -92,7 +92,7 @@ Total cases: 736
 | grib2 | 16 |
 | gsc | 1 |
 | gsf | 2 |
-| gtx | 1 |
+| gtx | 2 |
 | gwy | 3 |
 | gxf | 2 |
 | h5oina | 3 |
@@ -102,7 +102,7 @@ Total cases: 736
 | hspy | 9 |
 | igor-binary-wave | 5 |
 | image-world-file | 1 |
-| ims | 1 |
+| ims | 2 |
 | imzml | 2 |
 | iris | 1 |
 | isg | 1 |
@@ -126,7 +126,7 @@ Total cases: 736
 | meta-image | 1 |
 | metropro | 2 |
 | mgh | 2 |
-| mi | 1 |
+| mi | 3 |
 | mib | 3 |
 | micro-manager | 1 |
 | minc1 | 2 |
@@ -146,7 +146,7 @@ Total cases: 736
 | netcdf-cf | 1 |
 | netcdf-classic | 10 |
 | neuroglancer | 1 |
-| nexrad-level2 | 1 |
+| nexrad-level2 | 2 |
 | nexus | 6 |
 | nid | 1 |
 | nifti | 7 |
@@ -173,7 +173,7 @@ Total cases: 736
 | philips-tiff | 2 |
 | plu | 1 |
 | plux | 1 |
-| ptu | 1 |
+| ptu | 2 |
 | rmf | 6 |
 | rpl | 2 |
 | scanimage | 1 |
@@ -189,7 +189,7 @@ Total cases: 736
 | smv | 1 |
 | spe | 2 |
 | spx | 2 |
-| srtm-hgt | 1 |
+| srtm-hgt | 2 |
 | surfer | 3 |
 | terragen | 1 |
 | tia-emi | 2 |
@@ -199,7 +199,7 @@ Total cases: 736
 | trivista | 9 |
 | tvips | 2 |
 | usgsdem | 1 |
-| velox-emd | 8 |
+| velox-emd | 9 |
 | ventana | 1 |
 | vicar | 14 |
 | vk | 3 |
@@ -259,7 +259,7 @@ Total cases: 736
 | fit2d | 2 |
 | fit2d-mask | 2 |
 | fits | 21 |
-| flir | 1 |
+| flir | 2 |
 | frt | 2 |
 | gaussian-cube | 2 |
 | ge-detector | 1 |
@@ -272,7 +272,7 @@ Total cases: 736
 | grib2 | 16 |
 | gsc | 1 |
 | gsf | 2 |
-| gtx | 1 |
+| gtx | 2 |
 | gwy | 3 |
 | gxf | 2 |
 | h5oina | 3 |
@@ -284,7 +284,7 @@ Total cases: 736
 | ico | 1 |
 | igor-binary-wave | 5 |
 | image-world-file | 3 |
-| ims | 1 |
+| ims | 2 |
 | imzml | 2 |
 | iris | 1 |
 | isg | 1 |
@@ -311,7 +311,7 @@ Total cases: 736
 | meta-image | 3 |
 | metropro | 2 |
 | mgh | 2 |
-| mi | 1 |
+| mi | 3 |
 | mib | 3 |
 | micro-manager | 1 |
 | minc1 | 2 |
@@ -331,7 +331,7 @@ Total cases: 736
 | netcdf-cf | 1 |
 | netcdf-classic | 10 |
 | neuroglancer | 1 |
-| nexrad-level2 | 1 |
+| nexrad-level2 | 2 |
 | nexus | 6 |
 | nid | 1 |
 | nifti | 7 |
@@ -364,7 +364,7 @@ Total cases: 736
 | plux | 1 |
 | png | 3 |
 | ppm | 1 |
-| ptu | 1 |
+| ptu | 2 |
 | qoi | 8 |
 | radiance-hdr | 1 |
 | rmf | 6 |
@@ -382,7 +382,7 @@ Total cases: 736
 | smv | 1 |
 | spe | 2 |
 | spx | 2 |
-| srtm-hgt | 2 |
+| srtm-hgt | 3 |
 | surfer | 3 |
 | terragen | 1 |
 | tga | 1 |
@@ -393,7 +393,7 @@ Total cases: 736
 | trivista | 9 |
 | tvips | 2 |
 | usgsdem | 1 |
-| velox-emd | 8 |
+| velox-emd | 9 |
 | ventana | 1 |
 | vicar | 14 |
 | vk | 3 |
@@ -411,7 +411,7 @@ Total cases: 736
 | Value | Cases |
 | --- | ---: |
 | stac-offset-applied | 1 |
-| unspecified | 735 |
+| unspecified | 744 |
 
 ## layoutType
 
@@ -420,7 +420,7 @@ Total cases: 736
 | archive | 2 |
 | companion-set | 69 |
 | directory-tree | 18 |
-| single-file | 647 |
+| single-file | 656 |
 
 ## classification
 
@@ -428,15 +428,15 @@ Total cases: 736
 | --- | ---: |
 | invalid | 14 |
 | nonconformant | 1 |
-| valid | 721 |
+| valid | 730 |
 
 ## certification
 
 | Value | Cases |
 | --- | ---: |
 | generator-reviewed | 26 |
-| multi-oracle | 6 |
-| single-oracle | 652 |
+| multi-oracle | 9 |
+| single-oracle | 658 |
 | uncertified | 52 |
 
 ## bitDepth
@@ -445,7 +445,7 @@ Total cases: 736
 | --- | ---: |
 | 1 | 2 |
 | 8 | 26 |
-| 16 | 34 |
+| 16 | 36 |
 | 32 | 11 |
 | text | 1 |
 | unknown | 65 |
@@ -455,16 +455,16 @@ Total cases: 736
 | Value | Cases |
 | --- | ---: |
 | float | 14 |
-| signed | 28 |
+| signed | 29 |
 | unknown | 65 |
-| unsigned | 37 |
+| unsigned | 38 |
 
 ## colorModel
 
 | Value | Cases |
 | --- | ---: |
 | bilevel | 2 |
-| gray | 32 |
+| gray | 33 |
 | multiband | 17 |
 | rgb | 4 |
 | rgba | 13 |
@@ -480,7 +480,7 @@ Total cases: 736
 | gzip | 8 |
 | jpeg2000 | 1 |
 | lzw | 1 |
-| none | 83 |
+| none | 84 |
 | qoi | 8 |
 | rle | 1 |
 | unknown | 64 |
@@ -490,21 +490,21 @@ Total cases: 736
 
 | Value | Cases |
 | --- | ---: |
-| big | 28 |
+| big | 29 |
 | little | 59 |
 
 ## frameCount
 
 | Value | Cases |
 | --- | ---: |
-| multiple | 4 |
-| single | 117 |
+| multiple | 5 |
+| single | 118 |
 
 ## dimensionalityAndAxes
 
 | Value | Cases |
 | --- | ---: |
-| xy | 148 |
+| xy | 150 |
 | xyz | 36 |
 
 ## tiling
@@ -521,21 +521,21 @@ Total cases: 736
 
 | Value | Cases |
 | --- | ---: |
-| no | 667 |
+| no | 676 |
 | yes | 69 |
 
 ## directoryTrees
 
 | Value | Cases |
 | --- | ---: |
-| no | 718 |
+| no | 727 |
 | yes | 18 |
 
 ## httpRange
 
 | Value | Cases |
 | --- | ---: |
-| no | 736 |
+| no | 745 |
 
 ## pureJsImageRegistration
 
@@ -570,7 +570,7 @@ Total cases: 736
 | esri-ascii-grid | 1 |
 | evt3 | 1 |
 | fits | 21 |
-| flir | 1 |
+| flir | 2 |
 | gaussian-cube | 2 |
 | geo-envi | 3 |
 | geotiff | 1 |
@@ -586,7 +586,7 @@ Total cases: 736
 | ico | 1 |
 | igor-binary-wave | 5 |
 | image-world-file | 3 |
-| ims | 1 |
+| ims | 2 |
 | imzml | 2 |
 | isis3 | 2 |
 | jp2 | 1 |
@@ -619,7 +619,7 @@ Total cases: 736
 | netcdf4 | 3 |
 | netpbm | 7 |
 | neuroglancer | 1 |
-| nexrad-level2 | 1 |
+| nexrad-level2 | 2 |
 | nexus | 6 |
 | nid | 1 |
 | nifti | 7 |
@@ -636,7 +636,7 @@ Total cases: 736
 | pds4 | 1 |
 | philips-tiff | 2 |
 | png | 3 |
-| ptu | 1 |
+| ptu | 2 |
 | qoi | 8 |
 | radiance-hdr | 1 |
 | rpl | 2 |
@@ -650,13 +650,13 @@ Total cases: 736
 | sif | 2 |
 | smv | 1 |
 | spe | 2 |
-| srtm-hgt | 2 |
+| srtm-hgt | 3 |
 | tga | 1 |
 | tia-emi | 2 |
 | tia-ser | 2 |
 | tiff | 12 |
 | tofwerk | 1 |
-| velox-emd | 8 |
+| velox-emd | 9 |
 | ventana | 1 |
 | vicar | 14 |
 | vti | 2 |
