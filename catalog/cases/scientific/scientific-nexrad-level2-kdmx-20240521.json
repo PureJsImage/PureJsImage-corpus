@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/nexrad-level2/kdmx-20240521",
+  "caseRevision": 1,
+  "title": "Des Moines Level II reflectivity",
+  "description": "Version 3, 52-byte RVOL blocks in a compressed Archive II volume. Read the first sweep as raw gate codes.",
+  "domain": "scientific",
+  "format": {
+    "family": "nexrad-level2",
+    "extensions": ["ar2v"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "discipline.weather",
+      "format.nexrad-level2",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.nexrad-level2"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "KDMX20240521_000303_V06",
+    "requiredPaths": ["KDMX20240521_000303_V06"]
+  },
+  "assets": [
+    {
+      "path": "KDMX20240521_000303_V06",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "noaa-kdmx-20240521",
+      "sourcePath": "2024/05/21/KDMX/KDMX20240521_000303_V06",
+      "resolvedUrl": "https://unidata-nexrad-level2.s3.amazonaws.com/2024/05/21/KDMX/KDMX20240521_000303_V06",
+      "sha256": "8d859a61f6c2b6acef1eb2dd8944947b164593e96288220bf9806eba9ed0fd30",
+      "bytes": 5572065
+    }
+  ],
+  "provenance": {
+    "sourceId": "noaa-kdmx-20240521",
+    "originalUrl": "https://unidata-nexrad-level2.s3.amazonaws.com/2024/05/21/KDMX/KDMX20240521_000303_V06",
+    "resolvedAt": "2026-12-21T15:59:00.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "NOAA open data terms for NEXRAD on AWS",
+    "evidenceUrl": "https://registry.opendata.aws/noaa-nexrad/",
+    "attribution": "NOAA NEXRAD Level II, KDMX, May 21, 2024 at 00:03:03 UTC. Retrieved through Unidata. The archive is unmodified. The sample checks are independent of NOAA.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Public weather measurements at a fixed radar installation. No personal data."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "result": "success",
+        "operation": "inspection_variants.py"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "axes": [
+            {
+              "id": "range",
+              "length": 1832,
+              "coordinateType": "linear",
+              "unit": "m",
+              "origin": 2125,
+              "step": 250
+            },
+            {
+              "id": "azimuth",
+              "length": 720,
+              "unit": "degree"
+            }
+          ],
+          "sampleType": "uint8",
+          "selection": {
+            "displayAxes": ["range", "azimuth"],
+            "fixedIndices": [],
+            "x": 46,
+            "y": 118,
+            "width": 5,
+            "height": 3
+          },
+          "dataset": "sweep/1/REF",
+          "values": [114, 127, 125, 124, 118, 116, 120, 123, 77, 95, 99, 100, 101, 64, 86],
+          "noData": 0,
+          "validMask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "axes": [
+            {
+              "id": "range",
+              "length": 1832,
+              "coordinateType": "linear",
+              "unit": "m",
+              "origin": 2125,
+              "step": 250
+            },
+            {
+              "id": "azimuth",
+              "length": 720,
+              "unit": "degree"
+            }
+          ],
+          "sampleType": "uint8",
+          "selection": {
+            "displayAxes": ["range", "azimuth"],
+            "fixedIndices": [],
+            "x": 63,
+            "y": 358,
+            "width": 5,
+            "height": 3
+          },
+          "dataset": "sweep/1/REF",
+          "values": [77, 77, 102, 85, 109, 74, 63, 100, 83, 89, 62, 69, 88, 77, 84],
+          "noData": 0,
+          "validMask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "axes": [
+            {
+              "id": "range",
+              "length": 1832,
+              "coordinateType": "linear",
+              "unit": "m",
+              "origin": 2125,
+              "step": 250
+            },
+            {
+              "id": "azimuth",
+              "length": 720,
+              "unit": "degree"
+            }
+          ],
+          "sampleType": "uint8",
+          "selection": {
+            "displayAxes": ["range", "azimuth"],
+            "fixedIndices": [],
+            "x": 68,
+            "y": 717,
+            "width": 5,
+            "height": 3
+          },
+          "dataset": "sweep/1/REF",
+          "values": [85, 95, 93, 100, 72, 84, 87, 89, 90, 75, 98, 77, 99, 0, 0],
+          "noData": 0,
+          "validMask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 30000,
+      "maxInputBytes": 5572065,
+      "maxFrames": 3,
+      "maxDecodedPixels": 45,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "discipline.weather",
+      "format.nexrad-level2",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.nexrad-level2"
+    ],
+    "selectionReason": "Check the first and third member boundaries, the last ray, a missing gate and range calibration on a second station.",
+    "priority": "high"
+  },
+  "notes": [
+    "NOAA 2620002W Tables XVII-B, XVII-E and XVII-I. Decode the signed-length bzip2 members and use the block pointers to locate DREF. Gate zero is at 2,125 metres and the step is 250 metres. Preserve missing code 0."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "inspection-acquisitions",
+  "title": "Independent inspection acquisitions",
+  "description": "Native selections across seven sparse families. Includes calibration, level edges, two orientation references and a global geoid model.",
+  "intendedUse": "Opt in to compare unmodified instrument files and reference grids with independent arrays. Keep all downloads external.",
+  "networkPolicy": "optional",
+  "maximumVendoredBytes": 0,
+  "caseIds": [
+    "geo/gtx/egm96-15",
+    "geo/srtm-hgt/s03e037-3601",
+    "scientific/flir/vue-pro-r-glacier",
+    "scientific/ims/mouse-pyramid",
+    "scientific/mi/keysight-capacitance",
+    "scientific/mi/keysight-grid",
+    "scientific/nexrad-level2/kdmx-20240521",
+    "scientific/ptu/hazel-single-frame"
+  ],
+  "selectors": [],
+  "exclusions": []
+}

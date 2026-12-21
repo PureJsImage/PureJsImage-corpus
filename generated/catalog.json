@@ -1477,6 +1477,32 @@
     },
     {
       "schemaVersion": 1,
+      "id": "messmer-glacier-7692542",
+      "project": "A low-cost and open-source approach for supraglacial debris thickness mapping using UAV-based infrared thermography",
+      "homepage": "https://zenodo.org/records/7692542",
+      "sourceType": "archive",
+      "trackingRef": "https://zenodo.org/records/7692542",
+      "pinnedRevision": "10.5281/zenodo.7692542",
+      "evidence": {
+        "sourceUrls": [
+          "https://zenodo.org/records/7692542",
+          "https://doi.org/10.5281/zenodo.7692542",
+          "https://zenodo.org/api/records/7692542"
+        ],
+        "licenseUrls": [
+          "https://zenodo.org/records/7692542",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "defaultRedistribution": "allowed",
+      "expectedStability": "release",
+      "updatePolicy": "Review the source revision, exact hashes, attribution and measurements before replacing any file.",
+      "notes": [
+        "Messmer and Groos, 2023. The record licenses the archive under CC BY 4.0. Only one local record from the radiometric flight images is needed. The range digest does not cover the rest of the 1,141,523,347-byte archive."
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "id": "mne-tools-mne-testing-data-5be5d24",
       "project": "mne-tools/mne-testing-data",
       "homepage": "https://github.com/mne-tools/mne-testing-data",
@@ -1657,6 +1683,31 @@
       "updatePolicy": "Measure new bytes in a separate revision and review data rights and oracle results again.",
       "notes": [
         "The source index identifies the collection. No general redistribution grant is assumed for its test files."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "noaa-kdmx-20240521",
+      "project": "NOAA NEXRAD KDMX, May 21, 2024",
+      "homepage": "https://www.ncei.noaa.gov/products/radar/next-generation-weather-radar",
+      "sourceType": "http-file",
+      "trackingRef": "https://www.ncei.noaa.gov/products/radar/next-generation-weather-radar",
+      "pinnedRevision": "KDMX20240521_000303_V06 sha256:8d859a61f6c2b6acef1eb2dd8944947b164593e96288220bf9806eba9ed0fd30",
+      "evidence": {
+        "sourceUrls": [
+          "https://www.ncei.noaa.gov/products/radar/next-generation-weather-radar",
+          "https://unidata-nexrad-level2.s3.amazonaws.com/2024/05/21/KDMX/KDMX20240521_000303_V06",
+          "https://www.roc.noaa.gov/public-documents/icds/2620002W.pdf"
+        ],
+        "licenseUrls": [
+          "https://registry.opendata.aws/noaa-nexrad/"
+        ]
+      },
+      "defaultRedistribution": "allowed",
+      "expectedStability": "immutable",
+      "updatePolicy": "Review the source revision, exact hashes, attribution and measurements before replacing any file.",
+      "notes": [
+        "The NOAA open data registry names the Unidata Level II bucket. Use the exact station, time and SHA-256. Preserve attribution and do not imply NOAA endorsement."
       ]
     },
     {
@@ -1937,6 +1988,31 @@
       "updatePolicy": "Check every file hash, source terms and independent measurements before adding a new revision.",
       "notes": [
         "External acquisition only. No mirror is published."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "osgeo-egm96-b6593c9",
+      "project": "NGA EGM96 15 minute geoid grid",
+      "homepage": "https://github.com/OSGeo/proj-datumgrid",
+      "sourceType": "github-tree",
+      "trackingRef": "master",
+      "pinnedRevision": "b6593c9e7047e5ec26ffd8ed386c5f3ac4fc7b6d",
+      "evidence": {
+        "sourceUrls": [
+          "https://github.com/OSGeo/proj-datumgrid",
+          "https://github.com/OSGeo/proj-datumgrid/blob/b6593c9e7047e5ec26ffd8ed386c5f3ac4fc7b6d/egm96_15.gtx",
+          "https://download.osgeo.org/proj/vdatum/egm96_15/egm96_15.gtx"
+        ],
+        "licenseUrls": [
+          "https://github.com/OSGeo/proj-datumgrid/blob/b6593c9e7047e5ec26ffd8ed386c5f3ac4fc7b6d/README.DATUMGRID"
+        ]
+      },
+      "defaultRedistribution": "allowed",
+      "expectedStability": "repository",
+      "updatePolicy": "Review the source revision, exact hashes, attribution and measurements before replacing any file.",
+      "notes": [
+        "The pinned grid inventory identifies this file as public domain. The OSGeo download matches the Git object bytes at the pinned revision."
       ]
     },
     {
@@ -2378,6 +2454,32 @@
     },
     {
       "schemaVersion": 1,
+      "id": "rankl-afm-60434",
+      "project": "Atomic Force Microscopy Images of Various Specimens",
+      "homepage": "https://zenodo.org/records/60434",
+      "sourceType": "archive",
+      "trackingRef": "https://zenodo.org/records/60434",
+      "pinnedRevision": "10.5281/zenodo.60434",
+      "evidence": {
+        "sourceUrls": [
+          "https://zenodo.org/records/60434",
+          "https://doi.org/10.5281/zenodo.60434",
+          "https://zenodo.org/api/records/60434"
+        ],
+        "licenseUrls": [
+          "https://zenodo.org/records/60434",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "defaultRedistribution": "allowed",
+      "expectedStability": "release",
+      "updatePolicy": "Review the source revision, exact hashes, attribution and measurements before replacing any file.",
+      "notes": [
+        "The creator identifies the samples and pairs each Keysight MI measurement with its own PNG. The record covers both under CC BY 4.0. Each raw file and preview matches its published MD5."
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "id": "rhayman-scanimagetiffio-54fe886",
       "project": "rhayman/ScanImageTiffIO",
       "homepage": "https://github.com/rhayman/ScanImageTiffIO",
@@ -2591,6 +2693,33 @@
     },
     {
       "schemaVersion": 1,
+      "id": "srtmgl1-s03e037",
+      "project": "NASA Shuttle Radar Topography Mission Global 1 arc second, S03E037",
+      "homepage": "https://step.esa.int/auxdata/dem/SRTMGL1/",
+      "sourceType": "archive",
+      "trackingRef": "https://step.esa.int/auxdata/dem/SRTMGL1/",
+      "pinnedRevision": "ESA STEP S03E037.SRTMGL1.hgt.zip sha256:84ee6adb9500896d329917830189591576a4425c90a8f1879f7f834085fa87dc",
+      "evidence": {
+        "sourceUrls": [
+          "https://step.esa.int/auxdata/dem/SRTMGL1/",
+          "https://doi.org/10.5067/MEaSUREs/SRTM/SRTMGL1.003",
+          "https://cmr.earthdata.nasa.gov/search/concepts/G2821062154-LPCLOUD/1.umm_json",
+          "https://step.esa.int/auxdata/dem/SRTMGL1/S03E037.SRTMGL1.hgt.zip"
+        ],
+        "licenseUrls": [
+          "https://forum.earthdata.nasa.gov/viewtopic.php?t=6107",
+          "https://doi.org/10.5067/MEaSUREs/SRTM/SRTMGL1.003"
+        ]
+      },
+      "defaultRedistribution": "allowed",
+      "expectedStability": "release",
+      "updatePolicy": "Review the source revision, exact hashes, attribution and measurements before replacing any file.",
+      "notes": [
+        "NASA CMR identifies the S03E037 granule. The LP DAAC permits data reuse. Both hashes here describe the ESA STEP copy. Its ZIP size differs from the NASA listing, so the two archives have no demonstrated byte identity."
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "id": "stardist-light-7949940",
       "project": "ZeroCostDL4Mic - Stardist 2D example training and test dataset (light)",
       "homepage": "https://zenodo.org/records/7949940",
@@ -2638,6 +2767,32 @@
       "updatePolicy": "Resolve explicitly, review license evidence, and accept changed bytes only by command.",
       "notes": [
         "The source record does not grant rights to every third-party asset it may contain."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "thabault-mouse-20758452",
+      "project": "Dataset for Thabault et al. - Age-dependent reorganization of behavioral and striatal function in Cntnap2 knockout mice [Neuronal Morphology]",
+      "homepage": "https://zenodo.org/records/20758452",
+      "sourceType": "archive",
+      "trackingRef": "https://zenodo.org/records/20758452",
+      "pinnedRevision": "10.5281/zenodo.20758452",
+      "evidence": {
+        "sourceUrls": [
+          "https://zenodo.org/records/20758452",
+          "https://doi.org/10.5281/zenodo.20758452",
+          "https://zenodo.org/api/records/20758452"
+        ],
+        "licenseUrls": [
+          "https://zenodo.org/records/20758452",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "defaultRedistribution": "allowed",
+      "expectedStability": "release",
+      "updatePolicy": "Review the source revision, exact hashes, attribution and measurements before replacing any file.",
+      "notes": [
+        "The authors identify these files as mouse neuronal morphology data and license the record under CC BY 4.0. The selected IMS hash also agrees with the published MD5."
       ]
     },
     {
@@ -2730,6 +2885,32 @@
       "updatePolicy": "Measure new bytes in a separate revision and review data rights and oracle results again.",
       "notes": [
         "The source index identifies the collection. No general redistribution grant is assumed for its test files."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "wetzker-hazel-7656540",
+      "project": "Example of Fluorescence Lifetime Imaging Microscopy (FLIM) image stack in .ptu format",
+      "homepage": "https://zenodo.org/records/7656540",
+      "sourceType": "archive",
+      "trackingRef": "https://zenodo.org/records/7656540",
+      "pinnedRevision": "10.5281/zenodo.7656540",
+      "evidence": {
+        "sourceUrls": [
+          "https://zenodo.org/records/7656540",
+          "https://doi.org/10.5281/zenodo.7656540",
+          "https://zenodo.org/api/records/7656540"
+        ],
+        "licenseUrls": [
+          "https://zenodo.org/records/7656540",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "defaultRedistribution": "allowed",
+      "expectedStability": "release",
+      "updatePolicy": "Review the source revision, exact hashes, attribution and measurements before replacing any file.",
+      "notes": [
+        "The description identifies 2a as a single-plane export of a hazel flower section and 2b as its intensity overview. Both files match their published MD5 checksums and fall under CC BY 4.0."
       ]
     },
     {
@@ -19124,6 +19305,331 @@
         "priority": "high"
       },
       "notes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "geo/gtx/egm96-15",
+      "caseRevision": 1,
+      "title": "Global EGM96 geoid grid",
+      "description": "A released geoid model stored south to north. Check raw floating-point grid values and masks in north-up order.",
+      "domain": "geo",
+      "format": {
+        "family": "gtx",
+        "extensions": [
+          "gtx"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "discipline.geo",
+          "format.gtx",
+          "geo.affine",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay"
+        ]
+      },
+      "layout": {
+        "kind": "single-file",
+        "entrypoint": "egm96_15.gtx",
+        "requiredPaths": [
+          "egm96_15.gtx"
+        ]
+      },
+      "assets": [
+        {
+          "path": "egm96_15.gtx",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "osgeo-egm96-b6593c9",
+          "sourcePath": "egm96_15.gtx",
+          "resolvedUrl": "https://raw.githubusercontent.com/OSGeo/proj-datumgrid/b6593c9e7047e5ec26ffd8ed386c5f3ac4fc7b6d/egm96_15.gtx",
+          "sha256": "c02a6eb70a7a78efebe5adf3ade626eb75390e170bb8b3f36136a2c28f5326a0",
+          "bytes": 4153000
+        }
+      ],
+      "provenance": {
+        "sourceId": "osgeo-egm96-b6593c9",
+        "originalUrl": "https://raw.githubusercontent.com/OSGeo/proj-datumgrid/b6593c9e7047e5ec26ffd8ed386c5f3ac4fc7b6d/egm96_15.gtx",
+        "resolvedAt": "2026-12-21T15:59:00.000Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "licenseName": "Public domain, EGM96 geoid model",
+        "evidenceUrl": "https://github.com/OSGeo/proj-datumgrid/blob/b6593c9e7047e5ec26ffd8ed386c5f3ac4fc7b6d/README.DATUMGRID",
+        "attribution": "National Geospatial-Intelligence Agency. EGM96 15 minute geoid grid in GTX format, distributed unmodified by OSGeo.",
+        "redistribution": "allowed"
+      },
+      "privacy": {
+        "reviewStatus": "passed",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "none",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Global reference model with no human observations or personal coordinates."
+        ]
+      },
+      "certification": {
+        "status": "multi-oracle",
+        "evidence": [
+          {
+            "implementation": "rasterio",
+            "version": "1.5.2",
+            "result": "success",
+            "operation": "inspection_variants.py"
+          },
+          {
+            "implementation": "numpy",
+            "version": "2.5.5",
+            "result": "success",
+            "operation": "inspection_variants.py"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 1440
+                },
+                {
+                  "id": "y",
+                  "length": 721
+                }
+              ],
+              "sampleType": "float32",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [],
+                "x": 0,
+                "y": 0,
+                "width": 5,
+                "height": 3
+              },
+              "values": [
+                13.606245040893555,
+                13.606245040893555,
+                13.606245040893555,
+                13.606245040893555,
+                13.606245040893555,
+                13.492794036865234,
+                13.49376106262207,
+                13.494735717773438,
+                13.49571704864502,
+                13.496705055236816,
+                13.346953392028809,
+                13.349078178405762,
+                13.351229667663574,
+                13.35340690612793,
+                13.355609893798828
+              ],
+              "noData": -88.8888,
+              "validMask": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "pixelToWorld": [
+                0.25,
+                0,
+                -180,
+                0,
+                -0.25,
+                90
+              ],
+              "pixelRegistration": "pixel-is-point"
+            },
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 1440
+                },
+                {
+                  "id": "y",
+                  "length": 721
+                }
+              ],
+              "sampleType": "float32",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [],
+                "x": 978,
+                "y": 354,
+                "width": 5,
+                "height": 3
+              },
+              "values": [
+                -74.79264068603516,
+                -75.4070816040039,
+                -76.1507568359375,
+                -76.94219970703125,
+                -77.60879516601562,
+                -74.65201568603516,
+                -75.3364486694336,
+                -76.09603118896484,
+                -76.84944152832031,
+                -77.50175476074219,
+                -74.5445327758789,
+                -75.29054260253906,
+                -76.03040313720703,
+                -76.71034240722656,
+                -77.33661651611328
+              ],
+              "noData": -88.8888,
+              "validMask": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "pixelToWorld": [
+                0.25,
+                0,
+                -180,
+                0,
+                -0.25,
+                90
+              ],
+              "pixelRegistration": "pixel-is-point"
+            },
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 1440
+                },
+                {
+                  "id": "y",
+                  "length": 721
+                }
+              ],
+              "sampleType": "float32",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [],
+                "x": 1435,
+                "y": 718,
+                "width": 5,
+                "height": 3
+              },
+              "values": [
+                -30.615985870361328,
+                -30.617839813232422,
+                -30.619693756103516,
+                -30.621549606323242,
+                -30.6234073638916,
+                -30.079988479614258,
+                -30.08089828491211,
+                -30.081802368164062,
+                -30.082700729370117,
+                -30.083595275878906,
+                -29.533849716186523,
+                -29.533849716186523,
+                -29.533849716186523,
+                -29.533849716186523,
+                -29.533849716186523
+              ],
+              "noData": -88.8888,
+              "validMask": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "pixelToWorld": [
+                0.25,
+                0,
+                -180,
+                0,
+                -0.25,
+                90
+              ],
+              "pixelRegistration": "pixel-is-point"
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 30000,
+          "maxInputBytes": 4153000,
+          "maxFrames": 3,
+          "maxDecodedPixels": 45,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "discipline.geo",
+          "format.gtx",
+          "geo.affine",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay"
+        ],
+        "selectionReason": "Contrast a global 1,440 × 721 node grid with the small regional grid. Test point registration, the longitude boundary and row reversal.",
+        "priority": "high"
+      },
+      "notes": [
+        "Rasterio node centers agree with the four big-endian header doubles and two integers. Use rows in reverse storage order. This is a model product, not a separate instrument capture."
+      ]
     },
     {
       "schemaVersion": 1,
@@ -50003,6 +50509,353 @@
       },
       "notes": [
         "The generator is independent of PureJsImage codec implementations."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "geo/srtm-hgt/s03e037-3601",
+      "caseRevision": 1,
+      "title": "SRTMGL1 tile S03E037",
+      "description": "One arc second elevation nodes including both degree boundaries. Check signed big-endian values and masks.",
+      "domain": "geo",
+      "format": {
+        "family": "srtm-hgt",
+        "extensions": [
+          "hgt"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "axes.xy",
+          "compression.none",
+          "endian.big",
+          "format.srtm-hgt",
+          "frames.single",
+          "geo.affine",
+          "geo.filename-location",
+          "image.bit-depth.16",
+          "image.color.gray",
+          "image.sample.signed",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.srtm-hgt"
+        ]
+      },
+      "layout": {
+        "kind": "single-file",
+        "entrypoint": "S03E037.hgt",
+        "requiredPaths": [
+          "S03E037.hgt"
+        ]
+      },
+      "assets": [
+        {
+          "path": "S03E037.hgt",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "srtmgl1-s03e037",
+          "sourcePath": "S03E037.SRTMGL1.hgt.zip",
+          "resolvedUrl": "https://step.esa.int/auxdata/dem/SRTMGL1/S03E037.SRTMGL1.hgt.zip",
+          "sha256": "8d400436dc2dbda368c46fbd4b9e300cc6af298c4901841db6a3161f5d9679ba",
+          "bytes": 25934402,
+          "archive": {
+            "kind": "zip",
+            "member": "S03E037.hgt",
+            "sha256": "84ee6adb9500896d329917830189591576a4425c90a8f1879f7f834085fa87dc",
+            "bytes": 9492779
+          }
+        }
+      ],
+      "provenance": {
+        "sourceId": "srtmgl1-s03e037",
+        "originalUrl": "https://step.esa.int/auxdata/dem/SRTMGL1/S03E037.SRTMGL1.hgt.zip",
+        "resolvedAt": "2026-12-21T15:59:00.000Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "licenseName": "NASA LP DAAC unrestricted data reuse",
+        "evidenceUrl": "https://forum.earthdata.nasa.gov/viewtopic.php?t=6107",
+        "attribution": "NASA JPL (2013). NASA Shuttle Radar Topography Mission Global 1 arc second. NASA EOSDIS Land Processes Distributed Active Archive Center. https://doi.org/10.5067/MEaSUREs/SRTM/SRTMGL1.003. Accessed 2026-12-21 through the ESA STEP mirror. Unmodified tile.",
+        "redistribution": "allowed"
+      },
+      "privacy": {
+        "reviewStatus": "passed",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "none",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Public terrain grid. Geographic coordinates identify the tile. No personal location data."
+        ]
+      },
+      "certification": {
+        "status": "multi-oracle",
+        "evidence": [
+          {
+            "implementation": "rasterio",
+            "version": "1.5.2",
+            "result": "success",
+            "operation": "inspection_variants.py"
+          },
+          {
+            "implementation": "numpy",
+            "version": "2.5.5",
+            "result": "success",
+            "operation": "inspection_variants.py"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 3601
+                },
+                {
+                  "id": "y",
+                  "length": 3601
+                }
+              ],
+              "sampleType": "int16",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [],
+                "x": 0,
+                "y": 0,
+                "width": 5,
+                "height": 3
+              },
+              "values": [
+                1552,
+                1550,
+                1547,
+                1544,
+                1544,
+                1550,
+                1547,
+                1542,
+                1539,
+                1542,
+                1550,
+                1547,
+                1543,
+                1543,
+                1545
+              ],
+              "noData": -32768,
+              "validMask": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "pixelToWorld": [
+                0.0002777777777777778,
+                0,
+                37,
+                0,
+                -0.0002777777777777778,
+                -2
+              ],
+              "pixelRegistration": "pixel-is-point"
+            },
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 3601
+                },
+                {
+                  "id": "y",
+                  "length": 3601
+                }
+              ],
+              "sampleType": "int16",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [],
+                "x": 978,
+                "y": 354,
+                "width": 5,
+                "height": 3
+              },
+              "values": [
+                1388,
+                1388,
+                1390,
+                1393,
+                1393,
+                1385,
+                1387,
+                1390,
+                1392,
+                1393,
+                1383,
+                1386,
+                1388,
+                1391,
+                1392
+              ],
+              "noData": -32768,
+              "validMask": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "pixelToWorld": [
+                0.0002777777777777778,
+                0,
+                37,
+                0,
+                -0.0002777777777777778,
+                -2
+              ],
+              "pixelRegistration": "pixel-is-point"
+            },
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 3601
+                },
+                {
+                  "id": "y",
+                  "length": 3601
+                }
+              ],
+              "sampleType": "int16",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [],
+                "x": 3596,
+                "y": 3598,
+                "width": 5,
+                "height": 3
+              },
+              "values": [
+                714,
+                711,
+                709,
+                706,
+                704,
+                712,
+                710,
+                709,
+                707,
+                704,
+                711,
+                709,
+                707,
+                706,
+                704
+              ],
+              "noData": -32768,
+              "validMask": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "pixelToWorld": [
+                0.0002777777777777778,
+                0,
+                37,
+                0,
+                -0.0002777777777777778,
+                -2
+              ],
+              "pixelRegistration": "pixel-is-point"
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 30000,
+          "maxInputBytes": 25934402,
+          "maxFrames": 3,
+          "maxDecodedPixels": 45,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "axes.xy",
+          "compression.none",
+          "endian.big",
+          "format.srtm-hgt",
+          "frames.single",
+          "geo.affine",
+          "geo.filename-location",
+          "image.bit-depth.16",
+          "image.color.gray",
+          "image.sample.signed",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.srtm-hgt"
+        ],
+        "selectionReason": "Compare northern and southern edges and an interior window against independent node coordinates in a real 3,601 × 3,601 tile.",
+        "priority": "high"
+      },
+      "notes": [
+        "Rasterio returns an area transform around each sample. Compare pixel centers to (37, −2) and (38, −3). NumPy reads the original big-endian int16 rows. The SRTM product can include filled voids."
       ]
     },
     {
@@ -98320,6 +99173,264 @@
     },
     {
       "schemaVersion": 1,
+      "id": "scientific/flir/vue-pro-r-glacier",
+      "caseRevision": 1,
+      "title": "FLIR Vue Pro R over glacier debris",
+      "description": "Two 640 × 512 images in one JPEG. Compare detector codes in the thermal image only.",
+      "domain": "scientific",
+      "format": {
+        "family": "flir",
+        "extensions": [
+          "jpg"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "discipline.cameras",
+          "format.flir",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.flir"
+        ]
+      },
+      "layout": {
+        "kind": "single-file",
+        "entrypoint": "20210928_143343_R.jpg",
+        "requiredPaths": [
+          "20210928_143343_R.jpg"
+        ]
+      },
+      "assets": [
+        {
+          "path": "20210928_143343_R.jpg",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "messmer-glacier-7692542",
+          "sourcePath": "Messmer_&_Groos_2023_The_Cryosphere.zip",
+          "resolvedUrl": "https://zenodo.org/records/7692542/files/Messmer_%26_Groos_2023_The_Cryosphere.zip?download=1",
+          "sha256": "4e275ae3856af6c853d8b9bead3a9f51ac06816b125e4a44d32bf0ac39c25f01",
+          "bytes": 816254,
+          "archive": {
+            "kind": "zip",
+            "member": "thermal_images/radiometric/20210928_143343_R.jpg",
+            "range": {
+              "offset": 488174412,
+              "objectBytes": 1141523347
+            },
+            "sha256": "f5f5619dbe49ffba146804bc284adddac16f3ae0b3eb0313b827327a4edf59f4",
+            "bytes": 592820
+          }
+        }
+      ],
+      "provenance": {
+        "sourceId": "messmer-glacier-7692542",
+        "originalUrl": "https://zenodo.org/records/7692542/files/Messmer_%26_Groos_2023_The_Cryosphere.zip?download=1",
+        "resolvedAt": "2026-12-21T15:59:00.000Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "spdx": "CC-BY-4.0",
+        "licenseName": "Creative Commons Attribution 4.0 International",
+        "evidenceUrl": "https://zenodo.org/records/7692542",
+        "attribution": "Jérôme Messmer and Alexander R. Groos. A low-cost and open-source approach for supraglacial debris thickness mapping using UAV-based infrared thermography. Zenodo (2023). https://doi.org/10.5281/zenodo.7692542 (CC BY 4.0). Unmodified files. The sample selections are independent measurements.",
+        "redistribution": "allowed"
+      },
+      "privacy": {
+        "reviewStatus": "passed",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "unknown",
+        "gps": "present",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Glacier survey from a drone. The image includes acquisition GPS. Keep the original external and omit location metadata from reports."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "pillow",
+            "version": "13.0.0",
+            "result": "success",
+            "operation": "inspection_variants.py"
+          },
+          {
+            "implementation": "numpy",
+            "version": "2.5.5",
+            "result": "success",
+            "operation": "inspection_variants.py"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 640
+                },
+                {
+                  "id": "y",
+                  "length": 512
+                }
+              ],
+              "sampleType": "uint16",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [],
+                "x": 414,
+                "y": 151,
+                "width": 5,
+                "height": 3
+              },
+              "dataset": "thermal",
+              "values": [
+                2811,
+                2768,
+                2835,
+                2839,
+                2712,
+                2798,
+                2823,
+                2831,
+                2777,
+                2695,
+                2796,
+                2769,
+                2731,
+                2680,
+                2782
+              ]
+            },
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 640
+                },
+                {
+                  "id": "y",
+                  "length": 512
+                }
+              ],
+              "sampleType": "uint16",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [],
+                "x": 151,
+                "y": 414,
+                "width": 5,
+                "height": 3
+              },
+              "dataset": "thermal",
+              "values": [
+                2873,
+                2865,
+                2919,
+                2915,
+                2883,
+                2870,
+                2855,
+                2880,
+                2915,
+                2896,
+                2884,
+                2863,
+                2846,
+                2895,
+                2888
+              ]
+            },
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 640
+                },
+                {
+                  "id": "y",
+                  "length": 512
+                }
+              ],
+              "sampleType": "uint16",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [],
+                "x": 635,
+                "y": 509,
+                "width": 5,
+                "height": 3
+              },
+              "dataset": "thermal",
+              "values": [
+                2733,
+                2735,
+                2748,
+                2729,
+                2738,
+                2725,
+                2742,
+                2759,
+                2761,
+                2748,
+                2745,
+                2757,
+                2758,
+                2749,
+                2741
+              ]
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 30000,
+          "maxInputBytes": 816254,
+          "maxFrames": 3,
+          "maxDecodedPixels": 45,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "discipline.cameras",
+          "format.flir",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.flir"
+        ],
+        "selectionReason": "Separate camera display pixels from the embedded version 101 thermal record at swapped coordinates and the last row.",
+        "priority": "high"
+      },
+      "notes": [
+        "Pillow reads the APP1 segments in sequence. NumPy reads little-endian uint16 values at byte 544 of the concatenated FFF data. No temperature conversion or spatial registration is assumed."
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "id": "scientific/frt/frt-1-frt",
       "caseRevision": 2,
       "title": "FRT surface topography / frt-1.frt",
@@ -108943,6 +110054,342 @@
     },
     {
       "schemaVersion": 1,
+      "id": "scientific/ims/mouse-pyramid",
+      "caseRevision": 1,
+      "title": "Imaris mouse microscopy pyramid",
+      "description": "One time point, one channel and three padded uint16 HDF5 levels. Compare the last active pixels at every level.",
+      "domain": "scientific",
+      "format": {
+        "family": "ims",
+        "extensions": [
+          "ims"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "discipline.microscopy",
+          "format.ims",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.ims"
+        ]
+      },
+      "layout": {
+        "kind": "single-file",
+        "entrypoint": "296_c2_ko_20w_x60.ims",
+        "requiredPaths": [
+          "296_c2_ko_20w_x60.ims"
+        ]
+      },
+      "assets": [
+        {
+          "path": "296_c2_ko_20w_x60.ims",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "thabault-mouse-20758452",
+          "sourcePath": "296_c2_ko_20w_x60.ims",
+          "resolvedUrl": "https://zenodo.org/records/20758452/files/296_c2_ko_20w_x60.ims?download=1",
+          "sha256": "e629bbb2f8818c30b8adf84230efe0f5e357fda0a4fa153099a9eb6582bb2cd4",
+          "bytes": 6889235
+        }
+      ],
+      "provenance": {
+        "sourceId": "thabault-mouse-20758452",
+        "originalUrl": "https://zenodo.org/records/20758452/files/296_c2_ko_20w_x60.ims?download=1",
+        "resolvedAt": "2026-12-21T15:59:00.000Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "spdx": "CC-BY-4.0",
+        "licenseName": "Creative Commons Attribution 4.0 International",
+        "evidenceUrl": "https://zenodo.org/records/20758452",
+        "attribution": "Mathieu Thabault, Cloé Fernandes-Gomes, Cloé Alcaraz, Anaïs Balbous, Pierre-Olivier Fernagut and Laurie Galvan. Dataset for Thabault et al. - Age-dependent reorganization of behavioral and striatal function in Cntnap2 knockout mice [Neuronal Morphology]. Zenodo (2026). https://doi.org/10.5281/zenodo.20758452 (CC BY 4.0). Unmodified files. The sample selections are independent measurements.",
+        "redistribution": "allowed"
+      },
+      "privacy": {
+        "reviewStatus": "passed",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "unknown",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Mouse tissue specified by the study. No human subjects. Keep the instrument metadata and bytes external."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "h5py",
+            "version": "3.16.0",
+            "result": "success",
+            "operation": "inspection_variants.py"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 1484,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 1491,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "z",
+                  "length": 1,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "uint16",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [
+                  {
+                    "axisId": "z",
+                    "index": 0
+                  }
+                ],
+                "x": 510,
+                "y": 1023,
+                "width": 5,
+                "height": 3,
+                "resolutionLevel": 0
+              },
+              "dataset": "TimePoint 0/Channel 0",
+              "values": [
+                50,
+                46,
+                47,
+                41,
+                44,
+                48,
+                46,
+                46,
+                48,
+                44,
+                48,
+                45,
+                44,
+                45,
+                46
+              ]
+            },
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 1484,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 1491,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "z",
+                  "length": 1,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "uint16",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [
+                  {
+                    "axisId": "z",
+                    "index": 0
+                  }
+                ],
+                "x": 1479,
+                "y": 1488,
+                "width": 5,
+                "height": 3,
+                "resolutionLevel": 0
+              },
+              "dataset": "TimePoint 0/Channel 0",
+              "values": [
+                47,
+                43,
+                45,
+                42,
+                51,
+                40,
+                43,
+                44,
+                43,
+                39,
+                53,
+                49,
+                46,
+                49,
+                51
+              ]
+            },
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 1484,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 1491,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "z",
+                  "length": 1,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "uint16",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [
+                  {
+                    "axisId": "z",
+                    "index": 0
+                  }
+                ],
+                "x": 737,
+                "y": 742,
+                "width": 5,
+                "height": 3,
+                "resolutionLevel": 1
+              },
+              "dataset": "TimePoint 0/Channel 0",
+              "values": [
+                49,
+                43,
+                52,
+                50,
+                48,
+                48,
+                46,
+                43,
+                45,
+                44,
+                42,
+                43,
+                47,
+                43,
+                43
+              ]
+            },
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 1484,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 1491,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "z",
+                  "length": 1,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "uint16",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [
+                  {
+                    "axisId": "z",
+                    "index": 0
+                  }
+                ],
+                "x": 366,
+                "y": 369,
+                "width": 5,
+                "height": 3,
+                "resolutionLevel": 2
+              },
+              "dataset": "TimePoint 0/Channel 0",
+              "values": [
+                42,
+                47,
+                44,
+                45,
+                47,
+                45,
+                46,
+                43,
+                44,
+                47,
+                44,
+                46,
+                46,
+                46,
+                46
+              ]
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 30000,
+          "maxInputBytes": 6889235,
+          "maxFrames": 4,
+          "maxDecodedPixels": 60,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "discipline.microscopy",
+          "format.ims",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.ims"
+        ],
+        "selectionReason": "The active base size is 1,484 × 1,491 within 1,536 × 2,048 storage. The first window crosses chunk boundaries in both axes.",
+        "priority": "high"
+      },
+      "notes": [
+        "h5py reads ImageSizeX, ImageSizeY and ImageSizeZ on each channel. Valid bounds shrink to 742 × 745 and 371 × 372. Base descriptor lengths stay fixed."
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "id": "scientific/ims/pyramid-ims",
       "caseRevision": 2,
       "title": "Imaris IMS / pyramid.ims",
@@ -114823,6 +116270,544 @@
         "priority": "medium"
       },
       "notes": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "scientific/mi/keysight-capacitance",
+      "caseRevision": 1,
+      "title": "Keysight microwave calibration sample",
+      "description": "Six 16-bit buffers, starting with topography of a capacitance calibration sample.",
+      "domain": "scientific",
+      "format": {
+        "family": "mi",
+        "extensions": [
+          "mi"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "discipline.surfaces",
+          "format.mi",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay"
+        ]
+      },
+      "layout": {
+        "kind": "single-file",
+        "entrypoint": "image_12.mi",
+        "requiredPaths": [
+          "image_12.mi"
+        ]
+      },
+      "assets": [
+        {
+          "path": "image_12.mi",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "rankl-afm-60434",
+          "sourcePath": "image_12.mi",
+          "resolvedUrl": "https://zenodo.org/records/60434/files/image_12.mi?download=1",
+          "sha256": "83a890f10bdc5a561a4a63af9a0242ffefa87832b9f77b0fb024d150158d4082",
+          "bytes": 787067
+        },
+        {
+          "path": "image_12.png",
+          "role": "expected-output",
+          "storage": "external",
+          "sourceId": "rankl-afm-60434",
+          "sourcePath": "image_12.png",
+          "resolvedUrl": "https://zenodo.org/records/60434/files/image_12.png?download=1",
+          "sha256": "fd5df7db8fdc3f81595bce07b5dcc7b4253070bf9d13c128801a15d6f3e3ce63",
+          "bytes": 27438
+        }
+      ],
+      "provenance": {
+        "sourceId": "rankl-afm-60434",
+        "originalUrl": "https://zenodo.org/records/60434/files/image_12.mi?download=1",
+        "resolvedAt": "2026-12-21T15:59:00.000Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "spdx": "CC-BY-4.0",
+        "licenseName": "Creative Commons Attribution 4.0 International",
+        "evidenceUrl": "https://zenodo.org/records/60434",
+        "attribution": "Christian Rankl. Atomic Force Microscopy Images of Various Specimens. Zenodo (2016). https://doi.org/10.5281/zenodo.60434 (CC BY 4.0). Unmodified files. The sample selections are independent measurements.",
+        "redistribution": "allowed"
+      },
+      "privacy": {
+        "reviewStatus": "passed",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "unknown",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Instrument calibration material and a published preview. No human subject or patient information."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "numpy",
+            "version": "2.5.5",
+            "result": "success",
+            "operation": "inspection_variants.py"
+          },
+          {
+            "implementation": "pillow",
+            "version": "13.0.0",
+            "result": "success",
+            "operation": "inspection_variants.py"
+          },
+          {
+            "implementation": "scipy",
+            "version": "1.18.1",
+            "result": "success",
+            "operation": "inspection_variants.py"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 256,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 256,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "float64",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [],
+                "x": 144,
+                "y": 81,
+                "width": 5,
+                "height": 3
+              },
+              "dataset": "height",
+              "values": [
+                0.19217987060546876,
+                0.207021484375,
+                0.21520339965820315,
+                0.21815269470214846,
+                0.21948463439941407,
+                0.19094306945800782,
+                0.20578468322753907,
+                0.21415687561035157,
+                0.21815269470214846,
+                0.22024574279785158,
+                0.19094306945800782,
+                0.20645065307617189,
+                0.21406173706054688,
+                0.21701103210449219,
+                0.2192943572998047
+              ]
+            },
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 256,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 256,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "float64",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [],
+                "x": 81,
+                "y": 144,
+                "width": 5,
+                "height": 3
+              },
+              "dataset": "height",
+              "values": [
+                0.07658653259277344,
+                0.07554000854492188,
+                0.07458862304687501,
+                0.07344696044921875,
+                0.0723052978515625,
+                0.077633056640625,
+                0.07601570129394532,
+                0.07458862304687501,
+                0.07297126770019531,
+                0.07135391235351562,
+                0.07867958068847657,
+                0.07753791809082032,
+                0.07630111694335938,
+                0.07515945434570313,
+                0.07392265319824219
+              ]
+            },
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 256,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 256,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "float64",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [],
+                "x": 0,
+                "y": 253,
+                "width": 5,
+                "height": 3
+              },
+              "dataset": "height",
+              "values": [
+                0.26315322875976566,
+                0.2643900299072266,
+                0.26515113830566406,
+                0.2657219696044922,
+                0.2657219696044922,
+                0.3104370880126953,
+                0.31157875061035156,
+                0.31186416625976565,
+                0.31195930480957035,
+                0.312054443359375,
+                0.31167388916015626,
+                0.30615585327148437,
+                0.3014940643310547,
+                0.29892532348632816,
+                0.296832275390625
+              ]
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 30000,
+          "maxInputBytes": 814505,
+          "maxFrames": 3,
+          "maxDecodedPixels": 45,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "discipline.surfaces",
+          "format.mi",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay"
+        ],
+        "selectionReason": "Verify the first height buffer, signed scale and row direction in compact MI without physical field size.",
+        "priority": "high"
+      },
+      "notes": [
+        "The PNG is evidence for orientation only. It is not a required input to the MI reader. Heights use signed little-endian words multiplied by bufferRange divided by two to the power of the bit depth minus one. The axes are indices.",
+        "Subtract a Gaussian blur with sigma 8 from the first plane and the author preview. Only a vertical flip gives Pearson correlation above 0.999."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "scientific/mi/keysight-grid",
+      "caseRevision": 1,
+      "title": "Keysight AFM calibration grid",
+      "description": "Eight 32-bit buffers, starting with topography of a 5 µm pitch calibration grid.",
+      "domain": "scientific",
+      "format": {
+        "family": "mi",
+        "extensions": [
+          "mi"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "discipline.surfaces",
+          "format.mi",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay"
+        ]
+      },
+      "layout": {
+        "kind": "single-file",
+        "entrypoint": "image_7.mi",
+        "requiredPaths": [
+          "image_7.mi"
+        ]
+      },
+      "assets": [
+        {
+          "path": "image_7.mi",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "rankl-afm-60434",
+          "sourcePath": "image_7.mi",
+          "resolvedUrl": "https://zenodo.org/records/60434/files/image_7.mi?download=1",
+          "sha256": "d38514378efe521c97361f81ca440900ff56073b0cace6c88f6d23f30b633c4d",
+          "bytes": 2097902
+        },
+        {
+          "path": "image_7.png",
+          "role": "expected-output",
+          "storage": "external",
+          "sourceId": "rankl-afm-60434",
+          "sourcePath": "image_7.png",
+          "resolvedUrl": "https://zenodo.org/records/60434/files/image_7.png?download=1",
+          "sha256": "8dd0f57f1f64e489a5bf71cbc1edf9ca66db42b126fff0de8b03fea2aba0b520",
+          "bytes": 54684
+        }
+      ],
+      "provenance": {
+        "sourceId": "rankl-afm-60434",
+        "originalUrl": "https://zenodo.org/records/60434/files/image_7.mi?download=1",
+        "resolvedAt": "2026-12-21T15:59:00.000Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "spdx": "CC-BY-4.0",
+        "licenseName": "Creative Commons Attribution 4.0 International",
+        "evidenceUrl": "https://zenodo.org/records/60434",
+        "attribution": "Christian Rankl. Atomic Force Microscopy Images of Various Specimens. Zenodo (2016). https://doi.org/10.5281/zenodo.60434 (CC BY 4.0). Unmodified files. The sample selections are independent measurements.",
+        "redistribution": "allowed"
+      },
+      "privacy": {
+        "reviewStatus": "passed",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "unknown",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Instrument calibration material and a published preview. No human subject or patient information."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "numpy",
+            "version": "2.5.5",
+            "result": "success",
+            "operation": "inspection_variants.py"
+          },
+          {
+            "implementation": "pillow",
+            "version": "13.0.0",
+            "result": "success",
+            "operation": "inspection_variants.py"
+          },
+          {
+            "implementation": "scipy",
+            "version": "1.18.1",
+            "result": "success",
+            "operation": "inspection_variants.py"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 256,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 256,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "float64",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [],
+                "x": 144,
+                "y": 81,
+                "width": 5,
+                "height": 3
+              },
+              "dataset": "height",
+              "values": [
+                0.8084807832126679,
+                0.8106568362942135,
+                0.8078647711892437,
+                0.8073564474478152,
+                0.8091978835087413,
+                0.8072590746480534,
+                0.8059131723823861,
+                0.810369667901938,
+                0.8091524965739645,
+                0.8070304937488165,
+                0.8029011902393695,
+                0.8020504068403161,
+                0.806372396413996,
+                0.8114589322142478,
+                0.8116928758908631
+              ]
+            },
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 256,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 256,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "float64",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [],
+                "x": 81,
+                "y": 144,
+                "width": 5,
+                "height": 3
+              },
+              "dataset": "height",
+              "values": [
+                0.7675070980308657,
+                0.7669500884291254,
+                0.7675083363419719,
+                0.7671650533018861,
+                0.7671823831825424,
+                0.7658146121808704,
+                0.7663188092977502,
+                0.7662895160908,
+                0.7662239120410624,
+                0.7666695195066271,
+                0.7663117954388969,
+                0.7652406865479808,
+                0.7650884352532384,
+                0.7653335194132559,
+                0.7649287594875506
+              ]
+            },
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 256,
+                  "coordinateType": "index"
+                },
+                {
+                  "id": "y",
+                  "length": 256,
+                  "coordinateType": "index"
+                }
+              ],
+              "sampleType": "float64",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [],
+                "x": 0,
+                "y": 253,
+                "width": 5,
+                "height": 3
+              },
+              "dataset": "height",
+              "values": [
+                0.7415033773936074,
+                0.75236260446219,
+                0.7514519952589919,
+                0.7471588893593081,
+                0.7502595804408967,
+                0.7261587738293223,
+                0.7340476896772085,
+                0.7395918000463025,
+                0.7348733037960149,
+                0.7355862774675395,
+                0.7191887155776099,
+                0.7191515818919307,
+                0.7213086561696217,
+                0.7276367075769256,
+                0.7265825125588823
+              ]
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 30000,
+          "maxInputBytes": 2152586,
+          "maxFrames": 3,
+          "maxDecodedPixels": 45,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "discipline.surfaces",
+          "format.mi",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay"
+        ],
+        "selectionReason": "Verify the first height buffer, signed scale and row direction in compact MI without physical field size.",
+        "priority": "high"
+      },
+      "notes": [
+        "The PNG is evidence for orientation only. It is not a required input to the MI reader. Heights use signed little-endian words multiplied by bufferRange divided by two to the power of the bit depth minus one. The axes are indices.",
+        "Subtract a Gaussian blur with sigma 8 from the first plane and the author preview. Only a vertical flip gives Pearson correlation above 0.999."
+      ]
     },
     {
       "schemaVersion": 1,
@@ -124031,6 +126016,316 @@
       },
       "notes": [
         "Independent reference transcribed from https://github.com/a-r-d/PureJsImage/tree/c155168a0dd82e3e5ed0d14ee1d215b45450a589/benchmark/scientific-readers/references . Selection numbers are zero-based. Versions beginning with reference- identify the measurement snapshot when no tool release was recorded."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "scientific/nexrad-level2/kdmx-20240521",
+      "caseRevision": 1,
+      "title": "Des Moines Level II reflectivity",
+      "description": "Version 3, 52-byte RVOL blocks in a compressed Archive II volume. Read the first sweep as raw gate codes.",
+      "domain": "scientific",
+      "format": {
+        "family": "nexrad-level2",
+        "extensions": [
+          "ar2v"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "discipline.weather",
+          "format.nexrad-level2",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.nexrad-level2"
+        ]
+      },
+      "layout": {
+        "kind": "single-file",
+        "entrypoint": "KDMX20240521_000303_V06",
+        "requiredPaths": [
+          "KDMX20240521_000303_V06"
+        ]
+      },
+      "assets": [
+        {
+          "path": "KDMX20240521_000303_V06",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "noaa-kdmx-20240521",
+          "sourcePath": "2024/05/21/KDMX/KDMX20240521_000303_V06",
+          "resolvedUrl": "https://unidata-nexrad-level2.s3.amazonaws.com/2024/05/21/KDMX/KDMX20240521_000303_V06",
+          "sha256": "8d859a61f6c2b6acef1eb2dd8944947b164593e96288220bf9806eba9ed0fd30",
+          "bytes": 5572065
+        }
+      ],
+      "provenance": {
+        "sourceId": "noaa-kdmx-20240521",
+        "originalUrl": "https://unidata-nexrad-level2.s3.amazonaws.com/2024/05/21/KDMX/KDMX20240521_000303_V06",
+        "resolvedAt": "2026-12-21T15:59:00.000Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "licenseName": "NOAA open data terms for NEXRAD on AWS",
+        "evidenceUrl": "https://registry.opendata.aws/noaa-nexrad/",
+        "attribution": "NOAA NEXRAD Level II, KDMX, May 21, 2024 at 00:03:03 UTC. Retrieved through Unidata. The archive is unmodified. The sample checks are independent of NOAA.",
+        "redistribution": "allowed"
+      },
+      "privacy": {
+        "reviewStatus": "passed",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "unknown",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Public weather measurements at a fixed radar installation. No personal data."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "numpy",
+            "version": "2.5.5",
+            "result": "success",
+            "operation": "inspection_variants.py"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "axes": [
+                {
+                  "id": "range",
+                  "length": 1832,
+                  "coordinateType": "linear",
+                  "unit": "m",
+                  "origin": 2125,
+                  "step": 250
+                },
+                {
+                  "id": "azimuth",
+                  "length": 720,
+                  "unit": "degree"
+                }
+              ],
+              "sampleType": "uint8",
+              "selection": {
+                "displayAxes": [
+                  "range",
+                  "azimuth"
+                ],
+                "fixedIndices": [],
+                "x": 46,
+                "y": 118,
+                "width": 5,
+                "height": 3
+              },
+              "dataset": "sweep/1/REF",
+              "values": [
+                114,
+                127,
+                125,
+                124,
+                118,
+                116,
+                120,
+                123,
+                77,
+                95,
+                99,
+                100,
+                101,
+                64,
+                86
+              ],
+              "noData": 0,
+              "validMask": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "axes": [
+                {
+                  "id": "range",
+                  "length": 1832,
+                  "coordinateType": "linear",
+                  "unit": "m",
+                  "origin": 2125,
+                  "step": 250
+                },
+                {
+                  "id": "azimuth",
+                  "length": 720,
+                  "unit": "degree"
+                }
+              ],
+              "sampleType": "uint8",
+              "selection": {
+                "displayAxes": [
+                  "range",
+                  "azimuth"
+                ],
+                "fixedIndices": [],
+                "x": 63,
+                "y": 358,
+                "width": 5,
+                "height": 3
+              },
+              "dataset": "sweep/1/REF",
+              "values": [
+                77,
+                77,
+                102,
+                85,
+                109,
+                74,
+                63,
+                100,
+                83,
+                89,
+                62,
+                69,
+                88,
+                77,
+                84
+              ],
+              "noData": 0,
+              "validMask": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "axes": [
+                {
+                  "id": "range",
+                  "length": 1832,
+                  "coordinateType": "linear",
+                  "unit": "m",
+                  "origin": 2125,
+                  "step": 250
+                },
+                {
+                  "id": "azimuth",
+                  "length": 720,
+                  "unit": "degree"
+                }
+              ],
+              "sampleType": "uint8",
+              "selection": {
+                "displayAxes": [
+                  "range",
+                  "azimuth"
+                ],
+                "fixedIndices": [],
+                "x": 68,
+                "y": 717,
+                "width": 5,
+                "height": 3
+              },
+              "dataset": "sweep/1/REF",
+              "values": [
+                85,
+                95,
+                93,
+                100,
+                72,
+                84,
+                87,
+                89,
+                90,
+                75,
+                98,
+                77,
+                99,
+                0,
+                0
+              ],
+              "noData": 0,
+              "validMask": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 30000,
+          "maxInputBytes": 5572065,
+          "maxFrames": 3,
+          "maxDecodedPixels": 45,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "discipline.weather",
+          "format.nexrad-level2",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.nexrad-level2"
+        ],
+        "selectionReason": "Check the first and third member boundaries, the last ray, a missing gate and range calibration on a second station.",
+        "priority": "high"
+      },
+      "notes": [
+        "NOAA 2620002W Tables XVII-B, XVII-E and XVII-I. Decode the signed-length bzip2 members and use the block pointers to locate DREF. Gate zero is at 2,125 metres and the step is 250 metres. Preserve missing code 0."
       ]
     },
     {
@@ -137920,6 +140215,478 @@
       },
       "notes": [
         "Independent reference transcribed from https://github.com/a-r-d/PureJsImage/tree/c155168a0dd82e3e5ed0d14ee1d215b45450a589/benchmark/scientific-readers/references . Selection numbers are zero-based. Versions beginning with reference- identify the measurement snapshot when no tool release was recorded."
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "scientific/ptu/hazel-single-frame",
+      "caseRevision": 1,
+      "title": "Hazel flower photon timing",
+      "description": "A 512 × 512 confocal plane with 81 sync ticks per pixel. Compare raw photon counts and a delay plane.",
+      "domain": "scientific",
+      "format": {
+        "family": "ptu",
+        "extensions": [
+          "ptu"
+        ],
+        "mediaTypes": [
+          "application/octet-stream"
+        ],
+        "features": [
+          "discipline.spectroscopy",
+          "format.ptu",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.ptu"
+        ]
+      },
+      "layout": {
+        "kind": "single-file",
+        "entrypoint": "2a_FLIM_single_image.ptu",
+        "requiredPaths": [
+          "2a_FLIM_single_image.ptu"
+        ]
+      },
+      "assets": [
+        {
+          "path": "2a_FLIM_single_image.ptu",
+          "role": "primary",
+          "storage": "external",
+          "sourceId": "wetzker-hazel-7656540",
+          "sourcePath": "2a_FLIM_single_image.ptu",
+          "resolvedUrl": "https://zenodo.org/records/7656540/files/2a_FLIM_single_image.ptu?download=1",
+          "sha256": "db7654315adf233028966fb3c6a754470a3e44d0427ee78f18f051eb4383ceea",
+          "bytes": 55985916
+        },
+        {
+          "path": "2b_FLIM_single_image_intensity.tif",
+          "role": "expected-output",
+          "storage": "external",
+          "sourceId": "wetzker-hazel-7656540",
+          "sourcePath": "2b_FLIM_single_image_intensity.tif",
+          "resolvedUrl": "https://zenodo.org/records/7656540/files/2b_FLIM_single_image_intensity.tif?download=1",
+          "sha256": "fd6163c8beecff3dce09d4c1ee9cd23af83d995d1fc330b23fc4ab342f0666dc",
+          "bytes": 524718
+        }
+      ],
+      "provenance": {
+        "sourceId": "wetzker-hazel-7656540",
+        "originalUrl": "https://zenodo.org/records/7656540/files/2a_FLIM_single_image.ptu?download=1",
+        "resolvedAt": "2026-12-21T15:59:00.000Z",
+        "method": "downloaded"
+      },
+      "rights": {
+        "spdx": "CC-BY-4.0",
+        "licenseName": "Creative Commons Attribution 4.0 International",
+        "evidenceUrl": "https://zenodo.org/records/7656540",
+        "attribution": "Cornelia Wetzker. Example of Fluorescence Lifetime Imaging Microscopy (FLIM) image stack in .ptu format. Zenodo (2023). https://doi.org/10.5281/zenodo.7656540 (CC BY 4.0). Unmodified files. The sample selections are independent measurements.",
+        "redistribution": "allowed"
+      },
+      "privacy": {
+        "reviewStatus": "passed",
+        "containsHumanData": false,
+        "phi": "none",
+        "burnedInText": "unknown",
+        "gps": "none",
+        "faces": "none",
+        "deidentified": "not-applicable",
+        "notes": [
+          "Plant microscopy. No human tissue. Acquisition metadata and the original scan remain external."
+        ]
+      },
+      "certification": {
+        "status": "single-oracle",
+        "evidence": [
+          {
+            "implementation": "numpy",
+            "version": "2.5.5",
+            "result": "success",
+            "operation": "inspection_variants.py"
+          },
+          {
+            "implementation": "tifffile",
+            "version": "2026.12.12",
+            "result": "success",
+            "operation": "inspection_variants.py"
+          }
+        ]
+      },
+      "expected": {
+        "classification": "valid",
+        "outcome": "success",
+        "operations": [
+          "metadata",
+          "region-read"
+        ],
+        "comparison": {
+          "method": "regions",
+          "regions": [
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 512,
+                  "coordinateType": "linear",
+                  "unit": "µm",
+                  "origin": 0,
+                  "step": 0.07756093933000001
+                },
+                {
+                  "id": "y",
+                  "length": 512,
+                  "coordinateType": "linear",
+                  "unit": "µm",
+                  "origin": 0,
+                  "step": 0.07756093933000001
+                }
+              ],
+              "sampleType": "uint32",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [],
+                "x": 144,
+                "y": 81,
+                "width": 5,
+                "height": 3
+              },
+              "dataset": "intensity",
+              "values": [
+                274,
+                232,
+                270,
+                251,
+                264,
+                237,
+                254,
+                271,
+                262,
+                279,
+                278,
+                266,
+                245,
+                249,
+                279
+              ]
+            },
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 512,
+                  "coordinateType": "linear",
+                  "unit": "µm",
+                  "origin": 0,
+                  "step": 0.07756093933000001
+                },
+                {
+                  "id": "y",
+                  "length": 512,
+                  "coordinateType": "linear",
+                  "unit": "µm",
+                  "origin": 0,
+                  "step": 0.07756093933000001
+                }
+              ],
+              "sampleType": "uint32",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [],
+                "x": 81,
+                "y": 144,
+                "width": 5,
+                "height": 3
+              },
+              "dataset": "intensity",
+              "values": [
+                203,
+                135,
+                109,
+                89,
+                77,
+                168,
+                126,
+                101,
+                92,
+                66,
+                157,
+                127,
+                102,
+                78,
+                79
+              ]
+            },
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 512,
+                  "coordinateType": "linear",
+                  "unit": "µm",
+                  "origin": 0,
+                  "step": 0.07756093933000001
+                },
+                {
+                  "id": "y",
+                  "length": 512,
+                  "coordinateType": "linear",
+                  "unit": "µm",
+                  "origin": 0,
+                  "step": 0.07756093933000001
+                }
+              ],
+              "sampleType": "uint32",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [],
+                "x": 469,
+                "y": 21,
+                "width": 5,
+                "height": 3
+              },
+              "dataset": "intensity",
+              "values": [
+                362,
+                381,
+                388,
+                381,
+                367,
+                376,
+                394,
+                424,
+                332,
+                392,
+                391,
+                387,
+                370,
+                377,
+                382
+              ]
+            },
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 512,
+                  "coordinateType": "linear",
+                  "unit": "µm",
+                  "origin": 0,
+                  "step": 0.07756093933000001
+                },
+                {
+                  "id": "y",
+                  "length": 512,
+                  "coordinateType": "linear",
+                  "unit": "µm",
+                  "origin": 0,
+                  "step": 0.07756093933000001
+                },
+                {
+                  "id": "delay",
+                  "length": 273,
+                  "coordinateType": "linear",
+                  "unit": "ns",
+                  "origin": 0,
+                  "step": 0.09696969696999999
+                }
+              ],
+              "sampleType": "uint32",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [
+                  {
+                    "axisId": "delay",
+                    "index": 10
+                  }
+                ],
+                "x": 144,
+                "y": 81,
+                "width": 5,
+                "height": 3
+              },
+              "dataset": "decay",
+              "values": [
+                12,
+                7,
+                7,
+                13,
+                7,
+                12,
+                9,
+                15,
+                17,
+                12,
+                14,
+                6,
+                7,
+                7,
+                13
+              ]
+            },
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 512,
+                  "coordinateType": "linear",
+                  "unit": "µm",
+                  "origin": 0,
+                  "step": 0.07756093933000001
+                },
+                {
+                  "id": "y",
+                  "length": 512,
+                  "coordinateType": "linear",
+                  "unit": "µm",
+                  "origin": 0,
+                  "step": 0.07756093933000001
+                },
+                {
+                  "id": "delay",
+                  "length": 273,
+                  "coordinateType": "linear",
+                  "unit": "ns",
+                  "origin": 0,
+                  "step": 0.09696969696999999
+                }
+              ],
+              "sampleType": "uint32",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [
+                  {
+                    "axisId": "delay",
+                    "index": 10
+                  }
+                ],
+                "x": 81,
+                "y": 144,
+                "width": 5,
+                "height": 3
+              },
+              "dataset": "decay",
+              "values": [
+                7,
+                2,
+                7,
+                5,
+                4,
+                3,
+                9,
+                16,
+                11,
+                6,
+                5,
+                5,
+                4,
+                5,
+                8
+              ]
+            },
+            {
+              "axes": [
+                {
+                  "id": "x",
+                  "length": 512,
+                  "coordinateType": "linear",
+                  "unit": "µm",
+                  "origin": 0,
+                  "step": 0.07756093933000001
+                },
+                {
+                  "id": "y",
+                  "length": 512,
+                  "coordinateType": "linear",
+                  "unit": "µm",
+                  "origin": 0,
+                  "step": 0.07756093933000001
+                },
+                {
+                  "id": "delay",
+                  "length": 273,
+                  "coordinateType": "linear",
+                  "unit": "ns",
+                  "origin": 0,
+                  "step": 0.09696969696999999
+                }
+              ],
+              "sampleType": "uint32",
+              "selection": {
+                "displayAxes": [
+                  "x",
+                  "y"
+                ],
+                "fixedIndices": [
+                  {
+                    "axisId": "delay",
+                    "index": 10
+                  }
+                ],
+                "x": 469,
+                "y": 21,
+                "width": 5,
+                "height": 3
+              },
+              "dataset": "decay",
+              "values": [
+                11,
+                12,
+                9,
+                6,
+                12,
+                12,
+                10,
+                11,
+                14,
+                19,
+                19,
+                12,
+                12,
+                10,
+                6
+              ]
+            }
+          ]
+        },
+        "metadata": {},
+        "resourceLimits": {
+          "timeoutMs": 30000,
+          "maxInputBytes": 56510634,
+          "maxFrames": 6,
+          "maxDecodedPixels": 90,
+          "maxHeapMiB": 512
+        }
+      },
+      "coverage": {
+        "features": [
+          "discipline.spectroscopy",
+          "format.ptu",
+          "layout.single-file",
+          "oracle.region",
+          "oracle.replay",
+          "purejsimage.reader.ptu"
+        ],
+        "selectionReason": "Select an intensity maximum, an asymmetric coordinate pair and the same three regions at delay bin 10.",
+        "priority": "high"
+      },
+      "notes": [
+        "Use the PicoHarp T3 layout to count 13,993,988 detector events across 512 line pairs. Each delay-zero special record wraps the counter by 65,536. The 324 wraps are excluded from the photon count.",
+        "The author TIFF has 17,322,556 summed intensities and correlates with counts above 0.999. It only confirms orientation. Its intensities are not the stored counts and it is not required by the reader."
       ]
     },
     {
@@ -158082,6 +160849,66 @@
         "geo/netcdf/classic-int16",
         "geo/srtm-hgt/n00e000-1201",
         "geo/world-file/png-affine"
+      ],
+      "selectors": [],
+      "exclusions": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "inspection-acquisitions",
+      "title": "Independent inspection acquisitions",
+      "description": "Native selections across seven sparse families. Includes calibration, level edges, two orientation references and a global geoid model.",
+      "intendedUse": "Opt in to compare unmodified instrument files and reference grids with independent arrays. Keep all downloads external.",
+      "networkPolicy": "optional",
+      "maximumVendoredBytes": 0,
+      "caseIds": [
+        "geo/gtx/egm96-15",
+        "geo/srtm-hgt/s03e037-3601",
+        "scientific/flir/vue-pro-r-glacier",
+        "scientific/ims/mouse-pyramid",
+        "scientific/mi/keysight-capacitance",
+        "scientific/mi/keysight-grid",
+        "scientific/nexrad-level2/kdmx-20240521",
+        "scientific/ptu/hazel-single-frame"
+      ],
+      "selectors": [],
+      "exclusions": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "inspection-photo",
+      "title": "Stored and displayed photo orientation",
+      "description": "One pinned landscape JPEG with EXIF orientation 6.",
+      "intendedUse": "Opt in to compare a resized preview with Pillow after orientation and a change of suffix.",
+      "networkPolicy": "optional",
+      "maximumVendoredBytes": 0,
+      "caseIds": [
+        "ordinary/migrated/exif-orientation-6"
+      ],
+      "selectors": [],
+      "exclusions": []
+    },
+    {
+      "schemaVersion": 1,
+      "id": "inspection-smoke",
+      "title": "Offline file discovery and selection",
+      "description": "Small generated controls for companion binding, shared containers, numeric selections and bounded refusals.",
+      "intendedUse": "Materialize the original inputs offline, then run the optional inspection comparison against a built library.",
+      "networkPolicy": "offline",
+      "maximumVendoredBytes": 16384,
+      "caseIds": [
+        "geo/geotiff/wgs84-2x2",
+        "geo/geozarr/int16-2x3",
+        "geo/world-file/png-affine",
+        "negative/png/bad-checksum",
+        "negative/srtm-hgt/wrong-size",
+        "negative/tiff/bad-ifd-offset",
+        "ordinary/tiff/gray-2x2",
+        "scientific/envi/bsq-int16",
+        "scientific/fits/int16-3x2",
+        "scientific/gsf/float32-3x2",
+        "scientific/ome-tiff/uint8-2x2",
+        "scientific/ome-zarr/int16-2x3"
       ],
       "selectors": [],
       "exclusions": []

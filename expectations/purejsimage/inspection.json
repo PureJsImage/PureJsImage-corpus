@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "ambiguous/tiny-bsq.hdr": {
+      "reader": "purejsimage/envi",
+      "status": "ambiguous",
+      "code": "MULTIPLE_COMPANIONS",
+      "verified": "header",
+      "roles": ["header", "data", "data"],
+      "shape": [3, 2, "int16"]
+    },
+    "bad-png/map.png": {
+      "reader": "purejsimage/geo/world-file",
+      "status": "malformed",
+      "code": "INVALID_INPUT",
+      "verified": "signature",
+      "roles": ["primary", "world"]
+    },
+    "cells.zarr/zarr.json": {
+      "reader": "purejsimage/ome-zarr",
+      "status": "open",
+      "code": "METADATA_OPEN",
+      "verified": "metadata",
+      "roles": ["store-metadata", "store-member", "store-member"],
+      "shape": [3, 2, "int16"],
+      "operations": ["preview", "point", "extract"]
+    },
+    "cube/tiny-bsq.hdr": {
+      "reader": "purejsimage/envi",
+      "status": "open",
+      "code": "METADATA_OPEN",
+      "verified": "metadata",
+      "roles": ["header", "data"],
+      "shape": [3, 2, "int16"],
+      "operations": ["preview", "point", "extract"]
+    },
+    "damaged/gray-2x2.tiff": {
+      "reader": null,
+      "status": "malformed",
+      "code": "INVALID_INPUT",
+      "verified": "signature",
+      "roles": ["primary"]
+    },
+    "grid.zarr/zarr.json": {
+      "reader": "purejsimage/zarr",
+      "status": "open",
+      "code": "METADATA_OPEN",
+      "verified": "metadata",
+      "roles": ["store-metadata", "store-member"],
+      "shape": [null, null, "int16"],
+      "operations": ["point", "extract"]
+    },
+    "missing/tiny-bsq.hdr": {
+      "reader": "purejsimage/envi",
+      "status": "missing-companion",
+      "code": "MISSING_COMPANION",
+      "verified": "header",
+      "roles": ["header"],
+      "shape": [3, 2, "int16"]
+    },
+    "ordinary/frame": {
+      "reader": "purejsimage/tiff",
+      "status": "open",
+      "code": "METADATA_OPEN",
+      "verified": "metadata",
+      "roles": ["primary"],
+      "shape": [2, 2, "uint8"],
+      "operations": ["preview", "point", "extract"]
+    },
+    "stack/capture.tiff": {
+      "reader": "purejsimage/ome-tiff",
+      "status": "open",
+      "code": "METADATA_OPEN",
+      "verified": "metadata",
+      "roles": ["primary"],
+      "shape": [2, 2, "uint8"],
+      "operations": ["preview", "point", "extract"]
+    },
+    "stars/record.raw": {
+      "reader": "purejsimage/fits",
+      "status": "open",
+      "code": "METADATA_OPEN",
+      "verified": "metadata",
+      "roles": ["primary"],
+      "shape": [3, 2, "int16"],
+      "operations": ["preview", "point", "extract"]
+    },
+    "surface/probe.jpg": {
+      "reader": "purejsimage/gsf",
+      "status": "open",
+      "code": "METADATA_OPEN",
+      "verified": "metadata",
+      "roles": ["primary"],
+      "shape": [3, 2, "float32"],
+      "operations": ["preview", "point", "extract"]
+    },
+    "tagged/wgs84-2x2.tiff": {
+      "reader": "purejsimage/tiff",
+      "status": "open",
+      "code": "METADATA_OPEN",
+      "verified": "metadata",
+      "roles": ["primary"],
+      "shape": [2, 2, "uint8"],
+      "operations": ["preview", "point", "extract"]
+    },
+    "unpaired/map.png": {
+      "reader": "purejsimage/png",
+      "status": "open",
+      "code": "METADATA_OPEN",
+      "verified": "metadata",
+      "roles": ["primary"],
+      "shape": [2, 2, null],
+      "operations": ["preview"]
+    },
+    "world/map.png": {
+      "reader": "purejsimage/geo/world-file",
+      "status": "open",
+      "code": "METADATA_OPEN",
+      "verified": "metadata",
+      "roles": ["primary", "world"],
+      "shape": [2, 2, "uint8"],
+      "operations": ["preview", "extract"]
+    },
+    "wrong-size/N00E000.hgt": {
+      "reader": null,
+      "status": "unsupported",
+      "code": "UNKNOWN_FORMAT",
+      "verified": "none",
+      "roles": ["primary"]
+    },
+    "wrong/tiny-bsq.hdr": {
+      "reader": "purejsimage/envi",
+      "status": "malformed",
+      "code": "INVALID_INPUT",
+      "verified": "none",
+      "roles": ["header", "data"]
+    }
+  }
+}

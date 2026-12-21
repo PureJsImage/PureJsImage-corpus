@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "cutoffBytes": 100000000,
   "external": {
-    "references": 946,
+    "references": 957,
     "members": {
-      "objects": 936,
-      "bytes": 14698326129
+      "objects": 947,
+      "bytes": 14801168810
     },
     "transports": {
-      "objects": 902,
-      "bytes": 13879226415
+      "objects": 913,
+      "bytes": 13965404039
     }
   },
   "belowCutoff": {
-    "references": 935,
+    "references": 946,
     "members": {
-      "objects": 925,
-      "bytes": 4928319353
+      "objects": 936,
+      "bytes": 5031162034
     },
     "transports": {
-      "objects": 892,
-      "bytes": 4131357754
+      "objects": 903,
+      "bytes": 4217535378
     }
   },
   "dispositions": {
@@ -29,23 +29,22 @@
       "bytes": 0
     },
     "candidate": {
-      "objects": 123,
-      "bytes": 2393794786
+      "objects": 132,
+      "bytes": 2469886811
     },
     "size-review": {
       "objects": 2,
       "bytes": 211804671
     },
     "upstream-only": {
-      "objects": 777,
-      "bytes": 11273626958
+      "objects": 779,
+      "bytes": 11283712557
     }
   },
   "soleExternalCases": [
     "geo/byn/byn-cgg2013ai08-reduced-byn",
     "geo/grass-ascii/grassasciigrid-grassascii-txt",
     "geo/gsc/gsc-fakegsc-gsc",
-    "geo/gtx/gtx-hydroc1-gtx",
     "geo/iris/iris-iristest-dat",
     "geo/isg/isg-test-isg",
     "geo/jdem/jdem-fakejdem-mem",
@@ -69,28 +68,23 @@
     "scientific/eiger/200hz-0-1dpf-1-master-h5",
     "scientific/empad/scan-empad-xml",
     "scientific/evt3/evt3-raw",
-    "scientific/flir/sampleflir-jpg",
     "scientific/ge-detector/ge-image-1frame-intact-header-ge",
     "scientific/grib1/grib-sample-quikscat-grb",
-    "scientific/ims/pyramid-ims",
     "scientific/kcd/i01f0001-kcd",
     "scientific/mat/matrix-mat",
     "scientific/mat5/test3dmatrix-7-4-glnx86-mat",
     "scientific/mdt/mdt-1-mdt",
-    "scientific/mi/mi-1-mi",
     "scientific/micro-manager/mmstack-pos0-ome-tif",
     "scientific/mla-xpoints/kindisch-3",
     "scientific/mpa/mpa-test-mpa",
     "scientific/nanonis-3ds/bias-spectroscopy-3ds",
     "scientific/neuroglancer/cells-info",
-    "scientific/nexrad-level2/klbb20160601-150025-v06",
     "scientific/nid/nid-1-nid",
     "scientific/odim-h5/71-20181220-060628-pvol-h5",
     "scientific/opendx/freq-dx",
     "scientific/pds4/nafc0002-0667129561-000rasln0010052aut-04096-0a02i3j02-xml",
     "scientific/plu/plu-1-plu",
     "scientific/plux/plux-1-plux",
-    "scientific/ptu/flim-testdata-lif-ptu",
     "scientific/scanimage/test-file1-tif",
     "scientific/sdt/tcspc-sdt",
     "scientific/sfrm/nacl-10-01-0009-sfrm",
@@ -103,7 +97,6 @@
     "geo/byn/byn-cgg2013ai08-reduced-byn",
     "geo/grass-ascii/grassasciigrid-grassascii-txt",
     "geo/gsc/gsc-fakegsc-gsc",
-    "geo/gtx/gtx-hydroc1-gtx",
     "geo/iris/iris-iristest-dat",
     "geo/isg/isg-test-isg",
     "geo/jdem/jdem-fakejdem-mem",
@@ -126,27 +119,22 @@
     "scientific/eiger/200hz-0-1dpf-1-master-h5",
     "scientific/empad/scan-empad-xml",
     "scientific/evt3/evt3-raw",
-    "scientific/flir/sampleflir-jpg",
     "scientific/ge-detector/ge-image-1frame-intact-header-ge",
     "scientific/grib1/grib-sample-quikscat-grb",
-    "scientific/ims/pyramid-ims",
     "scientific/kcd/i01f0001-kcd",
     "scientific/mat/matrix-mat",
     "scientific/mat5/test3dmatrix-7-4-glnx86-mat",
     "scientific/mdt/mdt-1-mdt",
-    "scientific/mi/mi-1-mi",
     "scientific/micro-manager/mmstack-pos0-ome-tif",
     "scientific/mpa/mpa-test-mpa",
     "scientific/nanonis-3ds/bias-spectroscopy-3ds",
     "scientific/neuroglancer/cells-info",
-    "scientific/nexrad-level2/klbb20160601-150025-v06",
     "scientific/nid/nid-1-nid",
     "scientific/odim-h5/71-20181220-060628-pvol-h5",
     "scientific/opendx/freq-dx",
     "scientific/pds4/nafc0002-0667129561-000rasln0010052aut-04096-0a02i3j02-xml",
     "scientific/plu/plu-1-plu",
     "scientific/plux/plux-1-plux",
-    "scientific/ptu/flim-testdata-lif-ptu",
     "scientific/scanimage/test-file1-tif",
     "scientific/sdt/tcspc-sdt",
     "scientific/sfrm/nacl-10-01-0009-sfrm",
@@ -7267,6 +7255,19 @@
       "disposition": "upstream-only"
     },
     {
+      "sha256": "83a890f10bdc5a561a4a63af9a0242ffefa87832b9f77b0fb024d150158d4082",
+      "bytes": 787067,
+      "references": [
+        {
+          "caseId": "scientific/mi/keysight-capacitance",
+          "path": "image_12.mi",
+          "memberSha256": "83a890f10bdc5a561a4a63af9a0242ffefa87832b9f77b0fb024d150158d4082"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
+    },
+    {
       "sha256": "844e3e324548fcebab4e14fa30be1400d34fafa7a0a14030b643b38db89da66c",
       "bytes": 380427,
       "references": [
@@ -7323,6 +7324,21 @@
       ],
       "reasons": [
         "rights-unknown"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
+      "sha256": "84ee6adb9500896d329917830189591576a4425c90a8f1879f7f834085fa87dc",
+      "bytes": 9492779,
+      "references": [
+        {
+          "caseId": "geo/srtm-hgt/s03e037-3601",
+          "path": "S03E037.hgt",
+          "memberSha256": "8d400436dc2dbda368c46fbd4b9e300cc6af298c4901841db6a3161f5d9679ba"
+        }
+      ],
+      "reasons": [
+        "whole-archive-review"
       ],
       "disposition": "upstream-only"
     },
@@ -7715,6 +7731,32 @@
         "rights-unknown"
       ],
       "disposition": "upstream-only"
+    },
+    {
+      "sha256": "8d859a61f6c2b6acef1eb2dd8944947b164593e96288220bf9806eba9ed0fd30",
+      "bytes": 5572065,
+      "references": [
+        {
+          "caseId": "scientific/nexrad-level2/kdmx-20240521",
+          "path": "KDMX20240521_000303_V06",
+          "memberSha256": "8d859a61f6c2b6acef1eb2dd8944947b164593e96288220bf9806eba9ed0fd30"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
+    },
+    {
+      "sha256": "8dd0f57f1f64e489a5bf71cbc1edf9ca66db42b126fff0de8b03fea2aba0b520",
+      "bytes": 54684,
+      "references": [
+        {
+          "caseId": "scientific/mi/keysight-grid",
+          "path": "image_7.png",
+          "memberSha256": "8dd0f57f1f64e489a5bf71cbc1edf9ca66db42b126fff0de8b03fea2aba0b520"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
     },
     {
       "sha256": "8def4666e0f2349b8beac5636d7017cb76bfe8c587ed20d6bc00aa58229d1e17",
@@ -10606,6 +10648,19 @@
       "disposition": "upstream-only"
     },
     {
+      "sha256": "c02a6eb70a7a78efebe5adf3ade626eb75390e170bb8b3f36136a2c28f5326a0",
+      "bytes": 4153000,
+      "references": [
+        {
+          "caseId": "geo/gtx/egm96-15",
+          "path": "egm96_15.gtx",
+          "memberSha256": "c02a6eb70a7a78efebe5adf3ade626eb75390e170bb8b3f36136a2c28f5326a0"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
+    },
+    {
       "sha256": "c04632eba6449af49e3108ed7c25b3b1c450600abd3690df4fc815853a1af476",
       "bytes": 2073600,
       "references": [
@@ -11375,6 +11430,19 @@
       "disposition": "upstream-only"
     },
     {
+      "sha256": "d38514378efe521c97361f81ca440900ff56073b0cace6c88f6d23f30b633c4d",
+      "bytes": 2097902,
+      "references": [
+        {
+          "caseId": "scientific/mi/keysight-grid",
+          "path": "image_7.mi",
+          "memberSha256": "d38514378efe521c97361f81ca440900ff56073b0cace6c88f6d23f30b633c4d"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
+    },
+    {
       "sha256": "d4124ce28c1b264b53358f5d31d698a1b5121cf80125011818d7ba3768de99a7",
       "bytes": 145,
       "references": [
@@ -11700,6 +11768,19 @@
         "rights-unknown"
       ],
       "disposition": "upstream-only"
+    },
+    {
+      "sha256": "db7654315adf233028966fb3c6a754470a3e44d0427ee78f18f051eb4383ceea",
+      "bytes": 55985916,
+      "references": [
+        {
+          "caseId": "scientific/ptu/hazel-single-frame",
+          "path": "2a_FLIM_single_image.ptu",
+          "memberSha256": "db7654315adf233028966fb3c6a754470a3e44d0427ee78f18f051eb4383ceea"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
     },
     {
       "sha256": "dbc19666b5119cd761a4316856e541e7f611cb1b32ca27556b266fb13703ee20",
@@ -12286,6 +12367,19 @@
         "rights-unknown"
       ],
       "disposition": "upstream-only"
+    },
+    {
+      "sha256": "e629bbb2f8818c30b8adf84230efe0f5e357fda0a4fa153099a9eb6582bb2cd4",
+      "bytes": 6889235,
+      "references": [
+        {
+          "caseId": "scientific/ims/mouse-pyramid",
+          "path": "296_c2_ko_20w_x60.ims",
+          "memberSha256": "e629bbb2f8818c30b8adf84230efe0f5e357fda0a4fa153099a9eb6582bb2cd4"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
     },
     {
       "sha256": "e651816ed8a9b84b076ebd9715c6417a05cbe74c90da84a1dabb8ffbecbef1dc",
@@ -13175,6 +13269,21 @@
       "disposition": "upstream-only"
     },
     {
+      "sha256": "f5f5619dbe49ffba146804bc284adddac16f3ae0b3eb0313b827327a4edf59f4",
+      "bytes": 592820,
+      "references": [
+        {
+          "caseId": "scientific/flir/vue-pro-r-glacier",
+          "path": "20210928_143343_R.jpg",
+          "memberSha256": "4e275ae3856af6c853d8b9bead3a9f51ac06816b125e4a44d32bf0ac39c25f01"
+        }
+      ],
+      "reasons": [
+        "whole-archive-review"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
       "sha256": "f606e8ef726a42840a2e0d33d3ffcd1afe9ea52ff98ef0880502958c2a07fe3c",
       "bytes": 326607275,
       "references": [
@@ -13455,6 +13564,32 @@
         "rights-unknown"
       ],
       "disposition": "upstream-only"
+    },
+    {
+      "sha256": "fd5df7db8fdc3f81595bce07b5dcc7b4253070bf9d13c128801a15d6f3e3ce63",
+      "bytes": 27438,
+      "references": [
+        {
+          "caseId": "scientific/mi/keysight-capacitance",
+          "path": "image_12.png",
+          "memberSha256": "fd5df7db8fdc3f81595bce07b5dcc7b4253070bf9d13c128801a15d6f3e3ce63"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
+    },
+    {
+      "sha256": "fd6163c8beecff3dce09d4c1ee9cd23af83d995d1fc330b23fc4ab342f0666dc",
+      "bytes": 524718,
+      "references": [
+        {
+          "caseId": "scientific/ptu/hazel-single-frame",
+          "path": "2b_FLIM_single_image_intensity.tif",
+          "memberSha256": "fd6163c8beecff3dce09d4c1ee9cd23af83d995d1fc330b23fc4ab342f0666dc"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
     },
     {
       "sha256": "fd786c9e194eff81ff8c830f8fabaffb08ec1b1ef223e8944e2fa8a46632e951",

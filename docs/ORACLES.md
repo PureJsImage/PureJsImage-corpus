@@ -11,6 +11,9 @@ not independent implementation evidence. `single-oracle`, `multi-oracle`,
 `upstream-conformance-vector`, and `spec-derived` require recorded evidence. Exact comparison
 hashes must be backed by evidence carrying the same canonical-output SHA-256.
 
+See the [inspection comparisons](inspection.md) for grouping, previews, native
+exports, the acquisition review and coverage changes.
+
 ## Original demo files
 
 The [real-scientific-demos collection](../catalog/collections/real-scientific-demos.json)

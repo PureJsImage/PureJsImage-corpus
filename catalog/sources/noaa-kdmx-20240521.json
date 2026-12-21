@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "noaa-kdmx-20240521",
+  "project": "NOAA NEXRAD KDMX, May 21, 2024",
+  "homepage": "https://www.ncei.noaa.gov/products/radar/next-generation-weather-radar",
+  "sourceType": "http-file",
+  "trackingRef": "https://www.ncei.noaa.gov/products/radar/next-generation-weather-radar",
+  "pinnedRevision": "KDMX20240521_000303_V06 sha256:8d859a61f6c2b6acef1eb2dd8944947b164593e96288220bf9806eba9ed0fd30",
+  "evidence": {
+    "sourceUrls": [
+      "https://www.ncei.noaa.gov/products/radar/next-generation-weather-radar",
+      "https://unidata-nexrad-level2.s3.amazonaws.com/2024/05/21/KDMX/KDMX20240521_000303_V06",
+      "https://www.roc.noaa.gov/public-documents/icds/2620002W.pdf"
+    ],
+    "licenseUrls": ["https://registry.opendata.aws/noaa-nexrad/"]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "immutable",
+  "updatePolicy": "Review the source revision, exact hashes, attribution and measurements before replacing any file.",
+  "notes": [
+    "The NOAA open data registry names the Unidata Level II bucket. Use the exact station, time and SHA-256. Preserve attribution and do not imply NOAA endorsement."
+  ]
+}

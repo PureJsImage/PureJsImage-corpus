@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "messmer-glacier-7692542",
+  "project": "A low-cost and open-source approach for supraglacial debris thickness mapping using UAV-based infrared thermography",
+  "homepage": "https://zenodo.org/records/7692542",
+  "sourceType": "archive",
+  "trackingRef": "https://zenodo.org/records/7692542",
+  "pinnedRevision": "10.5281/zenodo.7692542",
+  "evidence": {
+    "sourceUrls": [
+      "https://zenodo.org/records/7692542",
+      "https://doi.org/10.5281/zenodo.7692542",
+      "https://zenodo.org/api/records/7692542"
+    ],
+    "licenseUrls": [
+      "https://zenodo.org/records/7692542",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Review the source revision, exact hashes, attribution and measurements before replacing any file.",
+  "notes": [
+    "Messmer and Groos, 2023. The record licenses the archive under CC BY 4.0. Only one local record from the radiometric flight images is needed. The range digest does not cover the rest of the 1,141,523,347-byte archive."
+  ]
+}

@@ -2212,6 +2212,31 @@ Cases:
 
 ## Creative Commons Attribution 4.0 International
 
+Evidence: https://zenodo.org/records/20758452
+
+Attribution:
+
+- Mathieu Thabault, Cloé Fernandes-Gomes, Cloé Alcaraz, Anaïs Balbous, Pierre-Olivier Fernagut and Laurie Galvan. Dataset for Thabault et al. - Age-dependent reorganization of behavioral and striatal function in Cntnap2 knockout mice [Neuronal Morphology]. Zenodo (2026). https://doi.org/10.5281/zenodo.20758452 (CC BY 4.0). Unmodified files. The sample selections are independent measurements.
+
+Cases:
+
+- scientific/ims/mouse-pyramid
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://zenodo.org/records/60434
+
+Attribution:
+
+- Christian Rankl. Atomic Force Microscopy Images of Various Specimens. Zenodo (2016). https://doi.org/10.5281/zenodo.60434 (CC BY 4.0). Unmodified files. The sample selections are independent measurements.
+
+Cases:
+
+- scientific/mi/keysight-capacitance
+- scientific/mi/keysight-grid
+
+## Creative Commons Attribution 4.0 International
+
 Evidence: https://zenodo.org/records/6606445
 
 Attribution:
@@ -2224,6 +2249,18 @@ Cases:
 
 ## Creative Commons Attribution 4.0 International
 
+Evidence: https://zenodo.org/records/7656540
+
+Attribution:
+
+- Cornelia Wetzker. Example of Fluorescence Lifetime Imaging Microscopy (FLIM) image stack in .ptu format. Zenodo (2023). https://doi.org/10.5281/zenodo.7656540 (CC BY 4.0). Unmodified files. The sample selections are independent measurements.
+
+Cases:
+
+- scientific/ptu/hazel-single-frame
+
+## Creative Commons Attribution 4.0 International
+
 Evidence: https://zenodo.org/records/7668411
 
 Attribution:
@@ -2233,6 +2270,18 @@ Attribution:
 Cases:
 
 - scientific/sentinel1/rosamond-iw2-vv-20221016
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://zenodo.org/records/7692542
+
+Attribution:
+
+- Jérôme Messmer and Alexander R. Groos. A low-cost and open-source approach for supraglacial debris thickness mapping using UAV-based infrared thermography. Zenodo (2023). https://doi.org/10.5281/zenodo.7692542 (CC BY 4.0). Unmodified files. The sample selections are independent measurements.
+
+Cases:
+
+- scientific/flir/vue-pro-r-glacier
 
 ## Creative Commons Attribution 4.0 International
 
@@ -2395,6 +2444,30 @@ Cases:
 
 - ordinary/migrated/exif-orientation-6
 
+## NASA LP DAAC unrestricted data reuse
+
+Evidence: https://forum.earthdata.nasa.gov/viewtopic.php?t=6107
+
+Attribution:
+
+- NASA JPL (2013). NASA Shuttle Radar Topography Mission Global 1 arc second. NASA EOSDIS Land Processes Distributed Active Archive Center. https://doi.org/10.5067/MEaSUREs/SRTM/SRTMGL1.003. Accessed 2026-12-21 through the ESA STEP mirror. Unmodified tile.
+
+Cases:
+
+- geo/srtm-hgt/s03e037-3601
+
+## NOAA open data terms for NEXRAD on AWS
+
+Evidence: https://registry.opendata.aws/noaa-nexrad/
+
+Attribution:
+
+- NOAA NEXRAD Level II, KDMX, May 21, 2024 at 00:03:03 UTC. Retrieved through Unidata. The archive is unmodified. The sample checks are independent of NOAA.
+
+Cases:
+
+- scientific/nexrad-level2/kdmx-20240521
+
 ## Permission to use, copy, and distribute for any purpose and without fee
 
 Evidence: https://go.googlesource.com/go/+/go1.24.0/src/image/png/testdata/pngsuite/README.original
@@ -2458,6 +2531,18 @@ Attribution:
 Cases:
 
 - ordinary/migrated/portrait-2400x3000
+
+## Public domain, EGM96 geoid model
+
+Evidence: https://github.com/OSGeo/proj-datumgrid/blob/b6593c9e7047e5ec26ffd8ed386c5f3ac4fc7b6d/README.DATUMGRID
+
+Attribution:
+
+- National Geospatial-Intelligence Agency. EGM96 15 minute geoid grid in GTX format, distributed unmodified by OSGeo.
+
+Cases:
+
+- geo/gtx/egm96-15
 
 ## Public domain, National Aeronautics and Space Administration
 

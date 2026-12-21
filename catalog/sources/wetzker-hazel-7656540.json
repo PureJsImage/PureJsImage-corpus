@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "wetzker-hazel-7656540",
+  "project": "Example of Fluorescence Lifetime Imaging Microscopy (FLIM) image stack in .ptu format",
+  "homepage": "https://zenodo.org/records/7656540",
+  "sourceType": "archive",
+  "trackingRef": "https://zenodo.org/records/7656540",
+  "pinnedRevision": "10.5281/zenodo.7656540",
+  "evidence": {
+    "sourceUrls": [
+      "https://zenodo.org/records/7656540",
+      "https://doi.org/10.5281/zenodo.7656540",
+      "https://zenodo.org/api/records/7656540"
+    ],
+    "licenseUrls": [
+      "https://zenodo.org/records/7656540",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Review the source revision, exact hashes, attribution and measurements before replacing any file.",
+  "notes": [
+    "The description identifies 2a as a single-plane export of a hazel flower section and 2b as its intensity overview. Both files match their published MD5 checksums and fall under CC BY 4.0."
+  ]
+}

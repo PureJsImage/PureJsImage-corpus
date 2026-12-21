@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/ims/mouse-pyramid",
+  "caseRevision": 1,
+  "title": "Imaris mouse microscopy pyramid",
+  "description": "One time point, one channel and three padded uint16 HDF5 levels. Compare the last active pixels at every level.",
+  "domain": "scientific",
+  "format": {
+    "family": "ims",
+    "extensions": ["ims"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "discipline.microscopy",
+      "format.ims",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.ims"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "296_c2_ko_20w_x60.ims",
+    "requiredPaths": ["296_c2_ko_20w_x60.ims"]
+  },
+  "assets": [
+    {
+      "path": "296_c2_ko_20w_x60.ims",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "thabault-mouse-20758452",
+      "sourcePath": "296_c2_ko_20w_x60.ims",
+      "resolvedUrl": "https://zenodo.org/records/20758452/files/296_c2_ko_20w_x60.ims?download=1",
+      "sha256": "e629bbb2f8818c30b8adf84230efe0f5e357fda0a4fa153099a9eb6582bb2cd4",
+      "bytes": 6889235
+    }
+  ],
+  "provenance": {
+    "sourceId": "thabault-mouse-20758452",
+    "originalUrl": "https://zenodo.org/records/20758452/files/296_c2_ko_20w_x60.ims?download=1",
+    "resolvedAt": "2026-12-21T15:59:00.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "spdx": "CC-BY-4.0",
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "evidenceUrl": "https://zenodo.org/records/20758452",
+    "attribution": "Mathieu Thabault, Cloé Fernandes-Gomes, Cloé Alcaraz, Anaïs Balbous, Pierre-Olivier Fernagut and Laurie Galvan. Dataset for Thabault et al. - Age-dependent reorganization of behavioral and striatal function in Cntnap2 knockout mice [Neuronal Morphology]. Zenodo (2026). https://doi.org/10.5281/zenodo.20758452 (CC BY 4.0). Unmodified files. The sample selections are independent measurements.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Mouse tissue specified by the study. No human subjects. Keep the instrument metadata and bytes external."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "h5py",
+        "version": "3.16.0",
+        "result": "success",
+        "operation": "inspection_variants.py"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 1484,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 1491,
+              "coordinateType": "index"
+            },
+            {
+              "id": "z",
+              "length": 1,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 0
+              }
+            ],
+            "x": 510,
+            "y": 1023,
+            "width": 5,
+            "height": 3,
+            "resolutionLevel": 0
+          },
+          "dataset": "TimePoint 0/Channel 0",
+          "values": [50, 46, 47, 41, 44, 48, 46, 46, 48, 44, 48, 45, 44, 45, 46]
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 1484,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 1491,
+              "coordinateType": "index"
+            },
+            {
+              "id": "z",
+              "length": 1,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 0
+              }
+            ],
+            "x": 1479,
+            "y": 1488,
+            "width": 5,
+            "height": 3,
+            "resolutionLevel": 0
+          },
+          "dataset": "TimePoint 0/Channel 0",
+          "values": [47, 43, 45, 42, 51, 40, 43, 44, 43, 39, 53, 49, 46, 49, 51]
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 1484,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 1491,
+              "coordinateType": "index"
+            },
+            {
+              "id": "z",
+              "length": 1,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 0
+              }
+            ],
+            "x": 737,
+            "y": 742,
+            "width": 5,
+            "height": 3,
+            "resolutionLevel": 1
+          },
+          "dataset": "TimePoint 0/Channel 0",
+          "values": [49, 43, 52, 50, 48, 48, 46, 43, 45, 44, 42, 43, 47, 43, 43]
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 1484,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 1491,
+              "coordinateType": "index"
+            },
+            {
+              "id": "z",
+              "length": 1,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 0
+              }
+            ],
+            "x": 366,
+            "y": 369,
+            "width": 5,
+            "height": 3,
+            "resolutionLevel": 2
+          },
+          "dataset": "TimePoint 0/Channel 0",
+          "values": [42, 47, 44, 45, 47, 45, 46, 43, 44, 47, 44, 46, 46, 46, 46]
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 30000,
+      "maxInputBytes": 6889235,
+      "maxFrames": 4,
+      "maxDecodedPixels": 60,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "discipline.microscopy",
+      "format.ims",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.ims"
+    ],
+    "selectionReason": "The active base size is 1,484 × 1,491 within 1,536 × 2,048 storage. The first window crosses chunk boundaries in both axes.",
+    "priority": "high"
+  },
+  "notes": [
+    "h5py reads ImageSizeX, ImageSizeY and ImageSizeZ on each channel. Valid bounds shrink to 742 × 745 and 371 × 372. Base descriptor lengths stay fixed."
+  ]
+}

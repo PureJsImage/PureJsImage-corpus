@@ -459,7 +459,11 @@ export async function validateSemantics(
             (corpusCase.domain !== 'geo' &&
               !(
                 corpusCase.domain === 'scientific' &&
-                family === 'grib2' &&
+                (family === 'grib2' ||
+                  (family === 'nexrad-level2' &&
+                    region.sampleType === 'uint8' &&
+                    region.noData === 0 &&
+                    displayAxes.join(',') === 'range,azimuth')) &&
                 displayAxes.length === 2 &&
                 'values' in region &&
                 region.values.length === count

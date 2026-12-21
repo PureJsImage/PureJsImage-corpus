@@ -99,6 +99,10 @@ follow [Test PureJsImage](#test-purejsimage).
 | Collection | Purpose |
 | --- | --- |
 | `numeric-smoke` | Check local datasets including NPY storage order, NRRD spacing, ENVI layouts, ND2 positions and EBSD phase columns. |
+| [`inspection-smoke`](docs/inspection.md#offline-comparison) | Check file grouping, missing companions, previews and native crops offline. |
+| [`inspection-photo`](docs/inspection.md#optional-photo) | Compare an oriented JPEG with Pillow after resizing. |
+| [`inspection-acquisitions`](docs/inspection.md#independent-measurements) | Verify two atomic force microscope scans, a thermal image, a microscopy pyramid, photon events, radar and two grids. |
+| [`velox-coordinates`](docs/ORACLES.md#velox-image-coordinates) | Check rectangular images and frame order separately from spectra. |
 | `extended-science` | Run all scientific and geospatial cases, including unsupported profiles. |
 | `oracle-replay` | Replay local Python measurements after sync. |
 | [`real-scientific-demos`](docs/ORACLES.md#original-demo-files) | Check cell heights, apple spectra, a Leica stack, labeled microscopy, detector counts and an Eagle Nebula image against the original files. |

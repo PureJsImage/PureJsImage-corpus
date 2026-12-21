@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "totalCases": 737,
+  "totalCases": 745,
   "families": 190,
   "research": {
-    "cases": 659,
+    "cases": 667,
     "families": 172
   },
   "uniqueStorage": {
@@ -12,22 +12,22 @@
       "bytes": 2965063
     },
     "externalMembers": {
-      "objects": 936,
-      "bytes": 14698326129
+      "objects": 947,
+      "bytes": 14801168810
     },
     "externalDownloads": {
-      "objects": 902,
-      "bytes": 13879226415
+      "objects": 913,
+      "bytes": 13965404039
     }
   },
   "numerical": {
-    "cases": 659,
+    "cases": 667,
     "families": 172,
-    "regions": 1019,
+    "regions": 1047,
     "series": 73,
-    "calibrated": 206,
-    "transforms": 288,
-    "masks": 261,
+    "calibrated": 215,
+    "transforms": 294,
+    "masks": 270,
     "reductions": 19,
     "peakRatios": 15,
     "unavailableWindows": 2,
@@ -37,25 +37,25 @@
     "discipline": {
       "arrays": 57,
       "astronomy": 32,
-      "cameras": 6,
+      "cameras": 7,
       "chemistry": 7,
       "diffraction": 39,
       "earth": 14,
-      "geo": 115,
+      "geo": 116,
       "medical": 21,
-      "microscopy": 178,
+      "microscopy": 179,
       "planetary": 19,
-      "spectroscopy": 72,
-      "surfaces": 54,
-      "weather": 22
+      "spectroscopy": 73,
+      "surfaces": 56,
+      "weather": 23
     },
     "comparison": {
-      "regions": 659,
+      "regions": 667,
       "structural": 78
     },
     "numericalEvidence": {
       "published": 75,
-      "replay": 585
+      "replay": 593
     },
     "numericalCasesByFamily": {
       "afni": 2,
@@ -100,7 +100,7 @@
       "fit2d": 2,
       "fit2d-mask": 2,
       "fits": 21,
-      "flir": 1,
+      "flir": 2,
       "frt": 2,
       "gaussian-cube": 2,
       "ge-detector": 1,
@@ -112,7 +112,7 @@
       "grib2": 16,
       "gsc": 1,
       "gsf": 2,
-      "gtx": 1,
+      "gtx": 2,
       "gwy": 3,
       "gxf": 2,
       "h5oina": 3,
@@ -122,7 +122,7 @@
       "hspy": 9,
       "igor-binary-wave": 5,
       "image-world-file": 1,
-      "ims": 1,
+      "ims": 2,
       "imzml": 2,
       "iris": 1,
       "isg": 1,
@@ -146,7 +146,7 @@
       "meta-image": 1,
       "metropro": 2,
       "mgh": 2,
-      "mi": 1,
+      "mi": 3,
       "mib": 3,
       "micro-manager": 1,
       "minc1": 2,
@@ -166,7 +166,7 @@
       "netcdf-cf": 1,
       "netcdf-classic": 10,
       "neuroglancer": 1,
-      "nexrad-level2": 1,
+      "nexrad-level2": 2,
       "nexus": 6,
       "nid": 1,
       "nifti": 7,
@@ -193,7 +193,7 @@
       "philips-tiff": 2,
       "plu": 1,
       "plux": 1,
-      "ptu": 1,
+      "ptu": 2,
       "rmf": 6,
       "rpl": 2,
       "scanimage": 1,
@@ -209,7 +209,7 @@
       "smv": 1,
       "spe": 2,
       "spx": 2,
-      "srtm-hgt": 1,
+      "srtm-hgt": 2,
       "surfer": 3,
       "terragen": 1,
       "tia-emi": 2,
@@ -276,7 +276,7 @@
       "fit2d": 2,
       "fit2d-mask": 2,
       "fits": 21,
-      "flir": 1,
+      "flir": 2,
       "frt": 2,
       "gaussian-cube": 2,
       "ge-detector": 1,
@@ -289,7 +289,7 @@
       "grib2": 16,
       "gsc": 1,
       "gsf": 2,
-      "gtx": 1,
+      "gtx": 2,
       "gwy": 3,
       "gxf": 2,
       "h5oina": 3,
@@ -301,7 +301,7 @@
       "ico": 1,
       "igor-binary-wave": 5,
       "image-world-file": 3,
-      "ims": 1,
+      "ims": 2,
       "imzml": 2,
       "iris": 1,
       "isg": 1,
@@ -328,7 +328,7 @@
       "meta-image": 3,
       "metropro": 2,
       "mgh": 2,
-      "mi": 1,
+      "mi": 3,
       "mib": 3,
       "micro-manager": 1,
       "minc1": 2,
@@ -348,7 +348,7 @@
       "netcdf-cf": 1,
       "netcdf-classic": 10,
       "neuroglancer": 1,
-      "nexrad-level2": 1,
+      "nexrad-level2": 2,
       "nexus": 6,
       "nid": 1,
       "nifti": 7,
@@ -381,7 +381,7 @@
       "plux": 1,
       "png": 3,
       "ppm": 1,
-      "ptu": 1,
+      "ptu": 2,
       "qoi": 8,
       "radiance-hdr": 1,
       "rmf": 6,
@@ -399,7 +399,7 @@
       "smv": 1,
       "spe": 2,
       "spx": 2,
-      "srtm-hgt": 2,
+      "srtm-hgt": 3,
       "surfer": 3,
       "terragen": 1,
       "tga": 1,
@@ -425,42 +425,42 @@
     },
     "dialect": {
       "stac-offset-applied": 1,
-      "unspecified": 736
+      "unspecified": 744
     },
     "layoutType": {
       "archive": 2,
       "companion-set": 69,
       "directory-tree": 18,
-      "single-file": 648
+      "single-file": 656
     },
     "classification": {
       "invalid": 14,
       "nonconformant": 1,
-      "valid": 722
+      "valid": 730
     },
     "certification": {
       "generator-reviewed": 26,
-      "multi-oracle": 7,
-      "single-oracle": 652,
+      "multi-oracle": 9,
+      "single-oracle": 658,
       "uncertified": 52
     },
     "bitDepth": {
       "1": 2,
       "8": 26,
-      "16": 35,
+      "16": 36,
       "32": 11,
       "text": 1,
       "unknown": 65
     },
     "sampleType": {
       "float": 14,
-      "signed": 28,
+      "signed": 29,
       "unknown": 65,
       "unsigned": 38
     },
     "colorModel": {
       "bilevel": 2,
-      "gray": 32,
+      "gray": 33,
       "multiband": 17,
       "rgb": 4,
       "rgba": 13,
@@ -473,36 +473,36 @@
       "gzip": 8,
       "jpeg2000": 1,
       "lzw": 1,
-      "none": 83,
+      "none": 84,
       "qoi": 8,
       "rle": 1,
       "unknown": 64,
       "zip": 2
     },
     "endianness": {
-      "big": 28,
+      "big": 29,
       "little": 59
     },
     "frameCount": {
       "multiple": 5,
-      "single": 117
+      "single": 118
     },
     "dimensionalityAndAxes": {
-      "xy": 149,
+      "xy": 150,
       "xyz": 36
     },
     "tiling": {},
     "pyramids": {},
     "companionFiles": {
-      "no": 668,
+      "no": 676,
       "yes": 69
     },
     "directoryTrees": {
-      "no": 719,
+      "no": 727,
       "yes": 18
     },
     "httpRange": {
-      "no": 737
+      "no": 745
     },
     "pureJsImageRegistration": {
       "afni": 2,
@@ -534,7 +534,7 @@
       "esri-ascii-grid": 1,
       "evt3": 1,
       "fits": 21,
-      "flir": 1,
+      "flir": 2,
       "gaussian-cube": 2,
       "geo-envi": 3,
       "geotiff": 1,
@@ -550,7 +550,7 @@
       "ico": 1,
       "igor-binary-wave": 5,
       "image-world-file": 3,
-      "ims": 1,
+      "ims": 2,
       "imzml": 2,
       "isis3": 2,
       "jp2": 1,
@@ -583,7 +583,7 @@
       "netcdf4": 3,
       "netpbm": 7,
       "neuroglancer": 1,
-      "nexrad-level2": 1,
+      "nexrad-level2": 2,
       "nexus": 6,
       "nid": 1,
       "nifti": 7,
@@ -600,7 +600,7 @@
       "pds4": 1,
       "philips-tiff": 2,
       "png": 3,
-      "ptu": 1,
+      "ptu": 2,
       "qoi": 8,
       "radiance-hdr": 1,
       "rpl": 2,
@@ -614,7 +614,7 @@
       "sif": 2,
       "smv": 1,
       "spe": 2,
-      "srtm-hgt": 2,
+      "srtm-hgt": 3,
       "tga": 1,
       "tia-emi": 2,
       "tia-ser": 2,

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "inspection-photo",
+  "title": "Stored and displayed photo orientation",
+  "description": "One pinned landscape JPEG with EXIF orientation 6.",
+  "intendedUse": "Opt in to compare a resized preview with Pillow after orientation and a change of suffix.",
+  "networkPolicy": "optional",
+  "maximumVendoredBytes": 0,
+  "caseIds": ["ordinary/migrated/exif-orientation-6"],
+  "selectors": [],
+  "exclusions": []
+}

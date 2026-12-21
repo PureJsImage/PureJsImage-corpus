@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "id": "geo/gtx/egm96-15",
+  "caseRevision": 1,
+  "title": "Global EGM96 geoid grid",
+  "description": "A released geoid model stored south to north. Check raw floating-point grid values and masks in north-up order.",
+  "domain": "geo",
+  "format": {
+    "family": "gtx",
+    "extensions": ["gtx"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "discipline.geo",
+      "format.gtx",
+      "geo.affine",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "egm96_15.gtx",
+    "requiredPaths": ["egm96_15.gtx"]
+  },
+  "assets": [
+    {
+      "path": "egm96_15.gtx",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "osgeo-egm96-b6593c9",
+      "sourcePath": "egm96_15.gtx",
+      "resolvedUrl": "https://raw.githubusercontent.com/OSGeo/proj-datumgrid/b6593c9e7047e5ec26ffd8ed386c5f3ac4fc7b6d/egm96_15.gtx",
+      "sha256": "c02a6eb70a7a78efebe5adf3ade626eb75390e170bb8b3f36136a2c28f5326a0",
+      "bytes": 4153000
+    }
+  ],
+  "provenance": {
+    "sourceId": "osgeo-egm96-b6593c9",
+    "originalUrl": "https://raw.githubusercontent.com/OSGeo/proj-datumgrid/b6593c9e7047e5ec26ffd8ed386c5f3ac4fc7b6d/egm96_15.gtx",
+    "resolvedAt": "2026-12-21T15:59:00.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain, EGM96 geoid model",
+    "evidenceUrl": "https://github.com/OSGeo/proj-datumgrid/blob/b6593c9e7047e5ec26ffd8ed386c5f3ac4fc7b6d/README.DATUMGRID",
+    "attribution": "National Geospatial-Intelligence Agency. EGM96 15 minute geoid grid in GTX format, distributed unmodified by OSGeo.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Global reference model with no human observations or personal coordinates."]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "rasterio",
+        "version": "1.5.2",
+        "result": "success",
+        "operation": "inspection_variants.py"
+      },
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "result": "success",
+        "operation": "inspection_variants.py"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 1440
+            },
+            {
+              "id": "y",
+              "length": 721
+            }
+          ],
+          "sampleType": "float32",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [],
+            "x": 0,
+            "y": 0,
+            "width": 5,
+            "height": 3
+          },
+          "values": [
+            13.606245040893555, 13.606245040893555, 13.606245040893555, 13.606245040893555,
+            13.606245040893555, 13.492794036865234, 13.49376106262207, 13.494735717773438,
+            13.49571704864502, 13.496705055236816, 13.346953392028809, 13.349078178405762,
+            13.351229667663574, 13.35340690612793, 13.355609893798828
+          ],
+          "noData": -88.8888,
+          "validMask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixelToWorld": [0.25, 0.0, -180.0, 0.0, -0.25, 90.0],
+          "pixelRegistration": "pixel-is-point"
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 1440
+            },
+            {
+              "id": "y",
+              "length": 721
+            }
+          ],
+          "sampleType": "float32",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [],
+            "x": 978,
+            "y": 354,
+            "width": 5,
+            "height": 3
+          },
+          "values": [
+            -74.79264068603516, -75.4070816040039, -76.1507568359375, -76.94219970703125,
+            -77.60879516601562, -74.65201568603516, -75.3364486694336, -76.09603118896484,
+            -76.84944152832031, -77.50175476074219, -74.5445327758789, -75.29054260253906,
+            -76.03040313720703, -76.71034240722656, -77.33661651611328
+          ],
+          "noData": -88.8888,
+          "validMask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixelToWorld": [0.25, 0.0, -180.0, 0.0, -0.25, 90.0],
+          "pixelRegistration": "pixel-is-point"
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 1440
+            },
+            {
+              "id": "y",
+              "length": 721
+            }
+          ],
+          "sampleType": "float32",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "fixedIndices": [],
+            "x": 1435,
+            "y": 718,
+            "width": 5,
+            "height": 3
+          },
+          "values": [
+            -30.615985870361328, -30.617839813232422, -30.619693756103516, -30.621549606323242,
+            -30.6234073638916, -30.079988479614258, -30.08089828491211, -30.081802368164062,
+            -30.082700729370117, -30.083595275878906, -29.533849716186523, -29.533849716186523,
+            -29.533849716186523, -29.533849716186523, -29.533849716186523
+          ],
+          "noData": -88.8888,
+          "validMask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixelToWorld": [0.25, 0.0, -180.0, 0.0, -0.25, 90.0],
+          "pixelRegistration": "pixel-is-point"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 30000,
+      "maxInputBytes": 4153000,
+      "maxFrames": 3,
+      "maxDecodedPixels": 45,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "discipline.geo",
+      "format.gtx",
+      "geo.affine",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay"
+    ],
+    "selectionReason": "Contrast a global 1,440 × 721 node grid with the small regional grid. Test point registration, the longitude boundary and row reversal.",
+    "priority": "high"
+  },
+  "notes": [
+    "Rasterio node centers agree with the four big-endian header doubles and two integers. Use rows in reverse storage order. This is a model product, not a separate instrument capture."
+  ]
+}

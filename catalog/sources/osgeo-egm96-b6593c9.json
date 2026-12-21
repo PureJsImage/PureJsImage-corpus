@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "osgeo-egm96-b6593c9",
+  "project": "NGA EGM96 15 minute geoid grid",
+  "homepage": "https://github.com/OSGeo/proj-datumgrid",
+  "sourceType": "github-tree",
+  "trackingRef": "master",
+  "pinnedRevision": "b6593c9e7047e5ec26ffd8ed386c5f3ac4fc7b6d",
+  "evidence": {
+    "sourceUrls": [
+      "https://github.com/OSGeo/proj-datumgrid",
+      "https://github.com/OSGeo/proj-datumgrid/blob/b6593c9e7047e5ec26ffd8ed386c5f3ac4fc7b6d/egm96_15.gtx",
+      "https://download.osgeo.org/proj/vdatum/egm96_15/egm96_15.gtx"
+    ],
+    "licenseUrls": [
+      "https://github.com/OSGeo/proj-datumgrid/blob/b6593c9e7047e5ec26ffd8ed386c5f3ac4fc7b6d/README.DATUMGRID"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "repository",
+  "updatePolicy": "Review the source revision, exact hashes, attribution and measurements before replacing any file.",
+  "notes": [
+    "The pinned grid inventory identifies this file as public domain. The OSGeo download matches the Git object bytes at the pinned revision."
+  ]
+}
