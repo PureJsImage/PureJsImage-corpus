@@ -62,7 +62,12 @@ the temporary directory. Each browser must supply both complete directories.
 ```sh
 export PUREJSIMAGE_EVAL_CORPUS="$PWD"
 export PUREJSIMAGE_MEASUREMENT_EXPORTS=$(mktemp -d)
-(cd "$library" && npm run docs:build && CI=true npm run test:measurement-site)
+(
+  cd "$library"
+  npm run docs:build
+  CI=true npm run test:measurement-site -- --project=chromium --project=firefox
+  CI=true npm run test:measurement-site -- --project=webkit --workers=1
+)
 fixtures="$library/tests/fixtures/scientific-containers"
 for browser in chromium firefox webkit; do
   out="$PUREJSIMAGE_MEASUREMENT_EXPORTS/$browser"
@@ -70,6 +75,11 @@ for browser in chromium firefox webkit; do
   .cache/oracles/bin/python -B oracles/verify_ome_export.py "$out/stack" --lif "$fixtures/channels.lif"
 done
 ```
+
+WebKit runs with one worker. Two parallel workers intermittently timed
+out on the registered measurement page. Chromium and Firefox retain the
+default two workers. The workflow checks all three browsers with the
+same assertions and timeouts.
 
 The [Raman check](../oracles/verify_measurement.py) compares embedded
 samples, values and masks with the WDF. The [Leica check](../oracles/verify_ome_export.py)
