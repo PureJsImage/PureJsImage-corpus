@@ -20,7 +20,7 @@
   "renderings": [
     {
       "color": "stored",
-      "tolerance": { "mean": 0.001, "cell": 0.001, "sample": 0.001 },
+      "tolerance": { "mean": 0.004, "cell": 0.004, "sample": 0.004 },
       "frames": [
         {
           "frame": 0,
@@ -37,6 +37,9 @@
         }
       ]
     }
+  ],
+  "notes": [
+    "Readers put a value at the start or in the middle of its step, which is 1/256 of the value range here."
   ],
   "checks": []
 }

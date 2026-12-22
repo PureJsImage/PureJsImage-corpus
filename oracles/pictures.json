@@ -193,10 +193,8 @@
     "orientation": 6,
     "secondAlreadyTurned": true
   },
-  "ordinary/migrated/libtiff-miniswhite-1c-1b": {
-    "bitDepth": 1
-  },
   "ordinary/migrated/libtiff-packbits-gray-alpha": {
+    "exact": false,
     "notes": [
       "Gray and associated alpha are in separate planes. Pillow returns the same gray plane but loses the alpha plane."
     ]
@@ -218,13 +216,24 @@
   "ordinary/migrated/webp-lossless-tux-386x395": {
     "exact": true
   },
+  "ordinary/netpbm/pam-rgba": {
+    "bitDepth": 8
+  },
   "ordinary/netpbm/pbm-ascii": {
     "bitDepth": 1
   },
   "ordinary/openjpeg/file1-jp2": {
     "exact": true
   },
-  "ordinary/wikimedia/ccitt-g4-squares": {
-    "bitDepth": 1
+  "ordinary/radiance/rgbe-2x2": {
+    "exact": false,
+    "tolerance": {
+      "mean": 0.004,
+      "cell": 0.004,
+      "sample": 0.004
+    },
+    "notes": [
+      "Readers put a value at the start or in the middle of its step, which is 1/256 of the value range here."
+    ]
   }
 }

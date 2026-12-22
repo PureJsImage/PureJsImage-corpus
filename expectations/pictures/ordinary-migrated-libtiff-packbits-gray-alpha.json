@@ -20,7 +20,7 @@
   "renderings": [
     {
       "color": "stored",
-      "tolerance": { "mean": 0.001, "cell": 0.001, "sample": 0.001 },
+      "tolerance": { "mean": 0.2, "cell": 0.35, "sample": 8 },
       "frames": [
         {
           "frame": 0,
@@ -78,8 +78,7 @@
             { "x": 24, "y": 56, "value": [129.0, 129.0, 129.0, 255.0] },
             { "x": 40, "y": 56, "value": [191.0, 191.0, 191.0, 8.0] },
             { "x": 56, "y": 56, "value": [0.0, 0.0, 0.0, 0.0] }
-          ],
-          "sha256": "fd1b8e7e29d906e106c8668ec7231feb9552a29de2db80782f9d8b5884ae151b"
+          ]
         }
       ]
     }

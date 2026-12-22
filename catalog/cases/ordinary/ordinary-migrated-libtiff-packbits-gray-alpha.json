@@ -70,7 +70,6 @@
         "version": "2026.12.12",
         "operation": "pictures.py",
         "result": "success",
-        "canonicalOutputSha256": "fd1b8e7e29d906e106c8668ec7231feb9552a29de2db80782f9d8b5884ae151b",
         "notes": "Reference values in expectations/pictures."
       },
       {

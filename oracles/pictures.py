@@ -140,7 +140,7 @@ def tiff(path, _family, wanted=None):
             color = np.minimum(255, np.round(data[..., :-1] * 255.0 / np.maximum(alpha, 1)))
             data = np.concatenate([np.where(alpha > 0, color, 0).astype(np.uint8), data[..., -1:]], 2)
         turn = page.tags.get("Orientation")
-        return dict(frames={0: data}, count=1, orientation=int(turn.value) if turn else 1)
+        return dict(frames={0: data}, count=1, orientation=int(turn.value) if turn else 1, bits=page.bitspersample)
 
 
 MATRIX = {"bt709": (0.2126, 0.0722), "bt2020nc": (0.2627, 0.0593)}
@@ -454,7 +454,7 @@ def measure(case, folder):
     turned = TURN[1 if extra.get("alreadyTurned") else orientation]
     exact = extra.get("exact", family not in ("jpeg", "heic", "avif", "jpeg-xl", "jp2", "webp"))
     sample = got["frames"][0].dtype
-    bits = extra.get("bitDepth", 32 if sample.kind == "f" else 8 * sample.itemsize)
+    bits = extra.get("bitDepth") or got.get("bits") or (32 if sample.kind == "f" else 8 * sample.itemsize)
     frames = {index: opaque(turned(frame), bits) for index, frame in got["frames"].items()}
     shown = frames[0]
     few = shown.shape[0] * shown.shape[1] < 64 * GRID * GRID
