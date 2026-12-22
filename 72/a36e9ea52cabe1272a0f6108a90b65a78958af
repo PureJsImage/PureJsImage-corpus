@@ -1,0 +1,49 @@
+catalog/cases/scientific/scientific-bbbc038-held-out.json
+  s_2e5ebeda0985de::t_9e3a294832ce4d 1-710
+catalog/cases/scientific/scientific-bbbc038-tuning.json
+  s_2e5ebeda0985de::t_0747dd8ba46536 1-410
+catalog/cases/scientific/scientific-bbbc039-held-out.json
+  s_2e5ebeda0985de::t_a4470e65035226 1-1617
+catalog/cases/scientific/scientific-bbbc039-tuning.json
+  s_2e5ebeda0985de::t_fc3b2fdd38155f 1-417
+catalog/collections/nuclei-held-out.json
+  s_2e5ebeda0985de::t_5cad11f4f0f630 1-12
+catalog/collections/nuclei-tuning.json
+  s_2e5ebeda0985de::t_95675b928793cb 1-12
+catalog/sources/bbbc038.json
+  s_2e5ebeda0985de::t_161be7034ce400 1-20
+catalog/sources/bbbc039.json
+  s_2e5ebeda0985de::t_0db74ee35eb2e1 1-20
+catalog/taxonomy/features.json
+  s_2e5ebeda0985de::t_9e4607676d0409 8-9,11,13,16-17,245-246,250,254,268,292
+expectations/nuclei/bbbc038.json
+  s_2e5ebeda0985de::t_0ca79f74bd80d4 1-498
+expectations/nuclei/bbbc039.json
+  s_2e5ebeda0985de::t_e15e3fa96270cb 1-988
+oracles/nuclei.py
+  s_2e5ebeda0985de::t_b80011eb8d8a12 1-235
+recipes/independent/scientific-bbbc038-held-out.json
+  s_2e5ebeda0985de::t_eb32cce5a03a1a 1-16
+recipes/independent/scientific-bbbc038-tuning.json
+  s_2e5ebeda0985de::t_c759de33a76fcd 1-16
+recipes/independent/scientific-bbbc039-held-out.json
+  s_2e5ebeda0985de::t_a88008e694c0b2 1-16
+recipes/independent/scientific-bbbc039-tuning.json
+  s_2e5ebeda0985de::t_cceb522dbffd63 1-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "72a36e9ea52cabe1272a0f6108a90b65a78958af",
+  "prompts": {},
+  "sessions": {
+    "s_2e5ebeda0985de": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ec2fec65-575c-471a-862c-495add3d6249",
+        "model": "unknown"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
