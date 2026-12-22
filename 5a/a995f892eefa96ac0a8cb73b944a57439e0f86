@@ -1,0 +1,721 @@
+expectations/pictures/ordinary-van-gogh-g125-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-156
+catalog/cases/ordinary/ordinary-van-gogh-g191-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-127
+expectations/pictures/ordinary-htj2k-rgb-alpha-u2.json
+  s_b4481a566c5940::t_2492c3336f3fc5 1-105
+catalog/cases/scientific/scientific-dng-fire-input.json
+  s_b4481a566c5940::t_01c45422d24ef4 93-96
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,26,62,78
+  s_b4481a566c5940::t_141730895f920b 1-9,12-25,27-61,63-77,79-92,97-132
+expectations/pictures/ordinary-van-gogh-g058-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+expectations/pictures/ordinary-van-gogh-g067-07.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+expectations/pictures/ordinary-htj2k-grok-ht.json
+  s_b4481a566c5940::t_2492c3336f3fc5 1-95
+catalog/collections/painting-matches.json
+  s_b4481a566c5940::t_c43ad59a839fd0 1-16
+expectations/pictures/ordinary-htj2k-irv97-x1.json
+  s_b4481a566c5940::t_2492c3336f3fc5 1-92
+catalog/cases/scientific/scientific-dng-shore-merged.json
+  s_b4481a566c5940::t_01c45422d24ef4 1-9,12-26,28-62,64-78,80-134
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,79
+expectations/pictures/ordinary-van-gogh-g025-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/ordinary/ordinary-van-gogh-g126-01.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-134
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79
+expectations/pictures/ordinary-van-gogh-g008-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/ordinary/ordinary-van-gogh-g000-20.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+catalog/cases/document/document-pdf-vera-a.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-12,17,53,69,95,99
+  s_b4481a566c5940::t_01c45422d24ef4 5
+  s_b4481a566c5940::t_cd30d55919b22f 1-4,6-9,13-16,18-52,54-68,70-89,91-94,96-98,100
+  s_b4481a566c5940::t_88f1ec5a1c7fbe 90
+expectations/pictures/ordinary-van-gogh-g000-20.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-93
+catalog/cases/ordinary/ordinary-htj2k-rgb-u1.json
+  s_b4481a566c5940::t_c94c88f6a33cbf 1-9,12-26,28-62,64-65,67-72,80-85,87-118,120-122,124-125
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,86
+  s_b4481a566c5940::t_01c45422d24ef4 66,73-79,119,123
+catalog/cases/ordinary/ordinary-van-gogh-g092-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-126
+catalog/cases/document/document-psd-4x4-16bit-cmyk.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,25,61,77
+  s_b4481a566c5940::t_cd30d55919b22f 1-5,7-9,12-24,26-60,62-76,78-87,90-96,98-110,112-117
+  s_b4481a566c5940::t_c94c88f6a33cbf 88-89
+  s_b4481a566c5940::t_98a81e8fa645cc 6,97,111
+catalog/cases/ordinary/ordinary-van-gogh-g039-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-134
+expectations/pictures/ordinary-van-gogh-g023-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/document/document-jbig2-papuan-i-p22.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,25,60,76
+  s_b4481a566c5940::t_c94c88f6a33cbf 107
+  s_b4481a566c5940::t_cd30d55919b22f 1-9,12-24,26-59,61-75,77-106,108-120
+catalog/cases/scientific/scientific-openexr-leaves.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-24,26-60,62-76,78-117
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,25,61,77
+catalog/cases/document/document-pdf-usgs-b1.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-12,17,52,68,95
+  s_b4481a566c5940::t_01c45422d24ef4 78
+  s_b4481a566c5940::t_cd30d55919b22f 1-9,13-16,18-51,53-67,69-77,79-89,91-94,96-102
+  s_b4481a566c5940::t_759a46cafadbb2 90
+expectations/pictures/ordinary-htj2k-rgb-alpha-u1.json
+  s_b4481a566c5940::t_2492c3336f3fc5 1-101
+expectations/pictures/ordinary-van-gogh-g025-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-93
+expectations/pictures/ordinary-van-gogh-g126-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-157
+expectations/pictures/ordinary-van-gogh-g067-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-93
+catalog/cases/ordinary/ordinary-van-gogh-g025-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-126
+catalog/cases/ordinary/ordinary-van-gogh-g191-01.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-127
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+expectations/pictures/ordinary-van-gogh-g036-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-155
+catalog/cases/ordinary/ordinary-htj2k-gray-u2.json
+  s_b4481a566c5940::t_c94c88f6a33cbf 1-9,12-26,28-62,64-65,67-72,80-85,87-118,120-122,124-125
+  s_b4481a566c5940::t_01c45422d24ef4 66,73-79,119,123
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,86
+catalog/cases/ordinary/ordinary-van-gogh-g008-03.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-127
+catalog/cases/scientific/scientific-openexr-blobbies.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,23,59,75
+  s_b4481a566c5940::t_141730895f920b 1-9,12-22,24-58,60-74,76-113
+catalog/cases/ordinary/ordinary-van-gogh-g058-00.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+catalog/cases/ordinary/ordinary-van-gogh-g152-01.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+catalog/cases/scientific/scientific-openexr-kapaa.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-23,25-59,61-75,77-116
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,24,60,76
+expectations/pictures/ordinary-van-gogh-g142-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+expectations/pictures/ordinary-van-gogh-g047-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-156
+catalog/cases/scientific/scientific-dng-waterfall-input.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-25,27-61,63-77,79-92,97-132
+  s_b4481a566c5940::t_01c45422d24ef4 93-96
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,26,62,78
+catalog/taxonomy/formats.json
+  s_b4481a566c5940::t_cd30d55919b22f 80,148,158
+  s_b4481a566c5940::t_141730895f920b 28,71,141
+expectations/pictures/ordinary-van-gogh-g094-03.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-93
+catalog/cases/scientific/scientific-openexr-t09.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-23,25-59,61-75,77-115
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,24,60,76
+catalog/cases/document/document-jbig2-papuan-i-p7.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,25,60,76
+  s_b4481a566c5940::t_cd30d55919b22f 1-9,12-24,26-59,61-75,77-106,108-120
+  s_b4481a566c5940::t_c94c88f6a33cbf 107
+expectations/pictures/ordinary-van-gogh-g186-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/ordinary/ordinary-htj2k-oht-ht.json
+  s_b4481a566c5940::t_01c45422d24ef4 66,73-79
+  s_b4481a566c5940::t_c94c88f6a33cbf 1-9,12-26,28-62,64-65,67-72,80-85,87-127
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,86
+expectations/pictures/ordinary-htj2k-gray-u1.json
+  s_b4481a566c5940::t_2492c3336f3fc5 1-74
+catalog/cases/ordinary/ordinary-htj2k-rgb-u2.json
+  s_b4481a566c5940::t_01c45422d24ef4 66,73-79,119,123
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,86
+  s_b4481a566c5940::t_c94c88f6a33cbf 1-9,12-26,28-62,64-65,67-72,80-85,87-118,120-122,124-125
+expectations/pictures/ordinary-htj2k-rgb-u1.json
+  s_b4481a566c5940::t_2492c3336f3fc5 1-92
+expectations/pictures/ordinary-van-gogh-g129-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+expectations/pictures/ordinary-htj2k-rev53-x1.json
+  s_b4481a566c5940::t_2492c3336f3fc5 1-93
+catalog/cases/document/document-pdf-usgs-b2.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-12,17,52,68,94,98
+  s_b4481a566c5940::t_cd30d55919b22f 1-9,13-16,18-51,53-67,69-93,95-97,99
+catalog/cases/document/document-psd-blend-and-clipping.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,26,62,78
+  s_b4481a566c5940::t_c94c88f6a33cbf 1-5,7-9,12-25,27-61,63-77,79-97,99-112,114-116,119-120
+  s_b4481a566c5940::t_fa094a9e7ad9e5 6,98,113,117-118
+catalog/cases/ordinary/ordinary-van-gogh-g036-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,29,64,80
+  s_b4481a566c5940::t_141730895f920b 1-9,12-28,30-63,65-79,81-148
+expectations/pictures/ordinary-van-gogh-g038-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/collections/reader-originals.json
+  s_b4481a566c5940::t_c43ad59a839fd0 1-25
+expectations/pictures/ordinary-htj2k-oht-ht.json
+  s_b4481a566c5940::t_2492c3336f3fc5 1-95
+catalog/cases/ordinary/ordinary-htj2k-irv97-x0.json
+  s_b4481a566c5940::t_01c45422d24ef4 66,73-79,99
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,86
+  s_b4481a566c5940::t_c94c88f6a33cbf 6
+  s_b4481a566c5940::t_141730895f920b 1-5,7-9,12-26,28-62,64-65,67-72,80-85,87-98,100-129
+catalog/cases/ordinary/ordinary-htj2k-rev53-x1.json
+  s_b4481a566c5940::t_c94c88f6a33cbf 6
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,28,64,87
+  s_b4481a566c5940::t_01c45422d24ef4 67,74-80,100-101
+  s_b4481a566c5940::t_141730895f920b 1-5,7-9,12-27,29-63,65-66,68-73,81-86,88-99,102-139
+expectations/pictures/ordinary-van-gogh-g056-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/ordinary/ordinary-van-gogh-g067-06.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-131
+expectations/pictures/ordinary-van-gogh-g129-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/scientific/scientific-openexr-widecolorgamut.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-22,24-58,60-74,76-113
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,23,59,75
+catalog/cases/ordinary/ordinary-van-gogh-g090-02.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+catalog/cases/document/document-jbig2-papuan-ii-p77.json
+  s_b4481a566c5940::t_cd30d55919b22f 1-9,12-24,26-59,61-75,77-106,108-120
+  s_b4481a566c5940::t_c94c88f6a33cbf 107
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,25,60,76
+catalog/cases/scientific/scientific-openexr-colorcodedlevels.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-23,25-59,61-75,77-116
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,24,60,76
+catalog/cases/ordinary/ordinary-van-gogh-g039-01.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-131
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+catalog/cases/scientific/scientific-openexr-brightringsnaninf.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,23,59,75
+  s_b4481a566c5940::t_141730895f920b 1-9,12-22,24-58,60-74,76-113
+expectations/pictures/ordinary-van-gogh-g047-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/ordinary/ordinary-van-gogh-g067-07.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-131
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+catalog/cases/ordinary/ordinary-van-gogh-g125-01.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-134
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79
+expectations/pictures/ordinary-van-gogh-g036-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+expectations/pictures/ordinary-van-gogh-g152-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+expectations/pictures/ordinary-van-gogh-g038-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/ordinary/ordinary-van-gogh-g129-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,29,64,80,118
+  s_b4481a566c5940::t_141730895f920b 1-9,12-28,30-63,65-79,81-117,119-129
+catalog/cases/ordinary/ordinary-van-gogh-g129-01.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-127
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+catalog/cases/ordinary/ordinary-van-gogh-g046-00.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+catalog/cases/ordinary/ordinary-van-gogh-g142-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+catalog/cases/ordinary/ordinary-van-gogh-g090-01.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+catalog/taxonomy/features.json
+  s_b4481a566c5940::t_cd30d55919b22f 13,19,130,198,208,275,277-278,291,324-329,331
+  s_b4481a566c5940::t_141730895f920b 12,18,21,26-27,32,49-53,78,121,191,273,292,294,302,469-470
+  s_b4481a566c5940::t_c94c88f6a33cbf 293,330
+catalog/cases/ordinary/ordinary-van-gogh-g040-02.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+src/reporting/index.ts
+  s_b4481a566c5940::t_a2f29409a416a3 5-6
+  s_b4481a566c5940::t_a2a9f56d16fcee 28,68,118,124
+  s_b4481a566c5940::t_2492c3336f3fc5 61,113
+catalog/cases/document/document-jbig2-papuan-i-p45.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,25,60,76
+  s_b4481a566c5940::t_c94c88f6a33cbf 107
+  s_b4481a566c5940::t_cd30d55919b22f 1-9,12-24,26-59,61-75,77-106,108-120
+expectations/pictures/ordinary-van-gogh-g067-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+expectations/pictures/ordinary-van-gogh-g008-03.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+expectations/pictures/ordinary-van-gogh-g046-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-157
+catalog/cases/document/document-pdf-papuan-ii.json
+  s_b4481a566c5940::t_cd30d55919b22f 1-4,6-9,12-22,24-57,59-73,75-94,96-113
+  s_b4481a566c5940::t_01c45422d24ef4 5
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,23,58,74
+  s_b4481a566c5940::t_29230ca70793fd 95
+catalog/cases/ordinary/ordinary-htj2k-irv97-x1.json
+  s_b4481a566c5940::t_c94c88f6a33cbf 6
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,28,64,87
+  s_b4481a566c5940::t_01c45422d24ef4 67,74-80,100
+  s_b4481a566c5940::t_141730895f920b 1-5,7-9,12-27,29-63,65-66,68-73,81-86,88-99,101-132
+catalog/cases/ordinary/ordinary-van-gogh-g142-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+catalog/cases/ordinary/ordinary-van-gogh-g056-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-127
+expectations/pictures/ordinary-van-gogh-g142-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+expectations/pictures/ordinary-van-gogh-g191-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/ordinary/ordinary-van-gogh-g023-01.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+expectations/pictures/ordinary-van-gogh-g094-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-156
+catalog/cases/document/document-psd-4x4-32bit-rgb.json
+  s_b4481a566c5940::t_c94c88f6a33cbf 88-89
+  s_b4481a566c5940::t_cd30d55919b22f 1-5,7-9,12-24,26-60,62-76,78-87,90-96,98-110,112-117
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,25,61,77
+  s_b4481a566c5940::t_9b66ee6fb7ad94 6,97,111
+catalog/cases/ordinary/ordinary-van-gogh-g008-05.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-130
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79
+catalog/cases/ordinary/ordinary-van-gogh-g047-01.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-126
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79
+catalog/cases/scientific/scientific-openexr-flowers.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-22,24-58,60-74,76-113
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,23,59,75
+expectations/pictures/ordinary-van-gogh-g046-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/ordinary/ordinary-van-gogh-g126-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-131
+catalog/cases/document/document-psd-gradient-styles.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,25,61,77
+  s_b4481a566c5940::t_c94c88f6a33cbf 1-5,7-9,12-24,26-60,62-76,78-96,98-110,112-117
+  s_b4481a566c5940::t_dba7627425d8eb 6,97,111
+expectations/pictures/ordinary-van-gogh-g100-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/ordinary/ordinary-van-gogh-g036-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-146
+catalog/cases/scientific/scientific-openexr-t15.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,24,60,76
+  s_b4481a566c5940::t_141730895f920b 1-9,12-23,25-59,61-75,77-115
+expectations/pictures/ordinary-van-gogh-g056-03.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/document/document-pdf-papuan-i.json
+  s_b4481a566c5940::t_cd30d55919b22f 1-4,6-9,12-22,24-57,59-73,75-94,96-113
+  s_b4481a566c5940::t_01c45422d24ef4 5
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,23,58,74
+  s_b4481a566c5940::t_4fb481fc050628 95
+expectations/pictures/ordinary-van-gogh-g008-05.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-157
+catalog/cases/document/document-pdf-joss-09534.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-12,17,53,69,96
+  s_b4481a566c5940::t_01c45422d24ef4 1-9,13-16,18-52,54-68,70-90,92-95,98-103
+  s_b4481a566c5940::t_be1433aff42e87 91,97
+catalog/cases/document/document-jbig2-papuan-ii-p74.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,25,60,76
+  s_b4481a566c5940::t_cd30d55919b22f 1-9,12-24,26-59,61-75,77-106,108-120
+  s_b4481a566c5940::t_c94c88f6a33cbf 107
+catalog/cases/ordinary/ordinary-htj2k-rgb-alpha-u1.json
+  s_b4481a566c5940::t_c94c88f6a33cbf 1-9,12-26,28-62,64-65,67-72,80-85,87-118,120-126
+  s_b4481a566c5940::t_01c45422d24ef4 66,73-79,119
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,86
+expectations/pictures/ordinary-van-gogh-g023-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/ordinary/ordinary-van-gogh-g056-03.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-127
+catalog/cases/scientific/scientific-openexr-allhalfvalues.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-22,24-58,60-74,76-113
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,23,59,75
+catalog/cases/ordinary/ordinary-van-gogh-g129-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-127
+catalog/cases/ordinary/ordinary-van-gogh-g056-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-127
+catalog/cases/document/document-psd-clipping-mask.json
+  s_b4481a566c5940::t_cd30d55919b22f 1-5,7-9,12-26,28-62,64-78,80-89,92-98,100-114,116-117,119
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,79,118
+  s_b4481a566c5940::t_c94c88f6a33cbf 90-91
+  s_b4481a566c5940::t_ffdddeb17d347b 6,99,115
+expectations/pictures/ordinary-van-gogh-g034-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/ordinary/ordinary-htj2k-grok-ht.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,86
+  s_b4481a566c5940::t_c94c88f6a33cbf 1-9,12-26,28-62,64-65,67-72,80-85,87-127
+  s_b4481a566c5940::t_01c45422d24ef4 66,73-79
+catalog/cases/ordinary/ordinary-htj2k-oht-ht-boxed.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,28,64,87
+  s_b4481a566c5940::t_c94c88f6a33cbf 1-9,12-27,29-63,65-66,68-73,81-86,88-135
+  s_b4481a566c5940::t_01c45422d24ef4 67,74-80
+expectations/pictures/ordinary-van-gogh-g000-17.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/document/document-psd-transparentbg-gimp.json
+  s_b4481a566c5940::t_cd30d55919b22f 1-5,7-9,12-24,26-60,62-76,78-87,89-109,111-112,114
+  s_b4481a566c5940::t_c94c88f6a33cbf 88
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,25,61,77,113
+  s_b4481a566c5940::t_7d15979c6c4691 6,110
+catalog/cases/ordinary/ordinary-htj2k-rev53-x0.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,86
+  s_b4481a566c5940::t_c94c88f6a33cbf 6
+  s_b4481a566c5940::t_01c45422d24ef4 66,73-79,99-100
+  s_b4481a566c5940::t_141730895f920b 1-5,7-9,12-26,28-62,64-65,67-72,80-85,87-98,101-130
+expectations/pictures/ordinary-van-gogh-g034-11.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-92
+test/reader-originals.test.ts
+  s_b4481a566c5940::t_f084054070d9d6 1-44
+expectations/pictures/ordinary-htj2k-rev53-x0.json
+  s_b4481a566c5940::t_2492c3336f3fc5 1-93
+catalog/cases/document/document-psd-32bit5x5.json
+  s_b4481a566c5940::t_cd30d55919b22f 1-5,7-9,12-25,27-61,63-77,79-88,91-97,99-112,114-115,117
+  s_b4481a566c5940::t_c94c88f6a33cbf 89-90
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,26,62,78,116
+  s_b4481a566c5940::t_e91bfea93e6278 6,98,113
+catalog/cases/document/document-pdf-vera-b.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-12,17,53,69,95,99
+  s_b4481a566c5940::t_cd30d55919b22f 1-4,6-9,13-16,18-52,54-68,70-89,91-94,96-98,100
+  s_b4481a566c5940::t_01c45422d24ef4 5
+  s_b4481a566c5940::t_84e467492c9e27 90
+catalog/cases/ordinary/ordinary-van-gogh-g058-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+catalog/cases/document/document-psd-4x4-8bit-index-color.json
+  s_b4481a566c5940::t_c94c88f6a33cbf 88-89
+  s_b4481a566c5940::t_cd30d55919b22f 1-5,7-9,12-24,26-60,62-76,78-87,90-110,112-117
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,25,61,77
+  s_b4481a566c5940::t_f2a2b4ce3be60f 6,111
+catalog/cases/document/document-psd-mask-density-layervectormask.json
+  s_b4481a566c5940::t_c94c88f6a33cbf 89-90
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,26,62,78
+  s_b4481a566c5940::t_cd30d55919b22f 1-5,7-9,12-25,27-61,63-77,79-88,91-112,114-119
+  s_b4481a566c5940::t_b4cefc1a0504c3 6,113
+catalog/cases/scientific/scientific-openexr-trunks.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-23,25-59,61-75,77-115
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,24,60,76
+expectations/pictures/ordinary-van-gogh-g054-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-156
+catalog/cases/document/document-pdf-joss-06775.json
+  s_b4481a566c5940::t_01c45422d24ef4 1-9,13-16,18-52,54-68,70-91,93-96,99-104
+  s_b4481a566c5940::t_2492c3336f3fc5 10-12,17,53,69,97
+  s_b4481a566c5940::t_c628aec02ba79c 92,98
+catalog/cases/ordinary/ordinary-van-gogh-g092-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+expectations/pictures/ordinary-van-gogh-g040-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/ordinary/ordinary-van-gogh-g067-01.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-131
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+catalog/cases/document/document-pdf-usgs-b500.json
+  s_b4481a566c5940::t_cd30d55919b22f 1-9,12-23,25-58,60-74,76-113,115
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,24,59,75,114
+expectations/pictures/ordinary-van-gogh-g186-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-157
+catalog/cases/ordinary/ordinary-van-gogh-g038-02.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-28,30-63,65-79,81-117,119-133
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,29,64,80,118
+catalog/cases/scientific/scientific-dng-shore-input.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,26,62,78
+  s_b4481a566c5940::t_01c45422d24ef4 1-9,12-25,27-61,63-77,79-132
+catalog/cases/document/document-psd-adjustment-fillers.json
+  s_b4481a566c5940::t_c94c88f6a33cbf 19-20,89-90,110-111
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,26,62,78
+  s_b4481a566c5940::t_cd30d55919b22f 1-5,7-9,12-18,21-25,27-61,63-77,79-88,91-97,99-109,112,114-116,119-120
+  s_b4481a566c5940::t_01e2086b7766d6 6,98,113,117-118
+expectations/pictures/ordinary-van-gogh-g129-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/ordinary/ordinary-van-gogh-g067-02.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-131
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+catalog/cases/scientific/scientific-openexr-orientationcube.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-23,25-59,61-75,77-116
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,24,60,76
+expectations/pictures/ordinary-van-gogh-g035-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/scientific/scientific-openexr-widefloatrange.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-22,24-58,60-74,76-113
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,23,59,75
+expectations/pictures/ordinary-van-gogh-g126-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+expectations/pictures/ordinary-van-gogh-g035-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+expectations/pictures/ordinary-htj2k-irv97-x0.json
+  s_b4481a566c5940::t_2492c3336f3fc5 1-93
+catalog/cases/ordinary/ordinary-van-gogh-g034-11.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-143
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+catalog/cases/ordinary/ordinary-van-gogh-g035-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-146
+catalog/cases/scientific/scientific-dng-dusk-merged.json
+  s_b4481a566c5940::t_01c45422d24ef4 94-97
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,79
+  s_b4481a566c5940::t_141730895f920b 1-9,12-26,28-62,64-78,80-93,98-134
+expectations/pictures/ordinary-van-gogh-g039-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/ordinary/ordinary-van-gogh-g100-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+catalog/cases/scientific/scientific-dng-waterfall-merged.json
+  s_b4481a566c5940::t_01c45422d24ef4 94-97
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,79
+  s_b4481a566c5940::t_141730895f920b 1-9,12-26,28-62,64-78,80-93,98-134
+catalog/cases/ordinary/ordinary-van-gogh-g100-00.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+catalog/cases/ordinary/ordinary-van-gogh-g023-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-126
+expectations/pictures/ordinary-van-gogh-g090-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/document/document-pdf-usgs-b1500.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,23,58,74
+  s_b4481a566c5940::t_01c45422d24ef4 84
+  s_b4481a566c5940::t_cd30d55919b22f 1-9,12-22,24-57,59-73,75-83,85-96,98-115
+  s_b4481a566c5940::t_4aaa9c98337a5d 97
+expectations/pictures/ordinary-htj2k-oht-ht-boxed.json
+  s_b4481a566c5940::t_2492c3336f3fc5 1-95
+catalog/cases/ordinary/ordinary-van-gogh-g125-00.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-131
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+catalog/cases/ordinary/ordinary-van-gogh-g036-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,29,64,80
+  s_b4481a566c5940::t_141730895f920b 1-9,12-28,30-63,65-79,81-148
+expectations/pictures/ordinary-van-gogh-g059-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/ordinary/ordinary-van-gogh-g094-03.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+catalog/cases/scientific/scientific-openexr-fog.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-22,24-58,60-74,76-113
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,23,59,75
+catalog/cases/ordinary/ordinary-van-gogh-g025-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+catalog/cases/scientific/scientific-dng-rapids-merged.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-26,28-62,64-78,80-93,98-128
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,79
+  s_b4481a566c5940::t_01c45422d24ef4 94-97
+catalog/cases/ordinary/ordinary-van-gogh-g035-02.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-143
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+catalog/cases/scientific/scientific-openexr-t13.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-23,25-59,61-75,77-115
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,24,60,76
+catalog/cases/document/document-psd-hidden-groups.json
+  s_b4481a566c5940::t_c94c88f6a33cbf 90-91
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,79,118
+  s_b4481a566c5940::t_cd30d55919b22f 1-5,7-9,12-26,28-62,64-78,80-89,92-98,100-114,116-117,119
+  s_b4481a566c5940::t_0b878efa7efd2f 6,99,115
+catalog/cases/ordinary/ordinary-van-gogh-g152-00.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+catalog/cases/ordinary/ordinary-htj2k-rgb-alpha-u2.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,86
+  s_b4481a566c5940::t_01c45422d24ef4 66,73-79,119
+  s_b4481a566c5940::t_c94c88f6a33cbf 1-9,12-26,28-62,64-65,67-72,80-85,87-118,120-126
+catalog/cases/scientific/scientific-dng-ripples-input.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,26,62,78
+  s_b4481a566c5940::t_01c45422d24ef4 93-96
+  s_b4481a566c5940::t_141730895f920b 1-9,12-25,27-61,63-77,79-92,97-132
+catalog/cases/ordinary/ordinary-van-gogh-g038-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-131
+catalog/cases/document/document-psd-group.json
+  s_b4481a566c5940::t_c94c88f6a33cbf 89-90
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,26,62,78,116
+  s_b4481a566c5940::t_cd30d55919b22f 1-5,7-9,12-25,27-61,63-77,79-88,91-97,99-112,114-115,117
+  s_b4481a566c5940::t_bfb3bbff8f2047 6,98,113
+catalog/cases/scientific/scientific-dng-rocks-merged.json
+  s_b4481a566c5940::t_01c45422d24ef4 1-9,12-26,28-62,64-78,80-134
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,79
+expectations/pictures/ordinary-van-gogh-g100-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+expectations/pictures/ordinary-van-gogh-g059-03.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/ordinary/ordinary-van-gogh-g094-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-126
+catalog/cases/scientific/scientific-dng-rocks-input.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,26,62,78
+  s_b4481a566c5940::t_01c45422d24ef4 1-9,12-25,27-61,63-77,79-132
+expectations/pictures/ordinary-van-gogh-g054-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-93
+catalog/cases/ordinary/ordinary-van-gogh-g047-00.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-126
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79
+catalog/cases/ordinary/ordinary-van-gogh-g186-00.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-28,30-63,65-79,81-128
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,29,64,80
+catalog/cases/document/document-pdf-usgs-b10.json
+  s_b4481a566c5940::t_cd30d55919b22f 1-9,12-22,24-57,59-73,75-110,112
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,23,58,74,111
+catalog/cases/scientific/scientific-dng-flowers-input.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,26,62,78
+  s_b4481a566c5940::t_01c45422d24ef4 1-9,12-25,27-61,63-77,79-132
+catalog/cases/ordinary/ordinary-van-gogh-g040-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+catalog/cases/ordinary/ordinary-van-gogh-g186-01.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-126
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79
+expectations/pictures/ordinary-van-gogh-g039-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+expectations/pictures/ordinary-van-gogh-g056-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+expectations/pictures/ordinary-van-gogh-g191-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+expectations/pictures/ordinary-van-gogh-g092-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+expectations/pictures/ordinary-van-gogh-g040-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+expectations/pictures/ordinary-van-gogh-g125-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-93
+catalog/cases/scientific/scientific-dng-trees-merged.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,79
+  s_b4481a566c5940::t_01c45422d24ef4 1-9,12-26,28-62,64-78,80-134
+expectations/pictures/ordinary-van-gogh-g067-06.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+catalog/cases/ordinary/ordinary-van-gogh-g191-00.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-127
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+expectations/pictures/ordinary-htj2k-ojph-ht.json
+  s_b4481a566c5940::t_2492c3336f3fc5 1-95
+catalog/cases/document/document-pdf-usgs-fs20203001.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-12,17,52,68,96,100
+  s_b4481a566c5940::t_01c45422d24ef4 77-78
+  s_b4481a566c5940::t_cd30d55919b22f 1-9,13-16,18-51,53-67,69-76,79-90,92-95,97-99,101
+  s_b4481a566c5940::t_08370ee8aa614a 91
+catalog/cases/document/document-psd-layer-name-emoji.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,26,62,78
+  s_b4481a566c5940::t_c94c88f6a33cbf 19-20,89-90,110-111
+  s_b4481a566c5940::t_cd30d55919b22f 1-5,7-9,12-18,21-25,27-61,63-77,79-88,91-109,112,114-116,119-120
+  s_b4481a566c5940::t_a5d81ac9e7910d 6,113,117-118
+catalog/cases/scientific/scientific-openexr-xyz-yc.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-22,24-58,60-74,76-113
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,23,59,75
+catalog/cases/ordinary/ordinary-van-gogh-g046-02.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-126
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79
+catalog/cases/ordinary/ordinary-htj2k-ojph-ht.json
+  s_b4481a566c5940::t_c94c88f6a33cbf 1-9,12-26,28-62,64-65,67-72,80-85,87-127
+  s_b4481a566c5940::t_01c45422d24ef4 66,73-79
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,86
+catalog/cases/document/document-psd-100x20-1bit-bitmap-rle.json
+  s_b4481a566c5940::t_01c45422d24ef4 17,107
+  s_b4481a566c5940::t_c94c88f6a33cbf 88-89
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,25,61,77
+  s_b4481a566c5940::t_cd30d55919b22f 1-5,7-9,12-16,18-24,26-60,62-76,78-87,90-106,108-110,112-117
+  s_b4481a566c5940::t_1856198f1f272c 6,111
+catalog/cases/ordinary/ordinary-van-gogh-g008-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-127
+catalog/cases/document/document-jbig2-papuan-ii-p2.json
+  s_b4481a566c5940::t_c94c88f6a33cbf 107
+  s_b4481a566c5940::t_cd30d55919b22f 1-9,12-24,26-59,61-75,77-106,108-120
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,25,60,76
+catalog/cases/scientific/scientific-dng-ripples-merged.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-26,28-62,64-78,80-93,98-134
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,79
+  s_b4481a566c5940::t_01c45422d24ef4 94-97
+expectations/pictures/ordinary-van-gogh-g152-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+expectations/pictures/ordinary-van-gogh-g191-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+expectations/pictures/ordinary-van-gogh-g036-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-157
+expectations/pictures/ordinary-van-gogh-g090-01.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-93
+expectations/pictures/ordinary-htj2k-gray-u2.json
+  s_b4481a566c5940::t_2492c3336f3fc5 1-75
+catalog/cases/ordinary/ordinary-van-gogh-g059-03.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+catalog/cases/scientific/scientific-dng-dusk-input.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,26,62,78
+  s_b4481a566c5940::t_01c45422d24ef4 93-96
+  s_b4481a566c5940::t_141730895f920b 1-9,12-25,27-61,63-77,79-92,97-132
+catalog/cases/document/document-psd-4x4-16bit-lab.json
+  s_b4481a566c5940::t_c94c88f6a33cbf 88-89
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,25,61,77
+  s_b4481a566c5940::t_cd30d55919b22f 1-5,7-9,12-24,26-60,62-76,78-87,90-96,98-110,112-117
+  s_b4481a566c5940::t_0b80f1df539d4b 6,97,111
+catalog/cases/ordinary/ordinary-van-gogh-g034-01.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-146
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79
+catalog/cases/ordinary/ordinary-van-gogh-g000-17.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+catalog/cases/ordinary/ordinary-van-gogh-g059-02.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-115,117-123
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79,116
+catalog/cases/document/document-jbig2-papuan-i-p130.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,25,60,76
+  s_b4481a566c5940::t_c94c88f6a33cbf 107
+  s_b4481a566c5940::t_cd30d55919b22f 1-9,12-24,26-59,61-75,77-106,108-120
+catalog/cases/document/document-psd-adjustment-nested-composition-1.json
+  s_b4481a566c5940::t_c94c88f6a33cbf 1-5,7-9,12-24,26-60,62-76,78-96,98-110,112-117
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,25,61,77
+  s_b4481a566c5940::t_8ef1c43e0e0428 6,97,111
+catalog/cases/scientific/scientific-dng-trees-input.json
+  s_b4481a566c5940::t_01c45422d24ef4 1-9,12-25,27-61,63-77,79-132
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,26,62,78
+catalog/cases/scientific/scientific-dng-fire-merged.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-26,28-62,64-78,80-93,98-134
+  s_b4481a566c5940::t_01c45422d24ef4 94-97
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,79
+expectations/pictures/ordinary-van-gogh-g092-02.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-93
+catalog/cases/ordinary/ordinary-htj2k-gray-u1.json
+  s_b4481a566c5940::t_c94c88f6a33cbf 1-9,12-26,28-62,64-65,67-72,80-85,87-118,120-122,124-125
+  s_b4481a566c5940::t_01c45422d24ef4 66,73-79,119,123
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,86
+catalog/cases/ordinary/ordinary-van-gogh-g054-02.json
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-126
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79
+catalog/cases/document/document-jbig2-papuan-i-p4.json
+  s_b4481a566c5940::t_c94c88f6a33cbf 6,107
+  s_b4481a566c5940::t_cd30d55919b22f 1-5,7-9,12-24,26-59,61-75,77-106,108-120
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,25,60,76
+catalog/cases/document/document-psd-4x4-8bit-duotone.json
+  s_b4481a566c5940::t_cd30d55919b22f 1-5,7-9,12-24,26-60,62-76,78-87,90-96,98-110,112-117
+  s_b4481a566c5940::t_c94c88f6a33cbf 88-89
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,25,61,77
+  s_b4481a566c5940::t_4deedba4097f02 6,97,111
+catalog/cases/ordinary/ordinary-van-gogh-g054-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 10-11,28,63,79
+  s_b4481a566c5940::t_141730895f920b 1-9,12-27,29-62,64-78,80-126
+catalog/cases/document/document-pdf-joss-08200.json
+  s_b4481a566c5940::t_01c45422d24ef4 1-9,13-16,18-52,54-68,70-90,92-95,98-103
+  s_b4481a566c5940::t_2492c3336f3fc5 10-12,17,53,69,96
+  s_b4481a566c5940::t_68f258ccc9b317 91,97
+expectations/pictures/ordinary-htj2k-rgb-u2.json
+  s_b4481a566c5940::t_2492c3336f3fc5 1-95
+catalog/cases/document/document-psd-4x4-16bit-grayscale.json
+  s_b4481a566c5940::t_cd30d55919b22f 1-5,7-9,12-24,26-60,62-76,78-87,90-96,98-110,112-117
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,25,61,77
+  s_b4481a566c5940::t_c94c88f6a33cbf 88-89
+  s_b4481a566c5940::t_5d95038e3d653e 6,97,111
+catalog/cases/scientific/scientific-dng-flowers-merged.json
+  s_b4481a566c5940::t_2492c3336f3fc5 10-11,27,63,79
+  s_b4481a566c5940::t_01c45422d24ef4 1-9,12-26,28-62,64-78,80-134
+expectations/pictures/ordinary-van-gogh-g058-00.json
+  s_b4481a566c5940::t_7f8e57bbc8a970 1-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5aa995f892eefa96ac0a8cb73b944a57439e0f86",
+  "prompts": {},
+  "sessions": {
+    "s_b4481a566c5940": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a011-10e6-7992-a36a-a3f27bc3f1f2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
