@@ -1,0 +1,125 @@
+catalog/cases/ordinary/ordinary-jxl-conformance-alpha-nonpremultiplied.json
+  s_2e5ebeda0985de::t_ea7162aa8e6f9d 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-alpha-premultiplied.json
+  s_2e5ebeda0985de::t_96450355fd691f 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-alpha-triangles.json
+  s_2e5ebeda0985de::t_7636ade033040d 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-animation-icos4d.json
+  s_2e5ebeda0985de::t_2036b4e639bd70 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-animation-newtons-cradle.json
+  s_2e5ebeda0985de::t_e78aa58d8bc07a 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-animation-spline.json
+  s_2e5ebeda0985de::t_1fca9a5fc578ba 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-bench-oriented-brg.json
+  s_2e5ebeda0985de::t_a3b34f75710f25 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-bicycles.json
+  s_2e5ebeda0985de::t_22a6cc285f9db5 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-blendmodes.json
+  s_2e5ebeda0985de::t_9c350270fb3ae0 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-cmyk-layers.json
+  s_2e5ebeda0985de::t_237f369b205b5a 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-delta-palette.json
+  s_2e5ebeda0985de::t_95989ff09525ac 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-grayscale-jpeg.json
+  s_2e5ebeda0985de::t_53b206c174b1d8 1-108
+catalog/cases/ordinary/ordinary-jxl-conformance-grayscale-public-university.json
+  s_2e5ebeda0985de::t_d0c25e7ce970fa 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-grayscale.json
+  s_2e5ebeda0985de::t_fbc025a4455f54 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-lossless-pfm.json
+  s_2e5ebeda0985de::t_0fa992c710005a 1-130
+catalog/cases/ordinary/ordinary-jxl-conformance-lz77-flower.json
+  s_2e5ebeda0985de::t_283ab7573c955c 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-mul-no-extra-channels.json
+  s_2e5ebeda0985de::t_457757c0724f26 1-130
+catalog/cases/ordinary/ordinary-jxl-conformance-noise.json
+  s_2e5ebeda0985de::t_f4f97e7fe905b9 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-opsin-inverse.json
+  s_2e5ebeda0985de::t_a46dfe1581acea 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-patches-lossless.json
+  s_2e5ebeda0985de::t_594926636466dd 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-patches.json
+  s_2e5ebeda0985de::t_6942885cc79141 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-progressive.json
+  s_2e5ebeda0985de::t_e1c7c519767fd2 1-118
+catalog/cases/ordinary/ordinary-jxl-conformance-spot.json
+  s_2e5ebeda0985de::t_95d2efa0debf97 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-sunset-logo.json
+  s_2e5ebeda0985de::t_d5bec518386b0e 1-119
+catalog/cases/ordinary/ordinary-jxl-conformance-upsampling.json
+  s_2e5ebeda0985de::t_7527aec4214d4e 1-119
+catalog/cases/ordinary/ordinary-jxl-flower-cropped.json
+  s_2e5ebeda0985de::t_acf887b61ffdab 1-103
+catalog/cases/ordinary/ordinary-jxl-flower-original.json
+  s_2e5ebeda0985de::t_63382815324b9f 1-99
+catalog/cases/ordinary/ordinary-jxl-flower-q85-420-progressive.json
+  s_2e5ebeda0985de::t_87342575ae62eb 1-103
+catalog/cases/ordinary/ordinary-jxl-flower-q85-420-restart.json
+  s_2e5ebeda0985de::t_a4e48120a8b664 1-103
+catalog/cases/ordinary/ordinary-jxl-flower-q85-420.json
+  s_2e5ebeda0985de::t_ef1311fce606f7 1-103
+catalog/cases/ordinary/ordinary-jxl-flower-q85-422.json
+  s_2e5ebeda0985de::t_a4971e91d5b92e 1-103
+catalog/cases/ordinary/ordinary-jxl-flower-q85-440.json
+  s_2e5ebeda0985de::t_81e751d8c6a604 1-103
+catalog/cases/ordinary/ordinary-jxl-flower-q85-444-1x2.json
+  s_2e5ebeda0985de::t_637bd3463ba620 1-103
+catalog/cases/ordinary/ordinary-jxl-flower-q85-444.json
+  s_2e5ebeda0985de::t_38e1b4ffde242a 1-103
+catalog/cases/ordinary/ordinary-jxl-flower-q85-asymmetric.json
+  s_2e5ebeda0985de::t_81e3a715f9b86b 1-103
+catalog/cases/ordinary/ordinary-jxl-flower-q85-gray.json
+  s_2e5ebeda0985de::t_64ff622f1eb8bb 1-103
+catalog/cases/ordinary/ordinary-jxl-flower-q85-luma-subsampled.json
+  s_2e5ebeda0985de::t_44ea8dc848ec45 1-103
+catalog/cases/ordinary/ordinary-jxl-flower-q85-rgb-blue-subsampled.json
+  s_2e5ebeda0985de::t_ccde6647580aac 1-103
+catalog/cases/ordinary/ordinary-jxl-flower-q85-rgb.json
+  s_2e5ebeda0985de::t_4f956097e4fb4c 1-103
+catalog/cases/ordinary/ordinary-jxl-flower-small-420-mixed-scans.json
+  s_2e5ebeda0985de::t_3dd109f35ae333 1-103
+catalog/cases/ordinary/ordinary-jxl-flower-small-420-separate-scans.json
+  s_2e5ebeda0985de::t_59a6d06bca3380 1-103
+catalog/cases/ordinary/ordinary-jxl-flower-small-444-mixed-scans.json
+  s_2e5ebeda0985de::t_f9208b7a973c4e 1-103
+catalog/cases/ordinary/ordinary-jxl-flower-small-444-separate-scans.json
+  s_2e5ebeda0985de::t_e0a3c3bd1a108c 1-103
+catalog/cases/ordinary/ordinary-jxl-flower-small-cmyk.json
+  s_2e5ebeda0985de::t_4cff8c86c50419 1-105
+catalog/cases/ordinary/ordinary-jxl-flower-small-original.json
+  s_2e5ebeda0985de::t_ebe98739935fd9 1-105
+catalog/cases/ordinary/ordinary-link-u-hato-12-bit.json
+  s_2e5ebeda0985de::t_a0d8ee498c649b 1-97
+catalog/cases/ordinary/ordinary-ultrahdr-parking-lot.json
+  s_2e5ebeda0985de::t_1183924b8e9aaf 1-101
+catalog/cases/ordinary/ordinary-ultrahdr-pond.json
+  s_2e5ebeda0985de::t_69d16dfe15d8f1 1-102
+catalog/cases/ordinary/ordinary-wikimedia-ccitt-g4-squares.json
+  s_2e5ebeda0985de::t_461493e6e81d8a 1-96
+catalog/collections/picture-references.json
+  s_2e5ebeda0985de::t_ab8534fc6a7b99 1-16
+catalog/sources/libjxl-conformance.json
+  s_2e5ebeda0985de::t_5e681beee3ae84 1-23
+catalog/sources/link-u-avif.json
+  s_2e5ebeda0985de::t_146a080ebd2737 1-19
+catalog/sources/ultra-hdr-samples.json
+  s_2e5ebeda0985de::t_1983f22036349d 1-20
+catalog/sources/wikimedia-commons.json
+  s_2e5ebeda0985de::t_ca86dee05eba29 1-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "826f6a9107bcb1f882035457c1414410a3d17e9a",
+  "prompts": {},
+  "sessions": {
+    "s_2e5ebeda0985de": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ec2fec65-575c-471a-862c-495add3d6249",
+        "model": "unknown"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
