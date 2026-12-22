@@ -1,0 +1,39 @@
+catalog/cases/ordinary/ordinary-migrated-libtiff-lzw-single-strip.json
+  s_2e5ebeda0985de::t_108c6b231f3788 17-18,111-112
+catalog/cases/ordinary/ordinary-migrated-libtiff-palette-1c-8b.json
+  s_2e5ebeda0985de::t_6504cb6b1df5ff 17,109
+catalog/cases/ordinary/ordinary-png-mac-screen-profile.json
+  s_2e5ebeda0985de::t_4826eeee13b954 1-134
+expectations/pictures/ordinary-migrated-libtiff-lzw-single-strip.json
+  s_2e5ebeda0985de::t_f9536998ee58f0 14
+expectations/pictures/ordinary-migrated-libtiff-packbits-gray-alpha.json
+  s_2e5ebeda0985de::t_e290e05a81af77 23,81
+expectations/pictures/ordinary-migrated-libtiff-palette-1c-8b.json
+  s_2e5ebeda0985de::t_d9b1060dc1ac84 14
+expectations/pictures/ordinary-netpbm-pam-rgba.json
+  s_2e5ebeda0985de::t_8378164e3ea15e 14
+expectations/pictures/ordinary-png-mac-screen-profile.json
+  s_2e5ebeda0985de::t_829218f8aec87c 1-152
+expectations/pictures/ordinary-radiance-rgbe-2x2.json
+  s_2e5ebeda0985de::t_436b0fcdd42009 23,41-43
+oracles/pictures.json
+  s_2e5ebeda0985de::t_eb4a6e5eeec45c 197,219-221,228-237
+oracles/pictures.py
+  s_2e5ebeda0985de::t_d83f8dda15c3c3 143,457
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a40a0ec58bc4efdc54b5990d5865243fc47e39aa",
+  "prompts": {},
+  "sessions": {
+    "s_2e5ebeda0985de": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ec2fec65-575c-471a-862c-495add3d6249",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
