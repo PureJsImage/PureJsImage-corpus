@@ -1970,6 +1970,32 @@ Cases:
 
 ## CC0 1.0 Universal
 
+Evidence: https://bbbc.broadinstitute.org/BBBC038
+
+Attribution:
+
+- We used image set BBBC038v1, available from the Broad Bioimage Benchmark Collection [Caicedo et al., Nature Methods, 2019].
+
+Cases:
+
+- scientific/bbbc038/held-out
+- scientific/bbbc038/tuning
+
+## CC0 1.0 Universal
+
+Evidence: https://bbbc.broadinstitute.org/BBBC039
+
+Attribution:
+
+- We used image set BBBC039v1 Caicedo et al. 2018, available from the Broad Bioimage Benchmark Collection [Ljosa et al., Nature Methods, 2012].
+
+Cases:
+
+- scientific/bbbc039/held-out
+- scientific/bbbc039/tuning
+
+## CC0 1.0 Universal
+
 Evidence: https://commons.wikimedia.org/wiki/File:Square_box_accelerating_trial_animation_2.gif
 
 Attribution:
@@ -2101,6 +2127,39 @@ Cases:
 
 ## CC0 1.0 Universal
 
+Evidence: https://github.com/libjxl/conformance/blob/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/README.md
+
+Attribution:
+
+- The JPEG XL Project Authors, libjxl/conformance
+
+Cases:
+
+- ordinary/jxl-conformance/alpha-nonpremultiplied
+- ordinary/jxl-conformance/alpha-premultiplied
+- ordinary/jxl-conformance/alpha-triangles
+- ordinary/jxl-conformance/animation-icos4d
+- ordinary/jxl-conformance/animation-spline
+- ordinary/jxl-conformance/bench-oriented-brg
+- ordinary/jxl-conformance/bicycles
+- ordinary/jxl-conformance/blendmodes
+- ordinary/jxl-conformance/cmyk-layers
+- ordinary/jxl-conformance/delta-palette
+- ordinary/jxl-conformance/grayscale
+- ordinary/jxl-conformance/grayscale-jpeg
+- ordinary/jxl-conformance/lossless-pfm
+- ordinary/jxl-conformance/lz77-flower
+- ordinary/jxl-conformance/mul-no-extra-channels
+- ordinary/jxl-conformance/noise
+- ordinary/jxl-conformance/opsin-inverse
+- ordinary/jxl-conformance/patches
+- ordinary/jxl-conformance/patches-lossless
+- ordinary/jxl-conformance/spot
+- ordinary/jxl-conformance/sunset-logo
+- ordinary/png/mac-screen-profile
+
+## CC0 1.0 Universal
+
 Evidence: https://openslide.cs.cmu.edu/download/openslide-testdata/Hamamatsu/
 
 Attribution:
@@ -2122,6 +2181,18 @@ Attribution:
 Cases:
 
 - geo/sentinel2/t10seg-20240625
+
+## Creative Commons Attribution 3.0
+
+Evidence: https://github.com/libjxl/conformance/blob/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/README.md
+
+Attribution:
+
+- Arnold and Richter Cine Technik GmbH; The JPEG XL Project Authors, libjxl/conformance
+
+Cases:
+
+- ordinary/jxl-conformance/grayscale-public-university
 
 ## Creative Commons Attribution 4.0 International
 
@@ -2149,6 +2220,50 @@ Cases:
 - ordinary/migrated/libultrahdr-apple-gainmap-new
 - ordinary/migrated/libultrahdr-minnie-rgb
 - ordinary/migrated/libultrahdr-minnie-yuv-icc
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://github.com/libjxl/testdata/blob/73695d303670c90e4d506ea89d9901b081385089/LICENSE
+
+Attribution:
+
+- The JPEG XL Project Authors, libjxl/testdata (CC BY 4.0)
+
+Cases:
+
+- ordinary/jxl-flower/cropped
+- ordinary/jxl-flower/original
+- ordinary/jxl-flower/q85-420
+- ordinary/jxl-flower/q85-420-progressive
+- ordinary/jxl-flower/q85-420-restart
+- ordinary/jxl-flower/q85-422
+- ordinary/jxl-flower/q85-440
+- ordinary/jxl-flower/q85-444
+- ordinary/jxl-flower/q85-444-1x2
+- ordinary/jxl-flower/q85-asymmetric
+- ordinary/jxl-flower/q85-gray
+- ordinary/jxl-flower/q85-luma-subsampled
+- ordinary/jxl-flower/q85-rgb
+- ordinary/jxl-flower/q85-rgb-blue-subsampled
+- ordinary/jxl-flower/small-420-mixed-scans
+- ordinary/jxl-flower/small-420-separate-scans
+- ordinary/jxl-flower/small-444-mixed-scans
+- ordinary/jxl-flower/small-444-separate-scans
+- ordinary/jxl-flower/small-cmyk
+- ordinary/jxl-flower/small-original
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://github.com/MishaalRahmanGH/Ultra_HDR_Samples/blob/de109721ca479b2b0f31cc709e70b614531b413f/README.md
+
+Attribution:
+
+- Mishaal Rahman and Dylan Raga, Ultra HDR Samples (CC BY 4.0)
+
+Cases:
+
+- ordinary/ultrahdr/parking-lot
+- ordinary/ultrahdr/pond
 
 ## Creative Commons Attribution 4.0 International
 
@@ -2308,6 +2423,19 @@ Cases:
 
 - scientific/bcf/apollo-79221
 
+## Creative Commons Attribution-ShareAlike 3.0
+
+Evidence: https://github.com/libjxl/conformance/blob/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/README.md
+
+Attribution:
+
+- The JPEG XL Project Authors, libjxl/conformance. The README links the original file on Wikimedia Commons.
+
+Cases:
+
+- ordinary/jxl-conformance/animation-newtons-cradle
+- ordinary/jxl-conformance/upsampling
+
 ## Creative Commons Attribution-ShareAlike 3.0 Unported
 
 Evidence: https://developers.google.com/speed/webp/gallery1
@@ -2333,6 +2461,18 @@ Attribution:
 Cases:
 
 - ordinary/migrated/webp-lossy-alpha-800x600
+
+## Creative Commons Attribution-ShareAlike 4.0 International
+
+Evidence: https://github.com/link-u/avif-sample-images/blob/c666a368b73006246694919b5dbcc078317af6cc/README.md
+
+Attribution:
+
+- Kaede Fujisaki, link-u/avif-sample-images (CC BY-SA 4.0)
+
+Cases:
+
+- ordinary/link-u/hato-12-bit
 
 ## Download and use without restrictions per source page
 
@@ -2431,6 +2571,18 @@ Attribution:
 Cases:
 
 - ordinary/migrated/libtiff-deflate-extra-strip-data
+
+## Microsoft custom license, see testcases/progressive/source
+
+Evidence: https://github.com/libjxl/conformance/blob/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/README.md
+
+Attribution:
+
+- Copyright Microsoft; The JPEG XL Project Authors, libjxl/conformance
+
+Cases:
+
+- ordinary/jxl-conformance/progressive
 
 ## MIT
 
@@ -2555,6 +2707,18 @@ Attribution:
 Cases:
 
 - ordinary/migrated/earthrise-2400x2400
+
+## Public domain, simple geometry
+
+Evidence: https://commons.wikimedia.org/wiki/File:B%26W_squares_3536x3536px_in_1-bit_palette_with_CCITT_G4_fax_encoding.tif
+
+Attribution:
+
+- Wikimedia Commons file page
+
+Cases:
+
+- ordinary/wikimedia/ccitt-g4-squares
 
 ## Public domain, United States Department of Agriculture
 

@@ -1,6 +1,6 @@
 # Corpus coverage
 
-Total cases: 745
+Total cases: 799
 
 ## discipline
 
@@ -14,7 +14,7 @@ Total cases: 745
 | earth | 14 |
 | geo | 116 |
 | medical | 21 |
-| microscopy | 179 |
+| microscopy | 183 |
 | planetary | 19 |
 | spectroscopy | 73 |
 | surfaces | 56 |
@@ -25,7 +25,7 @@ Total cases: 745
 | Value | Cases |
 | --- | ---: |
 | regions | 667 |
-| structural | 78 |
+| structural | 132 |
 
 ## numericalEvidence
 
@@ -221,7 +221,7 @@ Total cases: 745
 | arina | 1 |
 | asdf | 6 |
 | astro-zarr | 2 |
-| avif | 1 |
+| avif | 2 |
 | bag | 4 |
 | bcf | 9 |
 | bcrf | 1 |
@@ -292,8 +292,8 @@ Total cases: 745
 | jdem | 1 |
 | jobin-yvon | 9 |
 | jp2 | 1 |
-| jpeg | 11 |
-| jpeg-xl | 1 |
+| jpeg | 31 |
+| jpeg-xl | 26 |
 | jpk | 2 |
 | kcd | 1 |
 | lan | 2 |
@@ -362,7 +362,7 @@ Total cases: 745
 | philips-tiff | 2 |
 | plu | 1 |
 | plux | 1 |
-| png | 3 |
+| png | 8 |
 | ppm | 1 |
 | ptu | 2 |
 | qoi | 8 |
@@ -388,7 +388,7 @@ Total cases: 745
 | tga | 1 |
 | tia-emi | 2 |
 | tia-ser | 2 |
-| tiff | 12 |
+| tiff | 15 |
 | tofwerk | 1 |
 | trivista | 9 |
 | tvips | 2 |
@@ -411,16 +411,16 @@ Total cases: 745
 | Value | Cases |
 | --- | ---: |
 | stac-offset-applied | 1 |
-| unspecified | 744 |
+| unspecified | 798 |
 
 ## layoutType
 
 | Value | Cases |
 | --- | ---: |
 | archive | 2 |
-| companion-set | 69 |
-| directory-tree | 18 |
-| single-file | 656 |
+| companion-set | 94 |
+| directory-tree | 22 |
+| single-file | 681 |
 
 ## classification
 
@@ -428,62 +428,70 @@ Total cases: 745
 | --- | ---: |
 | invalid | 14 |
 | nonconformant | 1 |
-| valid | 730 |
+| valid | 784 |
 
 ## certification
 
 | Value | Cases |
 | --- | ---: |
-| generator-reviewed | 26 |
-| multi-oracle | 9 |
-| single-oracle | 658 |
-| uncertified | 52 |
+| generator-reviewed | 15 |
+| multi-oracle | 87 |
+| single-oracle | 674 |
+| upstream-conformance-vector | 23 |
 
 ## bitDepth
 
 | Value | Cases |
 | --- | ---: |
-| 1 | 2 |
-| 8 | 26 |
-| 16 | 36 |
-| 32 | 11 |
+| 1 | 6 |
+| 8 | 117 |
+| 9 | 1 |
+| 10 | 1 |
+| 12 | 4 |
+| 16 | 40 |
+| 32 | 12 |
 | text | 1 |
-| unknown | 65 |
+| unknown | 13 |
 
 ## sampleType
 
 | Value | Cases |
 | --- | ---: |
-| float | 14 |
+| float | 15 |
 | signed | 29 |
-| unknown | 65 |
-| unsigned | 38 |
+| unknown | 13 |
+| unsigned | 143 |
 
 ## colorModel
 
 | Value | Cases |
 | --- | ---: |
-| bilevel | 2 |
-| gray | 33 |
+| bilevel | 6 |
+| cmyk | 2 |
+| gray | 43 |
 | multiband | 17 |
-| rgb | 4 |
-| rgba | 13 |
+| rgb | 78 |
+| rgba | 29 |
 | rgbe | 1 |
-| unknown | 65 |
+| unknown | 13 |
 
 ## compression
 
 | Value | Cases |
 | --- | ---: |
+| av1 | 2 |
 | ccitt-2dh | 1 |
-| deflate | 13 |
+| ccitt-g4 | 1 |
+| deflate | 18 |
 | gzip | 8 |
+| jpeg | 31 |
+| jpeg-xl | 26 |
 | jpeg2000 | 1 |
 | lzw | 1 |
-| none | 84 |
+| none | 86 |
 | qoi | 8 |
 | rle | 1 |
-| unknown | 64 |
+| unknown | 51 |
 | zip | 2 |
 
 ## endianness
@@ -497,14 +505,14 @@ Total cases: 745
 
 | Value | Cases |
 | --- | ---: |
-| multiple | 5 |
-| single | 118 |
+| multiple | 8 |
+| single | 167 |
 
 ## dimensionalityAndAxes
 
 | Value | Cases |
 | --- | ---: |
-| xy | 150 |
+| xy | 204 |
 | xyz | 36 |
 
 ## tiling
@@ -521,21 +529,21 @@ Total cases: 745
 
 | Value | Cases |
 | --- | ---: |
-| no | 676 |
-| yes | 69 |
+| no | 705 |
+| yes | 94 |
 
 ## directoryTrees
 
 | Value | Cases |
 | --- | ---: |
-| no | 727 |
-| yes | 18 |
+| no | 777 |
+| yes | 22 |
 
 ## httpRange
 
 | Value | Cases |
 | --- | ---: |
-| no | 745 |
+| no | 799 |
 
 ## pureJsImageRegistration
 
@@ -545,7 +553,7 @@ Total cases: 745
 | aperio-svs | 1 |
 | asdf | 6 |
 | astro-zarr | 2 |
-| avif | 1 |
+| avif | 2 |
 | bcf | 9 |
 | bdv | 2 |
 | blockfile | 2 |
@@ -590,8 +598,8 @@ Total cases: 745
 | imzml | 2 |
 | isis3 | 2 |
 | jp2 | 1 |
-| jpeg | 11 |
-| jpeg-xl | 1 |
+| jpeg | 31 |
+| jpeg-xl | 26 |
 | jpk | 2 |
 | landsat | 4 |
 | lif | 3 |
@@ -635,7 +643,7 @@ Total cases: 745
 | pds3 | 2 |
 | pds4 | 1 |
 | philips-tiff | 2 |
-| png | 3 |
+| png | 8 |
 | ptu | 2 |
 | qoi | 8 |
 | radiance-hdr | 1 |
@@ -654,7 +662,7 @@ Total cases: 745
 | tga | 1 |
 | tia-emi | 2 |
 | tia-ser | 2 |
-| tiff | 12 |
+| tiff | 15 |
 | tofwerk | 1 |
 | velox-emd | 9 |
 | ventana | 1 |

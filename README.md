@@ -18,7 +18,7 @@
 
 <p>
   <a href="https://github.com/PureJsImage/PureJsImage-corpus/actions/workflows/ci.yml"><img alt="CI status" src="https://img.shields.io/github/actions/workflow/status/PureJsImage/PureJsImage-corpus/ci.yml?branch=main&amp;logo=githubactions&amp;logoColor=white&amp;label=CI&amp;labelColor=262a3e"></a>
-  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-745-d52677?labelColor=262a3e"></a>
+  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-799-d52677?labelColor=262a3e"></a>
   <a href="generated/coverage.md"><img alt="Format families" src="https://img.shields.io/badge/format_families-190-0866cd?labelColor=262a3e"></a>
   <a href="LICENSE"><img alt="Code license MIT" src="https://img.shields.io/badge/code_license-MIT-6b57e8?labelColor=262a3e"></a>
 </p>
@@ -102,6 +102,9 @@ follow [Test PureJsImage](#test-purejsimage).
 | [`inspection-smoke`](docs/inspection.md#offline-comparison) | Check file grouping, missing companions, previews and native crops offline. |
 | [`inspection-photo`](docs/inspection.md#optional-photo) | Compare an oriented JPEG with Pillow after resizing. |
 | [`inspection-acquisitions`](docs/inspection.md#independent-measurements) | Verify two atomic force microscope scans, a thermal image, a microscopy pyramid, photon events, radar and two grids. |
+| [`picture-references`](docs/ORACLES.md#ordinary-pictures) | Compare ordinary photos and pictures with values measured by another decoder. |
+| [`nuclei-tuning`](docs/ORACLES.md#nucleus-sets) | Choose the settings of a nucleus counter on 20 labeled microscope fields. |
+| [`nuclei-held-out`](docs/ORACLES.md#nucleus-sets) | Score a nucleus counter on 70 other labeled fields. |
 | [`velox-coordinates`](docs/ORACLES.md#velox-image-coordinates) | Check rectangular images and frame order separately from spectra. |
 | `extended-science` | Run all scientific and geospatial cases, including unsupported profiles. |
 | `oracle-replay` | Replay local Python measurements after sync. |
@@ -190,7 +193,7 @@ generated; external files are checksum-checked downloads.
 | **`arina`** | Dectris ARINA master and detector frames. | 1 | 2 | 0 | 2 | scientific | companion-set |
 | **`asdf`** | ASDF. | 6 | 7 | 0 | 7 | scientific | companion-set, single-file |
 | **`astro-zarr`** | Astronomy Zarr. | 2 | 44 | 0 | 44 | scientific | directory-tree |
-| **`avif`** | AV1 Image File Format still images and metadata. | 1 | 1 | 0 | 1 | ordinary | single-file |
+| **`avif`** | AV1 Image File Format still images and metadata. | 2 | 2 | 0 | 2 | ordinary | single-file |
 | **`bag`** | Bathymetric Attributed Grid depths and uncertainty. | 4 | 4 | 0 | 4 | geo | single-file |
 | **`bcf`** | Bruker BCF. | 9 | 9 | 0 | 9 | scientific | single-file |
 | **`bcrf`** | Floating-point BCR surface maps. | 1 | 1 | 0 | 1 | scientific | single-file |
@@ -261,8 +264,8 @@ generated; external files are checksum-checked downloads.
 | **`jdem`** | Japanese digital elevation model. | 1 | 1 | 0 | 1 | geo | single-file |
 | **`jobin-yvon`** | HORIBA Jobin Yvon Raman XML spectra and maps. | 9 | 9 | 0 | 9 | scientific | single-file |
 | **`jp2`** | JPEG 2000 images in JP2 containers. | 1 | 1 | 0 | 1 | ordinary | single-file |
-| **`jpeg`** | Baseline, progressive, metadata-rich, and color JPEG images. | 11 | 11 | 0 | 11 | ordinary | single-file |
-| **`jpeg-xl`** | JPEG XL images and JPEG reconstruction streams. | 1 | 1 | 0 | 1 | ordinary | single-file |
+| **`jpeg`** | Baseline, progressive, metadata-rich, and color JPEG images. | 31 | 31 | 0 | 31 | ordinary | single-file |
+| **`jpeg-xl`** | JPEG XL images and JPEG reconstruction streams. | 26 | 77 | 0 | 77 | ordinary | companion-set, single-file |
 | **`jpk`** | JPK image TIFF. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`kcd`** | KappaCCD detector frames. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`lan`** | Erdas LAN packed and byte imagery. | 2 | 2 | 0 | 2 | geo | single-file |
@@ -331,7 +334,7 @@ generated; external files are checksum-checked downloads.
 | **`philips-tiff`** | Philips TIFF. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`plu`** | Sensofar PLU optical surface measurements. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`plux`** | Sensofar PLUX surface archives. | 1 | 1 | 0 | 1 | scientific | single-file |
-| **`png`** | Lossless portable images, palettes, alpha, and animation. | 3 | 3 | 0 | 3 | ordinary | single-file |
+| **`png`** | Lossless portable images, palettes, alpha, and animation. | 8 | 66 | 30 | 36 | ordinary, scientific | directory-tree, single-file |
 | **`ppm`** | Netpbm RGB images. | 1 | 1 | 1 | 0 | ordinary | single-file |
 | **`ptu`** | PicoQuant PTU. | 2 | 3 | 0 | 3 | scientific | single-file |
 | **`qoi`** | Quite OK Image streams and bounded parser failures. | 8 | 8 | 8 | 0 | negative, ordinary | single-file |
@@ -357,7 +360,7 @@ generated; external files are checksum-checked downloads.
 | **`tga`** | Truevision TGA raster images. | 1 | 1 | 1 | 0 | ordinary | single-file |
 | **`tia-emi`** | FEI/TIA metadata paired with SER microscopy data. | 2 | 4 | 0 | 4 | scientific | companion-set |
 | **`tia-ser`** | FEI/TIA SER microscopy images and spectra. | 2 | 2 | 0 | 2 | scientific | single-file |
-| **`tiff`** | Tagged Image File Format strips, compression, and sample layouts. | 12 | 12 | 3 | 9 | negative, ordinary, scientific | single-file |
+| **`tiff`** | Tagged Image File Format strips, compression, and sample layouts. | 15 | 133 | 63 | 70 | negative, ordinary, scientific | directory-tree, single-file |
 | **`tofwerk`** | Tofwerk fibTOF nominal peak intensities by sputter slice, position and mass. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`trivista`** | TriVista spectroscopy and line scans. | 9 | 9 | 0 | 9 | scientific | single-file |
 | **`tvips`** | TVIPS electron microscopy frame sequences. | 2 | 2 | 0 | 2 | scientific | single-file |
@@ -374,7 +377,7 @@ generated; external files are checksum-checked downloads.
 | **`xsf`** | XCrySDen XSF. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`zarr`** | Zarr. | 2 | 7 | 0 | 7 | scientific | directory-tree |
 | **`zspy`** | HyperSpy ZSpy. | 4 | 4 | 0 | 4 | scientific | single-file |
-| **Total: 190 formats** | Logical files, including shared references | **745** | **1120** | **163** | **957** | — | — |
+| **Total: 190 formats** | Logical files, including shared references | **799** | **1401** | **253** | **1148** | — | — |
 
 ## Use the catalog in another tool
 
