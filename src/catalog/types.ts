@@ -1,4 +1,4 @@
-export type Domain = 'ordinary' | 'scientific' | 'geo' | 'negative';
+export type Domain = 'ordinary' | 'document' | 'scientific' | 'geo' | 'negative';
 export type StorageMode = 'vendored' | 'external' | 'generated';
 export type LayoutKind =
   | 'single-file'
@@ -278,6 +278,10 @@ export interface CorpusCase {
     type:
       | 'parent'
       | 'derivative-of'
+      | 'same-work'
+      | 'similar-work'
+      | 'same-burst'
+      | 'embedded-in'
       | 'mutated-from'
       | 'equivalent-encoding'
       | 'compressed-version-of'

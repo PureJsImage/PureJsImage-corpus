@@ -26,7 +26,13 @@ interface Reader {
 }
 
 function isDomain(value: unknown): value is Domain {
-  return value === 'ordinary' || value === 'scientific' || value === 'geo' || value === 'negative';
+  return (
+    value === 'ordinary' ||
+    value === 'document' ||
+    value === 'scientific' ||
+    value === 'geo' ||
+    value === 'negative'
+  );
 }
 
 function isCorpusCase(value: unknown): value is CorpusCase {

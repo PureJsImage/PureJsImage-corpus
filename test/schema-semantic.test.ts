@@ -127,6 +127,20 @@ function catalog(cases: CorpusCase[] = [corpusCase()]): Catalog {
 }
 
 describe('schema and semantic validation', () => {
+  it('accepts embedded document images and rejects unknown relationships', async () => {
+    const validators = await createSchemaValidators();
+    const value = corpusCase('document/test/mask');
+    value.domain = 'document';
+    value.relationships = [{ type: 'embedded-in', caseId: 'document/test/book' }];
+    expect(validators.case(value)).toBe(true);
+    expect(
+      validators.case({
+        ...value,
+        relationships: [{ type: 'related', caseId: 'document/test/book' }],
+      }),
+    ).toBe(false);
+  });
+
   it('accepts only safe and in-bounds ZIP member ranges', async () => {
     const validators = await createSchemaValidators();
     const value = corpusCase();
