@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/wikimedia/ccitt-g4-squares",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "Fax-compressed squares",
   "description": "A 3536 by 3536 black and white TIFF with CCITT Group 4 compression in 1,948 bytes.",
   "domain": "ordinary",
@@ -14,6 +14,9 @@
       "compression.ccitt-g4",
       "format.tiff",
       "frames.single",
+      "image.bit-depth.1",
+      "image.color.bilevel",
+      "image.sample.unsigned",
       "layout.single-file",
       "oracle.picture",
       "purejsimage.reader.tiff"
@@ -60,8 +63,25 @@
     "notes": ["Ordinary picture, not medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "ceb744fb65247b8dd7fa3903c982a73f2b18f8c2f1b4f5cc3f7276bb9a274e24",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libtiff 4.7.2",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "ceb744fb65247b8dd7fa3903c982a73f2b18f8c2f1b4f5cc3f7276bb9a274e24",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -70,7 +90,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 3536,
+      "height": 3536
+    },
     "resourceLimits": {
       "timeoutMs": 120000,
       "maxInputBytes": 1948,
@@ -85,6 +108,9 @@
       "compression.ccitt-g4",
       "format.tiff",
       "frames.single",
+      "image.bit-depth.1",
+      "image.color.bilevel",
+      "image.sample.unsigned",
       "layout.single-file",
       "oracle.picture",
       "purejsimage.reader.tiff"
@@ -92,5 +118,7 @@
     "selectionReason": "Check Group 4 fax decoding of a page of 12.5 million pixels against two readers.",
     "priority": "high"
   },
-  "notes": ["Its reference values are in expectations/pictures."]
+  "notes": [
+    "Reference values are in expectations/pictures/ordinary-wikimedia-ccitt-g4-squares.json."
+  ]
 }

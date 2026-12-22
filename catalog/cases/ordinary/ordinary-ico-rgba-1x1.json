@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/ico/rgba-1x1",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "ICO DIB RGBA 1 by 1",
   "description": "ICO DIB RGBA 1 by 1, written by the transparent generator ico-dib.",
   "domain": "ordinary",
@@ -18,6 +18,7 @@
       "image.color.rgba",
       "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.ico"
     ]
   },
@@ -62,8 +63,25 @@
     "notes": ["No human-derived medical data."]
   },
   "certification": {
-    "status": "generator-reviewed",
-    "evidence": []
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "6e03bcd928fbd34fa413f0f9bc9af5e0f5289b2c9e68fb8c6e30aada0a28c88f",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "6e03bcd928fbd34fa413f0f9bc9af5e0f5289b2c9e68fb8c6e30aada0a28c88f",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -72,7 +90,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 1,
+      "height": 1
+    },
     "resourceLimits": {
       "timeoutMs": 5000,
       "maxInputBytes": 70,
@@ -91,10 +112,14 @@
       "image.color.rgba",
       "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.ico"
     ],
     "selectionReason": "Provides a small independently written ico case for ico.",
     "priority": "high"
   },
-  "notes": ["The generator is independent of PureJsImage codec implementations."]
+  "notes": [
+    "The generator is independent of PureJsImage codec implementations.",
+    "Reference values are in expectations/pictures/ordinary-ico-rgba-1x1.json."
+  ]
 }

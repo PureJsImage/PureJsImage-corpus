@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/jxl-conformance/lossless-pfm",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "JPEG XL conformance: lossless pfm",
   "description": "Official JPEG XL conformance bitstream: 32-bit float samples outside 0 to 1.",
   "domain": "ordinary",
@@ -14,6 +14,9 @@
       "compression.jpeg-xl",
       "format.jpeg-xl",
       "frames.single",
+      "image.bit-depth.32",
+      "image.color.rgb",
+      "image.sample.float",
       "layout.companion-set",
       "oracle.picture",
       "purejsimage.reader.jpeg-xl"
@@ -94,8 +97,23 @@
     "notes": ["Ordinary picture, not medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "upstream-conformance-vector",
+    "evidence": [
+      {
+        "implementation": "libjxl/conformance",
+        "version": "libjxl/conformance b1d0f990",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "libjxl",
+        "version": "imagecodecs 2026.11.11 with libjxl 0.13.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -104,7 +122,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 500,
+      "height": 500
+    },
     "resourceLimits": {
       "timeoutMs": 120000,
       "maxInputBytes": 774294,
@@ -119,6 +140,9 @@
       "compression.jpeg-xl",
       "format.jpeg-xl",
       "frames.single",
+      "image.bit-depth.32",
+      "image.color.rgb",
+      "image.sample.float",
       "layout.companion-set",
       "oracle.picture",
       "purejsimage.reader.jpeg-xl"
@@ -126,5 +150,7 @@
     "selectionReason": "Check 32-bit float samples outside 0 to 1 against the published decoded picture.",
     "priority": "high"
   },
-  "notes": ["Its reference values are in expectations/pictures."]
+  "notes": [
+    "Reference values are in expectations/pictures/ordinary-jxl-conformance-lossless-pfm.json."
+  ]
 }

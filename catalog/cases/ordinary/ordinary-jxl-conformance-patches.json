@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/jxl-conformance/patches",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "JPEG XL conformance: patches",
   "description": "Official JPEG XL conformance bitstream: screen capture with patches.",
   "domain": "ordinary",
@@ -11,9 +11,13 @@
     "mediaTypes": ["image/jxl"],
     "features": [
       "axes.xy",
+      "color.icc",
       "compression.jpeg-xl",
       "format.jpeg-xl",
       "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.companion-set",
       "oracle.picture",
       "purejsimage.reader.jpeg-xl"
@@ -83,8 +87,16 @@
     "notes": ["Ordinary picture, not medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "upstream-conformance-vector",
+    "evidence": [
+      {
+        "implementation": "libjxl/conformance",
+        "version": "libjxl/conformance b1d0f990",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -93,7 +105,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 1600,
+      "height": 1096
+    },
     "resourceLimits": {
       "timeoutMs": 120000,
       "maxInputBytes": 66562,
@@ -105,9 +120,13 @@
   "coverage": {
     "features": [
       "axes.xy",
+      "color.icc",
       "compression.jpeg-xl",
       "format.jpeg-xl",
       "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.companion-set",
       "oracle.picture",
       "purejsimage.reader.jpeg-xl"
@@ -115,5 +134,5 @@
     "selectionReason": "Check screen capture with patches against the published decoded picture.",
     "priority": "high"
   },
-  "notes": ["Its reference values are in expectations/pictures."]
+  "notes": ["Reference values are in expectations/pictures/ordinary-jxl-conformance-patches.json."]
 }

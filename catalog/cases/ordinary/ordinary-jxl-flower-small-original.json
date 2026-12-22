@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/jxl-flower/small-original",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "Flower photo: small original",
   "description": "Lossless small original, 510 by 532 pixels, from the test data of libjxl.",
   "domain": "ordinary",
@@ -14,6 +14,9 @@
       "compression.deflate",
       "format.png",
       "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
       "oracle.picture",
       "purejsimage.reader.png"
@@ -63,8 +66,25 @@
     ]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "fd2477a8f5395e218dfb9862ced2af631c0391480f9974443016814424f5a01c",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "libpng",
+        "version": "imagecodecs 2026.11.11 with libpng 1.6.59",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "fd2477a8f5395e218dfb9862ced2af631c0391480f9974443016814424f5a01c",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -73,7 +93,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 510,
+      "height": 532
+    },
     "resourceLimits": {
       "timeoutMs": 120000,
       "maxInputBytes": 391884,
@@ -88,6 +111,9 @@
       "compression.deflate",
       "format.png",
       "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
       "oracle.picture",
       "purejsimage.reader.png"
@@ -101,5 +127,7 @@
       "caseId": "ordinary/jxl-flower/original"
     }
   ],
-  "notes": ["Its reference values are in expectations/pictures."]
+  "notes": [
+    "Reference values are in expectations/pictures/ordinary-jxl-flower-small-original.json."
+  ]
 }

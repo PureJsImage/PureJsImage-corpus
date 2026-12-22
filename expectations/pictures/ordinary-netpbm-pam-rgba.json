@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "caseId": "ordinary/netpbm/pam-rgba",
+  "input": {
+    "path": "rgba-2x1.pam",
+    "bytes": 73,
+    "sha256": "d1471385586cac401f5fe1ded11f81180fdcc38353385710fb34b76d90ef75c2"
+  },
+  "reader": { "name": "ImageMagick", "version": "7.1.2-18" },
+  "stored": {
+    "width": 2,
+    "height": 1,
+    "orientation": 1,
+    "bitDepth": 16,
+    "channels": 4,
+    "sampleType": "unsigned"
+  },
+  "display": { "width": 2, "height": 1 },
+  "frames": 1,
+  "renderings": [
+    {
+      "color": "stored",
+      "tolerance": { "mean": 0.001, "cell": 0.001, "sample": 0.001 },
+      "frames": [
+        {
+          "frame": 0,
+          "channels": 4,
+          "mean": [127.5, 127.5, 0.0, 191.5],
+          "grid": [2, 1],
+          "cells": [[255.0, 0.0], [0.0, 255.0], [0.0, 0.0], [255.0, 128.0]],
+          "samples": [
+            { "x": 0, "y": 0, "value": [255.0, 0.0, 0.0, 255.0] },
+            { "x": 1, "y": 0, "value": [0.0, 255.0, 0.0, 128.0] }
+          ],
+          "sha256": "734a33758c215c266f95074b2d856dd9d2eb5321dd597ceb5f99b7431be54892"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "FFmpeg",
+      "version": "8.0.1-3ubuntu2",
+      "result": "agrees",
+      "meanDifference": [0.0, 0.0, 0.0, 0.0],
+      "largestCellDifference": 0.0,
+      "frames": 1
+    }
+  ]
+}

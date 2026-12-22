@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/link-u/hato-12-bit",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "12-bit AVIF photo of a pigeon",
   "description": "A 3078 by 2048 AV1 profile 2 photo with 12 bits a channel and 4:2:2 chroma.",
   "domain": "ordinary",
@@ -14,6 +14,9 @@
       "compression.av1",
       "format.avif",
       "frames.single",
+      "image.bit-depth.12",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
       "oracle.picture",
       "purejsimage.reader.avif"
@@ -61,8 +64,23 @@
     "notes": ["Ordinary picture, not medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "libavif",
+        "version": "imagecodecs 2026.11.11 with libavif 1.4.2",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "libgav1",
+        "version": "Version: 1.3.0 (dav1d [dec]:1.5.3, libgav1 [dec]:0.20.0, aom [enc/dec]:v3.13.1)",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0.0002 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -71,7 +89,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 3078,
+      "height": 2048
+    },
     "resourceLimits": {
       "timeoutMs": 120000,
       "maxInputBytes": 380045,
@@ -86,6 +107,9 @@
       "compression.av1",
       "format.avif",
       "frames.single",
+      "image.bit-depth.12",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
       "oracle.picture",
       "purejsimage.reader.avif"
@@ -93,5 +117,5 @@
     "selectionReason": "Check a real 12-bit photo in an AVIF file.",
     "priority": "high"
   },
-  "notes": ["Its reference values are in expectations/pictures."]
+  "notes": ["Reference values are in expectations/pictures/ordinary-link-u-hato-12-bit.json."]
 }

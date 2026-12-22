@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/jxl-conformance/grayscale-jpeg",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "JPEG XL conformance: grayscale jpeg",
   "description": "Official JPEG XL conformance bitstream: gray JPEG kept losslessly, with a dot gain profile.",
   "domain": "ordinary",
@@ -11,9 +11,13 @@
     "mediaTypes": ["image/jxl"],
     "features": [
       "axes.xy",
+      "color.icc",
       "compression.jpeg-xl",
       "format.jpeg-xl",
       "frames.single",
+      "image.bit-depth.8",
+      "image.color.gray",
+      "image.sample.unsigned",
       "layout.companion-set",
       "oracle.picture",
       "purejsimage.reader.jpeg-xl"
@@ -72,8 +76,16 @@
     "notes": ["Ordinary picture, not medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "libjxl and Pillow",
+        "version": "imagecodecs 2026.11.11 with libjxl 0.13.0, 13.0.0 with libjpeg-turbo 3.2.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -82,7 +94,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 200,
+      "height": 200
+    },
     "resourceLimits": {
       "timeoutMs": 120000,
       "maxInputBytes": 7799,
@@ -94,9 +109,13 @@
   "coverage": {
     "features": [
       "axes.xy",
+      "color.icc",
       "compression.jpeg-xl",
       "format.jpeg-xl",
       "frames.single",
+      "image.bit-depth.8",
+      "image.color.gray",
+      "image.sample.unsigned",
       "layout.companion-set",
       "oracle.picture",
       "purejsimage.reader.jpeg-xl"
@@ -104,5 +123,7 @@
     "selectionReason": "Check gray JPEG kept losslessly, with a dot gain profile against the published decoded picture.",
     "priority": "high"
   },
-  "notes": ["Its reference values are in expectations/pictures."]
+  "notes": [
+    "Reference values are in expectations/pictures/ordinary-jxl-conformance-grayscale-jpeg.json."
+  ]
 }

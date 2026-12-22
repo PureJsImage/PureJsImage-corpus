@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/migrated/webp-lossless-rose-400x301",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "webp lossless rose 400x301",
   "description": "Migrated without changing source bytes from PureJsImage benchmark/corpus/manifest.json.",
   "domain": "ordinary",
@@ -14,10 +14,11 @@
       "compression.unknown",
       "format.webp",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgba",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.webp"
     ]
   },
@@ -62,8 +63,25 @@
     "notes": ["No human-derived medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libwebp 1.6.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "892b06c9ab66fd28bd256fda090ae28f586d9bc9d530e689d4e5bc1fb7ded077",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "FFmpeg",
+        "version": "8.0.1-3ubuntu2",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "892b06c9ab66fd28bd256fda090ae28f586d9bc9d530e689d4e5bc1fb7ded077",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -90,14 +108,18 @@
       "compression.unknown",
       "format.webp",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgba",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.webp"
     ],
     "selectionReason": "Preserves an existing PureJsImage benchmark and regression input.",
     "priority": "medium"
   },
-  "notes": ["Original PureJsImage manifest ID: webp-lossless-rose-400x301"]
+  "notes": [
+    "Original PureJsImage manifest ID: webp-lossless-rose-400x301",
+    "Reference values are in expectations/pictures/ordinary-migrated-webp-lossless-rose-400x301.json."
+  ]
 }

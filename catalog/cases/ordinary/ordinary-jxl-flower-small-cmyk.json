@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/jxl-flower/small-cmyk",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "Flower photo: small cmyk",
   "description": "CMYK stored as YCCK, from the test data of libjxl.",
   "domain": "ordinary",
@@ -14,6 +14,9 @@
       "compression.jpeg",
       "format.jpeg",
       "frames.single",
+      "image.bit-depth.8",
+      "image.color.cmyk",
+      "image.sample.unsigned",
       "layout.single-file",
       "oracle.picture",
       "purejsimage.reader.jpeg"
@@ -63,8 +66,16 @@
     ]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libjpeg-turbo 3.2.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -73,7 +84,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 510,
+      "height": 532
+    },
     "resourceLimits": {
       "timeoutMs": 120000,
       "maxInputBytes": 148026,
@@ -88,6 +102,9 @@
       "compression.jpeg",
       "format.jpeg",
       "frames.single",
+      "image.bit-depth.8",
+      "image.color.cmyk",
+      "image.sample.unsigned",
       "layout.single-file",
       "oracle.picture",
       "purejsimage.reader.jpeg"
@@ -101,5 +118,5 @@
       "caseId": "ordinary/jxl-flower/small-original"
     }
   ],
-  "notes": ["Its reference values are in expectations/pictures."]
+  "notes": ["Reference values are in expectations/pictures/ordinary-jxl-flower-small-cmyk.json."]
 }

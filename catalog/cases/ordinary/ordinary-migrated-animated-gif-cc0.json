@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/migrated/animated-gif-cc0",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "animated gif cc0",
   "description": "Migrated without changing source bytes from PureJsImage benchmark/corpus/manifest.json.",
   "domain": "ordinary",
@@ -14,10 +14,11 @@
       "compression.unknown",
       "format.gif",
       "frames.multiple",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.gif"
     ]
   },
@@ -62,8 +63,25 @@
     "notes": ["No human-derived medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "1ee2c1ea5e55d75fed18660d0167643751a6ea40ff3f30eddbe35f3332d00212",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "FFmpeg",
+        "version": "8.0.1-3ubuntu2",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "1ee2c1ea5e55d75fed18660d0167643751a6ea40ff3f30eddbe35f3332d00212",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -91,14 +109,18 @@
       "compression.unknown",
       "format.gif",
       "frames.multiple",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.gif"
     ],
     "selectionReason": "Preserves an existing PureJsImage benchmark and regression input.",
     "priority": "medium"
   },
-  "notes": ["Original PureJsImage manifest ID: animated-gif-cc0"]
+  "notes": [
+    "Original PureJsImage manifest ID: animated-gif-cc0",
+    "Reference values are in expectations/pictures/ordinary-migrated-animated-gif-cc0.json."
+  ]
 }

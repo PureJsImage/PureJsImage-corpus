@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/imazen/apng-two-frame",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "Imazen generated two-frame APNG",
   "description": "Imazen generated two-frame APNG, pinned by SHA-256 and exact upstream revision where available.",
   "domain": "ordinary",
@@ -14,10 +14,11 @@
       "compression.unknown",
       "format.png",
       "frames.multiple",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.png"
     ]
   },
@@ -63,8 +64,25 @@
     "notes": ["No human-derived medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "316923e7c59e2ec1ae4947e66a45deaae114f2a722733d2dc86b03e1c69ce69c",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "FFmpeg",
+        "version": "8.0.1-3ubuntu2",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "316923e7c59e2ec1ae4947e66a45deaae114f2a722733d2dc86b03e1c69ce69c",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -73,7 +91,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 8,
+      "height": 8
+    },
     "resourceLimits": {
       "timeoutMs": 5000,
       "maxInputBytes": 204,
@@ -88,16 +109,18 @@
       "compression.unknown",
       "format.png",
       "frames.multiple",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.png"
     ],
     "selectionReason": "Exercises the real png reader with independently hashed upstream bytes.",
     "priority": "high"
   },
   "notes": [
-    "Kept external to keep the committed ordinary seed small; redistribution evidence is recorded."
+    "Kept external to keep the committed ordinary seed small; redistribution evidence is recorded.",
+    "Reference values are in expectations/pictures/ordinary-imazen-apng-two-frame.json."
   ]
 }

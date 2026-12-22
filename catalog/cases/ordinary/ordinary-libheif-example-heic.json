@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/libheif/example-heic",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "libheif example HEIC",
   "description": "libheif example HEIC, pinned by SHA-256 and exact upstream revision where available.",
   "domain": "ordinary",
@@ -14,10 +14,11 @@
       "compression.unknown",
       "format.heic",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.heic"
     ]
   },
@@ -62,8 +63,23 @@
     "notes": ["No human-derived medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "FFmpeg",
+        "version": "8.0.1-3ubuntu2",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "libheif",
+        "version": "ImageMagick 7.1.2-18",
+        "operation": "pictures.py",
+        "result": "implementation-defined",
+        "notes": "Second reader. It is outside the tolerance, with a largest cell difference of 0.982 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -72,7 +88,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 1280,
+      "height": 854
+    },
     "resourceLimits": {
       "timeoutMs": 5000,
       "maxInputBytes": 718114,
@@ -87,14 +106,18 @@
       "compression.unknown",
       "format.heic",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.heic"
     ],
     "selectionReason": "Exercises the real heic reader with independently hashed upstream bytes.",
     "priority": "high"
   },
-  "notes": ["External because asset-level redistribution rights are not established."]
+  "notes": [
+    "External because asset-level redistribution rights are not established.",
+    "Reference values are in expectations/pictures/ordinary-libheif-example-heic.json."
+  ]
 }

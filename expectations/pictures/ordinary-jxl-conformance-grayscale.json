@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "caseId": "ordinary/jxl-conformance/grayscale",
+  "input": {
+    "path": "input.jxl",
+    "bytes": 1069,
+    "sha256": "78fbbba852e99946d187dcf0bcbd7fb0e7c22be2f0852523aaae6ed91e7e3c39"
+  },
+  "reader": {
+    "name": "reference picture from the publisher",
+    "version": "libjxl/conformance b1d0f990"
+  },
+  "stored": {
+    "width": 200,
+    "height": 200,
+    "orientation": 1,
+    "bitDepth": 8,
+    "channels": 1,
+    "sampleType": "unsigned"
+  },
+  "display": { "width": 200, "height": 200 },
+  "frames": 1,
+  "renderings": [
+    {
+      "color": "stored",
+      "tolerance": { "mean": 0.2, "cell": 0.35, "sample": 8 },
+      "frames": [
+        {
+          "frame": 0,
+          "channels": 1,
+          "mean": [155.4731],
+          "grid": [8, 8],
+          "cells": [
+            [
+              2.6432, 26.08, 54.7808, 79.5184, 102.504, 124.1312, 144.2832, 163.1168, 26.1408,
+              54.7344, 79.4672, 102.5024, 124.136, 144.3312, 163.0768, 180.5936, 54.7072, 79.488,
+              102.4864, 124.1408, 144.3392, 163.1168, 180.6144, 196.56, 79.608, 102.5424, 124.1568,
+              144.3568, 163.1264, 180.6432, 196.5824, 211.1008, 102.52, 124.1184, 144.2976,
+              163.1424, 180.616, 196.632, 211.04, 223.9744, 124.1296, 144.3488, 163.0992, 180.632,
+              196.6144, 211.0176, 223.9712, 234.968, 144.3328, 163.08, 180.6256, 196.5776, 211.04,
+              223.9712, 234.9664, 244.4976, 163.1104, 180.5904, 196.5632, 211.1008, 223.9744,
+              234.968, 244.4976, 251.648
+            ]
+          ],
+          "samples": [
+            { "x": 25, "y": 25, "value": [27.0] },
+            { "x": 75, "y": 25, "value": [81.0] },
+            { "x": 125, "y": 25, "value": [125.0] },
+            { "x": 175, "y": 25, "value": [164.0] },
+            { "x": 25, "y": 75, "value": [81.0] },
+            { "x": 75, "y": 75, "value": [125.0] },
+            { "x": 125, "y": 75, "value": [164.0] },
+            { "x": 175, "y": 75, "value": [198.0] },
+            { "x": 25, "y": 125, "value": [125.0] },
+            { "x": 75, "y": 125, "value": [164.0] },
+            { "x": 125, "y": 125, "value": [197.0] },
+            { "x": 175, "y": 125, "value": [225.0] },
+            { "x": 25, "y": 175, "value": [164.0] },
+            { "x": 75, "y": 175, "value": [198.0] },
+            { "x": 125, "y": 175, "value": [225.0] },
+            { "x": 175, "y": 175, "value": [245.0] }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "libjxl returns this picture in its stored color space, while the published picture is sRGB, so the two are not compared."
+  ],
+  "checks": []
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/jxl-conformance/patches-lossless",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "JPEG XL conformance: patches lossless",
   "description": "Official JPEG XL conformance bitstream: lossless screen capture with patches.",
   "domain": "ordinary",
@@ -11,9 +11,13 @@
     "mediaTypes": ["image/jxl"],
     "features": [
       "axes.xy",
+      "color.icc",
       "compression.jpeg-xl",
       "format.jpeg-xl",
       "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.companion-set",
       "oracle.picture",
       "purejsimage.reader.jpeg-xl"
@@ -83,8 +87,25 @@
     "notes": ["Ordinary picture, not medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "upstream-conformance-vector",
+    "evidence": [
+      {
+        "implementation": "libjxl/conformance",
+        "version": "libjxl/conformance b1d0f990",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "64d42855ba78042ad1f2bfabceed012866e7a695791ae0b96df20af657c9648a",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "libjxl",
+        "version": "imagecodecs 2026.11.11 with libjxl 0.13.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "64d42855ba78042ad1f2bfabceed012866e7a695791ae0b96df20af657c9648a",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -93,7 +114,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 1600,
+      "height": 1096
+    },
     "resourceLimits": {
       "timeoutMs": 120000,
       "maxInputBytes": 34207,
@@ -105,9 +129,13 @@
   "coverage": {
     "features": [
       "axes.xy",
+      "color.icc",
       "compression.jpeg-xl",
       "format.jpeg-xl",
       "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.companion-set",
       "oracle.picture",
       "purejsimage.reader.jpeg-xl"
@@ -115,5 +143,7 @@
     "selectionReason": "Check lossless screen capture with patches against the published decoded picture.",
     "priority": "high"
   },
-  "notes": ["Its reference values are in expectations/pictures."]
+  "notes": [
+    "Reference values are in expectations/pictures/ordinary-jxl-conformance-patches-lossless.json."
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/jxl-flower/q85-420",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "Flower photo: q85 420",
   "description": "4:2:0 chroma, 2 by 2, from the test data of libjxl.",
   "domain": "ordinary",
@@ -14,6 +14,9 @@
       "compression.jpeg",
       "format.jpeg",
       "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
       "oracle.picture",
       "purejsimage.reader.jpeg"
@@ -61,8 +64,23 @@
     "notes": ["Ordinary picture, not medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libjpeg-turbo 3.2.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "FFmpeg",
+        "version": "8.0.1-3ubuntu2",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0.1383 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -71,7 +89,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 2268,
+      "height": 1512
+    },
     "resourceLimits": {
       "timeoutMs": 120000,
       "maxInputBytes": 546797,
@@ -86,6 +107,9 @@
       "compression.jpeg",
       "format.jpeg",
       "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
       "oracle.picture",
       "purejsimage.reader.jpeg"
@@ -99,5 +123,5 @@
       "caseId": "ordinary/jxl-flower/original"
     }
   ],
-  "notes": ["Its reference values are in expectations/pictures."]
+  "notes": ["Reference values are in expectations/pictures/ordinary-jxl-flower-q85-420.json."]
 }

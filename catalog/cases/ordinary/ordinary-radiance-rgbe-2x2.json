@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/radiance/rgbe-2x2",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "Radiance RGBE 2 by 2",
   "description": "Radiance RGBE 2 by 2, written by the transparent generator radiance-rgbe.",
   "domain": "ordinary",
@@ -18,6 +18,7 @@
       "image.color.rgbe",
       "image.sample.float",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.radiance-hdr"
     ]
   },
@@ -62,8 +63,16 @@
     "notes": ["No human-derived medical data."]
   },
   "certification": {
-    "status": "generator-reviewed",
-    "evidence": []
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "imagecodecs",
+        "version": "imagecodecs 2026.11.11",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -72,7 +81,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 2,
+      "height": 2
+    },
     "resourceLimits": {
       "timeoutMs": 5000,
       "maxInputBytes": 79,
@@ -91,10 +103,14 @@
       "image.color.rgbe",
       "image.sample.float",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.radiance-hdr"
     ],
     "selectionReason": "Provides a small independently written radiance-hdr case for radiance-hdr.",
     "priority": "high"
   },
-  "notes": ["The generator is independent of PureJsImage codec implementations."]
+  "notes": [
+    "The generator is independent of PureJsImage codec implementations.",
+    "Reference values are in expectations/pictures/ordinary-radiance-rgbe-2x2.json."
+  ]
 }

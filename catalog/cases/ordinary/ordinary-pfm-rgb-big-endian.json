@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/pfm/rgb-big-endian",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "PFM RGB big-endian",
   "description": "PFM RGB big-endian, written by the transparent generator pfm.",
   "domain": "ordinary",
@@ -19,6 +19,7 @@
       "image.color.rgb",
       "image.sample.float",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.netpbm"
     ]
   },
@@ -63,8 +64,16 @@
     "notes": ["No human-derived medical data."]
   },
   "certification": {
-    "status": "generator-reviewed",
-    "evidence": []
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "direct reading of the float values",
+        "version": "1",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -73,7 +82,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 2,
+      "height": 2
+    },
     "resourceLimits": {
       "timeoutMs": 5000,
       "maxInputBytes": 59,
@@ -93,10 +105,14 @@
       "image.color.rgb",
       "image.sample.float",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.netpbm"
     ],
     "selectionReason": "Provides a small independently written pfm case for netpbm.",
     "priority": "high"
   },
-  "notes": ["The generator is independent of PureJsImage codec implementations."]
+  "notes": [
+    "The generator is independent of PureJsImage codec implementations.",
+    "Reference values are in expectations/pictures/ordinary-pfm-rgb-big-endian.json."
+  ]
 }

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "caseId": "ordinary/netpbm/ppm-binary",
+  "input": {
+    "path": "rgb-2x2.ppm",
+    "bytes": 23,
+    "sha256": "69d84c9c40bbfe1bfa0519120af54a299af34be4eebb31bb6a34b67aaae22f00"
+  },
+  "reader": { "name": "Pillow", "version": "13.0.0" },
+  "stored": {
+    "width": 2,
+    "height": 2,
+    "orientation": 1,
+    "bitDepth": 8,
+    "channels": 3,
+    "sampleType": "unsigned"
+  },
+  "display": { "width": 2, "height": 2 },
+  "frames": 1,
+  "renderings": [
+    {
+      "color": "stored",
+      "tolerance": { "mean": 0.001, "cell": 0.001, "sample": 0.001 },
+      "frames": [
+        {
+          "frame": 0,
+          "channels": 3,
+          "mean": [127.5, 127.5, 127.5],
+          "grid": [2, 2],
+          "cells": [[255.0, 0.0, 0.0, 255.0], [0.0, 255.0, 0.0, 255.0], [0.0, 0.0, 255.0, 255.0]],
+          "samples": [
+            { "x": 0, "y": 0, "value": [255.0, 0.0, 0.0] },
+            { "x": 1, "y": 0, "value": [0.0, 255.0, 0.0] },
+            { "x": 0, "y": 1, "value": [0.0, 0.0, 255.0] },
+            { "x": 1, "y": 1, "value": [255.0, 255.0, 255.0] }
+          ],
+          "sha256": "85f3440a310565552c8d0cd0ebb5910147506484c326d9f4afa07ce0974506ec"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "ImageMagick",
+      "version": "7.1.2-18",
+      "result": "agrees",
+      "meanDifference": [0.0, 0.0, 0.0],
+      "largestCellDifference": 0.0
+    }
+  ]
+}

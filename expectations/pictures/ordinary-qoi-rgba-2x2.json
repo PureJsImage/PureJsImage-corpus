@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "caseId": "ordinary/qoi/rgba-2x2",
+  "input": {
+    "path": "rgba-2x2.qoi",
+    "bytes": 42,
+    "sha256": "de75cd612126474634e37aea8010595e8a75f1855cb220ff58c82b553d6f302e"
+  },
+  "reader": { "name": "Pillow", "version": "13.0.0" },
+  "stored": {
+    "width": 2,
+    "height": 2,
+    "orientation": 1,
+    "bitDepth": 8,
+    "channels": 4,
+    "sampleType": "unsigned"
+  },
+  "display": { "width": 2, "height": 2 },
+  "frames": 1,
+  "renderings": [
+    {
+      "color": "stored",
+      "tolerance": { "mean": 0.001, "cell": 0.001, "sample": 0.001 },
+      "frames": [
+        {
+          "frame": 0,
+          "channels": 4,
+          "mean": [127.5, 127.5, 127.5, 223.25],
+          "grid": [2, 2],
+          "cells": [
+            [255.0, 0.0, 0.0, 255.0],
+            [0.0, 255.0, 0.0, 255.0],
+            [0.0, 0.0, 255.0, 255.0],
+            [255.0, 128.0, 255.0, 255.0]
+          ],
+          "samples": [
+            { "x": 0, "y": 0, "value": [255.0, 0.0, 0.0, 255.0] },
+            { "x": 1, "y": 0, "value": [0.0, 255.0, 0.0, 128.0] },
+            { "x": 0, "y": 1, "value": [0.0, 0.0, 255.0, 255.0] },
+            { "x": 1, "y": 1, "value": [255.0, 255.0, 255.0, 255.0] }
+          ],
+          "sha256": "64bb384bd186a184df4a09fe76933578537286521b8212669784c966a435d74a"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "imagecodecs",
+      "version": "imagecodecs 2026.11.11",
+      "result": "agrees",
+      "meanDifference": [0.0, 0.0, 0.0, 0.0],
+      "largestCellDifference": 0.0,
+      "frames": 1
+    }
+  ]
+}

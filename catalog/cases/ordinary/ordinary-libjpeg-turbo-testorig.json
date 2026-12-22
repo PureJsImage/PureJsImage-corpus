@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/libjpeg-turbo/testorig",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "libjpeg-turbo testorig reference image",
   "description": "libjpeg-turbo testorig reference image, pinned by SHA-256 and exact upstream revision where available.",
   "domain": "ordinary",
@@ -11,13 +11,14 @@
     "mediaTypes": ["application/octet-stream"],
     "features": [
       "axes.xy",
-      "compression.unknown",
+      "compression.jpeg",
       "format.jpeg",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.jpeg"
     ]
   },
@@ -62,8 +63,23 @@
     "notes": ["No human-derived medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libjpeg-turbo 3.2.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "FFmpeg",
+        "version": "8.0.1-3ubuntu2",
+        "operation": "pictures.py",
+        "result": "implementation-defined",
+        "notes": "Second reader. It is outside the tolerance, with a largest cell difference of 0.6184 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -72,7 +88,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 227,
+      "height": 149
+    },
     "resourceLimits": {
       "timeoutMs": 5000,
       "maxInputBytes": 5770,
@@ -84,17 +103,21 @@
   "coverage": {
     "features": [
       "axes.xy",
-      "compression.unknown",
+      "compression.jpeg",
       "format.jpeg",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.jpeg"
     ],
     "selectionReason": "Exercises the real jpeg reader with independently hashed upstream bytes.",
     "priority": "high"
   },
-  "notes": ["External because asset-level redistribution rights are not established."]
+  "notes": [
+    "External because asset-level redistribution rights are not established.",
+    "Reference values are in expectations/pictures/ordinary-libjpeg-turbo-testorig.json."
+  ]
 }

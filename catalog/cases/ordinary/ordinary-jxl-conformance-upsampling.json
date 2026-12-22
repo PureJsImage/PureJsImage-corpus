@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/jxl-conformance/upsampling",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "JPEG XL conformance: upsampling",
   "description": "Official JPEG XL conformance bitstream: channels stored at lower resolution.",
   "domain": "ordinary",
@@ -14,6 +14,9 @@
       "compression.jpeg-xl",
       "format.jpeg-xl",
       "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgba",
+      "image.sample.unsigned",
       "layout.companion-set",
       "oracle.picture",
       "purejsimage.reader.jpeg-xl"
@@ -83,8 +86,23 @@
     "notes": ["Ordinary picture, not medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "upstream-conformance-vector",
+    "evidence": [
+      {
+        "implementation": "libjxl/conformance",
+        "version": "libjxl/conformance b1d0f990",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "libjxl",
+        "version": "imagecodecs 2026.11.11 with libjxl 0.13.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0.2706 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -93,7 +111,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 800,
+      "height": 600
+    },
     "resourceLimits": {
       "timeoutMs": 120000,
       "maxInputBytes": 10567,
@@ -108,6 +129,9 @@
       "compression.jpeg-xl",
       "format.jpeg-xl",
       "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgba",
+      "image.sample.unsigned",
       "layout.companion-set",
       "oracle.picture",
       "purejsimage.reader.jpeg-xl"
@@ -115,5 +139,7 @@
     "selectionReason": "Check channels stored at lower resolution against the published decoded picture.",
     "priority": "high"
   },
-  "notes": ["Its reference values are in expectations/pictures."]
+  "notes": [
+    "Reference values are in expectations/pictures/ordinary-jxl-conformance-upsampling.json."
+  ]
 }

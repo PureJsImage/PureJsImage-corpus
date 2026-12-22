@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/libwebp/lossless1",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "libwebp lossless reference image",
   "description": "libwebp lossless reference image, pinned by SHA-256 and exact upstream revision where available.",
   "domain": "ordinary",
@@ -14,10 +14,11 @@
       "compression.unknown",
       "format.webp",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgba",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.webp"
     ]
   },
@@ -62,8 +63,25 @@
     "notes": ["No human-derived medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libwebp 1.6.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "8294cd1b1630890f656890aefdf221f8095ce3f021bcb3fa8f03ab77da3929da",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "FFmpeg",
+        "version": "8.0.1-3ubuntu2",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "8294cd1b1630890f656890aefdf221f8095ce3f021bcb3fa8f03ab77da3929da",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -72,7 +90,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 1000,
+      "height": 307
+    },
     "resourceLimits": {
       "timeoutMs": 5000,
       "maxInputBytes": 15368,
@@ -87,14 +108,18 @@
       "compression.unknown",
       "format.webp",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgba",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.webp"
     ],
     "selectionReason": "Exercises the real webp reader with independently hashed upstream bytes.",
     "priority": "high"
   },
-  "notes": ["External because asset-level redistribution rights are not established."]
+  "notes": [
+    "External because asset-level redistribution rights are not established.",
+    "Reference values are in expectations/pictures/ordinary-libwebp-lossless1.json."
+  ]
 }

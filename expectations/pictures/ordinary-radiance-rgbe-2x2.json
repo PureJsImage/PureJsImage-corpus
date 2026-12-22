@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "caseId": "ordinary/radiance/rgbe-2x2",
+  "input": {
+    "path": "rgbe-2x2.hdr",
+    "bytes": 79,
+    "sha256": "debfe22dc41acc7bce67175b6f64c053ae80cbbe2b4ff1bca142a5d6556ea930"
+  },
+  "reader": { "name": "imagecodecs", "version": "imagecodecs 2026.11.11" },
+  "stored": {
+    "width": 2,
+    "height": 2,
+    "orientation": 1,
+    "bitDepth": 32,
+    "channels": 3,
+    "sampleType": "float"
+  },
+  "display": { "width": 2, "height": 2 },
+  "frames": 1,
+  "renderings": [
+    {
+      "color": "stored",
+      "tolerance": { "mean": 0.001, "cell": 0.001, "sample": 0.001 },
+      "frames": [
+        {
+          "frame": 0,
+          "channels": 3,
+          "mean": [0.5, 0.5, 0.5],
+          "grid": [2, 2],
+          "cells": [[1.0, 0.0, 0.0, 1.0], [0.0, 1.0, 0.0, 1.0], [0.0, 0.0, 1.0, 1.0]],
+          "samples": [
+            { "x": 0, "y": 0, "value": [1.0, 0.0, 0.0] },
+            { "x": 1, "y": 0, "value": [0.0, 1.0, 0.0] },
+            { "x": 0, "y": 1, "value": [0.0, 0.0, 1.0] },
+            { "x": 1, "y": 1, "value": [1.0, 1.0, 1.0] }
+          ]
+        }
+      ]
+    }
+  ],
+  "checks": []
+}
