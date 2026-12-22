@@ -38,7 +38,10 @@ A signed mean difference shows a picture that is slightly dark or bright, even w
 is close.
 
 A second program reads each picture where one is available, and the record says how close it is.
-JPEG uses libjpeg-turbo and the decoder in FFmpeg. HEIC uses FFmpeg and libheif. AVIF uses
+Most JPEGs use libjpeg-turbo and the decoder in FFmpeg.
+The [painting matches](reader-originals.md#painting-matches) use Pillow and imagecodecs.
+The [HTJ2K comparison](reader-originals.md#when-the-readers-disagree) checks every component against OpenJPH.
+HEIC uses FFmpeg and libheif. AVIF uses
 dav1d and libgav1. The JPEG XL conformance files use the pictures that their publisher ships,
 checked with libjxl.
 
