@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "cutoffBytes": 100000000,
   "external": {
-    "references": 1148,
+    "references": 1149,
     "members": {
-      "objects": 1137,
-      "bytes": 14905336071
+      "objects": 1138,
+      "bytes": 15174253191
     },
     "transports": {
-      "objects": 1015,
-      "bytes": 14180896146
+      "objects": 1016,
+      "bytes": 14449813266
     }
   },
   "belowCutoff": {
@@ -33,8 +33,8 @@
       "bytes": 2504201492
     },
     "size-review": {
-      "objects": 2,
-      "bytes": 211804671
+      "objects": 3,
+      "bytes": 480721791
     },
     "upstream-only": {
       "objects": 785,
@@ -12387,6 +12387,19 @@
         "rights-unknown"
       ],
       "disposition": "upstream-only"
+    },
+    {
+      "sha256": "c810719f35fa953cae3166e7829ed9dac73a946ca81ddf92dcc86d8cf5ef436c",
+      "bytes": 268917120,
+      "references": [
+        {
+          "caseId": "scientific/fits/hubble-m16-f657n",
+          "path": "hlsp_heritage_hst_wfc3-uvis_m16_f657n_v1_drz.fits",
+          "memberSha256": "c810719f35fa953cae3166e7829ed9dac73a946ca81ddf92dcc86d8cf5ef436c"
+        }
+      ],
+      "reasons": [],
+      "disposition": "size-review"
     },
     {
       "sha256": "c85792b25d0b274f1484e490c99aa19052ab8e48e4e5022aabb1f218cd1123b6",

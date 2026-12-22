@@ -18,7 +18,7 @@
 
 <p>
   <a href="https://github.com/PureJsImage/PureJsImage-corpus/actions/workflows/ci.yml"><img alt="CI status" src="https://img.shields.io/github/actions/workflow/status/PureJsImage/PureJsImage-corpus/ci.yml?branch=main&amp;logo=githubactions&amp;logoColor=white&amp;label=CI&amp;labelColor=262a3e"></a>
-  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-799-d52677?labelColor=262a3e"></a>
+  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-800-d52677?labelColor=262a3e"></a>
   <a href="generated/coverage.md"><img alt="Format families" src="https://img.shields.io/badge/format_families-190-0866cd?labelColor=262a3e"></a>
   <a href="LICENSE"><img alt="Code license MIT" src="https://img.shields.io/badge/code_license-MIT-6b57e8?labelColor=262a3e"></a>
 </p>
@@ -230,7 +230,7 @@ generated; external files are checksum-checked downloads.
 | **`evt3`** | Prophesee EVT3. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`fit2d`** | Fit2D diffraction arrays. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`fit2d-mask`** | Fit2D detector mask bits. | 2 | 2 | 0 | 2 | scientific | single-file |
-| **`fits`** | Astronomy images and arrays in FITS containers. | 21 | 21 | 1 | 20 | scientific | single-file |
+| **`fits`** | Astronomy images and arrays in FITS containers. | 22 | 22 | 1 | 21 | scientific | single-file |
 | **`flir`** | FLIR radiometric JPEG. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`frt`** | FRT surface topography. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`gaussian-cube`** | Gaussian Cube. | 2 | 2 | 0 | 2 | scientific | single-file |
@@ -377,7 +377,7 @@ generated; external files are checksum-checked downloads.
 | **`xsf`** | XCrySDen XSF. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`zarr`** | Zarr. | 2 | 7 | 0 | 7 | scientific | directory-tree |
 | **`zspy`** | HyperSpy ZSpy. | 4 | 4 | 0 | 4 | scientific | single-file |
-| **Total: 190 formats** | Logical files, including shared references | **799** | **1401** | **253** | **1148** | — | — |
+| **Total: 190 formats** | Logical files, including shared references | **800** | **1402** | **253** | **1149** | — | — |
 
 ## Use the catalog in another tool
 

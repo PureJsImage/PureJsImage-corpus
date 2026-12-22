@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "totalCases": 799,
+  "totalCases": 800,
   "families": 190,
   "research": {
-    "cases": 671,
+    "cases": 672,
     "families": 173
   },
   "uniqueStorage": {
@@ -12,18 +12,18 @@
       "bytes": 3792530
     },
     "externalMembers": {
-      "objects": 1137,
-      "bytes": 14905336071
+      "objects": 1138,
+      "bytes": 15174253191
     },
     "externalDownloads": {
-      "objects": 1015,
-      "bytes": 14180896146
+      "objects": 1016,
+      "bytes": 14449813266
     }
   },
   "numerical": {
-    "cases": 667,
+    "cases": 668,
     "families": 172,
-    "regions": 1047,
+    "regions": 1054,
     "series": 73,
     "calibrated": 215,
     "transforms": 294,
@@ -38,7 +38,7 @@
   "dimensions": {
     "discipline": {
       "arrays": 57,
-      "astronomy": 32,
+      "astronomy": 33,
       "cameras": 7,
       "chemistry": 7,
       "diffraction": 39,
@@ -52,12 +52,12 @@
       "weather": 23
     },
     "comparison": {
-      "regions": 667,
+      "regions": 668,
       "structural": 132
     },
     "numericalEvidence": {
       "published": 75,
-      "replay": 593
+      "replay": 594
     },
     "numericalCasesByFamily": {
       "afni": 2,
@@ -101,7 +101,7 @@
       "evt3": 1,
       "fit2d": 2,
       "fit2d-mask": 2,
-      "fits": 21,
+      "fits": 22,
       "flir": 2,
       "frt": 2,
       "gaussian-cube": 2,
@@ -277,7 +277,7 @@
       "evt3": 1,
       "fit2d": 2,
       "fit2d-mask": 2,
-      "fits": 21,
+      "fits": 22,
       "flir": 2,
       "frt": 2,
       "gaussian-cube": 2,
@@ -427,23 +427,23 @@
     },
     "dialect": {
       "stac-offset-applied": 1,
-      "unspecified": 798
+      "unspecified": 799
     },
     "layoutType": {
       "archive": 2,
       "companion-set": 94,
       "directory-tree": 22,
-      "single-file": 681
+      "single-file": 682
     },
     "classification": {
       "invalid": 14,
       "nonconformant": 1,
-      "valid": 784
+      "valid": 785
     },
     "certification": {
       "generator-reviewed": 15,
       "multi-oracle": 87,
-      "single-oracle": 674,
+      "single-oracle": 675,
       "upstream-conformance-vector": 23
     },
     "bitDepth": {
@@ -453,12 +453,12 @@
       "10": 1,
       "12": 4,
       "16": 40,
-      "32": 12,
+      "32": 13,
       "text": 1,
       "unknown": 13
     },
     "sampleType": {
-      "float": 15,
+      "float": 16,
       "signed": 29,
       "unknown": 13,
       "unsigned": 143
@@ -466,7 +466,7 @@
     "colorModel": {
       "bilevel": 6,
       "cmyk": 2,
-      "gray": 43,
+      "gray": 44,
       "multiband": 17,
       "rgb": 78,
       "rgba": 29,
@@ -483,14 +483,14 @@
       "jpeg-xl": 26,
       "jpeg2000": 1,
       "lzw": 1,
-      "none": 86,
+      "none": 87,
       "qoi": 8,
       "rle": 1,
       "unknown": 51,
       "zip": 2
     },
     "endianness": {
-      "big": 29,
+      "big": 30,
       "little": 59
     },
     "frameCount": {
@@ -498,21 +498,21 @@
       "single": 167
     },
     "dimensionalityAndAxes": {
-      "xy": 204,
+      "xy": 205,
       "xyz": 36
     },
     "tiling": {},
     "pyramids": {},
     "companionFiles": {
-      "no": 705,
+      "no": 706,
       "yes": 94
     },
     "directoryTrees": {
-      "no": 777,
+      "no": 778,
       "yes": 22
     },
     "httpRange": {
-      "no": 799
+      "no": 800
     },
     "pureJsImageRegistration": {
       "afni": 2,
@@ -543,7 +543,7 @@
       "envi": 7,
       "esri-ascii-grid": 1,
       "evt3": 1,
-      "fits": 21,
+      "fits": 22,
       "flir": 2,
       "gaussian-cube": 2,
       "geo-envi": 3,

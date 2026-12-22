@@ -2196,6 +2196,18 @@ Cases:
 
 ## Creative Commons Attribution 4.0 International
 
+Evidence: https://archive.stsci.edu/publishing/data-use
+
+Attribution:
+
+- Z. G. Levay and the Hubble Heritage project, Space Telescope Science Institute (HST program 13926), obtained from the Mikulski Archive for Space Telescopes (MAST)
+
+Cases:
+
+- scientific/fits/hubble-m16-f657n
+
+## Creative Commons Attribution 4.0 International
+
 Evidence: https://doi.org/10.14278/rodare.4896
 
 Attribution:

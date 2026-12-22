@@ -1,13 +1,13 @@
 # Corpus coverage
 
-Total cases: 799
+Total cases: 800
 
 ## discipline
 
 | Value | Cases |
 | --- | ---: |
 | arrays | 57 |
-| astronomy | 32 |
+| astronomy | 33 |
 | cameras | 7 |
 | chemistry | 7 |
 | diffraction | 39 |
@@ -24,7 +24,7 @@ Total cases: 799
 
 | Value | Cases |
 | --- | ---: |
-| regions | 667 |
+| regions | 668 |
 | structural | 132 |
 
 ## numericalEvidence
@@ -32,7 +32,7 @@ Total cases: 799
 | Value | Cases |
 | --- | ---: |
 | published | 75 |
-| replay | 593 |
+| replay | 594 |
 
 ## numericalCasesByFamily
 
@@ -79,7 +79,7 @@ Total cases: 799
 | evt3 | 1 |
 | fit2d | 2 |
 | fit2d-mask | 2 |
-| fits | 21 |
+| fits | 22 |
 | flir | 2 |
 | frt | 2 |
 | gaussian-cube | 2 |
@@ -258,7 +258,7 @@ Total cases: 799
 | evt3 | 1 |
 | fit2d | 2 |
 | fit2d-mask | 2 |
-| fits | 21 |
+| fits | 22 |
 | flir | 2 |
 | frt | 2 |
 | gaussian-cube | 2 |
@@ -411,7 +411,7 @@ Total cases: 799
 | Value | Cases |
 | --- | ---: |
 | stac-offset-applied | 1 |
-| unspecified | 798 |
+| unspecified | 799 |
 
 ## layoutType
 
@@ -420,7 +420,7 @@ Total cases: 799
 | archive | 2 |
 | companion-set | 94 |
 | directory-tree | 22 |
-| single-file | 681 |
+| single-file | 682 |
 
 ## classification
 
@@ -428,7 +428,7 @@ Total cases: 799
 | --- | ---: |
 | invalid | 14 |
 | nonconformant | 1 |
-| valid | 784 |
+| valid | 785 |
 
 ## certification
 
@@ -436,7 +436,7 @@ Total cases: 799
 | --- | ---: |
 | generator-reviewed | 15 |
 | multi-oracle | 87 |
-| single-oracle | 674 |
+| single-oracle | 675 |
 | upstream-conformance-vector | 23 |
 
 ## bitDepth
@@ -449,7 +449,7 @@ Total cases: 799
 | 10 | 1 |
 | 12 | 4 |
 | 16 | 40 |
-| 32 | 12 |
+| 32 | 13 |
 | text | 1 |
 | unknown | 13 |
 
@@ -457,7 +457,7 @@ Total cases: 799
 
 | Value | Cases |
 | --- | ---: |
-| float | 15 |
+| float | 16 |
 | signed | 29 |
 | unknown | 13 |
 | unsigned | 143 |
@@ -468,7 +468,7 @@ Total cases: 799
 | --- | ---: |
 | bilevel | 6 |
 | cmyk | 2 |
-| gray | 43 |
+| gray | 44 |
 | multiband | 17 |
 | rgb | 78 |
 | rgba | 29 |
@@ -488,7 +488,7 @@ Total cases: 799
 | jpeg-xl | 26 |
 | jpeg2000 | 1 |
 | lzw | 1 |
-| none | 86 |
+| none | 87 |
 | qoi | 8 |
 | rle | 1 |
 | unknown | 51 |
@@ -498,7 +498,7 @@ Total cases: 799
 
 | Value | Cases |
 | --- | ---: |
-| big | 29 |
+| big | 30 |
 | little | 59 |
 
 ## frameCount
@@ -512,7 +512,7 @@ Total cases: 799
 
 | Value | Cases |
 | --- | ---: |
-| xy | 204 |
+| xy | 205 |
 | xyz | 36 |
 
 ## tiling
@@ -529,21 +529,21 @@ Total cases: 799
 
 | Value | Cases |
 | --- | ---: |
-| no | 705 |
+| no | 706 |
 | yes | 94 |
 
 ## directoryTrees
 
 | Value | Cases |
 | --- | ---: |
-| no | 777 |
+| no | 778 |
 | yes | 22 |
 
 ## httpRange
 
 | Value | Cases |
 | --- | ---: |
-| no | 799 |
+| no | 800 |
 
 ## pureJsImageRegistration
 
@@ -577,7 +577,7 @@ Total cases: 799
 | envi | 7 |
 | esri-ascii-grid | 1 |
 | evt3 | 1 |
-| fits | 21 |
+| fits | 22 |
 | flir | 2 |
 | gaussian-cube | 2 |
 | geo-envi | 3 |
