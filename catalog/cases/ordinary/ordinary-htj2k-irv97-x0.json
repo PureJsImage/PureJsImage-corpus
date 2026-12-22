@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/htj2k/irv97-x0",
+  "caseRevision": 1,
+  "title": "HTJ2K irv97 x0",
+  "description": "HT block coding, 16×256 RGB8, irv97, x origin 0, 1 tile.",
+  "domain": "ordinary",
+  "format": {
+    "family": "htj2k",
+    "extensions": ["j2c"],
+    "mediaTypes": ["image/jphc"],
+    "features": [
+      "axes.xy",
+      "compression.htj2k",
+      "format.htj2k",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "irv97-x0.j2c",
+    "requiredPaths": ["irv97-x0.j2c"]
+  },
+  "assets": [
+    {
+      "path": "irv97-x0.j2c",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "openjph-streams",
+      "sourcePath": "openjph/simple_enc_irv97_tall_narrow.j2c",
+      "bytes": 877,
+      "sha256": "9678c5c3bb5f3174f8009f6fb6293d20f74f8b4a70496bbaae9fff38b8113e81",
+      "mediaType": "image/jphc",
+      "resolvedUrl": "https://raw.githubusercontent.com/aous72/jp2k_test_codestreams/1ccd349d12dced98eafabe641e5dac8c42a7c909/openjph/simple_enc_irv97_tall_narrow.j2c"
+    }
+  ],
+  "provenance": {
+    "sourceId": "openjph-streams",
+    "originalUrl": "https://github.com/aous72/jp2k_test_codestreams/blob/1ccd349d12dced98eafabe641e5dac8c42a7c909/openjph/simple_enc_irv97_tall_narrow.j2c",
+    "resolvedAt": "2026-12-22T23:30:39Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "BSD-2-Clause",
+    "evidenceUrl": "https://github.com/aous72/jp2k_test_codestreams/blob/1ccd349d12dced98eafabe641e5dac8c42a7c909/LICENSE",
+    "attribution": "Aous Naman",
+    "redistribution": "allowed",
+    "spdx": "BSD-2-Clause"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Narrow strip of a repeating pattern."]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "imagecodecs",
+        "version": "2026.11.11 with openjpeg 2.5.4",
+        "operation": "jpeg2k_decode against tall_narrow.ppm",
+        "result": "success"
+      },
+      {
+        "implementation": "OpenJPH",
+        "version": "0.33.0",
+        "operation": "imagecodecs.htj2k_decode",
+        "result": "success",
+        "notes": "See expectations/pictures for the difference from OpenJPEG."
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 16,
+      "height": 256,
+      "components": 3,
+      "depth": 8,
+      "xOrigin": 0,
+      "tileWidth": 16,
+      "tiles": 1,
+      "transform": "irv97",
+      "maxErrorAgainstPpm": 56
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 877,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.htj2k",
+      "format.htj2k",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture"
+    ],
+    "selectionReason": "Check the narrow image with one tile and the irreversible 9/7 transform.",
+    "priority": "medium",
+    "redundancyGroup": "openjph-tall-narrow"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is OpenJPH 0.10.beta0.",
+    "The maximum absolute error compares decoded RGB8 to the publisher’s PPM. See expectations/pictures for the decoder comparison."
+  ]
+}

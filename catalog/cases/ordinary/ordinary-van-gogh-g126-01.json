@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/van-gogh/g126-01",
+  "caseRevision": 1,
+  "title": "Falling Autumn Leaves (F487) (g126-01)",
+  "description": "Falling Autumn Leaves (F487), 850×650, sequential.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg",
+    "extensions": ["jpg"],
+    "mediaTypes": ["image/jpeg"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.reproduction",
+      "oracle.picture"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "g126-01.jpg",
+    "requiredPaths": ["g126-01.jpg"]
+  },
+  "assets": [
+    {
+      "path": "g126-01.jpg",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "wikimedia-commons",
+      "sourcePath": "wikipedia/commons/e/e8/Vincent_van_Gogh%2C_LES_ALYSCAMPS_%28LA_CHUTE_DES_FEUILLES%29_2.jpg",
+      "bytes": 730799,
+      "sha256": "902ee1f2bbbc80df6b7a77fef06bdc3828af4795d517888ea427d8a94e0966b1",
+      "mediaType": "image/jpeg",
+      "resolvedUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Vincent_van_Gogh%2C_LES_ALYSCAMPS_%28LA_CHUTE_DES_FEUILLES%29_2.jpg"
+    }
+  ],
+  "provenance": {
+    "sourceId": "wikimedia-commons",
+    "originalUrl": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh,_LES_ALYSCAMPS_(LA_CHUTE_DES_FEUILLES)_2.jpg",
+    "resolvedAt": "2026-12-22T23:30:39Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh,_LES_ALYSCAMPS_(LA_CHUTE_DES_FEUILLES)_2.jpg",
+    "attribution": "Vincent van Gogh",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Public-domain painting. Checked the reproduction and excluded GPS tags."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libjpeg-turbo 3.2.0",
+        "operation": "pictures.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 850,
+      "height": 650,
+      "mode": "RGB",
+      "progressive": false,
+      "orientation": 1,
+      "group": "Falling Autumn Leaves (F487)"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 730799,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.reproduction",
+      "oracle.picture"
+    ],
+    "selectionReason": "Match this 850 by 650 reproduction of Falling Autumn Leaves (F487) across changes in color or framing.",
+    "priority": "medium",
+    "redundancyGroup": "van-gogh-g126"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is Adobe Photoshop CS6 (Macintosh).",
+    "See expectations/pictures for decoded samples and tolerances."
+  ],
+  "relationships": [
+    {
+      "type": "similar-work",
+      "caseId": "ordinary/van-gogh/g125-00"
+    },
+    {
+      "type": "similar-work",
+      "caseId": "ordinary/van-gogh/g125-01"
+    },
+    {
+      "type": "same-work",
+      "caseId": "ordinary/van-gogh/g126-00"
+    }
+  ]
+}

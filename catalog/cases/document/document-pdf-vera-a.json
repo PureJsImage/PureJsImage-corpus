@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/vera-a",
+  "caseRevision": 1,
+  "title": "JPEG 2000 with explicit DeviceRGB",
+  "description": "PDF/A-2b JPEG 2000 pass-a.pdf, explicit DeviceRGB.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": ["compression.jpeg2000", "format.pdf", "layout.single-file"]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "vera-a.pdf",
+    "requiredPaths": ["vera-a.pdf"]
+  },
+  "assets": [
+    {
+      "path": "vera-a.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "verapdf",
+      "sourcePath": "PDF_A-2b/6.2 Graphics/6.2.8 Images/6.2.8.3 JPEG2000/veraPDF test suite 6-2-8-3-t01-pass-a.pdf",
+      "bytes": 21353,
+      "sha256": "f515bbe126ec675ea0b41b905507e8e638b65c8d5e1d99a15264e3217bf15076",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/377728596647e40edf16003d68d620773ce96ec5/PDF_A-2b/6.2%20Graphics/6.2.8%20Images/6.2.8.3%20JPEG2000/veraPDF%20test%20suite%206-2-8-3-t01-pass-a.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "verapdf",
+    "originalUrl": "https://github.com/veraPDF/veraPDF-corpus/blob/377728596647e40edf16003d68d620773ce96ec5/PDF_A-2b/6.2%20Graphics/6.2.8%20Images/6.2.8.3%20JPEG2000/veraPDF%20test%20suite%206-2-8-3-t01-pass-a.pdf",
+    "resolvedAt": "2026-12-22T23:25:49Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://github.com/veraPDF/veraPDF-corpus/blob/377728596647e40edf16003d68d620773ce96ec5/README.md",
+    "attribution": "veraPDF project",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published technical document or conformance test."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 1,
+      "images": 1,
+      "encrypted": "no",
+      "explicitDeviceRGB": true,
+      "jpxImages": 1,
+      "rotation0Pages": 1,
+      "firstImageWidth": 640,
+      "firstImageHeight": 480,
+      "firstImageColor": "rgb",
+      "firstImageBits": 8,
+      "firstImageEncoding": "jpx"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 21353,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 1,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": ["compression.jpeg2000", "format.pdf", "layout.single-file"],
+    "selectionReason": "Check PDF/A-2b JPEG 2000 pass-a.pdf, explicit DeviceRGB.",
+    "priority": "medium"
+  },
+  "notes": ["Writer or producer reported by the source or metadata is veraPDF Test Builder 1.0."]
+}

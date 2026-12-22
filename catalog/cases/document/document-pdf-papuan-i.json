@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/papuan-i",
+  "caseRevision": 1,
+  "title": "Descriptive notes on Papuan plants I",
+  "description": "Papuan plants I, 130 pages, JBIG2 masks over JPEG 2000.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": [
+      "compression.jbig2",
+      "compression.jpeg2000",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.mask"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "papuan-i.pdf",
+    "requiredPaths": ["papuan-i.pdf"]
+  },
+  "assets": [
+    {
+      "path": "papuan-i.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "wikimedia-commons",
+      "sourcePath": "wikipedia/commons/8/8e/Descriptive_notes_on_Papuan_plants_%28IA_DescriptivenoteIMuel%29.pdf",
+      "bytes": 4703815,
+      "sha256": "0766c919cb957ec0f302a0641d37254a1f860fa2bc4883f8e411a490b36c1294",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Descriptive_notes_on_Papuan_plants_%28IA_DescriptivenoteIMuel%29.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "wikimedia-commons",
+    "originalUrl": "https://commons.wikimedia.org/wiki/File:Descriptive_notes_on_Papuan_plants_(IA_DescriptivenoteIMuel).pdf",
+    "resolvedAt": "2026-12-22T23:31:33Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Descriptive_notes_on_Papuan_plants_(IA_DescriptivenoteIMuel).pdf",
+    "attribution": "Ferdinand von Mueller, Internet Archive",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published technical document or conformance test."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 130,
+      "images": 390,
+      "encrypted": "no",
+      "jpxImages": 260,
+      "jbig2Images": 130,
+      "rotation0Pages": 130,
+      "firstImageWidth": 528,
+      "firstImageHeight": 796,
+      "firstImageColor": "rgb",
+      "firstImageBits": 8,
+      "firstImageEncoding": "jpx"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 4703815,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 390,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "compression.jbig2",
+      "compression.jpeg2000",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.mask"
+    ],
+    "selectionReason": "Check Papuan plants I, 130 pages, JBIG2 masks over JPEG 2000.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is Recoded by LuraDocument PDF v2.65."
+  ]
+}

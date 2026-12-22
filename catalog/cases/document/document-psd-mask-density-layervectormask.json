@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "document/psd/mask-density-layervectormask",
+  "caseRevision": 1,
+  "title": "PSD mask density layervectormask",
+  "description": "32×32 8-bit RGB, 3 channels, RLE image data, mask density layervectormask, 5 layer records.",
+  "domain": "document",
+  "format": {
+    "family": "psd",
+    "extensions": ["psd"],
+    "mediaTypes": ["image/vnd.adobe.photoshop"],
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.mask"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "mask-density-layervectormask.psd",
+    "requiredPaths": ["mask-density-layervectormask.psd"]
+  },
+  "assets": [
+    {
+      "path": "mask-density-layervectormask.psd",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "psd-tools",
+      "sourcePath": "tests/psd_files/mask-density-layervectormask.psd",
+      "bytes": 30792,
+      "sha256": "185ccf0a483da25af5c3a25942158d849f8bda24ab8be615088fab4f08d01730",
+      "mediaType": "image/vnd.adobe.photoshop",
+      "resolvedUrl": "https://raw.githubusercontent.com/psd-tools/psd-tools/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/mask-density-layervectormask.psd"
+    }
+  ],
+  "provenance": {
+    "sourceId": "psd-tools",
+    "originalUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/mask-density-layervectormask.psd",
+    "resolvedAt": "2026-12-22T23:26:47Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "MIT",
+    "evidenceUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/docs/contributing.rst",
+    "attribution": "psd-tools contributors, © 2019 Kota Yamaguchi",
+    "redistribution": "allowed",
+    "spdx": "MIT"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Small test document for an editor feature."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify image count and composite size",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 32,
+      "height": 32,
+      "depth": 8,
+      "channels": 3,
+      "mode": "RGB",
+      "compression": "RLE",
+      "hasRealMergedData": true,
+      "layerRecords": 5,
+      "version": 1,
+      "identifyImages": 6
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 30792,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 6,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.mask"
+    ],
+    "selectionReason": "Check the PSD header and layer count for 32×32 8-bit RGB, 3 channels, RLE image data, mask density layervectormask, 5 layer records.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is Adobe Photoshop 21.2 (Macintosh)."
+  ]
+}

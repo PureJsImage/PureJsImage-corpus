@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/usgs-b10",
+  "caseRevision": 1,
+  "title": "USGS B10",
+  "description": "77 pages, 67 ccitt, 10 jpeg images, On the Cambrian faunas of North America (preliminary studies), 73 streams with invisible text.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": [
+      "compression.ccitt",
+      "compression.jpeg",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.invisible-text"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "usgs-b10.pdf",
+    "requiredPaths": ["usgs-b10.pdf"]
+  },
+  "assets": [
+    {
+      "path": "usgs-b10.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "usgs-publications",
+      "sourcePath": "bul/0010/report.pdf",
+      "bytes": 9087831,
+      "sha256": "0c2fe759b55ed12283f1636e1c4967531d135252184f06f8be48dd345d7c943d",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://pubs.usgs.gov/bul/0010/report.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "usgs-publications",
+    "originalUrl": "https://pubs.usgs.gov/publication/b10",
+    "resolvedAt": "2026-12-22T23:25:50Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "evidenceUrl": "https://pubs.usgs.gov/documentation/faq",
+    "attribution": "Charles D. Walcott",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published technical document or conformance test."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 77,
+      "images": 77,
+      "encrypted": "no",
+      "hiddenTextStreams": 73,
+      "ccittImages": 67,
+      "jpegImages": 10,
+      "rotation0Pages": 77,
+      "firstImageWidth": 2226,
+      "firstImageHeight": 3714,
+      "firstImageColor": "gray",
+      "firstImageBits": 1,
+      "firstImageEncoding": "ccitt"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 9087831,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 77,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "compression.ccitt",
+      "compression.jpeg",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.invisible-text"
+    ],
+    "selectionReason": "Check 77 pages, 67 ccitt, 10 jpeg images, On the Cambrian faunas of North America (preliminary studies), 73 streams with invisible text.",
+    "priority": "medium"
+  },
+  "notes": ["Writer or producer reported by the source or metadata is SAFER Create 3.000."]
+}

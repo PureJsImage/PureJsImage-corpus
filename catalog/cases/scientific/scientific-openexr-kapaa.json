@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/openexr/kapaa",
+  "caseRevision": 1,
+  "title": "OpenEXR MultiResolution/Kapaa",
+  "description": "MultiResolution/Kapaa, 799×546, ZIP, tiledimage, B HALF, G HALF, R HALF.",
+  "domain": "scientific",
+  "format": {
+    "family": "openexr",
+    "extensions": ["exr"],
+    "mediaTypes": ["image/x-exr"],
+    "features": [
+      "axes.xy",
+      "compression.zip",
+      "exr.ripmap",
+      "format.openexr",
+      "image.sample.float",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "kapaa.exr",
+    "requiredPaths": ["kapaa.exr"]
+  },
+  "assets": [
+    {
+      "path": "kapaa.exr",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "openexr-images",
+      "sourcePath": "MultiResolution/Kapaa.exr",
+      "bytes": 6779689,
+      "sha256": "703477c8900ab1c2278544b89ee30cdc74b088202ac6d5b5bf918b21f0e24baa",
+      "mediaType": "image/x-exr",
+      "resolvedUrl": "https://raw.githubusercontent.com/AcademySoftwareFoundation/openexr-images/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/MultiResolution/Kapaa.exr"
+    }
+  ],
+  "provenance": {
+    "sourceId": "openexr-images",
+    "originalUrl": "https://github.com/AcademySoftwareFoundation/openexr-images/blob/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/MultiResolution/Kapaa.exr",
+    "resolvedAt": "2026-12-22T23:28:38Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "BSD-3-Clause",
+    "evidenceUrl": "https://github.com/AcademySoftwareFoundation/openexr-images/blob/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/LICENSE",
+    "attribution": "OpenEXR contributors and Industrial Light & Magic",
+    "redistribution": "allowed",
+    "spdx": "BSD-3-Clause"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published OpenEXR demonstration or test image."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify -ping data dimensions, checked against the first OpenEXR header",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 799,
+      "height": 546,
+      "compression": "ZIP",
+      "parts": "tiledimage",
+      "channels": "B HALF, G HALF, R HALF",
+      "displayWindow": "0, 0, 798, 545",
+      "dataWindow": "0, 0, 798, 545",
+      "pixelAspectRatio": 1.0,
+      "tiles": "64, 64, 18",
+      "dataWidth": 799,
+      "dataHeight": 546
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 6779689,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.zip",
+      "exr.ripmap",
+      "format.openexr",
+      "image.sample.float",
+      "layout.single-file"
+    ],
+    "selectionReason": "Check rip levels with odd width.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Width and height describe the display window. Channels and data bounds refer to the first part."
+  ]
+}

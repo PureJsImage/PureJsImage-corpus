@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/joss-09534",
+  "caseRevision": 1,
+  "title": "JOSS 09534",
+  "description": "GALFITools: A Python library to enhance GALFIT usage in galaxy image modeling, 4 image rows across 2 pages.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": ["format.pdf", "layout.single-file", "pdf.soft-mask"]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "joss-09534.pdf",
+    "requiredPaths": ["joss-09534.pdf"]
+  },
+  "assets": [
+    {
+      "path": "joss-09534.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "joss",
+      "sourcePath": "papers/10.21105/joss.09534.pdf",
+      "bytes": 203461,
+      "sha256": "4af827beb9b5ea0351473df900bf95ce56168bfd600673a1e16418751f2367d9",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://joss.theoj.org/papers/10.21105/joss.09534.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "joss",
+    "originalUrl": "https://joss.theoj.org/papers/10.21105/joss.09534",
+    "resolvedAt": "2026-12-22T23:40:44Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://joss.theoj.org/papers/10.21105/joss.09534",
+    "attribution": "Christopher Añorve",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published technical document or conformance test."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 2,
+      "images": 4,
+      "encrypted": "no",
+      "softMaskRows": 2,
+      "distinctImageObjects": 1,
+      "otherImages": 4,
+      "rotation0Pages": 2,
+      "firstImageWidth": 650,
+      "firstImageHeight": 249,
+      "firstImageColor": "rgb",
+      "firstImageBits": 8,
+      "firstImageEncoding": "image"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 203461,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 4,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": ["format.pdf", "layout.single-file", "pdf.soft-mask"],
+    "selectionReason": "Count two uses of a single image object and its soft mask across two pages.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is LuaHBTeX, Version 1.18.0 (TeX Live 2024)."
+  ]
+}

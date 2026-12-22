@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/usgs-b2",
+  "caseRevision": 1,
+  "title": "USGS B2",
+  "description": "11 pages, 11 ccitt images, Gold and silver conversion tables, giving the coining values of troy ounces of fine metal, and the weights of fine metal represented by given sums of United States money, 10 streams with invisible text.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": ["compression.ccitt", "format.pdf", "layout.single-file", "pdf.invisible-text"]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "usgs-b2.pdf",
+    "requiredPaths": ["usgs-b2.pdf"]
+  },
+  "assets": [
+    {
+      "path": "usgs-b2.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "usgs-publications",
+      "sourcePath": "bul/0002/report.pdf",
+      "bytes": 593033,
+      "sha256": "a995af6020ac2223dbcc6b0721bb57da229e33604fb75ab37efc32faba09f522",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://pubs.usgs.gov/bul/0002/report.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "usgs-publications",
+    "originalUrl": "https://pubs.usgs.gov/publication/b2",
+    "resolvedAt": "2026-12-22T23:25:50Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "evidenceUrl": "https://pubs.usgs.gov/documentation/faq",
+    "attribution": "Albert Williams Jr.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published technical document or conformance test."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 11,
+      "images": 11,
+      "encrypted": "no",
+      "hiddenTextStreams": 10,
+      "ccittImages": 11,
+      "rotation0Pages": 11,
+      "firstImageWidth": 2105,
+      "firstImageHeight": 3541,
+      "firstImageColor": "gray",
+      "firstImageBits": 1,
+      "firstImageEncoding": "ccitt"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 593033,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 11,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": ["compression.ccitt", "format.pdf", "layout.single-file", "pdf.invisible-text"],
+    "selectionReason": "Check 11 pages, 11 ccitt images, Gold and silver conversion tables, giving the coining values of troy ounces of fine metal, and the weights of fine metal represented by given sums of United States money, 10 streams with invisible text.",
+    "priority": "medium"
+  },
+  "notes": ["Writer or producer reported by the source or metadata is SAFER Create 3.000."]
+}

@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/dng/waterfall-merged",
+  "caseRevision": 1,
+  "title": "DNG waterfall merged",
+  "description": "waterfall merged, sailfish, 4048×3044, 16 bits, white 16368.",
+  "domain": "scientific",
+  "format": {
+    "family": "dng",
+    "extensions": ["dng"],
+    "mediaTypes": ["image/x-adobe-dng"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "tiff.subifd"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "waterfall-merged.dng",
+    "requiredPaths": ["waterfall-merged.dng"]
+  },
+  "assets": [
+    {
+      "path": "waterfall-merged.dng",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "hdrplusdata",
+      "sourcePath": "hdrplusdata/20171106/results_20171023/0006_20160722_095205_079/merged.dng",
+      "bytes": 11303746,
+      "sha256": "498cadb1ff55bacb279252ff2d1f7ba798d694c79176eccf930cd643da6a946d",
+      "mediaType": "image/x-adobe-dng",
+      "resolvedUrl": "https://storage.googleapis.com/hdrplusdata/20171106/results_20171023/0006_20160722_095205_079/merged.dng"
+    }
+  ],
+  "provenance": {
+    "sourceId": "hdrplusdata",
+    "originalUrl": "https://hdrplusdata.org/dataset.html",
+    "resolvedAt": "2026-12-22T23:30:41Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "evidenceUrl": "https://hdrplusdata.org/dataset.html",
+    "attribution": "Samuel W. Hasinoff, Dillon Sharlet, Ryan Geiss, Andrew Adams, Jonathan T. Barron, Florian Kainz, Jiawen Chen and Marc Levoy, HDR+ Burst Photography Dataset",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-SA-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Reviewed the published result of the burst and excluded GPS tags."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12 with imagecodecs 2026.11.11",
+        "operation": "asarray on the CFA plane, unsigned little-endian 16-bit samples in row order",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 4048,
+      "height": 3044,
+      "bits": 16,
+      "compression": "JPEG",
+      "cfa": "02010100",
+      "whiteLevel": 16368,
+      "blackLevel": "(261120, 256, 260104, 256, 260104, 256, 261120, 256)",
+      "model": "sailfish",
+      "orientation": 1,
+      "rawSha256": "3cbb79046449522faf18b13a150a99174931cd491abefa3445a8da5f1f37d27d",
+      "rawMin": 1006,
+      "rawMax": 16543,
+      "preview": true,
+      "activeArea": "8,0,3044,4048",
+      "rawIFD": "SubIFD 0"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 11303746,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "tiff.subifd"
+    ],
+    "selectionReason": "Read the waterfall burst after merging, below a JPEG preview.",
+    "priority": "medium",
+    "redundancyGroup": "hdrplus-waterfall"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is HDR+ 1.0.128019753r [burst_process].",
+    "Black levels are numerator and denominator pairs. The raw hash precedes black subtraction and demosaicing."
+  ],
+  "relationships": [
+    {
+      "type": "same-burst",
+      "caseId": "scientific/dng/waterfall-input"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "document/psd/hidden-groups",
+  "caseRevision": 1,
+  "title": "PSB hidden groups",
+  "description": "100×200 8-bit RGB, 3 channels, RLE image data, hidden groups, 7 layer records.",
+  "domain": "document",
+  "format": {
+    "family": "psd",
+    "extensions": ["psb"],
+    "mediaTypes": ["image/vnd.adobe.photoshop"],
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.group",
+      "photoshop.psb"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "hidden-groups.psb",
+    "requiredPaths": ["hidden-groups.psb"]
+  },
+  "assets": [
+    {
+      "path": "hidden-groups.psb",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "psd-tools",
+      "sourcePath": "tests/psd_files/hidden-groups.psb",
+      "bytes": 38704,
+      "sha256": "1dccb23ffa47e59a548d96a893612e48d3f8f876ce3cc81779657ad19ae886a6",
+      "mediaType": "image/vnd.adobe.photoshop",
+      "resolvedUrl": "https://raw.githubusercontent.com/psd-tools/psd-tools/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/hidden-groups.psb"
+    }
+  ],
+  "provenance": {
+    "sourceId": "psd-tools",
+    "originalUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/hidden-groups.psb",
+    "resolvedAt": "2026-12-22T23:26:46Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "MIT",
+    "evidenceUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/docs/contributing.rst",
+    "attribution": "psd-tools contributors, © 2019 Kota Yamaguchi",
+    "redistribution": "allowed",
+    "spdx": "MIT"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Small test document for an editor feature."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify image count and composite size",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 100,
+      "height": 200,
+      "depth": 8,
+      "channels": 3,
+      "mode": "RGB",
+      "compression": "RLE",
+      "hasRealMergedData": true,
+      "layerRecords": 7,
+      "version": 2,
+      "identifyImages": 4
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 38704,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 8,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.group",
+      "photoshop.psb"
+    ],
+    "selectionReason": "Check the PSB header and layer count for 100×200 8-bit RGB, 3 channels, RLE image data, hidden groups, 7 layer records.",
+    "priority": "medium"
+  },
+  "notes": ["Writer or producer reported by the source or metadata is Adobe Photoshop CS3 Windows."]
+}

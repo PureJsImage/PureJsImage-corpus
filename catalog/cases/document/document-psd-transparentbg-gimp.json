@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "document/psd/transparentbg-gimp",
+  "caseRevision": 1,
+  "title": "PSD transparentbg gimp",
+  "description": "40×40 8-bit RGB, 4 channels, RLE image data, transparentbg gimp, 1 layer record.",
+  "domain": "document",
+  "format": {
+    "family": "psd",
+    "extensions": ["psd"],
+    "mediaTypes": ["image/vnd.adobe.photoshop"],
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "transparentbg-gimp.psd",
+    "requiredPaths": ["transparentbg-gimp.psd"]
+  },
+  "assets": [
+    {
+      "path": "transparentbg-gimp.psd",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "psd-tools",
+      "sourcePath": "tests/psd_files/transparentbg-gimp.psd",
+      "bytes": 2912,
+      "sha256": "9c700d3e7ad0429ac3ea83a40bb02f364a3d4e7713e7d608e23a8e03014d3b9c",
+      "mediaType": "image/vnd.adobe.photoshop",
+      "resolvedUrl": "https://raw.githubusercontent.com/psd-tools/psd-tools/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/transparentbg-gimp.psd"
+    }
+  ],
+  "provenance": {
+    "sourceId": "psd-tools",
+    "originalUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/transparentbg-gimp.psd",
+    "resolvedAt": "2026-12-22T23:24:42Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "MIT",
+    "evidenceUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/docs/contributing.rst",
+    "attribution": "psd-tools contributors, © 2019 Kota Yamaguchi",
+    "redistribution": "allowed",
+    "spdx": "MIT"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Small test document for an editor feature."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify image count and composite size",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 40,
+      "height": 40,
+      "depth": 8,
+      "channels": 4,
+      "mode": "RGB",
+      "compression": "RLE",
+      "layerRecords": 1,
+      "version": 1,
+      "identifyImages": 2
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 2912,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ],
+    "selectionReason": "Check the PSD header and layer count for 40×40 8-bit RGB, 4 channels, RLE image data, transparentbg gimp, 1 layer record.",
+    "priority": "medium"
+  },
+  "notes": ["Writer or producer reported by the source or metadata is GIMP (fixture name)."]
+}

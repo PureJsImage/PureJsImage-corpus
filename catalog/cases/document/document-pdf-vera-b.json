@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/vera-b",
+  "caseRevision": 1,
+  "title": "JPEG 2000 with color from JP2",
+  "description": "PDF/A-2b JPEG 2000 pass-b.pdf, color space from JP2.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": ["compression.jpeg2000", "format.pdf", "layout.single-file"]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "vera-b.pdf",
+    "requiredPaths": ["vera-b.pdf"]
+  },
+  "assets": [
+    {
+      "path": "vera-b.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "verapdf",
+      "sourcePath": "PDF_A-2b/6.2 Graphics/6.2.8 Images/6.2.8.3 JPEG2000/veraPDF test suite 6-2-8-3-t01-pass-b.pdf",
+      "bytes": 21343,
+      "sha256": "d8dcee4f888304220c240986710f07b16223d1acf7e7a3ff59d66750bece4dc9",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/377728596647e40edf16003d68d620773ce96ec5/PDF_A-2b/6.2%20Graphics/6.2.8%20Images/6.2.8.3%20JPEG2000/veraPDF%20test%20suite%206-2-8-3-t01-pass-b.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "verapdf",
+    "originalUrl": "https://github.com/veraPDF/veraPDF-corpus/blob/377728596647e40edf16003d68d620773ce96ec5/PDF_A-2b/6.2%20Graphics/6.2.8%20Images/6.2.8.3%20JPEG2000/veraPDF%20test%20suite%206-2-8-3-t01-pass-b.pdf",
+    "resolvedAt": "2026-12-22T23:25:50Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://github.com/veraPDF/veraPDF-corpus/blob/377728596647e40edf16003d68d620773ce96ec5/README.md",
+    "attribution": "veraPDF project",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published technical document or conformance test."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 1,
+      "images": 1,
+      "encrypted": "no",
+      "explicitDeviceRGB": false,
+      "jpxImages": 1,
+      "rotation0Pages": 1,
+      "firstImageWidth": 640,
+      "firstImageHeight": 480,
+      "firstImageColor": "rgb",
+      "firstImageBits": 8,
+      "firstImageEncoding": "jpx"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 21343,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 1,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": ["compression.jpeg2000", "format.pdf", "layout.single-file"],
+    "selectionReason": "Check PDF/A-2b JPEG 2000 pass-b.pdf, color space from JP2.",
+    "priority": "medium"
+  },
+  "notes": ["Writer or producer reported by the source or metadata is veraPDF Test Builder 1.0."]
+}

@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/dng/flowers-merged",
+  "caseRevision": 1,
+  "title": "DNG flowers merged",
+  "description": "flowers merged, angler, 4080×3028, 16 bits, white 16368.",
+  "domain": "scientific",
+  "format": {
+    "family": "dng",
+    "extensions": ["dng"],
+    "mediaTypes": ["image/x-adobe-dng"],
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "tiff.subifd"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "flowers-merged.dng",
+    "requiredPaths": ["flowers-merged.dng"]
+  },
+  "assets": [
+    {
+      "path": "flowers-merged.dng",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "hdrplusdata",
+      "sourcePath": "hdrplusdata/20171106/results_20171023/0919_20150906_193146_584/merged.dng",
+      "bytes": 24905414,
+      "sha256": "e7c65b6ae643a21719b56cd5316729569c3377e88ff5b66864ac1f085d65ab48",
+      "mediaType": "image/x-adobe-dng",
+      "resolvedUrl": "https://storage.googleapis.com/hdrplusdata/20171106/results_20171023/0919_20150906_193146_584/merged.dng"
+    }
+  ],
+  "provenance": {
+    "sourceId": "hdrplusdata",
+    "originalUrl": "https://hdrplusdata.org/dataset.html",
+    "resolvedAt": "2026-12-22T23:40:07Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "evidenceUrl": "https://hdrplusdata.org/dataset.html",
+    "attribution": "Samuel W. Hasinoff, Dillon Sharlet, Ryan Geiss, Andrew Adams, Jonathan T. Barron, Florian Kainz, Jiawen Chen and Marc Levoy, HDR+ Burst Photography Dataset",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-SA-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Reviewed the published result of the burst and excluded GPS tags."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12 with imagecodecs 2026.11.11",
+        "operation": "asarray on the CFA plane, unsigned little-endian 16-bit samples in row order",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 4080,
+      "height": 3028,
+      "bits": 16,
+      "compression": "NONE",
+      "cfa": "00010102",
+      "whiteLevel": 16368,
+      "blackLevel": "(214658, 256, 214078, 256, 213953, 256, 214211, 256)",
+      "model": "angler",
+      "orientation": 1,
+      "rawSha256": "27df068f6ad6f6048890e782d54f2165092cb63b49b87b80a2f8a22b9785a5f5",
+      "rawMin": 824,
+      "rawMax": 10005,
+      "preview": true,
+      "activeArea": "2,48,3026,4080",
+      "rawIFD": "SubIFD 0"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 24905414,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "tiff.subifd"
+    ],
+    "selectionReason": "Read the flowers burst after merging, below a JPEG preview.",
+    "priority": "medium",
+    "redundancyGroup": "hdrplus-flowers"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is HDR+ 1.0.102058512r [burst_process].",
+    "Black levels are numerator and denominator pairs. The raw hash precedes black subtraction and demosaicing."
+  ],
+  "relationships": [
+    {
+      "type": "same-burst",
+      "caseId": "scientific/dng/flowers-input"
+    }
+  ]
+}

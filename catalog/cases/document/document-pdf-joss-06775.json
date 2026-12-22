@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/joss-06775",
+  "caseRevision": 1,
+  "title": "JOSS 06775",
+  "description": "lightcurver: A Python Pipeline for Precise Photometry of Multiple-Epoch Wide-Field Images, 11 image rows across 5 pages.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": ["compression.jpeg", "format.pdf", "layout.single-file", "pdf.soft-mask"]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "joss-06775.pdf",
+    "requiredPaths": ["joss-06775.pdf"]
+  },
+  "assets": [
+    {
+      "path": "joss-06775.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "joss",
+      "sourcePath": "papers/10.21105/joss.06775.pdf",
+      "bytes": 447950,
+      "sha256": "81d36884ea19fb3fb9ca779f3ce2604c431060408b338e936ddd53be38e77196",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://joss.theoj.org/papers/10.21105/joss.06775.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "joss",
+    "originalUrl": "https://joss.theoj.org/papers/10.21105/joss.06775",
+    "resolvedAt": "2026-12-22T23:40:47Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://joss.theoj.org/papers/10.21105/joss.06775",
+    "attribution": "Frédéric Dux",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published technical document or conformance test."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 5,
+      "images": 11,
+      "encrypted": "no",
+      "softMaskRows": 5,
+      "distinctImageObjects": 2,
+      "otherImages": 10,
+      "jpegImages": 1,
+      "rotation0Pages": 5,
+      "firstImageWidth": 650,
+      "firstImageHeight": 249,
+      "firstImageColor": "rgb",
+      "firstImageBits": 8,
+      "firstImageEncoding": "image"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 447950,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 11,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": ["compression.jpeg", "format.pdf", "layout.single-file", "pdf.soft-mask"],
+    "selectionReason": "Find the JPEG figure among repeated uses of the journal logo and its soft mask.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is LuaHBTeX, Version 1.18.0 (TeX Live 2024)."
+  ]
+}

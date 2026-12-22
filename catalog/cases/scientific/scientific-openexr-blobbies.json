@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/openexr/blobbies",
+  "caseRevision": 1,
+  "title": "OpenEXR ScanLines/Blobbies",
+  "description": "ScanLines/Blobbies, 1000×1000, ZIP, scanlineimage, A HALF, B HALF, G HALF, R HALF, Z FLOAT.",
+  "domain": "scientific",
+  "format": {
+    "family": "openexr",
+    "extensions": ["exr"],
+    "mediaTypes": ["image/x-exr"],
+    "features": [
+      "axes.xy",
+      "compression.zip",
+      "format.openexr",
+      "image.sample.float",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "blobbies.exr",
+    "requiredPaths": ["blobbies.exr"]
+  },
+  "assets": [
+    {
+      "path": "blobbies.exr",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "openexr-images",
+      "sourcePath": "ScanLines/Blobbies.exr",
+      "bytes": 6109568,
+      "sha256": "c46dd0147e027ca2885fc75a7acb773759b900945ecafe998edb8319cdfb3278",
+      "mediaType": "image/x-exr",
+      "resolvedUrl": "https://raw.githubusercontent.com/AcademySoftwareFoundation/openexr-images/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/ScanLines/Blobbies.exr"
+    }
+  ],
+  "provenance": {
+    "sourceId": "openexr-images",
+    "originalUrl": "https://github.com/AcademySoftwareFoundation/openexr-images/blob/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/ScanLines/Blobbies.exr",
+    "resolvedAt": "2026-12-22T23:28:54Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "BSD-3-Clause",
+    "evidenceUrl": "https://github.com/AcademySoftwareFoundation/openexr-images/blob/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/LICENSE",
+    "attribution": "OpenEXR contributors and Industrial Light & Magic",
+    "redistribution": "allowed",
+    "spdx": "BSD-3-Clause"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published OpenEXR demonstration or test image."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify -ping data dimensions, checked against the first OpenEXR header",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 1000,
+      "height": 1000,
+      "compression": "ZIP",
+      "parts": "scanlineimage",
+      "channels": "A HALF, B HALF, G HALF, R HALF, Z FLOAT",
+      "displayWindow": "0, 0, 999, 999",
+      "dataWindow": "-20, -20, 1019, 1019",
+      "pixelAspectRatio": 1.0,
+      "dataWidth": 1040,
+      "dataHeight": 1040
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 6109568,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.zip",
+      "format.openexr",
+      "image.sample.float",
+      "layout.single-file"
+    ],
+    "selectionReason": "Check depth with a negative data origin.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Width and height describe the display window. Channels and data bounds refer to the first part."
+  ]
+}

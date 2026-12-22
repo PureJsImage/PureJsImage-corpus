@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "painting-matches",
+  "title": "Reproductions of paintings by Vincent van Gogh",
+  "description": "Reproductions of paintings by Vincent van Gogh.",
+  "intendedUse": "Find reproductions and distinguish similar paintings.",
+  "networkPolicy": "optional",
+  "maximumVendoredBytes": 0,
+  "caseIds": [],
+  "selectors": [
+    {
+      "feature": "motif.reproduction"
+    }
+  ],
+  "exclusions": []
+}

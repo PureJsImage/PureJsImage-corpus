@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/van-gogh/g035-01",
+  "caseRevision": 1,
+  "title": "Bedroom in Arles (Chicago) (g035-01)",
+  "description": "Bedroom in Arles (Chicago), 800×629, sequential.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg",
+    "extensions": ["jpg"],
+    "mediaTypes": ["image/jpeg"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.reproduction",
+      "oracle.picture"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "g035-01.jpg",
+    "requiredPaths": ["g035-01.jpg"]
+  },
+  "assets": [
+    {
+      "path": "g035-01.jpg",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "wikimedia-commons",
+      "sourcePath": "wikipedia/commons/d/d0/The_Bedroom_1889_Vincent_van_Gogh.jpg",
+      "bytes": 127611,
+      "sha256": "0fd798b4fe4fe89a1a9e7e76e7c66bfc85f03a11d73315a37ab74d3936264caf",
+      "mediaType": "image/jpeg",
+      "resolvedUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/The_Bedroom_1889_Vincent_van_Gogh.jpg"
+    }
+  ],
+  "provenance": {
+    "sourceId": "wikimedia-commons",
+    "originalUrl": "https://commons.wikimedia.org/wiki/File:The_Bedroom_1889_Vincent_van_Gogh.jpg",
+    "resolvedAt": "2026-12-22T23:30:39Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "evidenceUrl": "https://commons.wikimedia.org/wiki/File:The_Bedroom_1889_Vincent_van_Gogh.jpg",
+    "attribution": "Vincent van Gogh",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Public-domain painting. Checked the reproduction and excluded GPS tags."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libjpeg-turbo 3.2.0",
+        "operation": "pictures.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 800,
+      "height": 629,
+      "mode": "RGB",
+      "progressive": false,
+      "orientation": 1,
+      "group": "Bedroom in Arles (Chicago)"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 127611,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.reproduction",
+      "oracle.picture"
+    ],
+    "selectionReason": "Match this 800 by 629 reproduction of Bedroom in Arles (Chicago) across changes in color or framing.",
+    "priority": "medium",
+    "redundancyGroup": "van-gogh-g035"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is QuickTime 7.5.",
+    "See expectations/pictures for decoded samples and tolerances."
+  ],
+  "relationships": [
+    {
+      "type": "similar-work",
+      "caseId": "ordinary/van-gogh/g034-01"
+    },
+    {
+      "type": "similar-work",
+      "caseId": "ordinary/van-gogh/g034-11"
+    },
+    {
+      "type": "same-work",
+      "caseId": "ordinary/van-gogh/g035-02"
+    },
+    {
+      "type": "similar-work",
+      "caseId": "ordinary/van-gogh/g036-00"
+    },
+    {
+      "type": "similar-work",
+      "caseId": "ordinary/van-gogh/g036-01"
+    },
+    {
+      "type": "similar-work",
+      "caseId": "ordinary/van-gogh/g036-02"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "document/psd/group",
+  "caseRevision": 1,
+  "title": "PSD group",
+  "description": "100×200 8-bit RGB, 3 channels, RLE image data, group, 4 layer records.",
+  "domain": "document",
+  "format": {
+    "family": "psd",
+    "extensions": ["psd"],
+    "mediaTypes": ["image/vnd.adobe.photoshop"],
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.group"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "group.psd",
+    "requiredPaths": ["group.psd"]
+  },
+  "assets": [
+    {
+      "path": "group.psd",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "psd-tools",
+      "sourcePath": "tests/psd_files/group.psd",
+      "bytes": 31480,
+      "sha256": "1aaf572b69f0b0fa7c04b7b3a14c97e310a0c7bbdc06e733c9dd0d0cdcf7df1c",
+      "mediaType": "image/vnd.adobe.photoshop",
+      "resolvedUrl": "https://raw.githubusercontent.com/psd-tools/psd-tools/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/group.psd"
+    }
+  ],
+  "provenance": {
+    "sourceId": "psd-tools",
+    "originalUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/group.psd",
+    "resolvedAt": "2026-12-22T23:24:41Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "MIT",
+    "evidenceUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/docs/contributing.rst",
+    "attribution": "psd-tools contributors, © 2019 Kota Yamaguchi",
+    "redistribution": "allowed",
+    "spdx": "MIT"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Small test document for an editor feature."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify image count and composite size",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 100,
+      "height": 200,
+      "depth": 8,
+      "channels": 3,
+      "mode": "RGB",
+      "compression": "RLE",
+      "hasRealMergedData": true,
+      "layerRecords": 4,
+      "version": 1,
+      "identifyImages": 3
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 31480,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 5,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.group"
+    ],
+    "selectionReason": "Check the PSD header and layer count for 100×200 8-bit RGB, 3 channels, RLE image data, group, 4 layer records.",
+    "priority": "medium"
+  },
+  "notes": ["Writer or producer reported by the source or metadata is Adobe Photoshop."]
+}

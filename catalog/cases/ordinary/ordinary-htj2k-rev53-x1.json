@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/htj2k/rev53-x1",
+  "caseRevision": 1,
+  "title": "HTJ2K rev53 x1",
+  "description": "HT block coding, 16×256 RGB8, rev53, x origin 1, 2 tiles.",
+  "domain": "ordinary",
+  "format": {
+    "family": "htj2k",
+    "extensions": ["j2c"],
+    "mediaTypes": ["image/jphc"],
+    "features": [
+      "axes.xy",
+      "compression.htj2k",
+      "format.htj2k",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "jpeg2000.offset",
+      "layout.single-file",
+      "oracle.picture"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "rev53-x1.j2c",
+    "requiredPaths": ["rev53-x1.j2c"]
+  },
+  "assets": [
+    {
+      "path": "rev53-x1.j2c",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "openjph-streams",
+      "sourcePath": "openjph/simple_enc_rev53_tall_narrow1.j2c",
+      "bytes": 8115,
+      "sha256": "d7bc6d395ec0579f50a8053146307ebe82adc88ac8f3a424f9a9b2525cc55130",
+      "mediaType": "image/jphc",
+      "resolvedUrl": "https://raw.githubusercontent.com/aous72/jp2k_test_codestreams/1ccd349d12dced98eafabe641e5dac8c42a7c909/openjph/simple_enc_rev53_tall_narrow1.j2c"
+    }
+  ],
+  "provenance": {
+    "sourceId": "openjph-streams",
+    "originalUrl": "https://github.com/aous72/jp2k_test_codestreams/blob/1ccd349d12dced98eafabe641e5dac8c42a7c909/openjph/simple_enc_rev53_tall_narrow1.j2c",
+    "resolvedAt": "2026-12-22T23:30:39Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "BSD-2-Clause",
+    "evidenceUrl": "https://github.com/aous72/jp2k_test_codestreams/blob/1ccd349d12dced98eafabe641e5dac8c42a7c909/LICENSE",
+    "attribution": "Aous Naman",
+    "redistribution": "allowed",
+    "spdx": "BSD-2-Clause"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Narrow strip of a repeating pattern."]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "imagecodecs",
+        "version": "2026.11.11 with openjpeg 2.5.4",
+        "operation": "jpeg2k_decode against tall_narrow.ppm",
+        "result": "success"
+      },
+      {
+        "implementation": "OpenJPH",
+        "version": "0.33.0",
+        "operation": "imagecodecs.htj2k_decode",
+        "result": "success",
+        "notes": "See expectations/pictures for the difference from OpenJPEG."
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 16,
+      "height": 256,
+      "components": 3,
+      "depth": 8,
+      "xOrigin": 1,
+      "tileWidth": 16,
+      "tiles": 2,
+      "transform": "rev53",
+      "rgbSha256": "d2d8c21e6f5dae52faa7fd1dfbf82005341aa9bc179c11d7ef73634e0685fc69",
+      "maxErrorAgainstPpm": 0
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 8115,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.htj2k",
+      "format.htj2k",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "jpeg2000.offset",
+      "layout.single-file",
+      "oracle.picture"
+    ],
+    "selectionReason": "Check the narrow image with a partial tile at each edge and the reversible 5/3 transform.",
+    "priority": "medium",
+    "redundancyGroup": "openjph-tall-narrow"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is OpenJPH 0.10.beta0.",
+    "The maximum absolute error compares decoded RGB8 to the publisher’s PPM. See expectations/pictures for the decoder comparison.",
+    "ImageMagick identify reports 15 by 256. SIZ gives 17 minus 1 columns. OpenJPEG returns all 16."
+  ],
+  "relationships": [
+    {
+      "type": "equivalent-encoding",
+      "caseId": "ordinary/htj2k/rev53-x0"
+    }
+  ]
+}

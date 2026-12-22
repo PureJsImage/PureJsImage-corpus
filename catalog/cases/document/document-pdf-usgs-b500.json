@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/usgs-b500",
+  "caseRevision": 1,
+  "title": "USGS B500",
+  "description": "113 pages, 100 ccitt, 13 jpeg images, Geology and coal fields of the lower Matanuska Valley, Alaska, 111 streams with invisible text, two pages rotated 270°.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": [
+      "compression.ccitt",
+      "compression.jpeg",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.invisible-text",
+      "pdf.rotated"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "usgs-b500.pdf",
+    "requiredPaths": ["usgs-b500.pdf"]
+  },
+  "assets": [
+    {
+      "path": "usgs-b500.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "usgs-publications",
+      "sourcePath": "bul/0500/report.pdf",
+      "bytes": 13251886,
+      "sha256": "e59d3aaf18eade90b060697403287773a66f978cce5af599014d77f31f671308",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://pubs.usgs.gov/bul/0500/report.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "usgs-publications",
+    "originalUrl": "https://pubs.usgs.gov/publication/b500",
+    "resolvedAt": "2026-12-22T23:25:50Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "evidenceUrl": "https://pubs.usgs.gov/documentation/faq",
+    "attribution": "George Curtis Martin, Frank James Katz",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published technical document or conformance test."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 113,
+      "images": 113,
+      "encrypted": "no",
+      "hiddenTextStreams": 111,
+      "ccittImages": 100,
+      "jpegImages": 13,
+      "rotation0Pages": 111,
+      "rotation270Pages": 2,
+      "firstImageWidth": 2302,
+      "firstImageHeight": 3717,
+      "firstImageColor": "gray",
+      "firstImageBits": 1,
+      "firstImageEncoding": "ccitt"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 13251886,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 113,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "compression.ccitt",
+      "compression.jpeg",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.invisible-text",
+      "pdf.rotated"
+    ],
+    "selectionReason": "Check 113 pages, 100 ccitt, 13 jpeg images, Geology and coal fields of the lower Matanuska Valley, Alaska, 111 streams with invisible text, two pages rotated 270°.",
+    "priority": "medium"
+  },
+  "notes": ["Writer or producer reported by the source or metadata is SAFER Create 3.000."]
+}

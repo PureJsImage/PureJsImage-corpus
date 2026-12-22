@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/openexr/widefloatrange",
+  "caseRevision": 1,
+  "title": "OpenEXR TestImages/WideFloatRange",
+  "description": "TestImages/WideFloatRange, 500×500, PXR24, scanlineimage, G FLOAT.",
+  "domain": "scientific",
+  "format": {
+    "family": "openexr",
+    "extensions": ["exr"],
+    "mediaTypes": ["image/x-exr"],
+    "features": [
+      "axes.xy",
+      "compression.pxr24",
+      "format.openexr",
+      "image.sample.float",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "widefloatrange.exr",
+    "requiredPaths": ["widefloatrange.exr"]
+  },
+  "assets": [
+    {
+      "path": "widefloatrange.exr",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "openexr-images",
+      "sourcePath": "TestImages/WideFloatRange.exr",
+      "bytes": 70935,
+      "sha256": "7b038f9f43e0a69b779f1ffb519a50b910d13717d7b0aab8adb2328682e6673f",
+      "mediaType": "image/x-exr",
+      "resolvedUrl": "https://raw.githubusercontent.com/AcademySoftwareFoundation/openexr-images/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/TestImages/WideFloatRange.exr"
+    }
+  ],
+  "provenance": {
+    "sourceId": "openexr-images",
+    "originalUrl": "https://github.com/AcademySoftwareFoundation/openexr-images/blob/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/TestImages/WideFloatRange.exr",
+    "resolvedAt": "2026-12-22T23:28:31Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "BSD-3-Clause",
+    "evidenceUrl": "https://github.com/AcademySoftwareFoundation/openexr-images/blob/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/LICENSE",
+    "attribution": "OpenEXR contributors and Industrial Light & Magic",
+    "redistribution": "allowed",
+    "spdx": "BSD-3-Clause"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published OpenEXR demonstration or test image."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify -ping data dimensions, checked against the first OpenEXR header",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 500,
+      "height": 500,
+      "compression": "PXR24",
+      "parts": "scanlineimage",
+      "channels": "G FLOAT",
+      "displayWindow": "0, 0, 499, 499",
+      "dataWindow": "0, 0, 499, 499",
+      "pixelAspectRatio": 1.0,
+      "dataWidth": 500,
+      "dataHeight": 500
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 70935,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.pxr24",
+      "format.openexr",
+      "image.sample.float",
+      "layout.single-file"
+    ],
+    "selectionReason": "Check a single full float channel.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Width and height describe the display window. Channels and data bounds refer to the first part."
+  ]
+}

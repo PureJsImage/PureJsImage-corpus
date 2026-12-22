@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/dng/rocks-merged",
+  "caseRevision": 1,
+  "title": "DNG rocks merged",
+  "description": "rocks merged, angler, 4080×3028, 16 bits, white 16368.",
+  "domain": "scientific",
+  "format": {
+    "family": "dng",
+    "extensions": ["dng"],
+    "mediaTypes": ["image/x-adobe-dng"],
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "tiff.subifd"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "rocks-merged.dng",
+    "requiredPaths": ["rocks-merged.dng"]
+  },
+  "assets": [
+    {
+      "path": "rocks-merged.dng",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "hdrplusdata",
+      "sourcePath": "hdrplusdata/20171106/results_20171023/0543_20150918_131451_875/merged.dng",
+      "bytes": 24960142,
+      "sha256": "885360e6a7817c46e237163087173d3fc0dea8cfb5f18234b517ee222823161e",
+      "mediaType": "image/x-adobe-dng",
+      "resolvedUrl": "https://storage.googleapis.com/hdrplusdata/20171106/results_20171023/0543_20150918_131451_875/merged.dng"
+    }
+  ],
+  "provenance": {
+    "sourceId": "hdrplusdata",
+    "originalUrl": "https://hdrplusdata.org/dataset.html",
+    "resolvedAt": "2026-12-22T23:40:02Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "evidenceUrl": "https://hdrplusdata.org/dataset.html",
+    "attribution": "Samuel W. Hasinoff, Dillon Sharlet, Ryan Geiss, Andrew Adams, Jonathan T. Barron, Florian Kainz, Jiawen Chen and Marc Levoy, HDR+ Burst Photography Dataset",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-SA-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Reviewed the published result of the burst and excluded GPS tags."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12 with imagecodecs 2026.11.11",
+        "operation": "asarray on the CFA plane, unsigned little-endian 16-bit samples in row order",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 4080,
+      "height": 3028,
+      "bits": 16,
+      "compression": "NONE",
+      "cfa": "00010102",
+      "whiteLevel": 16368,
+      "blackLevel": "(212580, 256, 212319, 256, 212134, 256, 212636, 256)",
+      "model": "angler",
+      "orientation": 1,
+      "rawSha256": "aad8a712e2b3af728c69bc87cdd57669257bc6568c62372b0fdc4ccb101eda4b",
+      "rawMin": 828,
+      "rawMax": 16598,
+      "preview": true,
+      "activeArea": "2,48,3026,4080",
+      "rawIFD": "SubIFD 0"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 24960142,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "tiff.subifd"
+    ],
+    "selectionReason": "Read the rocks burst after merging, below a JPEG preview.",
+    "priority": "medium",
+    "redundancyGroup": "hdrplus-rocks"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is HDR+ 1.0.103201989r [SlowRaw] [burst_process].",
+    "Black levels are numerator and denominator pairs. The raw hash precedes black subtraction and demosaicing."
+  ],
+  "relationships": [
+    {
+      "type": "same-burst",
+      "caseId": "scientific/dng/rocks-input"
+    }
+  ]
+}

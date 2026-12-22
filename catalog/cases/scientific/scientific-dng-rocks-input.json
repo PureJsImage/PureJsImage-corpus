@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/dng/rocks-input",
+  "caseRevision": 1,
+  "title": "DNG rocks input",
+  "description": "rocks input, angler, 4032×3024, 16 bits, white 1023.",
+  "domain": "scientific",
+  "format": {
+    "family": "dng",
+    "extensions": ["dng"],
+    "mediaTypes": ["image/x-adobe-dng"],
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "rocks-input.dng",
+    "requiredPaths": ["rocks-input.dng"]
+  },
+  "assets": [
+    {
+      "path": "rocks-input.dng",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "hdrplusdata",
+      "sourcePath": "hdrplusdata/20171106/bursts/0543_20150918_131451_875/payload_N000.dng",
+      "bytes": 24410894,
+      "sha256": "7ede4799bdfef56178bd5cf4fac62651a3248927eb1c0e2b27c53aa40f558cc4",
+      "mediaType": "image/x-adobe-dng",
+      "resolvedUrl": "https://storage.googleapis.com/hdrplusdata/20171106/bursts/0543_20150918_131451_875/payload_N000.dng"
+    }
+  ],
+  "provenance": {
+    "sourceId": "hdrplusdata",
+    "originalUrl": "https://hdrplusdata.org/dataset.html",
+    "resolvedAt": "2026-12-22T23:40:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "evidenceUrl": "https://hdrplusdata.org/dataset.html",
+    "attribution": "Samuel W. Hasinoff, Dillon Sharlet, Ryan Geiss, Andrew Adams, Jonathan T. Barron, Florian Kainz, Jiawen Chen and Marc Levoy, HDR+ Burst Photography Dataset",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-SA-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Reviewed the published result of the burst and excluded GPS tags."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12 with imagecodecs 2026.11.11",
+        "operation": "asarray on the CFA plane, unsigned little-endian 16-bit samples in row order",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 4032,
+      "height": 3024,
+      "bits": 16,
+      "compression": "NONE",
+      "cfa": "00010102",
+      "whiteLevel": 1023,
+      "blackLevel": "(4294967295, 82755560, 4294967295, 82857272, 4294967295, 82929640, 4294967295, 82733888)",
+      "model": "angler",
+      "orientation": 1,
+      "rawSha256": "6fdcf2e103a1e9ce20b4a07117a45dc15d1b69f56da08f8ae51b4586afcd66ac",
+      "rawMin": 53,
+      "rawMax": 1023,
+      "preview": false,
+      "activeArea": "default",
+      "rawIFD": "IFD 0"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 24410894,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ],
+    "selectionReason": "Read the rocks burst before merging, with a per-site black level.",
+    "priority": "medium",
+    "redundancyGroup": "hdrplus-rocks"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is HDR+ 1.0.103201989r [SlowRaw].",
+    "Black levels are numerator and denominator pairs. The raw hash precedes black subtraction and demosaicing."
+  ],
+  "relationships": [
+    {
+      "type": "same-burst",
+      "caseId": "scientific/dng/rocks-merged"
+    }
+  ]
+}

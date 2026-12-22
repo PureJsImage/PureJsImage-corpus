@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/dng/waterfall-input",
+  "caseRevision": 1,
+  "title": "DNG waterfall input",
+  "description": "waterfall input, sailfish, 4048×3044, 16 bits, white 1023.",
+  "domain": "scientific",
+  "format": {
+    "family": "dng",
+    "extensions": ["dng"],
+    "mediaTypes": ["image/x-adobe-dng"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "waterfall-input.dng",
+    "requiredPaths": ["waterfall-input.dng"]
+  },
+  "assets": [
+    {
+      "path": "waterfall-input.dng",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "hdrplusdata",
+      "sourcePath": "hdrplusdata/20171106/bursts/0006_20160722_095205_079/payload_N000.dng",
+      "bytes": 6228140,
+      "sha256": "ab25321abfd2ab6f00babdd22c80f8e6ab163777f8889245d5fb5e1a2fc4d9cc",
+      "mediaType": "image/x-adobe-dng",
+      "resolvedUrl": "https://storage.googleapis.com/hdrplusdata/20171106/bursts/0006_20160722_095205_079/payload_N000.dng"
+    }
+  ],
+  "provenance": {
+    "sourceId": "hdrplusdata",
+    "originalUrl": "https://hdrplusdata.org/dataset.html",
+    "resolvedAt": "2026-12-22T23:30:40Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "evidenceUrl": "https://hdrplusdata.org/dataset.html",
+    "attribution": "Samuel W. Hasinoff, Dillon Sharlet, Ryan Geiss, Andrew Adams, Jonathan T. Barron, Florian Kainz, Jiawen Chen and Marc Levoy, HDR+ Burst Photography Dataset",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-SA-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Reviewed the published result of the burst and excluded GPS tags."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12 with imagecodecs 2026.11.11",
+        "operation": "asarray on the CFA plane, unsigned little-endian 16-bit samples in row order",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 4048,
+      "height": 3044,
+      "bits": 16,
+      "compression": "JPEG",
+      "cfa": "02010100",
+      "whiteLevel": 1023,
+      "blackLevel": "(16320, 256, 16256, 256, 16256, 256, 16320, 256)",
+      "model": "sailfish",
+      "orientation": 1,
+      "rawSha256": "14ae705e4f3ce6bb825ccf42ac3d78da420876b9603744abc9e32184ea821942",
+      "rawMin": 59,
+      "rawMax": 1023,
+      "preview": false,
+      "activeArea": "default",
+      "rawIFD": "IFD 0"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 6228140,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ],
+    "selectionReason": "Read the waterfall burst before merging, with a per-site black level.",
+    "priority": "medium",
+    "redundancyGroup": "hdrplus-waterfall"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is HDR+ 1.0.128019753r.",
+    "Black levels are numerator and denominator pairs. The raw hash precedes black subtraction and demosaicing."
+  ],
+  "relationships": [
+    {
+      "type": "same-burst",
+      "caseId": "scientific/dng/waterfall-merged"
+    }
+  ]
+}

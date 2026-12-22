@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "document/psd/4x4-16bit-grayscale",
+  "caseRevision": 1,
+  "title": "PSD 4x4 16bit grayscale",
+  "description": "4×4 16-bit gray, 1 channel, raw image data, 2 layer records.",
+  "domain": "document",
+  "format": {
+    "family": "psd",
+    "extensions": ["psd"],
+    "mediaTypes": ["image/vnd.adobe.photoshop"],
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "format.psd",
+      "image.bit-depth.16",
+      "image.color.gray",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "4x4-16bit-grayscale.psd",
+    "requiredPaths": ["4x4-16bit-grayscale.psd"]
+  },
+  "assets": [
+    {
+      "path": "4x4-16bit-grayscale.psd",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "psd-tools",
+      "sourcePath": "tests/psd_files/colormodes/4x4_16bit_grayscale.psd",
+      "bytes": 20734,
+      "sha256": "5ee15880f77c1a0e2566864d8770a26efe3aa261245e360267973ebdd542a49c",
+      "mediaType": "image/vnd.adobe.photoshop",
+      "resolvedUrl": "https://raw.githubusercontent.com/psd-tools/psd-tools/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/colormodes/4x4_16bit_grayscale.psd"
+    }
+  ],
+  "provenance": {
+    "sourceId": "psd-tools",
+    "originalUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/colormodes/4x4_16bit_grayscale.psd",
+    "resolvedAt": "2026-12-22T23:24:43Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "MIT",
+    "evidenceUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/docs/contributing.rst",
+    "attribution": "psd-tools contributors, © 2019 Kota Yamaguchi",
+    "redistribution": "allowed",
+    "spdx": "MIT"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Small test document for an editor feature."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify image count and composite size",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 4,
+      "height": 4,
+      "depth": 16,
+      "channels": 1,
+      "mode": "gray",
+      "compression": "raw",
+      "hasRealMergedData": true,
+      "layerRecords": 2,
+      "version": 1,
+      "identifyImages": 1
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 20734,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 3,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "format.psd",
+      "image.bit-depth.16",
+      "image.color.gray",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ],
+    "selectionReason": "Check the PSD header and layer count for 4×4 16-bit gray, 1 channel, raw image data, 2 layer records.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is Adobe Photoshop CC 2018 (Macintosh)."
+  ]
+}

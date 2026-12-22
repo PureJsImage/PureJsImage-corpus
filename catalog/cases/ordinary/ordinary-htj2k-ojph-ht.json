@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/htj2k/ojph-ht",
+  "caseRevision": 1,
+  "title": "HTJ2K ojph-ht.jhc",
+  "description": "1783 balloon print, 2717×3701, 3 components at 8 bits, raw.",
+  "domain": "ordinary",
+  "format": {
+    "family": "htj2k",
+    "extensions": ["jhc"],
+    "mediaTypes": ["image/jphc"],
+    "features": [
+      "axes.xy",
+      "compression.htj2k",
+      "format.htj2k",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "ojph-ht.jhc",
+    "requiredPaths": ["ojph-ht.jhc"]
+  },
+  "assets": [
+    {
+      "path": "ojph-ht.jhc",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "jpylyzer-tests",
+      "sourcePath": "files/ojph-ht.jhc",
+      "bytes": 592133,
+      "sha256": "90f826a58cb80f882db7cc0f958063f9b2613ab6ae3a7d20f9d05d49a6e78861",
+      "mediaType": "image/jphc",
+      "resolvedUrl": "https://raw.githubusercontent.com/openpreserve/jpylyzer-test-files/b168336b8da57e1c422f8aaba2e5ad37236f2adc/files/ojph-ht.jhc"
+    }
+  ],
+  "provenance": {
+    "sourceId": "jpylyzer-tests",
+    "originalUrl": "https://github.com/openpreserve/jpylyzer-test-files/blob/b168336b8da57e1c422f8aaba2e5ad37236f2adc/files/ojph-ht.jhc",
+    "resolvedAt": "2026-12-22T23:37:27Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 3.0",
+    "evidenceUrl": "https://github.com/openpreserve/jpylyzer-test-files/blob/b168336b8da57e1c422f8aaba2e5ad37236f2adc/README.md",
+    "attribution": "jpylyzer contributors, after the 1783 balloon illustration on Wikimedia Commons",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-3.0"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Illustration and printed description of a balloon from the 18th century."]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "imagecodecs",
+        "version": "2026.11.11 with openjpeg 2.5.4",
+        "operation": "jpeg2k_decode",
+        "result": "success"
+      },
+      {
+        "implementation": "OpenJPH",
+        "version": "0.33.0",
+        "operation": "imagecodecs.htj2k_decode",
+        "result": "success",
+        "notes": "See expectations/pictures for the difference from OpenJPEG."
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 2717,
+      "height": 3701,
+      "components": 3,
+      "depth": 8,
+      "transform": "irv97",
+      "container": "raw",
+      "codestreamOffset": 0
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 592133,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.htj2k",
+      "format.htj2k",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture"
+    ],
+    "selectionReason": "Read the OpenJPH 0.10.beta0 balloon as a bare codestream.",
+    "priority": "medium",
+    "redundancyGroup": "balloon-1783"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is OpenJPH 0.10.beta0.",
+    "OpenJPH and OpenJPEG disagree at clipped highlights. Check the stored comparison before using these lossy samples."
+  ]
+}

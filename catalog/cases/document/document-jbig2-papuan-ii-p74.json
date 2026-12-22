@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "id": "document/jbig2/papuan-ii-p74",
+  "caseRevision": 1,
+  "title": "JBIG2 papuan ii p74",
+  "description": "PDF mask, page 74, object 365, offset 2444976, 1535×2469, 290 symbols in first dictionary.",
+  "domain": "document",
+  "format": {
+    "family": "jbig2",
+    "extensions": ["jb2"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "compression.jbig2",
+      "format.jbig2",
+      "image.bit-depth.1",
+      "image.color.bilevel",
+      "jbig2.embedded",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "papuan-ii-p74.jb2",
+    "requiredPaths": ["papuan-ii-p74.jb2"]
+  },
+  "assets": [
+    {
+      "path": "papuan-ii-p74.jb2",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "wikimedia-commons",
+      "sourcePath": "wikipedia/commons/9/9d/Descriptive_notes_on_Papuan_plants_%28IA_DescriptivenoteIIMuel%29.pdf#offset=2444976&length=6652",
+      "bytes": 6652,
+      "sha256": "6237306ac592d7f87a44924574bf8605e7e45dbc0c316c2f2919a0fe15ec3198",
+      "mediaType": "application/octet-stream"
+    }
+  ],
+  "provenance": {
+    "sourceId": "wikimedia-commons",
+    "originalUrl": "https://commons.wikimedia.org/wiki/File:Descriptive_notes_on_Papuan_plants_(IA_DescriptivenoteIIMuel).pdf",
+    "resolvedAt": "2026-12-22T23:33:01Z",
+    "method": "downloaded",
+    "parentSha256": "e26e46e2efce0fa4eda528a72ddf621aaea6d941d9c1496edd69683b3fc31c3e"
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Descriptive_notes_on_Papuan_plants_(IA_DescriptivenoteIIMuel).pdf",
+    "attribution": "Ferdinand von Mueller, Internet Archive",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Mask from a public botanical monograph."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfimages -list on the parent PDF, checked against the page information segment",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 1535,
+      "height": 2469,
+      "object": 365,
+      "offset": 2444976,
+      "page": 74,
+      "firstDictionarySymbols": 290,
+      "segments": "48, 0, 0, 6"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 6652,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jbig2",
+      "format.jbig2",
+      "image.bit-depth.1",
+      "image.color.bilevel",
+      "jbig2.embedded",
+      "layout.single-file"
+    ],
+    "selectionReason": "Check the first dictionary of this 1535-pixel wide mask. Its symbol count is 290.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is Recoded by LuraDocument PDF v2.65.",
+    "These are the exact embedded bytes. Start at the recorded zero-based offset in the parent PDF. No file header or global stream is needed in PDF mode."
+  ],
+  "relationships": [
+    {
+      "type": "embedded-in",
+      "caseId": "document/pdf/papuan-ii"
+    }
+  ]
+}

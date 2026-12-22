@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/htj2k/oht-ht-boxed",
+  "caseRevision": 1,
+  "title": "HTJ2K oht-ht.jph",
+  "description": "1783 balloon print, 2717×3701, 3 components at 8 bits, JPH.",
+  "domain": "ordinary",
+  "format": {
+    "family": "htj2k",
+    "extensions": ["jph"],
+    "mediaTypes": ["image/jph"],
+    "features": [
+      "axes.xy",
+      "compression.htj2k",
+      "format.htj2k",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "jpeg2000.jph",
+      "layout.single-file",
+      "oracle.picture"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "oht-ht.jph",
+    "requiredPaths": ["oht-ht.jph"]
+  },
+  "assets": [
+    {
+      "path": "oht-ht.jph",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "jpylyzer-tests",
+      "sourcePath": "files/oht-ht.jph",
+      "bytes": 532205,
+      "sha256": "a179790b9f551974b47d64221626759e1aa78d9f7b632565fa1801339f29c06b",
+      "mediaType": "image/jph",
+      "resolvedUrl": "https://raw.githubusercontent.com/openpreserve/jpylyzer-test-files/b168336b8da57e1c422f8aaba2e5ad37236f2adc/files/oht-ht.jph"
+    }
+  ],
+  "provenance": {
+    "sourceId": "jpylyzer-tests",
+    "originalUrl": "https://github.com/openpreserve/jpylyzer-test-files/blob/b168336b8da57e1c422f8aaba2e5ad37236f2adc/files/oht-ht.jph",
+    "resolvedAt": "2026-12-22T23:37:26Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 3.0",
+    "evidenceUrl": "https://github.com/openpreserve/jpylyzer-test-files/blob/b168336b8da57e1c422f8aaba2e5ad37236f2adc/README.md",
+    "attribution": "jpylyzer contributors, after the 1783 balloon illustration on Wikimedia Commons",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-3.0"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Illustration and printed description of a balloon from the 18th century."]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "imagecodecs",
+        "version": "2026.11.11 with openjpeg 2.5.4",
+        "operation": "jpeg2k_decode",
+        "result": "success"
+      },
+      {
+        "implementation": "OpenJPH",
+        "version": "0.33.0",
+        "operation": "imagecodecs.htj2k_decode",
+        "result": "success",
+        "notes": "See expectations/pictures for the difference from OpenJPEG."
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 2717,
+      "height": 3701,
+      "components": 3,
+      "depth": 8,
+      "transform": "irv97",
+      "container": "JPH",
+      "codestreamOffset": 85
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 532205,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.htj2k",
+      "format.htj2k",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "jpeg2000.jph",
+      "layout.single-file",
+      "oracle.picture"
+    ],
+    "selectionReason": "Read the OpenHTJ2K balloon in a JPH container.",
+    "priority": "medium",
+    "redundancyGroup": "balloon-1783"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is OpenHTJ2K.",
+    "OpenJPH and OpenJPEG disagree at clipped highlights. Check the stored comparison before using these lossy samples."
+  ],
+  "relationships": [
+    {
+      "type": "equivalent-encoding",
+      "caseId": "ordinary/htj2k/oht-ht"
+    }
+  ]
+}

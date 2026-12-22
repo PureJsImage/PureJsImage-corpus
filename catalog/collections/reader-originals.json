@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "reader-originals",
+  "title": "Documents, camera files and high dynamic range images",
+  "description": "Documents, camera files and high dynamic range images.",
+  "intendedUse": "Check image readers against independent observations.",
+  "networkPolicy": "optional",
+  "maximumVendoredBytes": 100000,
+  "caseIds": [],
+  "selectors": [
+    {
+      "domain": "document"
+    },
+    {
+      "formatFamily": "htj2k"
+    },
+    {
+      "formatFamily": "openexr"
+    },
+    {
+      "formatFamily": "dng"
+    }
+  ],
+  "exclusions": []
+}
