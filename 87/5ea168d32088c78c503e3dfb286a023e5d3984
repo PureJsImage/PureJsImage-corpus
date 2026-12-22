@@ -1,0 +1,45 @@
+catalog/sources/usgs-publications.json
+  s_b4481a566c5940::t_69616533fb273c 10-15
+  s_b4481a566c5940::t_0683cf85867ba9 1-9,16-19
+catalog/sources/hdrplusdata.json
+  s_b4481a566c5940::t_69616533fb273c 10-15
+  s_b4481a566c5940::t_2d127222942e3e 1-9,16-19
+catalog/sources/psd-tools.json
+  s_b4481a566c5940::t_69616533fb273c 10-12
+  s_b4481a566c5940::t_bb9661bfe7e149 1-9,13-22
+catalog/sources/joss.json
+  s_b4481a566c5940::t_01c45422d24ef4 1-24
+catalog/sources/verapdf.json
+  s_b4481a566c5940::t_69616533fb273c 10-12
+  s_b4481a566c5940::t_17e846a0f5978d 1-9,13-19
+ASSET-LICENSING.md
+  s_b4481a566c5940::t_2f08ca6f3214ba 35-59
+catalog/sources/imagecodecs-samples.json
+  s_b4481a566c5940::t_1f99649d1644dd 1-24
+catalog/sources/jpylyzer-tests.json
+  s_b4481a566c5940::t_b54f554cd0a6a7 1-24
+catalog/sources/openexr-images.json
+  s_b4481a566c5940::t_806c2372e08937 1-24
+catalog/sources/openjph-streams.json
+  s_b4481a566c5940::t_7a6ae1520ab992 1-25
+licenses/openjph-streams/LICENSE.txt
+  s_b4481a566c5940::t_4517efa11814d5 1-24
+licenses/psd-tools/LICENSE.txt
+  s_b4481a566c5940::t_8fd475f5be503f 1-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "875ea168d32088c78c503e3dfb286a023e5d3984",
+  "prompts": {},
+  "sessions": {
+    "s_b4481a566c5940": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a011-10e6-7992-a36a-a3f27bc3f1f2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
