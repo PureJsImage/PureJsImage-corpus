@@ -1,0 +1,21 @@
+expectations/purejsimage/README.md
+  s_2e5ebeda0985de::t_81f603958b637a 29-34
+expectations/purejsimage/d28c987-pictures.json
+  s_2e5ebeda0985de::t_eeae92151ba330 1-1575
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "67d0d85395660ed4402850578042ba0ff20be2c9",
+  "prompts": {},
+  "sessions": {
+    "s_2e5ebeda0985de": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ec2fec65-575c-471a-862c-495add3d6249",
+        "model": "unknown"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
