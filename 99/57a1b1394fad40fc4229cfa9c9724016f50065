@@ -1,0 +1,24 @@
+oracles/pictures.py
+  s_b4481a566c5940::t_c94c88f6a33cbf 320-321
+  s_b4481a566c5940::t_5f8b38a9b92143 456-457,475
+  s_b4481a566c5940::t_e2934f0fc5c6a9 554-563,572-573
+oracles/pictures.json
+  s_b4481a566c5940::t_c43ad59a839fd0 10,13-14,25
+  s_b4481a566c5940::t_c94c88f6a33cbf 2-9,11-12,15-24,26-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9957a1b1394fad40fc4229cfa9c9724016f50065",
+  "prompts": {},
+  "sessions": {
+    "s_b4481a566c5940": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a011-10e6-7992-a36a-a3f27bc3f1f2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
