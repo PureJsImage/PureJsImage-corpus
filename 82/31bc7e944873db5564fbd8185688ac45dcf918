@@ -1,0 +1,33 @@
+ASSET-LICENSING.md
+  s_2e5ebeda0985de::t_fd9c75e0733d0f 32-34
+catalog/cases/scientific/scientific-fits-hubble-m16-f657n.json
+  s_2e5ebeda0985de::t_35ff383871001a 1-306
+catalog/collections/science-benchmarks.json
+  s_2e5ebeda0985de::t_13365ca6554cd7 13
+catalog/sources/stsci-heritage-m16.json
+  s_2e5ebeda0985de::t_fcd0a6c2733d0f 1-27
+docs/ORACLES.md
+  s_2e5ebeda0985de::t_aeebffd87ddfa2 87-114
+expectations/astronomy/hubble-m16-f657n.json
+  s_2e5ebeda0985de::t_d5257bf10ed5bb 1-103
+oracles/hubble_m16.py
+  s_2e5ebeda0985de::t_c3008d2045bba5 1-122
+oracles/regions.py
+  s_2e5ebeda0985de::t_a133293b2a1afe 570-571,710
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8231bc7e944873db5564fbd8185688ac45dcf918",
+  "prompts": {},
+  "sessions": {
+    "s_2e5ebeda0985de": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ec2fec65-575c-471a-862c-495add3d6249",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
