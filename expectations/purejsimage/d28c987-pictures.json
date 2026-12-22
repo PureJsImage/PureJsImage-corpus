@@ -1,0 +1,1575 @@
+{
+  "schemaVersion": 1,
+  "measuredAt": "2026-12-22T06:11:50.884Z",
+  "library": {
+    "packageName": "purejsimage",
+    "version": "0.28.0",
+    "gitRevision": "d28c987a657d8608424f8c53d47ebe9124083447",
+    "gitDirty": false,
+    "distSha256": "d891c250bffb743aadff76332f8f2386e390736c8a43d7001f30e97f0309ddae"
+  },
+  "summary": {
+    "match": 82,
+    "different": 29,
+    "refused": 2,
+    "unavailable": 0
+  },
+  "results": [
+    {
+      "caseId": "ordinary/ico/rgba-1x1",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/imazen/apng-two-frame",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        },
+        {
+          "frame": 1,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/imazen/gif-1x1",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/imazen/pbm-1x1",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/alpha-nonpremultiplied",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": -0.001
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/alpha-premultiplied",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0.146, 0.012, 0.011, 0.005],
+          "largestCellDifference": 2.18,
+          "largestSampleDifference": 0.992
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/alpha-triangles",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.009, 0, -0.008, 0],
+          "largestCellDifference": 0.219,
+          "largestSampleDifference": -0.438
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/animation-icos4d",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": -0.004,
+          "largestSampleDifference": 0
+        },
+        {
+          "frame": 24,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0.004,
+          "largestSampleDifference": 0
+        },
+        {
+          "frame": 47,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": -0.004,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/animation-newtons-cradle",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0
+        },
+        {
+          "frame": 18,
+          "meanDifference": [0.002, 0.002, 0.002, 0],
+          "largestCellDifference": 0.099,
+          "largestSampleDifference": 0
+        },
+        {
+          "frame": 35,
+          "meanDifference": [0.002, 0.002, 0.002, 0],
+          "largestCellDifference": 0.099,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/animation-spline",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0.001, 0, 0],
+          "largestCellDifference": 0.005,
+          "largestSampleDifference": 0
+        },
+        {
+          "frame": 30,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0.006,
+          "largestSampleDifference": 1
+        },
+        {
+          "frame": 59,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0.006,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/bench-oriented-brg",
+      "verdict": "match",
+      "color": "srgb",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": -0.002,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/bicycles",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/blendmodes",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/cmyk-layers",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [1.875, 0.867, -0.041, 0],
+          "largestCellDifference": 2,
+          "largestSampleDifference": 3
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/delta-palette",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/grayscale-jpeg",
+      "verdict": "match",
+      "color": "srgb",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0.005, 0.005, 0.005],
+          "largestCellDifference": 0.038,
+          "largestSampleDifference": 1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/grayscale-public-university",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/grayscale",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0.002],
+          "largestCellDifference": 0.109,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/lossless-pfm",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/lz77-flower",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/mul-no-extra-channels",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.25, -0.25, -0.25],
+          "largestCellDifference": -1,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/noise",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0.001],
+          "largestCellDifference": 0.004,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/opsin-inverse",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0.002,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/patches-lossless",
+      "verdict": "match",
+      "color": "srgb",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0.001, 0, -0.001, 0],
+          "largestCellDifference": -0.003,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/patches",
+      "verdict": "match",
+      "color": "srgb",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0.241, 0.03, -0.228, 0],
+          "largestCellDifference": 0.498,
+          "largestSampleDifference": 1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/progressive",
+      "verdict": "match",
+      "color": "srgb",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.039, -0.067, -0.077],
+          "largestCellDifference": -0.238,
+          "largestSampleDifference": -1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/spot",
+      "verdict": "refused",
+      "problems": [
+        "UNSUPPORTED_OPERATION: JPEG XL non-alpha extra channels require explicit native channel extraction"
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/sunset-logo",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0.006, 0.006, -0.001, 0],
+          "largestCellDifference": 0.086,
+          "largestSampleDifference": 0.543
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-conformance/upsampling",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0.007,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/cropped",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.411, -0.555, -0.394],
+          "largestCellDifference": -0.85,
+          "largestSampleDifference": -1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/original",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/q85-420-progressive",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.396, -0.54, -0.415],
+          "largestCellDifference": -0.654,
+          "largestSampleDifference": -2
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/q85-420-restart",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.396, -0.54, -0.415],
+          "largestCellDifference": -0.653,
+          "largestSampleDifference": -2
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/q85-420",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.396, -0.54, -0.415],
+          "largestCellDifference": -0.654,
+          "largestSampleDifference": -2
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/q85-422",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.366, -0.563, -0.383],
+          "largestCellDifference": -0.635,
+          "largestSampleDifference": -2
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/q85-440",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.365, -0.563, -0.38],
+          "largestCellDifference": -0.643,
+          "largestSampleDifference": -2
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/q85-444-1x2",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.453, -0.497, -0.49],
+          "largestCellDifference": -0.677,
+          "largestSampleDifference": -1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/q85-444",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.453, -0.497, -0.49],
+          "largestCellDifference": -0.677,
+          "largestSampleDifference": -1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/q85-asymmetric",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.366, -0.563, -0.38],
+          "largestCellDifference": -0.636,
+          "largestSampleDifference": -2
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/q85-gray",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": -0.002,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/q85-luma-subsampled",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.415, -0.458, -0.46],
+          "largestCellDifference": -0.649,
+          "largestSampleDifference": -1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/q85-rgb-blue-subsampled",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, -0.007],
+          "largestCellDifference": 0.529,
+          "largestSampleDifference": 26
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/q85-rgb",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": -0.002,
+          "largestSampleDifference": 1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/small-420-mixed-scans",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.402, -0.546, -0.378],
+          "largestCellDifference": -0.618,
+          "largestSampleDifference": -1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/small-420-separate-scans",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.402, -0.546, -0.378],
+          "largestCellDifference": -0.618,
+          "largestSampleDifference": -1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/small-444-mixed-scans",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.47, -0.494, -0.48],
+          "largestCellDifference": -0.652,
+          "largestSampleDifference": -1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/small-444-separate-scans",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.47, -0.494, -0.48],
+          "largestCellDifference": -0.652,
+          "largestSampleDifference": -1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/small-cmyk",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0.323, 0.382, 0.219],
+          "largestCellDifference": 0.513,
+          "largestSampleDifference": 2
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/jxl-flower/small-original",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/libavif/irot-alpha",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/libheif/example-heic",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/libjpeg-turbo/testorig",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.405, -0.559, -0.399],
+          "largestCellDifference": -0.835,
+          "largestSampleDifference": -1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/libjxl/jpeg-reconstruction-1x1",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/libwebp/lossless1",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/link-u/hato-12-bit",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0.008,
+          "largestSampleDifference": 0.502
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/animated-gif-cc0",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        },
+        {
+          "frame": 35,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        },
+        {
+          "frame": 69,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/bmpsuite-pal1",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/bmpsuite-pal4-rle",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/bmpsuite-pal4",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/bmpsuite-pal8-os2",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/bmpsuite-pal8-padding-125",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/bmpsuite-pal8-rle",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/bmpsuite-pal8-top-down",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/bmpsuite-pal8-v5",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/bmpsuite-pal8",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/bmpsuite-rgb16-555",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0.399, 0.397, 0.398],
+          "largestCellDifference": 1,
+          "largestSampleDifference": 1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/bmpsuite-rgb16-565",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0.399, 0.381, 0.398],
+          "largestCellDifference": 1,
+          "largestSampleDifference": 1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/bmpsuite-rgb24",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/bmpsuite-rgb32-bitfields",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/bmpsuite-rgba32-v5",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/earthrise-2400x2400",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.08, -0.111, -0.086],
+          "largestCellDifference": -0.53,
+          "largestSampleDifference": -1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/exif-orientation-6",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.478, -0.542, -0.408],
+          "largestCellDifference": -0.652,
+          "largestSampleDifference": -1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/iphone12-classic-car-4032x3024-heic",
+      "verdict": "match",
+      "color": "srgb",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.002, -0.001, -0.014, 0],
+          "largestCellDifference": -0.214,
+          "largestSampleDifference": -1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/iphone12-greyhounds-4032x3024-heic",
+      "verdict": "match",
+      "color": "srgb",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0.003, -0.003, -0.025, 0],
+          "largestCellDifference": -0.157,
+          "largestSampleDifference": -1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/iphone12-old-safe-wall-4032x3024-heic",
+      "verdict": "match",
+      "color": "srgb",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, -0.005, -0.028, 0],
+          "largestCellDifference": -0.056,
+          "largestSampleDifference": 1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/libtiff-deflate-extra-strip-data",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/libtiff-lzw-single-strip",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/libtiff-minisblack-1c-8b",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/libtiff-miniswhite-1c-1b",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/libtiff-packbits-gray-alpha",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0.002, 0.002, 0.002, 0],
+          "largestCellDifference": 0.047,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/libtiff-palette-1c-8b",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.5, -0.46, -0.525],
+          "largestCellDifference": -0.692,
+          "largestSampleDifference": -0.969
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/libtiff-rgb-3c-8b",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/libultrahdr-apple-gainmap-new",
+      "verdict": "different",
+      "color": "srgb",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.332, -0.459, -0.388],
+          "largestCellDifference": -1.375,
+          "largestSampleDifference": -2
+        }
+      ],
+      "problems": ["frames is 2, reference has 1"]
+    },
+    {
+      "caseId": "ordinary/migrated/libultrahdr-minnie-rgb",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.359, -0.535, -0.418],
+          "largestCellDifference": -0.721,
+          "largestSampleDifference": -1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/libultrahdr-minnie-yuv-icc",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.361, -0.536, -0.418],
+          "largestCellDifference": -0.721,
+          "largestSampleDifference": -1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/old-faithful-6000x4000",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.48, -0.506, -0.475],
+          "largestCellDifference": -0.709,
+          "largestSampleDifference": -1
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/pngsuite-gray-16",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/pngsuite-palette-8",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [25.887, 25.887, 22.75],
+          "largestCellDifference": 72,
+          "largestSampleDifference": 73,
+          "everySampleEqual": false
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/portrait-2400x3000",
+      "verdict": "different",
+      "color": "srgb",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.33, -0.343, -0.464],
+          "largestCellDifference": -0.746,
+          "largestSampleDifference": 3
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/tundra-4000x3000",
+      "verdict": "different",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.466, -0.557, -0.326],
+          "largestCellDifference": -0.67,
+          "largestSampleDifference": 2
+        }
+      ],
+      "problems": ["frames is 2, reference has 1"]
+    },
+    {
+      "caseId": "ordinary/migrated/webp-fbi-portrait-1600x2000",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/webp-gallery-cherry-1024x772",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/webp-gallery-fire-1024x752",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/webp-lossless-rose-400x301",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/webp-lossless-tux-386x395",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/webp-lossy-alpha-800x600",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/wpt-webcodecs-mozjpeg-rgb",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/migrated/wpt-webcodecs-mozjpeg-yuv420",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.01, -0.018, -0.019],
+          "largestCellDifference": -0.167,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/netpbm/pam-rgba",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/netpbm/pbm-ascii",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/netpbm/pgm-binary",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/netpbm/ppm-binary",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/openjpeg/file1-jp2",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/pfm/rgb-big-endian",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/pfm/rgb-little-endian",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/png/mac-screen-profile",
+      "verdict": "refused",
+      "problems": ["INVALID_INPUT: PNG cHRM contains an invalid chromaticity"]
+    },
+    {
+      "caseId": "ordinary/qoi/rgba-2x2",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/radiance/rgbe-2x2",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0.004, 0.004, 0.004],
+          "largestCellDifference": 0.004,
+          "largestSampleDifference": 0.004
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/tga/rgb-2x2",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0, 0, 0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/tiff/gray-2x2",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    },
+    {
+      "caseId": "ordinary/ultrahdr/parking-lot",
+      "verdict": "different",
+      "color": "srgb",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.521, -0.449, -0.483],
+          "largestCellDifference": -1,
+          "largestSampleDifference": -2
+        }
+      ],
+      "problems": ["frames is 2, reference has 1"]
+    },
+    {
+      "caseId": "ordinary/ultrahdr/pond",
+      "verdict": "different",
+      "color": "srgb",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [-0.366, -0.527, -0.444],
+          "largestCellDifference": -0.671,
+          "largestSampleDifference": -3
+        }
+      ],
+      "problems": ["frames is 2, reference has 1"]
+    },
+    {
+      "caseId": "ordinary/wikimedia/ccitt-g4-squares",
+      "verdict": "match",
+      "color": "stored",
+      "frames": [
+        {
+          "frame": 0,
+          "meanDifference": [0],
+          "largestCellDifference": 0,
+          "largestSampleDifference": 0,
+          "everySampleEqual": true
+        }
+      ]
+    }
+  ]
+}
