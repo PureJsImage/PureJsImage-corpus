@@ -1,0 +1,31 @@
+README.md
+  s_2e5ebeda0985de::t_f42eee3c27754e 21,233,380
+generated/NOTICE.md
+  s_2e5ebeda0985de::t_f3fccc0046a0c9 2199-2210
+generated/cases.jsonl
+  s_2e5ebeda0985de::t_47e8c780dc5922 452
+generated/catalog.json
+  s_2e5ebeda0985de::t_c16e035aa57ecc 2845-2871,109567-109914,174179
+generated/coverage.json
+  s_2e5ebeda0985de::t_2c48fb3ed8c48c 3,6,15-16,19-20,24,26,41,55,60,104,280,430,436,441,446,456,461,469,486,493,501,507,511,515,546
+generated/coverage.md
+  s_2e5ebeda0985de::t_a0e40ec513b4c0 3,10,27,35,82,261,414,423,431,439,452,460,471,491,501,515,532,539,546,580
+generated/preservation.json
+  s_2e5ebeda0985de::t_f0d14f3f84d5fa 5,7-8,11-12,36-37,12391-12403
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "083ef51756e9839c0c2d1ef400ea00c16ef3136a",
+  "prompts": {},
+  "sessions": {
+    "s_2e5ebeda0985de": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ec2fec65-575c-471a-862c-495add3d6249",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
