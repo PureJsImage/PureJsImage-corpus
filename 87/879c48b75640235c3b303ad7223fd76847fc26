@@ -1,0 +1,35 @@
+ASSET-LICENSING.md
+  s_2e5ebeda0985de::t_a5857c4d791ace 21-31
+README.template.md
+  s_2e5ebeda0985de::t_f30dc71a6ddc2f 105-107
+docs/ORACLES.md
+  s_2e5ebeda0985de::t_86085665cd4755 17-86
+package.json
+  s_2e5ebeda0985de::t_8d17fcdef4d77e 18
+schemas/picture.schema.json
+  s_2e5ebeda0985de::t_ec6f976dbc5e9c 1-157
+src/purejsimage/check-pictures.ts
+  s_2e5ebeda0985de::t_cc448b6dcee92d 1-203
+src/purejsimage/pictures.ts
+  s_2e5ebeda0985de::t_ddebf190d618d9 1-263
+src/validation/schema.ts
+  s_2e5ebeda0985de::t_572c9cf347560e 11,45-52,58
+test/pictures.test.ts
+  s_2e5ebeda0985de::t_abf2f6acd18015 1-106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "87879c48b75640235c3b303ad7223fd76847fc26",
+  "prompts": {},
+  "sessions": {
+    "s_2e5ebeda0985de": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ec2fec65-575c-471a-862c-495add3d6249",
+        "model": "unknown"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
