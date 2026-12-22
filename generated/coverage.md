@@ -1,6 +1,6 @@
 # Corpus coverage
 
-Total cases: 800
+Total cases: 949
 
 ## discipline
 
@@ -8,7 +8,7 @@ Total cases: 800
 | --- | ---: |
 | arrays | 57 |
 | astronomy | 33 |
-| cameras | 7 |
+| cameras | 24 |
 | chemistry | 7 |
 | diffraction | 39 |
 | earth | 14 |
@@ -25,7 +25,7 @@ Total cases: 800
 | Value | Cases |
 | --- | ---: |
 | regions | 668 |
-| structural | 132 |
+| structural | 281 |
 
 ## numericalEvidence
 
@@ -239,6 +239,7 @@ Total cases: 800
 | digital-surf | 12 |
 | dm3 | 27 |
 | dm4 | 30 |
+| dng | 17 |
 | dsn6 | 2 |
 | dted | 2 |
 | dv | 2 |
@@ -281,6 +282,7 @@ Total cases: 800
 | heic | 4 |
 | hfa | 5 |
 | hspy | 9 |
+| htj2k | 14 |
 | ico | 1 |
 | igor-binary-wave | 5 |
 | image-world-file | 3 |
@@ -289,10 +291,11 @@ Total cases: 800
 | iris | 1 |
 | isg | 1 |
 | isis3 | 2 |
+| jbig2 | 8 |
 | jdem | 1 |
 | jobin-yvon | 9 |
 | jp2 | 1 |
-| jpeg | 31 |
+| jpeg | 94 |
 | jpeg-xl | 26 |
 | jpk | 2 |
 | kcd | 1 |
@@ -349,12 +352,14 @@ Total cases: 800
 | opd | 2 |
 | opdx | 2 |
 | opendx | 1 |
+| openexr | 16 |
 | pam | 1 |
 | panta-rhei | 2 |
 | par-rec | 2 |
 | pbm | 2 |
 | pcidsk | 3 |
 | pcraster | 1 |
+| pdf | 13 |
 | pds3 | 2 |
 | pds4 | 1 |
 | pfm | 2 |
@@ -364,6 +369,7 @@ Total cases: 800
 | plux | 1 |
 | png | 8 |
 | ppm | 1 |
+| psd | 18 |
 | ptu | 2 |
 | qoi | 8 |
 | radiance-hdr | 1 |
@@ -411,7 +417,7 @@ Total cases: 800
 | Value | Cases |
 | --- | ---: |
 | stac-offset-applied | 1 |
-| unspecified | 799 |
+| unspecified | 948 |
 
 ## layoutType
 
@@ -420,7 +426,7 @@ Total cases: 800
 | archive | 2 |
 | companion-set | 94 |
 | directory-tree | 22 |
-| single-file | 682 |
+| single-file | 831 |
 
 ## classification
 
@@ -428,28 +434,28 @@ Total cases: 800
 | --- | ---: |
 | invalid | 14 |
 | nonconformant | 1 |
-| valid | 785 |
+| valid | 934 |
 
 ## certification
 
 | Value | Cases |
 | --- | ---: |
 | generator-reviewed | 15 |
-| multi-oracle | 87 |
-| single-oracle | 675 |
+| multi-oracle | 101 |
+| single-oracle | 810 |
 | upstream-conformance-vector | 23 |
 
 ## bitDepth
 
 | Value | Cases |
 | --- | ---: |
-| 1 | 6 |
-| 8 | 117 |
+| 1 | 15 |
+| 8 | 203 |
 | 9 | 1 |
 | 10 | 1 |
-| 12 | 4 |
-| 16 | 40 |
-| 32 | 13 |
+| 12 | 7 |
+| 16 | 60 |
+| 32 | 15 |
 | text | 1 |
 | unknown | 13 |
 
@@ -457,20 +463,24 @@ Total cases: 800
 
 | Value | Cases |
 | --- | ---: |
-| float | 16 |
+| float | 34 |
 | signed | 29 |
 | unknown | 13 |
-| unsigned | 143 |
+| unsigned | 253 |
 
 ## colorModel
 
 | Value | Cases |
 | --- | ---: |
-| bilevel | 6 |
-| cmyk | 2 |
-| gray | 44 |
-| multiband | 17 |
-| rgb | 78 |
+| bilevel | 15 |
+| cfa | 17 |
+| cmyk | 3 |
+| duotone | 1 |
+| gray | 47 |
+| indexed | 1 |
+| lab | 1 |
+| multiband | 19 |
+| rgb | 163 |
 | rgba | 29 |
 | rgbe | 1 |
 | unknown | 13 |
@@ -480,19 +490,27 @@ Total cases: 800
 | Value | Cases |
 | --- | ---: |
 | av1 | 2 |
+| b44 | 1 |
+| ccitt | 4 |
 | ccitt-2dh | 1 |
 | ccitt-g4 | 1 |
 | deflate | 18 |
 | gzip | 8 |
-| jpeg | 31 |
+| htj2k | 14 |
+| jbig2 | 10 |
+| jpeg | 99 |
+| jpeg-lossless | 11 |
 | jpeg-xl | 26 |
-| jpeg2000 | 1 |
+| jpeg2000 | 6 |
 | lzw | 1 |
-| none | 87 |
+| none | 101 |
+| piz | 6 |
+| pxr24 | 2 |
 | qoi | 8 |
-| rle | 1 |
+| rle | 11 |
 | unknown | 51 |
-| zip | 2 |
+| zip | 7 |
+| zips | 2 |
 
 ## endianness
 
@@ -506,13 +524,13 @@ Total cases: 800
 | Value | Cases |
 | --- | ---: |
 | multiple | 8 |
-| single | 167 |
+| single | 244 |
 
 ## dimensionalityAndAxes
 
 | Value | Cases |
 | --- | ---: |
-| xy | 205 |
+| xy | 341 |
 | xyz | 36 |
 
 ## tiling
@@ -529,21 +547,21 @@ Total cases: 800
 
 | Value | Cases |
 | --- | ---: |
-| no | 706 |
+| no | 855 |
 | yes | 94 |
 
 ## directoryTrees
 
 | Value | Cases |
 | --- | ---: |
-| no | 778 |
+| no | 927 |
 | yes | 22 |
 
 ## httpRange
 
 | Value | Cases |
 | --- | ---: |
-| no | 800 |
+| no | 949 |
 
 ## pureJsImageRegistration
 

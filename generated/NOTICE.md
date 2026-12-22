@@ -1956,6 +1956,129 @@ Cases:
 - ordinary/migrated/wpt-webcodecs-mozjpeg-rgb
 - ordinary/migrated/wpt-webcodecs-mozjpeg-yuv420
 
+## BSD-2-Clause
+
+Evidence: https://github.com/aous72/jp2k_test_codestreams/blob/1ccd349d12dced98eafabe641e5dac8c42a7c909/LICENSE
+
+Attribution:
+
+- Aous Naman
+
+Cases:
+
+- ordinary/htj2k/irv97-x0
+- ordinary/htj2k/irv97-x1
+- ordinary/htj2k/rev53-x0
+- ordinary/htj2k/rev53-x1
+
+## BSD-3-Clause
+
+Evidence: https://github.com/AcademySoftwareFoundation/openexr-images/blob/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/LICENSE
+
+Attribution:
+
+- OpenEXR contributors and Industrial Light & Magic
+
+Cases:
+
+- scientific/openexr/allhalfvalues
+- scientific/openexr/blobbies
+- scientific/openexr/brightringsnaninf
+- scientific/openexr/colorcodedlevels
+- scientific/openexr/flowers
+- scientific/openexr/fog
+- scientific/openexr/kapaa
+- scientific/openexr/leaves
+- scientific/openexr/orientationcube
+- scientific/openexr/t09
+- scientific/openexr/t13
+- scientific/openexr/t15
+- scientific/openexr/trunks
+- scientific/openexr/widecolorgamut
+- scientific/openexr/widefloatrange
+- scientific/openexr/xyz-yc
+
+## CC BY 3.0
+
+Evidence: https://github.com/openpreserve/jpylyzer-test-files/blob/b168336b8da57e1c422f8aaba2e5ad37236f2adc/README.md
+
+Attribution:
+
+- jpylyzer contributors, after the 1783 balloon illustration on Wikimedia Commons
+
+Cases:
+
+- ordinary/htj2k/grok-ht
+- ordinary/htj2k/oht-ht
+- ordinary/htj2k/oht-ht-boxed
+- ordinary/htj2k/ojph-ht
+
+## CC BY 4.0
+
+Evidence: https://github.com/cgohlke/imagecodecs-samples/blob/364ac00fd6bb74eae8bfea13f8918c47cf3fa19a/LICENSE
+
+Attribution:
+
+- Christoph Gohlke, imagecodecs samples
+
+Cases:
+
+- ordinary/htj2k/gray-u1
+- ordinary/htj2k/gray-u2
+- ordinary/htj2k/rgb-alpha-u1
+- ordinary/htj2k/rgb-alpha-u2
+- ordinary/htj2k/rgb-u1
+- ordinary/htj2k/rgb-u2
+
+## CC BY 4.0
+
+Evidence: https://github.com/veraPDF/veraPDF-corpus/blob/377728596647e40edf16003d68d620773ce96ec5/README.md
+
+Attribution:
+
+- veraPDF project
+
+Cases:
+
+- document/pdf/vera-a
+- document/pdf/vera-b
+
+## CC BY 4.0
+
+Evidence: https://joss.theoj.org/papers/10.21105/joss.06775
+
+Attribution:
+
+- Frédéric Dux
+
+Cases:
+
+- document/pdf/joss-06775
+
+## CC BY 4.0
+
+Evidence: https://joss.theoj.org/papers/10.21105/joss.08200
+
+Attribution:
+
+- Ava Polzin
+
+Cases:
+
+- document/pdf/joss-08200
+
+## CC BY 4.0
+
+Evidence: https://joss.theoj.org/papers/10.21105/joss.09534
+
+Attribution:
+
+- Christopher Añorve
+
+Cases:
+
+- document/pdf/joss-09534
+
 ## CC BY 4.0 for the primary image. Separate table rights unconfirmed.
 
 Evidence: https://esahubble.org/copyright/
@@ -1967,6 +2090,34 @@ Attribution:
 Cases:
 
 - scientific/fits/eagle-f656n
+
+## CC BY-SA 4.0
+
+Evidence: https://hdrplusdata.org/dataset.html
+
+Attribution:
+
+- Samuel W. Hasinoff, Dillon Sharlet, Ryan Geiss, Andrew Adams, Jonathan T. Barron, Florian Kainz, Jiawen Chen and Marc Levoy, HDR+ Burst Photography Dataset
+
+Cases:
+
+- scientific/dng/dusk-input
+- scientific/dng/dusk-merged
+- scientific/dng/fire-input
+- scientific/dng/fire-merged
+- scientific/dng/flowers-input
+- scientific/dng/flowers-merged
+- scientific/dng/rapids-merged
+- scientific/dng/ripples-input
+- scientific/dng/ripples-merged
+- scientific/dng/rocks-input
+- scientific/dng/rocks-merged
+- scientific/dng/shore-input
+- scientific/dng/shore-merged
+- scientific/dng/trees-input
+- scientific/dng/trees-merged
+- scientific/dng/waterfall-input
+- scientific/dng/waterfall-merged
 
 ## CC0 1.0 Universal
 
@@ -2598,6 +2749,35 @@ Cases:
 
 ## MIT
 
+Evidence: https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/docs/contributing.rst
+
+Attribution:
+
+- psd-tools contributors, © 2019 Kota Yamaguchi
+
+Cases:
+
+- document/psd/100x20-1bit-bitmap-rle
+- document/psd/32bit5x5
+- document/psd/4x4-16bit-cmyk
+- document/psd/4x4-16bit-grayscale
+- document/psd/4x4-16bit-lab
+- document/psd/4x4-32bit-rgb
+- document/psd/4x4-8bit-duotone
+- document/psd/4x4-8bit-index-color
+- document/psd/adjustment-fillers
+- document/psd/adjustment-nested-composition-1
+- document/psd/blend-and-clipping
+- document/psd/clipping-mask
+- document/psd/gradient-styles
+- document/psd/group
+- document/psd/hidden-groups
+- document/psd/layer-name-emoji
+- document/psd/mask-density-layervectormask
+- document/psd/transparentbg-gimp
+
+## MIT
+
 Evidence: https://github.com/recurser/exif-orientation-examples/blob/master/Landscape_6.jpg
 
 Attribution:
@@ -2647,6 +2827,794 @@ Cases:
 
 ## Public domain
 
+Evidence: https://commons.wikimedia.org/wiki/File:Alyscamps_van_gogh.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g125-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Amandelbloesem.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g008-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Bedroom_of_Van_Gogh_in_Arles.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g036-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Blossoming_Almond_Branch_in_a_Glass_with_a_Book_-_My_Dream.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g039-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Blossoming_Chestnut_Branches.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g040-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Boulevard_de_Clichy_-_s0094V1962_-_Van_Gogh_Museum.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g046-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Bouquet_of_Flowers_in_a_Vase.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g047-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Bridge_in_the_rain_-_KONB11-S0114V-A4-RGB300-080805.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g054-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Chiesa_Vincent_van_Gogh.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g067-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Coin_de_jardin_avec_papillons_(Garden_Corner_with_Butterflies)_by_Vincent_Van_Goghs.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g186-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Crab_on_its_Back_-_My_Dream.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g092-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Cypresses_(Van_Gogh).jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g094-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Descriptive_notes_on_Papuan_plants_(IA_DescriptivenoteIIMuel).pdf
+
+Attribution:
+
+- Ferdinand von Mueller, Internet Archive
+
+Cases:
+
+- document/jbig2/papuan-ii-p2
+- document/jbig2/papuan-ii-p74
+- document/jbig2/papuan-ii-p77
+- document/pdf/papuan-ii
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Descriptive_notes_on_Papuan_plants_(IA_DescriptivenoteIMuel).pdf
+
+Attribution:
+
+- Ferdinand von Mueller, Internet Archive
+
+Cases:
+
+- document/jbig2/papuan-i-p130
+- document/jbig2/papuan-i-p22
+- document/jbig2/papuan-i-p4
+- document/jbig2/papuan-i-p45
+- document/jbig2/papuan-i-p7
+- document/pdf/papuan-i
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Farmhouse_in_Provence.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g129-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Fishing_in_the_Spring,_Pont_de_Clichy_1887_Vincent_van_Gogh.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g142-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Gogh4.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g058-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:L%27%C3%A9glise_d%27Auvers-sur-Oise.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g067-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Les_vaches_Van_Gogh.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g090-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Les_vaches,_d%27apr%C3%A8s_Jacob_Jordaens_et_Van_Ryssel.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g090-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:The_Bedroom_1889_Vincent_van_Gogh.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g035-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Boulvard_de_Chlichy.jpeg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g046-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Der_Garten_von_Daubigny2.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g100-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Die_Br%C3%BCcke_im_Regen_(nach_Hiroshige).jpeg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g054-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Rasenst%C3%BCck_mit_Schmetterlingen.jpeg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g186-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Seineufer_im_Fr%C3%BChling_an_der_Pont_de_Clichy.jpeg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g023-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Still_Life_with_Absinthe.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g059-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Stillleben_mit_Apfelkorb2.jpeg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g025-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Vase_mit_Chrysanthemen_und_Feldblumen.jpeg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g047-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_gogh_alyscamps_other.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g126-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_Gogh_Green_Corn.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g191-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van-gogh_church.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g067-06
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:VanGogh_Bedroom_Arles.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g036-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:VanGogh_Room.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g036-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:VanGogh-starry_night.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g000-17
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_A_crab_on_its_back_-_Google_Art_Project.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g092-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Almond_Blossom_-_VGM_F671.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g008-03
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Banks_of_the_Seine_with_the_Pont_de_Clichy_in_the_Spring_(1887).jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g023-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Basket_of_apples_-_Google_Art_Project.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g025-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Blossoming_Almond_Branch_in_a_Glass_with_a_Book.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g039-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Branches_de_marronnier_en_fleur_-_53_-_Foundation_E.G._B%C3%BChrle_Collection.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g040-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Branches_of_an_Almond_Tree_in_Blossom_(F671).jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g008-05
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Bridges_across_the_Seine_at_Asnieres.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g056-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Cafe_Table_with_Absinth.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g059-03
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project_adjusted.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g034-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Farmhouse_in_Provence.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g129-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Fisherman_and_boats_from_the_Pont_de_Clichy.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g142-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Green_Field_-_Google_Art_Project.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g191-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Green_Wheat_Field_with_Cypress.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g191-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Les_Ponts_d%27Asni%C3%A8res_-_50_-_Foundation_E.G._B%C3%BChrle_Collection.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g056-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Orchard_in_Blossom_(Apricot_Trees)_-_NG_2217_-_National_Galleries_of_Scotland.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g152-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0022.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g038-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_Cypresses.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g094-03
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_Starry_Night.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g000-20
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh,_LES_ALYSCAMPS_(LA_CHUTE_DES_FEUILLES)_2.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g126-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh,_LES_ALYSCAMPS_(LA_CHUTE_DES_FEUILLES).jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g125-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_(Yorck).jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g058-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_012.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g152-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_021.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g100-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_034.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g067-07
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_074.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g038-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_134.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g129-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_135.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g035-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_137.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g034-11
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vista_Ponte2_Vincent_van_Gogh.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g056-03
+
+## Public domain
+
 Evidence: https://developers.google.com/speed/webp/gallery2
 
 Attribution:
@@ -2658,6 +3626,28 @@ Cases:
 
 - ordinary/migrated/webp-lossless-rose-400x301
 - ordinary/migrated/webp-lossless-tux-386x395
+
+## Public domain
+
+Evidence: https://pubs.usgs.gov/documentation/faq
+
+Attribution:
+
+- Albert Williams Jr.
+- Charles D. Walcott
+- Charles H. Thorman, Harald Drewes, Michael Lane
+- David W. Houseknecht, Katherine J. Whidden, Christopher D. Connors, Richard O. Lease, Christopher J. Schenk, Tracey J. Mercier, William A. Rouse, Palma J. Botterell, Rebecca A. Smith, Margaret M. Sanders, William H. Craddock, Christina A. DeVera, Christopher P. Garrity, Marc L. Buursink, C. Özgen Karacan, Samuel J. Heller, Thomas E. Moore, Julie A. Dumoulin, Marilyn E. Tennyson, Katherine L. French, Cheryl A. Woodall, Ronald M. Drake II, Kristen R. Marra, Thomas M. Finn, Scott A. Kinney, Chilisa M. Shorten
+- George Curtis Martin, Frank James Katz
+- Whitman Cross, Samuel Franklin Emmons
+
+Cases:
+
+- document/pdf/usgs-b1
+- document/pdf/usgs-b10
+- document/pdf/usgs-b1500
+- document/pdf/usgs-b2
+- document/pdf/usgs-b500
+- document/pdf/usgs-fs20203001
 
 ## Public domain generated image file
 
