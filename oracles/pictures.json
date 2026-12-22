@@ -1,4 +1,36 @@
 {
+  "ordinary/htj2k/gray-u1": {
+    "exact": true,
+    "bitDepth": 8
+  },
+  "ordinary/htj2k/gray-u2": {
+    "exact": true,
+    "bitDepth": 12
+  },
+  "ordinary/htj2k/rev53-x0": {
+    "exact": true,
+    "bitDepth": 8
+  },
+  "ordinary/htj2k/rev53-x1": {
+    "exact": true,
+    "bitDepth": 8
+  },
+  "ordinary/htj2k/rgb-alpha-u1": {
+    "exact": true,
+    "bitDepth": 8
+  },
+  "ordinary/htj2k/rgb-alpha-u2": {
+    "exact": true,
+    "bitDepth": 12
+  },
+  "ordinary/htj2k/rgb-u1": {
+    "exact": true,
+    "bitDepth": 8
+  },
+  "ordinary/htj2k/rgb-u2": {
+    "exact": true,
+    "bitDepth": 12
+  },
   "ordinary/imazen/apng-two-frame": {
     "animated": true
   },

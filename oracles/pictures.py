@@ -317,6 +317,8 @@ FFMPEG = ("FFmpeg", lambda: tool_version("ffmpeg").split()[2])
 MAGICK = ("ImageMagick", lambda: tool_version("magick").split()[2])
 PILLOW = "Pillow"
 READERS = {
+    "htj2k": (("imagecodecs", lambda: library_version("jpeg2k_decode"), codec("jpeg2k_decode")),
+              ("OpenJPH", lambda: imagecodecs.htj2k_version(), codec("htj2k_decode"))),
     "jpeg": ((PILLOW, None, pillow), (*FFMPEG, ffmpeg)),
     "png": ((PILLOW, None, pillow), ("libpng", lambda: library_version("png_decode"), codec("png_decode"))),
     "apng": ((PILLOW, None, pillow), (*FFMPEG, ffmpeg_rgb)),
@@ -451,6 +453,8 @@ def measure(case, folder):
     if hashlib.sha256(path.read_bytes()).hexdigest() != asset["sha256"]:
         raise ValueError(f"{case['id']}: input bytes do not match the catalog")
     first, second, *others = [*READERS["apng" if extra.get("animated") else family], None][:3]
+    if family == "jpeg" and "motif.reproduction" in case["format"]["features"]:
+        second = ("imagecodecs", lambda: library_version("jpeg8_decode"), codec("jpeg8_decode"))
     if "reference" in extra:
         second = first
         first = ("reference picture from the publisher", lambda: extra["revision"], reference_file(extra["reference"]))
@@ -468,7 +472,7 @@ def measure(case, folder):
     version = version() if version else pillow_version(family)
     orientation = extra.get("orientation", got.get("orientation", 1))
     turned = TURN[1 if extra.get("alreadyTurned") else orientation]
-    exact = extra.get("exact", family not in ("jpeg", "heic", "avif", "jpeg-xl", "jp2", "webp"))
+    exact = extra.get("exact", family not in ("jpeg", "heic", "avif", "jpeg-xl", "jp2", "htj2k", "webp"))
     sample = got["frames"][0].dtype
     bits = extra.get("bitDepth") or got.get("bits") or (32 if sample.kind == "f" else 8 * sample.itemsize)
     frames = {index: opaque(turned(frame), bits) for index, frame in got["frames"].items()}
@@ -547,6 +551,16 @@ def cross_check(record, frames, label, number, again, path, family, extra, turne
         data = opaque(data, bits)
         if data.shape[:2] != frame.shape[:2]:
             return dict(result, result="different size", reason=f"{data.shape[1]}x{data.shape[0]}")
+        if family == "htj2k" and data.shape == frame.shape:
+            # A few clipped highlights can disappear in an 8 by 8 grid.
+            limit = record["renderings"][0]["tolerance"]["sample"]
+            scale = scale_of(frame, bits)
+            count = 0
+            for y in range(0, frame.shape[0], 64):
+                delta = frame[y:y + 64].astype(np.int32) - data[y:y + 64]
+                count += np.count_nonzero(np.abs(delta) * scale > limit)
+            if count:
+                result["reason"] = f"{count} component samples exceed the tolerance of {limit} levels."
         left, right = summary(frame, scale_of(frame, bits), False), summary(data, scale_of(data, bits), False)
         c = max(left["channels"], right["channels"])
         wide = lambda s, key: np.array(s[key] if s["channels"] == c else expand(s[key], s["channels"], c), float)
@@ -555,7 +569,8 @@ def cross_check(record, frames, label, number, again, path, family, extra, turne
             means = rounded(wide(right, "mean") - wide(left, "mean"))
     limit = record["renderings"][0]["tolerance"]
     small = worst <= limit["cell"] + 1e-6 and max(abs(v) for v in means) <= limit["mean"] + 1e-6
-    result.update(result="agrees" if small else "differs", meanDifference=means, largestCellDifference=round(worst, 4))
+    result.update(result="agrees" if small and "reason" not in result else "differs",
+                  meanDifference=means, largestCellDifference=round(worst, 4))
     if not other.get("partial"):
         result["frames"] = other["count"]
         if other["count"] != record["frames"]:
