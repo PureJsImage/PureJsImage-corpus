@@ -1,0 +1,469 @@
+catalog/cases/ordinary/ordinary-ico-rgba-1x1.json
+  s_2e5ebeda0985de::t_6bfff08d5ba174 4,21,66-84,93-96,115,121-124
+catalog/cases/ordinary/ordinary-imazen-apng-two-frame.json
+  s_2e5ebeda0985de::t_57f12602bbf8fe 4,17-19,21,67-85,94-97,112-114,116,123-124
+catalog/cases/ordinary/ordinary-imazen-gif-1x1.json
+  s_2e5ebeda0985de::t_b8b9e0fe08c210 4,17-19,21,67-85,94-97,112-114,116,123-124
+catalog/cases/ordinary/ordinary-imazen-pbm-1x1.json
+  s_2e5ebeda0985de::t_347d766b495d7a 4,17-19,21,67-85,94-97,112-114,116,123-124
+catalog/cases/ordinary/ordinary-jxl-conformance-alpha-nonpremultiplied.json
+  s_2e5ebeda0985de::t_a08c2e67f1cc8d 4,17-19,89-105,114-117,132-134,142-144
+catalog/cases/ordinary/ordinary-jxl-conformance-alpha-premultiplied.json
+  s_2e5ebeda0985de::t_e4dc799f1d88f7 4,17-19,89-105,114-117,132-134,142-144
+catalog/cases/ordinary/ordinary-jxl-conformance-alpha-triangles.json
+  s_2e5ebeda0985de::t_ac77176210954a 4,17-19,89-105,114-117,132-134,142-144
+catalog/cases/ordinary/ordinary-jxl-conformance-animation-icos4d.json
+  s_2e5ebeda0985de::t_a3e30c3a93ac4e 4,17-19,89-105,114-117,132-134,142-144
+catalog/cases/ordinary/ordinary-jxl-conformance-animation-newtons-cradle.json
+  s_2e5ebeda0985de::t_36e605b41c8e09 4,17-19,89-105,114-117,132-134,142-144
+catalog/cases/ordinary/ordinary-jxl-conformance-animation-spline.json
+  s_2e5ebeda0985de::t_bcc123b2d90ccb 4,17-19,89-105,114-117,132-134,142-144
+catalog/cases/ordinary/ordinary-jxl-conformance-bench-oriented-brg.json
+  s_2e5ebeda0985de::t_2838d22ef36301 4,14,18-20,90-106,115-118,130,134-136,144-146
+catalog/cases/ordinary/ordinary-jxl-conformance-bicycles.json
+  s_2e5ebeda0985de::t_30d5bc661f1227 4,17-19,89-105,114-117,132-134,142
+catalog/cases/ordinary/ordinary-jxl-conformance-blendmodes.json
+  s_2e5ebeda0985de::t_141e04e5aed8ae 4,17-19,89-98,107-110,125-127,135-137
+catalog/cases/ordinary/ordinary-jxl-conformance-cmyk-layers.json
+  s_2e5ebeda0985de::t_a2e9c26eb18d81 4,17-19,89-98,107-110,125-127,135-137
+catalog/cases/ordinary/ordinary-jxl-conformance-delta-palette.json
+  s_2e5ebeda0985de::t_2592adcb29065c 4,17-19,89-107,116-119,134-136,144-146
+catalog/cases/ordinary/ordinary-jxl-conformance-grayscale-jpeg.json
+  s_2e5ebeda0985de::t_256beb0c8c8d0a 4,14,18-20,79-88,97-100,112,116-118,126-128
+catalog/cases/ordinary/ordinary-jxl-conformance-grayscale-public-university.json
+  s_2e5ebeda0985de::t_cba451ba974ee1 4,14,18-20,90-106,115-118,130,134-136,144-146
+catalog/cases/ordinary/ordinary-jxl-conformance-grayscale.json
+  s_2e5ebeda0985de::t_bbcd833a8d6c22 4,17-19,89-98,107-110,125-127,135-137
+catalog/cases/ordinary/ordinary-jxl-conformance-lossless-pfm.json
+  s_2e5ebeda0985de::t_ff861522301860 4,17-19,100-116,125-128,143-145,153-155
+catalog/cases/ordinary/ordinary-jxl-conformance-lz77-flower.json
+  s_2e5ebeda0985de::t_3a0210202ba8b7 4,14,18-20,90-108,117-120,132,136-138,146-148
+catalog/cases/ordinary/ordinary-jxl-conformance-mul-no-extra-channels.json
+  s_2e5ebeda0985de::t_2e2b869ad06809 4,17-19,100-116,125-128,143-145,153-155
+catalog/cases/ordinary/ordinary-jxl-conformance-noise.json
+  s_2e5ebeda0985de::t_a9244a2fdee098 4,17-19,89-105,114-117,132-134,142
+catalog/cases/ordinary/ordinary-jxl-conformance-opsin-inverse.json
+  s_2e5ebeda0985de::t_2299a7fb26d823 4,17-19,89-105,114-117,132-134,142-144
+catalog/cases/ordinary/ordinary-jxl-conformance-patches-lossless.json
+  s_2e5ebeda0985de::t_446d7b06d5020d 4,14,18-20,90-108,117-120,132,136-138,146-148
+catalog/cases/ordinary/ordinary-jxl-conformance-patches.json
+  s_2e5ebeda0985de::t_4ba765df8739f2 4,14,18-20,90-99,108-111,123,127-129,137
+catalog/cases/ordinary/ordinary-jxl-conformance-progressive.json
+  s_2e5ebeda0985de::t_c1ae67e51a155c 4,14,18-20,89-98,107-110,122,126-128,136-138
+catalog/cases/ordinary/ordinary-jxl-conformance-spot.json
+  s_2e5ebeda0985de::t_02d0ad15b1298e 4,17-19,89-105,114-117,132-134,142
+catalog/cases/ordinary/ordinary-jxl-conformance-sunset-logo.json
+  s_2e5ebeda0985de::t_96f730cae40f1c 4,17-19,89-105,114-117,132-134,142-144
+catalog/cases/ordinary/ordinary-jxl-conformance-upsampling.json
+  s_2e5ebeda0985de::t_3af46781462024 4,17-19,89-105,114-117,132-134,142-144
+catalog/cases/ordinary/ordinary-jxl-flower-cropped.json
+  s_2e5ebeda0985de::t_4809b1459b5571 4,17-19,67-83,92-95,110-112,126
+catalog/cases/ordinary/ordinary-jxl-flower-original.json
+  s_2e5ebeda0985de::t_5da69d629973a6 4,17-19,69-87,96-99,114-116,124
+catalog/cases/ordinary/ordinary-jxl-flower-q85-420-progressive.json
+  s_2e5ebeda0985de::t_6145798c013c51 4,17-19,67-83,92-95,110-112,126-128
+catalog/cases/ordinary/ordinary-jxl-flower-q85-420-restart.json
+  s_2e5ebeda0985de::t_0101530e53e518 4,17-19,67-83,92-95,110-112,126-128
+catalog/cases/ordinary/ordinary-jxl-flower-q85-420.json
+  s_2e5ebeda0985de::t_f002fc77dd300f 4,17-19,67-83,92-95,110-112,126
+catalog/cases/ordinary/ordinary-jxl-flower-q85-422.json
+  s_2e5ebeda0985de::t_58f0918d3c342a 4,17-19,67-83,92-95,110-112,126
+catalog/cases/ordinary/ordinary-jxl-flower-q85-440.json
+  s_2e5ebeda0985de::t_8446abe0455c9b 4,17-19,67-83,92-95,110-112,126
+catalog/cases/ordinary/ordinary-jxl-flower-q85-444-1x2.json
+  s_2e5ebeda0985de::t_d8aadc27cfd6f4 4,17-19,67-83,92-95,110-112,126
+catalog/cases/ordinary/ordinary-jxl-flower-q85-444.json
+  s_2e5ebeda0985de::t_9d7b3f2ccc4363 4,17-19,67-83,92-95,110-112,126
+catalog/cases/ordinary/ordinary-jxl-flower-q85-asymmetric.json
+  s_2e5ebeda0985de::t_d272b454980f99 4,17-19,67-83,92-95,110-112,126-128
+catalog/cases/ordinary/ordinary-jxl-flower-q85-gray.json
+  s_2e5ebeda0985de::t_642e02cd4122c7 4,17-19,67-83,92-95,110-112,126
+catalog/cases/ordinary/ordinary-jxl-flower-q85-luma-subsampled.json
+  s_2e5ebeda0985de::t_98f09d9a4d94cb 4,17-19,67-83,92-95,110-112,126-128
+catalog/cases/ordinary/ordinary-jxl-flower-q85-rgb-blue-subsampled.json
+  s_2e5ebeda0985de::t_c9a99fed935015 4,17-19,67-83,92-95,110-112,126-128
+catalog/cases/ordinary/ordinary-jxl-flower-q85-rgb.json
+  s_2e5ebeda0985de::t_63456b4cd93499 4,17-19,67-83,92-95,110-112,126
+catalog/cases/ordinary/ordinary-jxl-flower-small-420-mixed-scans.json
+  s_2e5ebeda0985de::t_39af294b7641f5 4,17-19,67-83,92-95,110-112,126-128
+catalog/cases/ordinary/ordinary-jxl-flower-small-420-separate-scans.json
+  s_2e5ebeda0985de::t_783ba20d683a04 4,17-19,67-83,92-95,110-112,126-128
+catalog/cases/ordinary/ordinary-jxl-flower-small-444-mixed-scans.json
+  s_2e5ebeda0985de::t_3928282de3a30a 4,17-19,67-83,92-95,110-112,126-128
+catalog/cases/ordinary/ordinary-jxl-flower-small-444-separate-scans.json
+  s_2e5ebeda0985de::t_5676f10f7c25ea 4,17-19,67-83,92-95,110-112,126-128
+catalog/cases/ordinary/ordinary-jxl-flower-small-cmyk.json
+  s_2e5ebeda0985de::t_ead75073f6fb6c 4,17-19,69-78,87-90,105-107,121
+catalog/cases/ordinary/ordinary-jxl-flower-small-original.json
+  s_2e5ebeda0985de::t_b335bf031a8c55 4,17-19,69-87,96-99,114-116,130-132
+catalog/cases/ordinary/ordinary-libavif-irot-alpha.json
+  s_2e5ebeda0985de::t_79b56aaf6345da 4,14,17-19,21,66-82,91-94,106,109-111,113,119-122
+catalog/cases/ordinary/ordinary-libheif-example-heic.json
+  s_2e5ebeda0985de::t_517d302d30dbe1 4,17-19,21,66-82,91-94,109-111,113,119-122
+catalog/cases/ordinary/ordinary-libjpeg-turbo-testorig.json
+  s_2e5ebeda0985de::t_b32c7b9ef4c29f 4,14,17-19,21,66-82,91-94,106,109-111,113,119-122
+catalog/cases/ordinary/ordinary-libjxl-jpeg-reconstruction-1x1.json
+  s_2e5ebeda0985de::t_629aac9c4ec5fb 4,14,17-19,21,66-75,84-87,99,102-104,106,112-115
+catalog/cases/ordinary/ordinary-libwebp-lossless1.json
+  s_2e5ebeda0985de::t_86e37982ee1c4a 4,17-19,21,66-84,93-96,111-113,115,121-124
+catalog/cases/ordinary/ordinary-link-u-hato-12-bit.json
+  s_2e5ebeda0985de::t_a656f3cde3ef25 4,17-19,67-83,92-95,110-112,120
+catalog/cases/ordinary/ordinary-migrated-animated-gif-cc0.json
+  s_2e5ebeda0985de::t_290824dcd8ca22 4,17-19,21,66-84,112-114,116,122-125
+catalog/cases/ordinary/ordinary-migrated-bmpsuite-pal1.json
+  s_2e5ebeda0985de::t_9ef18c93cefe69 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-bmpsuite-pal4-rle.json
+  s_2e5ebeda0985de::t_0feeef809f22df 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-bmpsuite-pal4.json
+  s_2e5ebeda0985de::t_a8c2eb31ad3a00 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-bmpsuite-pal8-os2.json
+  s_2e5ebeda0985de::t_dd63e75c204a8c 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-bmpsuite-pal8-padding-125.json
+  s_2e5ebeda0985de::t_1711ce7543e025 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-bmpsuite-pal8-rle.json
+  s_2e5ebeda0985de::t_e4e6e9f9917dd4 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-bmpsuite-pal8-top-down.json
+  s_2e5ebeda0985de::t_093a7bd67835ba 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-bmpsuite-pal8-v5.json
+  s_2e5ebeda0985de::t_02e0caccb9f586 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-bmpsuite-pal8.json
+  s_2e5ebeda0985de::t_fe4c2f085cb243 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-bmpsuite-rgb16-555.json
+  s_2e5ebeda0985de::t_9ea8bf35fddd3b 4,17-19,21,66-82,109-111,113,119-122
+catalog/cases/ordinary/ordinary-migrated-bmpsuite-rgb16-565.json
+  s_2e5ebeda0985de::t_cba27b17e5d79e 4,17-19,21,66-82,109-111,113,119-122
+catalog/cases/ordinary/ordinary-migrated-bmpsuite-rgb24.json
+  s_2e5ebeda0985de::t_61803a688b70ae 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-bmpsuite-rgb32-bitfields.json
+  s_2e5ebeda0985de::t_b86dcafeb9ddae 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-bmpsuite-rgba32-v5.json
+  s_2e5ebeda0985de::t_29910eda6dbf0e 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-earthrise-2400x2400.json
+  s_2e5ebeda0985de::t_2b853138ff0e16 4,14,17-19,21,66-82,106,109-111,113,119-122
+catalog/cases/ordinary/ordinary-migrated-exif-orientation-6.json
+  s_2e5ebeda0985de::t_035693b684b761 4,14,17-19,21,66-82,107,110-112,114,120-123
+catalog/cases/ordinary/ordinary-migrated-iphone12-classic-car-4032x3024-heic.json
+  s_2e5ebeda0985de::t_570349eec81805 4,14,18-20,22,67-83,107,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-iphone12-greyhounds-4032x3024-heic.json
+  s_2e5ebeda0985de::t_2ac3b6af2bf7dd 4,14,18-20,22,67-83,107,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-iphone12-old-safe-wall-4032x3024-heic.json
+  s_2e5ebeda0985de::t_9cee373191aa1f 4,14,18-20,22,67-83,107,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-libtiff-deflate-extra-strip-data.json
+  s_2e5ebeda0985de::t_1be21c919dfd65 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-libtiff-lzw-single-strip.json
+  s_2e5ebeda0985de::t_5a227579582162 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-libtiff-minisblack-1c-8b.json
+  s_2e5ebeda0985de::t_88dff9bef75d20 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-libtiff-miniswhite-1c-1b.json
+  s_2e5ebeda0985de::t_417f915de33512 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-libtiff-packbits-gray-alpha.json
+  s_2e5ebeda0985de::t_c4ae678e2e9b57 4,17-19,21,66-83,110-112,114,120-123
+catalog/cases/ordinary/ordinary-migrated-libtiff-palette-1c-8b.json
+  s_2e5ebeda0985de::t_eb7f330707c115 4,17-19,21,66-82,109-111,113,119-122
+catalog/cases/ordinary/ordinary-migrated-libtiff-rgb-3c-8b.json
+  s_2e5ebeda0985de::t_fefb53fb80dfc7 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-libultrahdr-apple-gainmap-new.json
+  s_2e5ebeda0985de::t_cf4286224dc902 4,14-15,18-20,22,67-83,107-108,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-libultrahdr-minnie-rgb.json
+  s_2e5ebeda0985de::t_837603fedda939 4,14,17-19,21,66-82,106,109-111,113,119-122
+catalog/cases/ordinary/ordinary-migrated-libultrahdr-minnie-yuv-icc.json
+  s_2e5ebeda0985de::t_8c57156494efcc 4,14,17-19,21,66-82,106,109-111,113,119-122
+catalog/cases/ordinary/ordinary-migrated-old-faithful-6000x4000.json
+  s_2e5ebeda0985de::t_7ab20b55d879ad 4,14,17-19,21,66-82,106,109-111,113,119-122
+catalog/cases/ordinary/ordinary-migrated-pngsuite-gray-16.json
+  s_2e5ebeda0985de::t_3ef086e3ca4931 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-pngsuite-palette-8.json
+  s_2e5ebeda0985de::t_5d73481635d7d4 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-portrait-2400x3000.json
+  s_2e5ebeda0985de::t_b51b990d537428 4,14-15,18-20,22,67-83,107-108,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-tundra-4000x3000.json
+  s_2e5ebeda0985de::t_bf88ef1719c3d0 4,14,17-19,21,66-82,106,109-111,113,119-122
+catalog/cases/ordinary/ordinary-migrated-webp-fbi-portrait-1600x2000.json
+  s_2e5ebeda0985de::t_605907791f45a8 4,17-19,21,66-82,109-111,113,119-122
+catalog/cases/ordinary/ordinary-migrated-webp-gallery-cherry-1024x772.json
+  s_2e5ebeda0985de::t_302c45edee26e3 4,17-19,21,66-82,109-111,113,119-122
+catalog/cases/ordinary/ordinary-migrated-webp-gallery-fire-1024x752.json
+  s_2e5ebeda0985de::t_ce254e97b41005 4,17-19,21,66-82,109-111,113,119-122
+catalog/cases/ordinary/ordinary-migrated-webp-lossless-rose-400x301.json
+  s_2e5ebeda0985de::t_c4f61250720bc2 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-webp-lossless-tux-386x395.json
+  s_2e5ebeda0985de::t_8c05509c01d9a5 4,17-19,21,66-84,111-113,115,121-124
+catalog/cases/ordinary/ordinary-migrated-webp-lossy-alpha-800x600.json
+  s_2e5ebeda0985de::t_269196991d2eb7 4,17-19,21,66-82,109-111,113,119-122
+catalog/cases/ordinary/ordinary-migrated-wpt-webcodecs-mozjpeg-rgb.json
+  s_2e5ebeda0985de::t_748ab8aacd35c3 4,14,17-19,21,66-82,107,110-112,114,120-123
+catalog/cases/ordinary/ordinary-migrated-wpt-webcodecs-mozjpeg-yuv420.json
+  s_2e5ebeda0985de::t_de509d31fbc88a 4,14,17-19,21,66-82,107,110-112,114,120-123
+catalog/cases/ordinary/ordinary-netpbm-pam-rgba.json
+  s_2e5ebeda0985de::t_3b9adf52aa9a92 4,21,66-84,93-96,115,121-124
+catalog/cases/ordinary/ordinary-netpbm-pbm-ascii.json
+  s_2e5ebeda0985de::t_6d8cc5743e5bdf 4,21,66-84,93-96,115,121-124
+catalog/cases/ordinary/ordinary-netpbm-pgm-binary.json
+  s_2e5ebeda0985de::t_d05c006ab40b29 4,21,66-84,93-96,115,121-124
+catalog/cases/ordinary/ordinary-netpbm-ppm-binary.json
+  s_2e5ebeda0985de::t_d41bc7a0c84ef5 4,21,66-84,93-96,115,121-124
+catalog/cases/ordinary/ordinary-openjpeg-file1-jp2.json
+  s_2e5ebeda0985de::t_5a35ff2b79a66f 4,17-19,21,66-84,93-96,111-113,115,121-124
+catalog/cases/ordinary/ordinary-pfm-rgb-big-endian.json
+  s_2e5ebeda0985de::t_d2e95abd5beff4 4,22,67-76,85-88,108,114-117
+catalog/cases/ordinary/ordinary-pfm-rgb-little-endian.json
+  s_2e5ebeda0985de::t_143eec4100cd90 4,22,67-76,85-88,108,114-117
+catalog/cases/ordinary/ordinary-qoi-rgba-2x2.json
+  s_2e5ebeda0985de::t_6b75bc23bad3ca 4,21,66-84,93-96,115,121-124
+catalog/cases/ordinary/ordinary-radiance-rgbe-2x2.json
+  s_2e5ebeda0985de::t_362e45203dfd70 4,21,66-75,84-87,106,112-115
+catalog/cases/ordinary/ordinary-tga-rgb-2x2.json
+  s_2e5ebeda0985de::t_459935983d7099 4,21,66-84,93-96,115,121-124
+catalog/cases/ordinary/ordinary-tiff-gray-2x2.json
+  s_2e5ebeda0985de::t_39419a5a294768 4,22,67-85,94-97,117,123-126
+catalog/cases/ordinary/ordinary-ultrahdr-parking-lot.json
+  s_2e5ebeda0985de::t_eb680dcab830a8 4,18-20,70-86,95-98,114-116,124
+catalog/cases/ordinary/ordinary-ultrahdr-pond.json
+  s_2e5ebeda0985de::t_432f556b1be3c9 4,18-20,71-87,96-99,115-117,125
+catalog/cases/ordinary/ordinary-wikimedia-ccitt-g4-squares.json
+  s_2e5ebeda0985de::t_c32ed8ec0864bd 4,17-19,66-84,93-96,111-113,121-123
+expectations/pictures/ordinary-ico-rgba-1x1.json
+  s_2e5ebeda0985de::t_7411d886af298a 1-46
+expectations/pictures/ordinary-imazen-apng-two-frame.json
+  s_2e5ebeda0985de::t_417d283a3802c5 1-133
+expectations/pictures/ordinary-imazen-gif-1x1.json
+  s_2e5ebeda0985de::t_38e6c40dccfc86 1-47
+expectations/pictures/ordinary-imazen-pbm-1x1.json
+  s_2e5ebeda0985de::t_3f96b591d448f7 1-46
+expectations/pictures/ordinary-jxl-conformance-alpha-nonpremultiplied.json
+  s_2e5ebeda0985de::t_e30911cccf7a57 1-106
+expectations/pictures/ordinary-jxl-conformance-alpha-premultiplied.json
+  s_2e5ebeda0985de::t_630edf64e68b0b 1-109
+expectations/pictures/ordinary-jxl-conformance-alpha-triangles.json
+  s_2e5ebeda0985de::t_b4e242bb8030c7 1-99
+expectations/pictures/ordinary-jxl-conformance-animation-icos4d.json
+  s_2e5ebeda0985de::t_0a3117bfa1c68a 1-230
+expectations/pictures/ordinary-jxl-conformance-animation-newtons-cradle.json
+  s_2e5ebeda0985de::t_22b7cc2f0ae6d5 1-214
+expectations/pictures/ordinary-jxl-conformance-animation-spline.json
+  s_2e5ebeda0985de::t_8543f7ea282a9d 1-188
+expectations/pictures/ordinary-jxl-conformance-bench-oriented-brg.json
+  s_2e5ebeda0985de::t_ca2c34a27df4c5 1-160
+expectations/pictures/ordinary-jxl-conformance-bicycles.json
+  s_2e5ebeda0985de::t_c231db2603a2e9 1-97
+expectations/pictures/ordinary-jxl-conformance-blendmodes.json
+  s_2e5ebeda0985de::t_e8a8eab1775207 1-96
+expectations/pictures/ordinary-jxl-conformance-cmyk-layers.json
+  s_2e5ebeda0985de::t_e38aae05aadd12 1-88
+expectations/pictures/ordinary-jxl-conformance-delta-palette.json
+  s_2e5ebeda0985de::t_9e5eb9a1f5a603 1-98
+expectations/pictures/ordinary-jxl-conformance-grayscale-jpeg.json
+  s_2e5ebeda0985de::t_78fff99b85e35a 1-140
+expectations/pictures/ordinary-jxl-conformance-grayscale-public-university.json
+  s_2e5ebeda0985de::t_90fe7bb53dbb3d 1-140
+expectations/pictures/ordinary-jxl-conformance-grayscale.json
+  s_2e5ebeda0985de::t_2d32534700e513 1-71
+expectations/pictures/ordinary-jxl-conformance-lossless-pfm.json
+  s_2e5ebeda0985de::t_b95870f8490607 1-92
+expectations/pictures/ordinary-jxl-conformance-lz77-flower.json
+  s_2e5ebeda0985de::t_04a412204551ac 1-161
+expectations/pictures/ordinary-jxl-conformance-mul-no-extra-channels.json
+  s_2e5ebeda0985de::t_6b718cbc769127 1-88
+expectations/pictures/ordinary-jxl-conformance-noise.json
+  s_2e5ebeda0985de::t_aba7489b52dc97 1-97
+expectations/pictures/ordinary-jxl-conformance-opsin-inverse.json
+  s_2e5ebeda0985de::t_4bb1022a7926ed 1-97
+expectations/pictures/ordinary-jxl-conformance-patches-lossless.json
+  s_2e5ebeda0985de::t_a30f1fd8485074 1-155
+expectations/pictures/ordinary-jxl-conformance-patches.json
+  s_2e5ebeda0985de::t_c113fdf6f78ac2 1-149
+expectations/pictures/ordinary-jxl-conformance-progressive.json
+  s_2e5ebeda0985de::t_8634dccf19ddfa 1-153
+expectations/pictures/ordinary-jxl-conformance-spot.json
+  s_2e5ebeda0985de::t_89fc35cb6b3a6b 1-98
+expectations/pictures/ordinary-jxl-conformance-sunset-logo.json
+  s_2e5ebeda0985de::t_c334802eadf52e 1-95
+expectations/pictures/ordinary-jxl-conformance-upsampling.json
+  s_2e5ebeda0985de::t_8f27f7fac7340d 1-99
+expectations/pictures/ordinary-jxl-flower-cropped.json
+  s_2e5ebeda0985de::t_e5c7461ee34c81 1-93
+expectations/pictures/ordinary-jxl-flower-original.json
+  s_2e5ebeda0985de::t_f7092e23f2c89f 1-95
+expectations/pictures/ordinary-jxl-flower-q85-420-progressive.json
+  s_2e5ebeda0985de::t_c355cf1ada389d 1-93
+expectations/pictures/ordinary-jxl-flower-q85-420-restart.json
+  s_2e5ebeda0985de::t_8f040ec43afa36 1-93
+expectations/pictures/ordinary-jxl-flower-q85-420.json
+  s_2e5ebeda0985de::t_5a2ec0fece9679 1-93
+expectations/pictures/ordinary-jxl-flower-q85-422.json
+  s_2e5ebeda0985de::t_eb7e364c4c858a 1-93
+expectations/pictures/ordinary-jxl-flower-q85-440.json
+  s_2e5ebeda0985de::t_d5dd3c0fb722a8 1-93
+expectations/pictures/ordinary-jxl-flower-q85-444-1x2.json
+  s_2e5ebeda0985de::t_aac03aadd77a87 1-93
+expectations/pictures/ordinary-jxl-flower-q85-444.json
+  s_2e5ebeda0985de::t_18eb3e284e5939 1-93
+expectations/pictures/ordinary-jxl-flower-q85-asymmetric.json
+  s_2e5ebeda0985de::t_2a60a3a4a86022 1-93
+expectations/pictures/ordinary-jxl-flower-q85-gray.json
+  s_2e5ebeda0985de::t_6af1be4d050cb3 1-73
+expectations/pictures/ordinary-jxl-flower-q85-luma-subsampled.json
+  s_2e5ebeda0985de::t_180fb111ffdf6f 1-93
+expectations/pictures/ordinary-jxl-flower-q85-rgb-blue-subsampled.json
+  s_2e5ebeda0985de::t_6d8428da36e129 1-93
+expectations/pictures/ordinary-jxl-flower-q85-rgb.json
+  s_2e5ebeda0985de::t_c37b6fadc0c29a 1-93
+expectations/pictures/ordinary-jxl-flower-small-420-mixed-scans.json
+  s_2e5ebeda0985de::t_de6e5720c15ff9 1-93
+expectations/pictures/ordinary-jxl-flower-small-420-separate-scans.json
+  s_2e5ebeda0985de::t_5206cdd052fec4 1-93
+expectations/pictures/ordinary-jxl-flower-small-444-mixed-scans.json
+  s_2e5ebeda0985de::t_e2a8a6a31eb8f3 1-93
+expectations/pictures/ordinary-jxl-flower-small-444-separate-scans.json
+  s_2e5ebeda0985de::t_e8a3a8962d6091 1-93
+expectations/pictures/ordinary-jxl-flower-small-cmyk.json
+  s_2e5ebeda0985de::t_8d371dd411f6f4 1-92
+expectations/pictures/ordinary-jxl-flower-small-original.json
+  s_2e5ebeda0985de::t_a92df4376812fb 1-95
+expectations/pictures/ordinary-libavif-irot-alpha.json
+  s_2e5ebeda0985de::t_f4243e4005aecc 1-96
+expectations/pictures/ordinary-libheif-example-heic.json
+  s_2e5ebeda0985de::t_fc742b3bfc1508 1-96
+expectations/pictures/ordinary-libjpeg-turbo-testorig.json
+  s_2e5ebeda0985de::t_ade40e9f890ecc 1-92
+expectations/pictures/ordinary-libjxl-jpeg-reconstruction-1x1.json
+  s_2e5ebeda0985de::t_1ae59ab6ff12c2 1-37
+expectations/pictures/ordinary-libwebp-lossless1.json
+  s_2e5ebeda0985de::t_391866175e3c1d 1-94
+expectations/pictures/ordinary-link-u-hato-12-bit.json
+  s_2e5ebeda0985de::t_c2dd819977da01 1-94
+expectations/pictures/ordinary-migrated-animated-gif-cc0.json
+  s_2e5ebeda0985de::t_8d422bb246edda 1-199
+expectations/pictures/ordinary-migrated-bmpsuite-pal1.json
+  s_2e5ebeda0985de::t_236c9bceab9a32 1-74
+expectations/pictures/ordinary-migrated-bmpsuite-pal4-rle.json
+  s_2e5ebeda0985de::t_8d5b7a07d63b4e 1-92
+expectations/pictures/ordinary-migrated-bmpsuite-pal4.json
+  s_2e5ebeda0985de::t_032881ebfd1ee4 1-92
+expectations/pictures/ordinary-migrated-bmpsuite-pal8-os2.json
+  s_2e5ebeda0985de::t_f6b3d58a0c76fc 1-95
+expectations/pictures/ordinary-migrated-bmpsuite-pal8-padding-125.json
+  s_2e5ebeda0985de::t_11d067e9ac968e 1-94
+expectations/pictures/ordinary-migrated-bmpsuite-pal8-rle.json
+  s_2e5ebeda0985de::t_d05fa6981d3a05 1-95
+expectations/pictures/ordinary-migrated-bmpsuite-pal8-top-down.json
+  s_2e5ebeda0985de::t_26f80259d672b1 1-95
+expectations/pictures/ordinary-migrated-bmpsuite-pal8-v5.json
+  s_2e5ebeda0985de::t_8211a4abac4daf 1-95
+expectations/pictures/ordinary-migrated-bmpsuite-pal8.json
+  s_2e5ebeda0985de::t_b65e2feb63d382 1-95
+expectations/pictures/ordinary-migrated-bmpsuite-rgb16-555.json
+  s_2e5ebeda0985de::t_8989ce2fcc466f 1-94
+expectations/pictures/ordinary-migrated-bmpsuite-rgb16-565.json
+  s_2e5ebeda0985de::t_87c4710ee8ef0a 1-94
+expectations/pictures/ordinary-migrated-bmpsuite-rgb24.json
+  s_2e5ebeda0985de::t_6f89c73f091d5c 1-92
+expectations/pictures/ordinary-migrated-bmpsuite-rgb32-bitfields.json
+  s_2e5ebeda0985de::t_60fc57b9ec2db5 1-91
+expectations/pictures/ordinary-migrated-bmpsuite-rgba32-v5.json
+  s_2e5ebeda0985de::t_e7503cefabf3dd 1-101
+expectations/pictures/ordinary-migrated-earthrise-2400x2400.json
+  s_2e5ebeda0985de::t_b7860c010b372d 1-84
+expectations/pictures/ordinary-migrated-exif-orientation-6.json
+  s_2e5ebeda0985de::t_d739c275a98273 1-93
+expectations/pictures/ordinary-migrated-iphone12-classic-car-4032x3024-heic.json
+  s_2e5ebeda0985de::t_08c9df9204def1 1-156
+expectations/pictures/ordinary-migrated-iphone12-greyhounds-4032x3024-heic.json
+  s_2e5ebeda0985de::t_50b517f63d4063 1-156
+expectations/pictures/ordinary-migrated-iphone12-old-safe-wall-4032x3024-heic.json
+  s_2e5ebeda0985de::t_65e1916e7b3aec 1-156
+expectations/pictures/ordinary-migrated-libtiff-deflate-extra-strip-data.json
+  s_2e5ebeda0985de::t_e4055b799d2df4 1-75
+expectations/pictures/ordinary-migrated-libtiff-lzw-single-strip.json
+  s_2e5ebeda0985de::t_611486464c20cb 1-75
+expectations/pictures/ordinary-migrated-libtiff-minisblack-1c-8b.json
+  s_2e5ebeda0985de::t_7e532e1d7befc4 1-75
+expectations/pictures/ordinary-migrated-libtiff-miniswhite-1c-1b.json
+  s_2e5ebeda0985de::t_1b83f20d6be3d5 1-75
+expectations/pictures/ordinary-migrated-libtiff-packbits-gray-alpha.json
+  s_2e5ebeda0985de::t_d2102fbb44871a 1-100
+expectations/pictures/ordinary-migrated-libtiff-palette-1c-8b.json
+  s_2e5ebeda0985de::t_3be12df0b46d58 1-97
+expectations/pictures/ordinary-migrated-libtiff-rgb-3c-8b.json
+  s_2e5ebeda0985de::t_a685622442ebd7 1-94
+expectations/pictures/ordinary-migrated-libultrahdr-apple-gainmap-new.json
+  s_2e5ebeda0985de::t_be5dc0325a26b3 1-152
+expectations/pictures/ordinary-migrated-libultrahdr-minnie-rgb.json
+  s_2e5ebeda0985de::t_a134d11ecc18a7 1-93
+expectations/pictures/ordinary-migrated-libultrahdr-minnie-yuv-icc.json
+  s_2e5ebeda0985de::t_9bbaa346ba9f54 1-93
+expectations/pictures/ordinary-migrated-old-faithful-6000x4000.json
+  s_2e5ebeda0985de::t_946673bfd7483f 1-93
+expectations/pictures/ordinary-migrated-pngsuite-gray-16.json
+  s_2e5ebeda0985de::t_33207271c0ccb4 1-75
+expectations/pictures/ordinary-migrated-pngsuite-palette-8.json
+  s_2e5ebeda0985de::t_aa53154f638b22 1-86
+expectations/pictures/ordinary-migrated-portrait-2400x3000.json
+  s_2e5ebeda0985de::t_2b6f16c76789e4 1-150
+expectations/pictures/ordinary-migrated-tundra-4000x3000.json
+  s_2e5ebeda0985de::t_c31c32ad5e3416 1-93
+expectations/pictures/ordinary-migrated-webp-fbi-portrait-1600x2000.json
+  s_2e5ebeda0985de::t_69ae862cdcbba3 1-91
+expectations/pictures/ordinary-migrated-webp-gallery-cherry-1024x772.json
+  s_2e5ebeda0985de::t_3e0deafbb7254b 1-93
+expectations/pictures/ordinary-migrated-webp-gallery-fire-1024x752.json
+  s_2e5ebeda0985de::t_ab636590887012 1-91
+expectations/pictures/ordinary-migrated-webp-lossless-rose-400x301.json
+  s_2e5ebeda0985de::t_0ea23d48b7f7f1 1-98
+expectations/pictures/ordinary-migrated-webp-lossless-tux-386x395.json
+  s_2e5ebeda0985de::t_73957e0c099086 1-100
+expectations/pictures/ordinary-migrated-webp-lossy-alpha-800x600.json
+  s_2e5ebeda0985de::t_5863c16b3a0436 1-95
+expectations/pictures/ordinary-migrated-wpt-webcodecs-mozjpeg-rgb.json
+  s_2e5ebeda0985de::t_198c693e58e29b 1-84
+expectations/pictures/ordinary-migrated-wpt-webcodecs-mozjpeg-yuv420.json
+  s_2e5ebeda0985de::t_d6a00c41964f9b 1-84
+expectations/pictures/ordinary-netpbm-pam-rgba.json
+  s_2e5ebeda0985de::t_e424508c1d02cc 1-50
+expectations/pictures/ordinary-netpbm-pbm-ascii.json
+  s_2e5ebeda0985de::t_52baacb822bff1 1-53
+expectations/pictures/ordinary-netpbm-pgm-binary.json
+  s_2e5ebeda0985de::t_e8a61e57264d93 1-53
+expectations/pictures/ordinary-netpbm-ppm-binary.json
+  s_2e5ebeda0985de::t_99ea7048c7a13f 1-51
+expectations/pictures/ordinary-openjpeg-file1-jp2.json
+  s_2e5ebeda0985de::t_74566bdaf1ef46 1-94
+expectations/pictures/ordinary-pfm-rgb-big-endian.json
+  s_2e5ebeda0985de::t_44d4917dd2bcb6 1-42
+expectations/pictures/ordinary-pfm-rgb-little-endian.json
+  s_2e5ebeda0985de::t_be6931208a3b9f 1-42
+expectations/pictures/ordinary-qoi-rgba-2x2.json
+  s_2e5ebeda0985de::t_cc9b1bfd08d9c6 1-57
+expectations/pictures/ordinary-radiance-rgbe-2x2.json
+  s_2e5ebeda0985de::t_4875014b943b50 1-42
+expectations/pictures/ordinary-tga-rgb-2x2.json
+  s_2e5ebeda0985de::t_29fe7b8bd1207c 1-51
+expectations/pictures/ordinary-tiff-gray-2x2.json
+  s_2e5ebeda0985de::t_4bdc19aaf2f94d 1-52
+expectations/pictures/ordinary-ultrahdr-parking-lot.json
+  s_2e5ebeda0985de::t_f431b132512cc8 1-156
+expectations/pictures/ordinary-ultrahdr-pond.json
+  s_2e5ebeda0985de::t_187fc63c1bd559 1-155
+expectations/pictures/ordinary-wikimedia-ccitt-g4-squares.json
+  s_2e5ebeda0985de::t_709c916c1e4c14 1-73
+oracles/pictures.json
+  s_2e5ebeda0985de::t_b77370e552690e 1-230
+oracles/pictures.py
+  s_2e5ebeda0985de::t_397020a07b8474 1-589
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9a4d58884047d5a02a451230fe0ac4c7270c8d89",
+  "prompts": {},
+  "sessions": {
+    "s_2e5ebeda0985de": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ec2fec65-575c-471a-862c-495add3d6249",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
