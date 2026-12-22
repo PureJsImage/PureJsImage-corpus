@@ -97,6 +97,8 @@ def pillow(path, family, wanted=None):
         result["durations"] = [round(float(value), 3) for value in durations]
     if image.info.get("icc_profile"):
         result["icc"] = image.info["icc_profile"]
+    elif image.format == "PNG" and "srgb" not in image.info and image.info.get("gamma"):
+        result["gamma"] = image.info["gamma"]
     return result
 
 
@@ -140,7 +142,8 @@ def tiff(path, _family, wanted=None):
             color = np.minimum(255, np.round(data[..., :-1] * 255.0 / np.maximum(alpha, 1)))
             data = np.concatenate([np.where(alpha > 0, color, 0).astype(np.uint8), data[..., -1:]], 2)
         turn = page.tags.get("Orientation")
-        return dict(frames={0: data}, count=1, orientation=int(turn.value) if turn else 1, bits=page.bitspersample)
+        return dict(frames={0: data}, count=1, orientation=int(turn.value) if turn else 1, bits=page.bitspersample,
+                    wideColors=kind == "PALETTE" and bool((data % 257).any()))
 
 
 MATRIX = {"bt709": (0.2126, 0.0722), "bt2020nc": (0.2627, 0.0593)}
@@ -416,6 +419,19 @@ def to_srgb(a, icc):
     return np.dstack([done, a[..., 3]]) if a.shape[2] == 4 else done
 
 
+def gamma_to_srgb(a, gamma):
+    """What Chrome and WebKit show for a PNG with a gAMA chunk. Firefox shows the stored samples."""
+    # A gamma near 1/2.2 is meant to be sRGB. libpng ignores the same difference.
+    if a.dtype.kind != "u" or abs(gamma * 2.2 - 1) < 0.05:
+        return None
+    top = np.iinfo(a.dtype).max
+    color = a if a.shape[2] in (1, 3) else a[..., :-1]
+    light = (color / top) ** (1 / gamma)
+    shown = np.where(light <= 0.0031308, light * 12.92, 1.055 * light ** (1 / 2.4) - 0.055)
+    done = np.round(shown * top).astype(a.dtype)
+    return done if color.shape == a.shape else np.dstack([done, a[..., -1]])
+
+
 def scale_of(a, bits):
     if a.dtype.kind == "f":
         return 1.0
@@ -469,6 +485,21 @@ def measure(case, folder):
                 converter=f"LittleCMS {features.version_module('littlecms2')}, relative colorimetric",
                 tolerance=SMALL if few else CONVERTED,
                 frames=[dict(frame=0, **summary(converted, 255 / 255, False))]))
+    if got.get("gamma") and len(frames) == 1:
+        converted = gamma_to_srgb(shown, got["gamma"])
+        if converted is not None:
+            renderings.append(dict(
+                color="srgb",
+                converter=f"PNG gAMA {got['gamma']} to light, then the sRGB curve",
+                tolerance=SMALL if few else CONVERTED,
+                frames=[dict(frame=0, **summary(converted, scale_of(converted, bits), False))]))
+    if got.get("wideColors"):
+        bytes_only = opaque(turned(pillow(path, family)["frames"][0]), 8)
+        renderings.append(dict(
+            color="stored",
+            converter=f"Pillow {pillow_version(family)}, which keeps the high byte of each 16-bit palette color",
+            tolerance=EXACT,
+            frames=[dict(frame=0, **summary(bytes_only, 1.0, exact))]))
     turned_size = orientation >= 5
     height, width = shown.shape[:2]
     record = dict(
