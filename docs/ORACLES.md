@@ -84,6 +84,34 @@ published region counts, including fragments of a few pixels. As a check of the 
 scikit-image method (Otsu, then a watershed) gets a mean F1 of 0.887 at threshold 0.5 on the BBBC039
 held-out fields and 0.662 on BBBC038.
 
+## Large Hubble mosaic
+
+The [M16 mosaic](../catalog/cases/scientific/scientific-fits-hubble-m16-f657n.json) is a real
+uncompressed FITS file of 268,917,120 bytes with 8000 by 8400 float32 samples. It stays external.
+CI does not download it. Fetch it by name or with `science-benchmarks` or `large-range`.
+
+[The record](../expectations/astronomy/hubble-m16-f657n.json) has the size, the border, exact sums,
+percentiles, sample points and a SHA-256 of all samples, measured with astropy, NumPy and SciPy.
+
+* The border holds 6,888,255 zeros. The header has no `BLANK` value and there is no NaN, so a
+  program has to find the border itself. No measured sample is exactly 0.
+* The lowest value is -444,234.5625 and the highest is 25,237.349609375. The 0.1 and 99.9
+  percentiles of the measured samples are 0.083 and 1.486. A display range from lowest to
+  highest shows nothing.
+* The header repeats `D2IM1` and `D2IM2` with different records. astropy reads them as
+  `D2IM1.EXTVER`, `D2IM1.NAXES` and so on.
+
+```sh
+npm run corpus -- sync --case scientific/fits/hubble-m16-f657n
+.cache/oracles/bin/python -B oracles/regions.py --case scientific/fits/hubble-m16-f657n
+```
+
+The [product page](https://archive.stsci.edu/prepds/heritage/m16/) calls the file a High-Level
+Science Product. The [MAST data use page](https://archive.stsci.edu/publishing/data-use) puts these
+products under CC BY 4.0. Keep this credit with the image.
+**Z. G. Levay and the Hubble Heritage project, Space Telescope Science Institute (HST program
+13926), obtained from the Mikulski Archive for Space Telescopes (MAST)**
+
 ## Original demo files
 
 The [real-scientific-demos collection](../catalog/collections/real-scientific-demos.json)

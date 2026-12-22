@@ -29,3 +29,6 @@ their size. The label images in this repository were made from the published out
 
 The [pond photo](catalog/cases/ordinary/ordinary-ultrahdr-pond.json) is CC BY 4.0 and shows a small
 figure at the edge. It stays external until someone reviews it for storage in Git.
+
+The [M16 mosaic](catalog/sources/stsci-heritage-m16.json) is CC BY 4.0 under the
+[MAST data use page](https://archive.stsci.edu/publishing/data-use). It stays external because of its size.
