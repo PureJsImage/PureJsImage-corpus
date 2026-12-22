@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/jxl-conformance/animation-newtons-cradle",
+  "caseRevision": 1,
+  "title": "JPEG XL conformance: animation newtons cradle",
+  "description": "Official JPEG XL conformance bitstream: 36 frames with uneven durations.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg-xl",
+    "extensions": ["jxl"],
+    "mediaTypes": ["image/jxl"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg-xl",
+      "format.jpeg-xl",
+      "frames.multiple",
+      "layout.companion-set",
+      "oracle.picture",
+      "purejsimage.reader.jpeg-xl"
+    ]
+  },
+  "layout": {
+    "kind": "companion-set",
+    "entrypoint": "input.jxl",
+    "requiredPaths": ["input.jxl"]
+  },
+  "assets": [
+    {
+      "path": "input.jxl",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/animation_newtons_cradle/input.jxl",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/animation_newtons_cradle/input.jxl",
+      "bytes": 238305,
+      "sha256": "35a13d365f5eb88c3249afe073b7d8b0174d74e38f7edaa8805ca8ab46a59ab4",
+      "mediaType": "image/jxl"
+    },
+    {
+      "path": "ref.gif",
+      "role": "expected-output",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/animation_newtons_cradle/ref.gif",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/animation_newtons_cradle/ref.gif",
+      "bytes": 308156,
+      "sha256": "47f6bcd67d0fdff8074e256a034ae7cd2693613df16ccf529e48d93b62b424f0",
+      "mediaType": "image/gif"
+    },
+    {
+      "path": "test.json",
+      "role": "sidecar",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/animation_newtons_cradle/test.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/animation_newtons_cradle/test.json",
+      "bytes": 4742,
+      "sha256": "003a5b4c4df09970c5fdbf4d67ff1d3141917194a322e5adddce6d249d48fda3",
+      "mediaType": "application/json"
+    }
+  ],
+  "provenance": {
+    "sourceId": "libjxl-conformance",
+    "originalUrl": "https://github.com/libjxl/conformance/tree/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/animation_newtons_cradle",
+    "resolvedAt": "2026-12-22T04:42:28.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution-ShareAlike 3.0",
+    "spdx": "CC-BY-SA-3.0",
+    "evidenceUrl": "https://github.com/libjxl/conformance/blob/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/README.md",
+    "attribution": "The JPEG XL Project Authors, libjxl/conformance. The README links the original file on Wikimedia Commons.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Ordinary picture, not medical data."]
+  },
+  "certification": {
+    "status": "uncertified",
+    "evidence": []
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 120000,
+      "maxInputBytes": 238305,
+      "maxDecodedPixels": 100000000,
+      "maxFrames": 1000,
+      "maxHeapMiB": 2048
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg-xl",
+      "format.jpeg-xl",
+      "frames.multiple",
+      "layout.companion-set",
+      "oracle.picture",
+      "purejsimage.reader.jpeg-xl"
+    ],
+    "selectionReason": "Check 36 frames with uneven durations against the published decoded picture.",
+    "priority": "high"
+  },
+  "notes": ["Its reference values are in expectations/pictures."]
+}

@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/jxl-conformance/mul-no-extra-channels",
+  "caseRevision": 1,
+  "title": "JPEG XL conformance: mul no extra channels",
+  "description": "Official JPEG XL conformance bitstream: 8 by 8 pixels with a channel multiplier.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg-xl",
+    "extensions": ["jxl"],
+    "mediaTypes": ["image/jxl"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg-xl",
+      "format.jpeg-xl",
+      "frames.single",
+      "layout.companion-set",
+      "oracle.picture",
+      "purejsimage.reader.jpeg-xl"
+    ]
+  },
+  "layout": {
+    "kind": "companion-set",
+    "entrypoint": "input.jxl",
+    "requiredPaths": ["input.jxl"]
+  },
+  "assets": [
+    {
+      "path": "input.jxl",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/mul_no_extra_channels/input.jxl",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/mul_no_extra_channels/input.jxl",
+      "bytes": 32,
+      "sha256": "9c25489b645c9715de1cf7d9b27360ae982401e350622ef0fe46368b369592ee",
+      "mediaType": "image/jxl"
+    },
+    {
+      "path": "ref.png",
+      "role": "expected-output",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/mul_no_extra_channels/ref.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/mul_no_extra_channels/ref.png",
+      "bytes": 163,
+      "sha256": "e1d3ec523fbb66b557ca2cd8d0d45ca358f6a0f06c9cf69f9a61c51e3d7a8094",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "test.json",
+      "role": "sidecar",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/mul_no_extra_channels/test.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/mul_no_extra_channels/test.json",
+      "bytes": 419,
+      "sha256": "d1293005fe34743b240deb9d050232115649aadad6a85dcbace71381cd04da3c",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "reference_image.npy",
+      "role": "expected-output",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/mul_no_extra_channels/reference_image.npy",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/mul_no_extra_channels/reference_image.npy",
+      "bytes": 844,
+      "sha256": "ff062d75fbcbf1d75bc99d13549b08202ef401f3150e3aed7cd015b711ba509b",
+      "mediaType": "application/octet-stream"
+    }
+  ],
+  "provenance": {
+    "sourceId": "libjxl-conformance",
+    "originalUrl": "https://github.com/libjxl/conformance/tree/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/mul_no_extra_channels",
+    "resolvedAt": "2026-12-22T04:42:36.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC0 1.0 Universal",
+    "spdx": "CC0-1.0",
+    "evidenceUrl": "https://github.com/libjxl/conformance/blob/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/README.md",
+    "attribution": "The JPEG XL Project Authors, libjxl/conformance",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Ordinary picture, not medical data."]
+  },
+  "certification": {
+    "status": "uncertified",
+    "evidence": []
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 120000,
+      "maxInputBytes": 32,
+      "maxDecodedPixels": 100000000,
+      "maxFrames": 1000,
+      "maxHeapMiB": 2048
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg-xl",
+      "format.jpeg-xl",
+      "frames.single",
+      "layout.companion-set",
+      "oracle.picture",
+      "purejsimage.reader.jpeg-xl"
+    ],
+    "selectionReason": "Check 8 by 8 pixels with a channel multiplier against the published decoded picture.",
+    "priority": "high"
+  },
+  "notes": ["Its reference values are in expectations/pictures."]
+}

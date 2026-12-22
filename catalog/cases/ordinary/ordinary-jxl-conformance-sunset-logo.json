@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/jxl-conformance/sunset-logo",
+  "caseRevision": 1,
+  "title": "JPEG XL conformance: sunset logo",
+  "description": "Official JPEG XL conformance bitstream: 10-bit vector shapes, stored turned.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg-xl",
+    "extensions": ["jxl"],
+    "mediaTypes": ["image/jxl"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg-xl",
+      "format.jpeg-xl",
+      "frames.single",
+      "layout.companion-set",
+      "oracle.picture",
+      "purejsimage.reader.jpeg-xl"
+    ]
+  },
+  "layout": {
+    "kind": "companion-set",
+    "entrypoint": "input.jxl",
+    "requiredPaths": ["input.jxl"]
+  },
+  "assets": [
+    {
+      "path": "input.jxl",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/sunset_logo/input.jxl",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/sunset_logo/input.jxl",
+      "bytes": 218,
+      "sha256": "6617480923e1fdef555e165a1e7df9ca648068dd0bdbc41a22c0e4213392d834",
+      "mediaType": "image/jxl"
+    },
+    {
+      "path": "ref.png",
+      "role": "expected-output",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/sunset_logo/ref.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/sunset_logo/ref.png",
+      "bytes": 904317,
+      "sha256": "c974b5a5c4232b22780c90fad60679d79bfb6088999cd5fbc6f5ebdd2f05f908",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "test.json",
+      "role": "sidecar",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/sunset_logo/test.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/sunset_logo/test.json",
+      "bytes": 555,
+      "sha256": "54a0324f62e3ceee867913ec976c59aaa73a70fbb9c733168cba3f0c1b2c34b9",
+      "mediaType": "application/json"
+    }
+  ],
+  "provenance": {
+    "sourceId": "libjxl-conformance",
+    "originalUrl": "https://github.com/libjxl/conformance/tree/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/sunset_logo",
+    "resolvedAt": "2026-12-22T04:42:42.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC0 1.0 Universal",
+    "spdx": "CC0-1.0",
+    "evidenceUrl": "https://github.com/libjxl/conformance/blob/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/README.md",
+    "attribution": "The JPEG XL Project Authors, libjxl/conformance",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Ordinary picture, not medical data."]
+  },
+  "certification": {
+    "status": "uncertified",
+    "evidence": []
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 120000,
+      "maxInputBytes": 218,
+      "maxDecodedPixels": 100000000,
+      "maxFrames": 1000,
+      "maxHeapMiB": 2048
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg-xl",
+      "format.jpeg-xl",
+      "frames.single",
+      "layout.companion-set",
+      "oracle.picture",
+      "purejsimage.reader.jpeg-xl"
+    ],
+    "selectionReason": "Check 10-bit vector shapes, stored turned against the published decoded picture.",
+    "priority": "high"
+  },
+  "notes": ["Its reference values are in expectations/pictures."]
+}

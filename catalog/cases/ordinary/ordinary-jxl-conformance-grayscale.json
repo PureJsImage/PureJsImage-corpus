@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/jxl-conformance/grayscale",
+  "caseRevision": 1,
+  "title": "JPEG XL conformance: grayscale",
+  "description": "Official JPEG XL conformance bitstream: gray in a profile that is not sRGB.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg-xl",
+    "extensions": ["jxl"],
+    "mediaTypes": ["image/jxl"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg-xl",
+      "format.jpeg-xl",
+      "frames.single",
+      "layout.companion-set",
+      "oracle.picture",
+      "purejsimage.reader.jpeg-xl"
+    ]
+  },
+  "layout": {
+    "kind": "companion-set",
+    "entrypoint": "input.jxl",
+    "requiredPaths": ["input.jxl"]
+  },
+  "assets": [
+    {
+      "path": "input.jxl",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/grayscale/input.jxl",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/grayscale/input.jxl",
+      "bytes": 1069,
+      "sha256": "78fbbba852e99946d187dcf0bcbd7fb0e7c22be2f0852523aaae6ed91e7e3c39",
+      "mediaType": "image/jxl"
+    },
+    {
+      "path": "ref.png",
+      "role": "expected-output",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/grayscale/ref.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/grayscale/ref.png",
+      "bytes": 5759,
+      "sha256": "9d8d45dc6158ba173694f9e3075242c4a1e941649ed0eb9538479f83c8fed63f",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "test.json",
+      "role": "sidecar",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/grayscale/test.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/grayscale/test.json",
+      "bytes": 635,
+      "sha256": "a67ad16783c258356f84e802961504f08509cc78da4e41df807d6ed7b02027f2",
+      "mediaType": "application/json"
+    }
+  ],
+  "provenance": {
+    "sourceId": "libjxl-conformance",
+    "originalUrl": "https://github.com/libjxl/conformance/tree/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/grayscale",
+    "resolvedAt": "2026-12-22T04:42:32.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC0 1.0 Universal",
+    "spdx": "CC0-1.0",
+    "evidenceUrl": "https://github.com/libjxl/conformance/blob/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/README.md",
+    "attribution": "The JPEG XL Project Authors, libjxl/conformance",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Ordinary picture, not medical data."]
+  },
+  "certification": {
+    "status": "uncertified",
+    "evidence": []
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 120000,
+      "maxInputBytes": 1069,
+      "maxDecodedPixels": 100000000,
+      "maxFrames": 1000,
+      "maxHeapMiB": 2048
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg-xl",
+      "format.jpeg-xl",
+      "frames.single",
+      "layout.companion-set",
+      "oracle.picture",
+      "purejsimage.reader.jpeg-xl"
+    ],
+    "selectionReason": "Check gray in a profile that is not sRGB against the published decoded picture.",
+    "priority": "high"
+  },
+  "notes": ["Its reference values are in expectations/pictures."]
+}

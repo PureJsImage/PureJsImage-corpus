@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/jxl-flower/small-cmyk",
+  "caseRevision": 1,
+  "title": "Flower photo: small cmyk",
+  "description": "CMYK stored as YCCK, from the test data of libjxl.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg",
+    "extensions": ["jpg"],
+    "mediaTypes": ["image/jpeg"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "layout.single-file",
+      "oracle.picture",
+      "purejsimage.reader.jpeg"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "small-cmyk.jpg",
+    "requiredPaths": ["small-cmyk.jpg"]
+  },
+  "assets": [
+    {
+      "path": "small-cmyk.jpg",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "libjxl-testdata",
+      "sourcePath": "jxl/flower/flower_small.cmyk.jpg",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/testdata/73695d303670c90e4d506ea89d9901b081385089/jxl/flower/flower_small.cmyk.jpg",
+      "bytes": 148026,
+      "sha256": "41eb9f4c37c84a25fbec520dca7ddf2279852b4928ed71bdb45f27216dede399",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "provenance": {
+    "sourceId": "libjxl-testdata",
+    "originalUrl": "https://github.com/libjxl/testdata/blob/73695d303670c90e4d506ea89d9901b081385089/jxl/flower/flower_small.cmyk.jpg",
+    "resolvedAt": "2026-12-22T04:42:48.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://github.com/libjxl/testdata/blob/73695d303670c90e4d506ea89d9901b081385089/LICENSE",
+    "attribution": "The JPEG XL Project Authors, libjxl/testdata (CC BY 4.0)",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "present",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "The published Exif holds the position where the photo was taken. There are no people."
+    ]
+  },
+  "certification": {
+    "status": "uncertified",
+    "evidence": []
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 120000,
+      "maxInputBytes": 148026,
+      "maxDecodedPixels": 100000000,
+      "maxFrames": 1000,
+      "maxHeapMiB": 2048
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "layout.single-file",
+      "oracle.picture",
+      "purejsimage.reader.jpeg"
+    ],
+    "selectionReason": "Compare one photo across JPEG sampling, scan and color layouts.",
+    "priority": "high"
+  },
+  "relationships": [
+    {
+      "type": "compressed-version-of",
+      "caseId": "ordinary/jxl-flower/small-original"
+    }
+  ],
+  "notes": ["Its reference values are in expectations/pictures."]
+}

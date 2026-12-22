@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/jxl-flower/original",
+  "caseRevision": 1,
+  "title": "Flower photo: original",
+  "description": "Lossless original of the flower set, 2268 by 1512 pixels, from the test data of libjxl.",
+  "domain": "ordinary",
+  "format": {
+    "family": "png",
+    "extensions": ["png"],
+    "mediaTypes": ["image/png"],
+    "features": [
+      "axes.xy",
+      "compression.deflate",
+      "format.png",
+      "frames.single",
+      "layout.single-file",
+      "oracle.picture",
+      "purejsimage.reader.png"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "original.png",
+    "requiredPaths": ["original.png"]
+  },
+  "assets": [
+    {
+      "path": "original.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "libjxl-testdata",
+      "sourcePath": "jxl/flower/flower.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/testdata/73695d303670c90e4d506ea89d9901b081385089/jxl/flower/flower.png",
+      "bytes": 4330524,
+      "sha256": "77ea5436547c82c9be2f72308f13b64de3dc889d8c9f3708be3638e6e17cff41",
+      "mediaType": "image/png"
+    }
+  ],
+  "provenance": {
+    "sourceId": "libjxl-testdata",
+    "originalUrl": "https://github.com/libjxl/testdata/blob/73695d303670c90e4d506ea89d9901b081385089/jxl/flower/flower.png",
+    "resolvedAt": "2026-12-22T04:42:43.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://github.com/libjxl/testdata/blob/73695d303670c90e4d506ea89d9901b081385089/LICENSE",
+    "attribution": "The JPEG XL Project Authors, libjxl/testdata (CC BY 4.0)",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "present",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "The published Exif holds the position where the photo was taken. There are no people."
+    ]
+  },
+  "certification": {
+    "status": "uncertified",
+    "evidence": []
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 120000,
+      "maxInputBytes": 4330524,
+      "maxDecodedPixels": 100000000,
+      "maxFrames": 1000,
+      "maxHeapMiB": 2048
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.deflate",
+      "format.png",
+      "frames.single",
+      "layout.single-file",
+      "oracle.picture",
+      "purejsimage.reader.png"
+    ],
+    "selectionReason": "Give the JPEG files of this set their lossless source.",
+    "priority": "high"
+  },
+  "notes": ["Its reference values are in expectations/pictures."]
+}

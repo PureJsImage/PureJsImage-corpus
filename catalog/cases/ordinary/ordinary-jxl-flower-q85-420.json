@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/jxl-flower/q85-420",
+  "caseRevision": 1,
+  "title": "Flower photo: q85 420",
+  "description": "4:2:0 chroma, 2 by 2, from the test data of libjxl.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg",
+    "extensions": ["jpg"],
+    "mediaTypes": ["image/jpeg"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "layout.single-file",
+      "oracle.picture",
+      "purejsimage.reader.jpeg"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "q85-420.jpg",
+    "requiredPaths": ["q85-420.jpg"]
+  },
+  "assets": [
+    {
+      "path": "q85-420.jpg",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "libjxl-testdata",
+      "sourcePath": "jxl/flower/flower.png.im_q85_420.jpg",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/testdata/73695d303670c90e4d506ea89d9901b081385089/jxl/flower/flower.png.im_q85_420.jpg",
+      "bytes": 546797,
+      "sha256": "6ad9a79e9f26d2723ef954a0dca774429606655ab7184f8ab400016f228ca2ce",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "provenance": {
+    "sourceId": "libjxl-testdata",
+    "originalUrl": "https://github.com/libjxl/testdata/blob/73695d303670c90e4d506ea89d9901b081385089/jxl/flower/flower.png.im_q85_420.jpg",
+    "resolvedAt": "2026-12-22T04:42:44.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://github.com/libjxl/testdata/blob/73695d303670c90e4d506ea89d9901b081385089/LICENSE",
+    "attribution": "The JPEG XL Project Authors, libjxl/testdata (CC BY 4.0)",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Ordinary picture, not medical data."]
+  },
+  "certification": {
+    "status": "uncertified",
+    "evidence": []
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 120000,
+      "maxInputBytes": 546797,
+      "maxDecodedPixels": 100000000,
+      "maxFrames": 1000,
+      "maxHeapMiB": 2048
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "layout.single-file",
+      "oracle.picture",
+      "purejsimage.reader.jpeg"
+    ],
+    "selectionReason": "Compare one photo across JPEG sampling, scan and color layouts.",
+    "priority": "high"
+  },
+  "relationships": [
+    {
+      "type": "compressed-version-of",
+      "caseId": "ordinary/jxl-flower/original"
+    }
+  ],
+  "notes": ["Its reference values are in expectations/pictures."]
+}
