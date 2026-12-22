@@ -18,3 +18,14 @@ The [Eagle Nebula FITS](catalog/sources/esahubble-eagle-wfpc2.json) contains a p
 image and an ASCII table. [ESA/Hubble](https://esahubble.org/copyright/) covers the
 image under CC BY 4.0. Redistribution of the complete file remains unknown because
 the review found no separate grant for the table.
+
+The [JPEG XL conformance files](catalog/sources/libjxl-conformance.json) have a license for each
+test case in the README of their publisher. Most are CC0. `progressive` has a Microsoft
+license and stays download-only. `bike` and `cafe` use the ITU-T T.24 terms and are not listed.
+
+The images and outlines of [BBBC038](https://bbbc.broadinstitute.org/BBBC038) and
+[BBBC039](https://bbbc.broadinstitute.org/BBBC039) are CC0. Their images stay external because of
+their size. The label images in this repository were made from the published outlines.
+
+The [pond photo](catalog/cases/ordinary/ordinary-ultrahdr-pond.json) is CC BY 4.0 and shows a small
+figure at the edge. It stays external until someone reviews it for storage in Git.

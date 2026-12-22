@@ -102,6 +102,9 @@ follow [Test PureJsImage](#test-purejsimage).
 | [`inspection-smoke`](docs/inspection.md#offline-comparison) | Check file grouping, missing companions, previews and native crops offline. |
 | [`inspection-photo`](docs/inspection.md#optional-photo) | Compare an oriented JPEG with Pillow after resizing. |
 | [`inspection-acquisitions`](docs/inspection.md#independent-measurements) | Verify two atomic force microscope scans, a thermal image, a microscopy pyramid, photon events, radar and two grids. |
+| [`picture-references`](docs/ORACLES.md#ordinary-pictures) | Compare ordinary photos and pictures with values measured by another decoder. |
+| [`nuclei-tuning`](docs/ORACLES.md#nucleus-sets) | Choose the settings of a nucleus counter on 20 labeled microscope fields. |
+| [`nuclei-held-out`](docs/ORACLES.md#nucleus-sets) | Score a nucleus counter on 70 other labeled fields. |
 | [`velox-coordinates`](docs/ORACLES.md#velox-image-coordinates) | Check rectangular images and frame order separately from spectra. |
 | `extended-science` | Run all scientific and geospatial cases, including unsupported profiles. |
 | `oracle-replay` | Replay local Python measurements after sync. |

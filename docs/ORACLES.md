@@ -14,6 +14,76 @@ hashes must be backed by evidence carrying the same canonical-output SHA-256.
 See the [inspection comparisons](inspection.md) for grouping, previews, native
 exports, the acquisition review and coverage changes.
 
+## Ordinary pictures
+
+[expectations/pictures](../expectations/pictures) has one record for every ordinary case.
+Another decoder measured each value. No value comes from PureJsImage.
+
+A record holds the size, orientation, bit depth, channels and frame count. It also holds the
+mean of each channel, the means of an 8 by 8 grid and up to 16 sample points. Lossless
+integer pictures have a SHA-256 of every sample. All sample values are in levels: the full range of an
+integer sample is 255 levels, for 8 bits and for 16 bits. Float pictures keep their values.
+Pictures with several frames have values for the first, middle and last frame.
+
+These rules apply to every value:
+
+- The picture is turned as its orientation asks.
+- Color is set to 0 where alpha is less than half a level.
+- Color is as stored in the file. A picture with an ICC profile that is not sRGB has a second
+  set of values, converted to sRGB by LittleCMS.
+
+The mean tolerance is 0.2 levels for lossy pictures, 0.3 after a color conversion and 0.001 for
+lossless pictures. A few records have a wider tolerance and a note that gives the reason.
+A signed mean difference shows a picture that is slightly dark or bright, even when every sample
+is close.
+
+A second program reads each picture where one is available, and the record says how close it is.
+JPEG uses libjpeg-turbo and the decoder in FFmpeg. HEIC uses FFmpeg and libheif. AVIF uses
+dav1d and libgav1. The JPEG XL conformance files use the pictures that their publisher ships,
+checked with libjxl.
+
+Replay the values with the [pinned Python environment](../oracles/environment.txt), FFmpeg 8,
+ImageMagick 7 and avifdec, then compare a built PureJsImage checkout:
+
+```sh
+npm run corpus -- sync --collection picture-references
+.cache/oracles/bin/python -B oracles/pictures.py
+npm run check:pictures -- --library ../PureJsImage
+```
+
+The command prints PureJsImage minus the reference for each channel. It accepts the
+stored color or the sRGB values. Use `--case` for one picture and `--output` for a
+report. The [last reviewed run](../expectations/purejsimage/d28c987-pictures.json) keeps every difference.
+
+## Nucleus sets
+
+The `nuclei-tuning` and `nuclei-held-out` collections hold microscope fields with an outline for
+each nucleus. Choose settings on the first and report a score on the second. They share no field.
+
+| Set | Tuning | Held-out | Rule |
+| --- | --- | --- | --- |
+| [BBBC039](https://bbbc.broadinstitute.org/BBBC039) | 10 fields, 1,168 nuclei | 50 fields, 5,720 nuclei | Held-out is the published test list. Tuning is every tenth name of the published training list. |
+| [BBBC038](https://bbbc.broadinstitute.org/BBBC038) | 10 images, 810 nuclei | 20 images, 894 nuclei | Fixed picks from ten kinds of image. |
+
+[expectations/nuclei](../expectations/nuclei) lists the fields by name with their size, nucleus
+count and hashes. 43 images of BBBC038 repeat a BBBC039 field and are left out. BBBC038 does not say
+which images share a specimen, so its two sets can hold images from one experiment. The BBBC039
+sets share 8 culture plates but no well.
+
+Label images are 16-bit gray PNG files. 0 is background and 1 to n are the nuclei. A prediction
+uses the same form and the same names:
+
+```sh
+npm run corpus -- sync --collection nuclei-held-out
+.cache/oracles/bin/python -B oracles/nuclei.py check
+.cache/oracles/bin/python -B oracles/nuclei.py score --set bbbc039 --split held-out --predicted DIR
+```
+
+The score is F1 at ten overlap thresholds from 0.5 to 0.95, averaged over fields. Every
+published region counts, including fragments of a few pixels. As a check of the scorer, a plain
+scikit-image method (Otsu, then a watershed) gets a mean F1 of 0.887 at threshold 0.5 on the BBBC039
+held-out fields and 0.662 on BBBC038.
+
 ## Original demo files
 
 The [real-scientific-demos collection](../catalog/collections/real-scientific-demos.json)
