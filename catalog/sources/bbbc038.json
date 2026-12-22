@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "bbbc038",
+  "project": "BBBC038v1, Kaggle 2018 Data Science Bowl, stage 1 training images",
+  "homepage": "https://bbbc.broadinstitute.org/BBBC038",
+  "sourceType": "archive",
+  "trackingRef": "https://bbbc.broadinstitute.org/BBBC038",
+  "pinnedRevision": "BBBC038v1",
+  "evidence": {
+    "sourceUrls": ["https://bbbc.broadinstitute.org/BBBC038"],
+    "licenseUrls": ["https://bbbc.broadinstitute.org/BBBC038"]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Resolve explicitly, review license evidence, and accept changed bytes only by command.",
+  "notes": [
+    "The set page puts the images and the ground truth under CC0.",
+    "Its stage 1 training images repeat 43 fields of BBBC039. The page does not say which images share a specimen."
+  ]
+}

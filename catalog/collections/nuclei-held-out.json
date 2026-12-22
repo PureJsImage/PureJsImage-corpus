@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "nuclei-held-out",
+  "title": "Nucleus fields for scoring",
+  "description": "Microscope fields with a label image for each one. The tuning and held-out collections share no field.",
+  "intendedUse": "Score a nucleus counter once its parameters are fixed",
+  "networkPolicy": "required",
+  "maximumVendoredBytes": 1048576,
+  "caseIds": ["scientific/bbbc039/held-out", "scientific/bbbc038/held-out"],
+  "selectors": [],
+  "exclusions": []
+}

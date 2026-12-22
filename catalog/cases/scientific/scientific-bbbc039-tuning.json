@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/bbbc039/tuning",
+  "caseRevision": 1,
+  "title": "BBBC039 nuclei, tuning set",
+  "description": "10 fluorescence fields of U2OS nuclei with 1,168 outlined nuclei.",
+  "domain": "scientific",
+  "format": {
+    "family": "tiff",
+    "extensions": ["tif"],
+    "mediaTypes": ["image/tiff"],
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "discipline.microscopy",
+      "format.tiff",
+      "frames.single",
+      "image.bit-depth.16",
+      "image.color.gray",
+      "image.sample.unsigned",
+      "labels.instances",
+      "layout.directory-tree",
+      "oracle.replay",
+      "purejsimage.reader.tiff"
+    ]
+  },
+  "layout": {
+    "kind": "directory-tree",
+    "entrypoint": "images/IXMtest_A06_s6_w1B9577918-4973-4A87-BA73-A168AA755527.tif",
+    "requiredPaths": [
+      "images/IXMtest_A06_s6_w1B9577918-4973-4A87-BA73-A168AA755527.tif",
+      "images/IXMtest_B21_s4_w1521471E0-9BD7-492A-8739-9C782C2585B0.tif",
+      "images/IXMtest_D04_s2_w1E05C134E-BAFE-4FD7-8116-2D05E0839879.tif",
+      "images/IXMtest_E23_s8_w10F1F106B-057A-482C-93BB-C9A0B044C054.tif",
+      "images/IXMtest_G16_s3_w1B4690283-D75E-4DFB-92B0-29419E8292C6.tif",
+      "images/IXMtest_H11_s5_w1612B789B-6279-41E1-B4C6-009BF5772334.tif",
+      "images/IXMtest_J11_s2_w1177A125B-DEBE-4CB7-8F26-53A871785BA5.tif",
+      "images/IXMtest_L01_s3_w1E7E0D198-5FB4-4E10-A27C-C46463DA9E06.tif",
+      "images/IXMtest_N15_s3_w148785C31-5B78-47BA-8802-FB8F2CEA6BE2.tif",
+      "images/IXMtest_O18_s7_w19C30A212-58D3-4030-AA4F-B0C4482F1F8A.tif",
+      "labels/IXMtest_A06_s6_w1B9577918-4973-4A87-BA73-A168AA755527.png",
+      "labels/IXMtest_B21_s4_w1521471E0-9BD7-492A-8739-9C782C2585B0.png",
+      "labels/IXMtest_D04_s2_w1E05C134E-BAFE-4FD7-8116-2D05E0839879.png",
+      "labels/IXMtest_E23_s8_w10F1F106B-057A-482C-93BB-C9A0B044C054.png",
+      "labels/IXMtest_G16_s3_w1B4690283-D75E-4DFB-92B0-29419E8292C6.png",
+      "labels/IXMtest_H11_s5_w1612B789B-6279-41E1-B4C6-009BF5772334.png",
+      "labels/IXMtest_J11_s2_w1177A125B-DEBE-4CB7-8F26-53A871785BA5.png",
+      "labels/IXMtest_L01_s3_w1E7E0D198-5FB4-4E10-A27C-C46463DA9E06.png",
+      "labels/IXMtest_N15_s3_w148785C31-5B78-47BA-8802-FB8F2CEA6BE2.png",
+      "labels/IXMtest_O18_s7_w19C30A212-58D3-4030-AA4F-B0C4482F1F8A.png"
+    ]
+  },
+  "assets": [
+    {
+      "path": "images/IXMtest_A06_s6_w1B9577918-4973-4A87-BA73-A168AA755527.tif",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc039",
+      "sourcePath": "images.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC039/images.zip",
+      "bytes": 726350,
+      "sha256": "f9a51ae558e53416980ca152c740ad9dced85eedbd105261841139aada16b77d",
+      "mediaType": "image/tiff",
+      "archive": {
+        "kind": "zip",
+        "member": "images/IXMtest_A06_s6_w1B9577918-4973-4A87-BA73-A168AA755527.tif",
+        "bytes": 77915748,
+        "sha256": "6f30a5d4fe38c928ded972704f085975f8dc0d65d9aa366df00e5a9d449fddd7"
+      }
+    },
+    {
+      "path": "images/IXMtest_B21_s4_w1521471E0-9BD7-492A-8739-9C782C2585B0.tif",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc039",
+      "sourcePath": "images.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC039/images.zip",
+      "bytes": 726354,
+      "sha256": "d57aa7128c0bbac8538ab132b25329f2367363419498e4a6560b21b81e75a9b8",
+      "mediaType": "image/tiff",
+      "archive": {
+        "kind": "zip",
+        "member": "images/IXMtest_B21_s4_w1521471E0-9BD7-492A-8739-9C782C2585B0.tif",
+        "bytes": 77915748,
+        "sha256": "6f30a5d4fe38c928ded972704f085975f8dc0d65d9aa366df00e5a9d449fddd7"
+      }
+    },
+    {
+      "path": "images/IXMtest_D04_s2_w1E05C134E-BAFE-4FD7-8116-2D05E0839879.tif",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc039",
+      "sourcePath": "images.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC039/images.zip",
+      "bytes": 726354,
+      "sha256": "e0f0d573f8f1aecd4d74ae681705b19c408ccc18d8c6cb66bdc60a81709569d3",
+      "mediaType": "image/tiff",
+      "archive": {
+        "kind": "zip",
+        "member": "images/IXMtest_D04_s2_w1E05C134E-BAFE-4FD7-8116-2D05E0839879.tif",
+        "bytes": 77915748,
+        "sha256": "6f30a5d4fe38c928ded972704f085975f8dc0d65d9aa366df00e5a9d449fddd7"
+      }
+    },
+    {
+      "path": "images/IXMtest_E23_s8_w10F1F106B-057A-482C-93BB-C9A0B044C054.tif",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc039",
+      "sourcePath": "images.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC039/images.zip",
+      "bytes": 726354,
+      "sha256": "50b05db02d4646ad6d95ad4d309a5aafe04d40be016f22e0ce349972fa4db893",
+      "mediaType": "image/tiff",
+      "archive": {
+        "kind": "zip",
+        "member": "images/IXMtest_E23_s8_w10F1F106B-057A-482C-93BB-C9A0B044C054.tif",
+        "bytes": 77915748,
+        "sha256": "6f30a5d4fe38c928ded972704f085975f8dc0d65d9aa366df00e5a9d449fddd7"
+      }
+    },
+    {
+      "path": "images/IXMtest_G16_s3_w1B4690283-D75E-4DFB-92B0-29419E8292C6.tif",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc039",
+      "sourcePath": "images.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC039/images.zip",
+      "bytes": 726354,
+      "sha256": "2fb7f07b5eb2083704bb1f353e39e30c2eb314d998166f978df2337cbeb3f480",
+      "mediaType": "image/tiff",
+      "archive": {
+        "kind": "zip",
+        "member": "images/IXMtest_G16_s3_w1B4690283-D75E-4DFB-92B0-29419E8292C6.tif",
+        "bytes": 77915748,
+        "sha256": "6f30a5d4fe38c928ded972704f085975f8dc0d65d9aa366df00e5a9d449fddd7"
+      }
+    },
+    {
+      "path": "images/IXMtest_H11_s5_w1612B789B-6279-41E1-B4C6-009BF5772334.tif",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc039",
+      "sourcePath": "images.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC039/images.zip",
+      "bytes": 726350,
+      "sha256": "b88f1807ec029c5294cebf00230ba533343375e5838b78f8ec8994f93b6cc28e",
+      "mediaType": "image/tiff",
+      "archive": {
+        "kind": "zip",
+        "member": "images/IXMtest_H11_s5_w1612B789B-6279-41E1-B4C6-009BF5772334.tif",
+        "bytes": 77915748,
+        "sha256": "6f30a5d4fe38c928ded972704f085975f8dc0d65d9aa366df00e5a9d449fddd7"
+      }
+    },
+    {
+      "path": "images/IXMtest_J11_s2_w1177A125B-DEBE-4CB7-8F26-53A871785BA5.tif",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc039",
+      "sourcePath": "images.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC039/images.zip",
+      "bytes": 726350,
+      "sha256": "a0eca2e1b2ae9a1865a0765e3c30ff9a7b67a9d566ac79ff7bca168156218376",
+      "mediaType": "image/tiff",
+      "archive": {
+        "kind": "zip",
+        "member": "images/IXMtest_J11_s2_w1177A125B-DEBE-4CB7-8F26-53A871785BA5.tif",
+        "bytes": 77915748,
+        "sha256": "6f30a5d4fe38c928ded972704f085975f8dc0d65d9aa366df00e5a9d449fddd7"
+      }
+    },
+    {
+      "path": "images/IXMtest_L01_s3_w1E7E0D198-5FB4-4E10-A27C-C46463DA9E06.tif",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc039",
+      "sourcePath": "images.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC039/images.zip",
+      "bytes": 726350,
+      "sha256": "182c4afb0b564785e9e9cb5e72c9c1e758c01e6a7bf40dabe3f07d37c53812d2",
+      "mediaType": "image/tiff",
+      "archive": {
+        "kind": "zip",
+        "member": "images/IXMtest_L01_s3_w1E7E0D198-5FB4-4E10-A27C-C46463DA9E06.tif",
+        "bytes": 77915748,
+        "sha256": "6f30a5d4fe38c928ded972704f085975f8dc0d65d9aa366df00e5a9d449fddd7"
+      }
+    },
+    {
+      "path": "images/IXMtest_N15_s3_w148785C31-5B78-47BA-8802-FB8F2CEA6BE2.tif",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc039",
+      "sourcePath": "images.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC039/images.zip",
+      "bytes": 726354,
+      "sha256": "13ca348ba4d30c83936680f9ee7899acd084b868771b7ca039edf710fdde8444",
+      "mediaType": "image/tiff",
+      "archive": {
+        "kind": "zip",
+        "member": "images/IXMtest_N15_s3_w148785C31-5B78-47BA-8802-FB8F2CEA6BE2.tif",
+        "bytes": 77915748,
+        "sha256": "6f30a5d4fe38c928ded972704f085975f8dc0d65d9aa366df00e5a9d449fddd7"
+      }
+    },
+    {
+      "path": "images/IXMtest_O18_s7_w19C30A212-58D3-4030-AA4F-B0C4482F1F8A.tif",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc039",
+      "sourcePath": "images.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC039/images.zip",
+      "bytes": 726354,
+      "sha256": "c6ed48d778e7df5677ef9481f26d81c81ba20ffda807f9df2291cc7c8d278ffb",
+      "mediaType": "image/tiff",
+      "archive": {
+        "kind": "zip",
+        "member": "images/IXMtest_O18_s7_w19C30A212-58D3-4030-AA4F-B0C4482F1F8A.tif",
+        "bytes": 77915748,
+        "sha256": "6f30a5d4fe38c928ded972704f085975f8dc0d65d9aa366df00e5a9d449fddd7"
+      }
+    },
+    {
+      "path": "labels/IXMtest_A06_s6_w1B9577918-4973-4A87-BA73-A168AA755527.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc039-tuning.json",
+      "bytes": 7799,
+      "sha256": "45cf3b34f6ac075d7cad4f5690dce9e8cbfead21c5e00a5cc4059bec87b54210",
+      "mediaType": "image/png",
+      "derivedFrom": "f9e6043d8ca56344a4886f96a700d804d6ee982f31e2b2cd3194af2a053c2710"
+    },
+    {
+      "path": "labels/IXMtest_B21_s4_w1521471E0-9BD7-492A-8739-9C782C2585B0.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc039-tuning.json",
+      "bytes": 10986,
+      "sha256": "8c929627e9c955dc698c8863d3eefb3bd5f4af128c1da510d60c4230ab4b4d1b",
+      "mediaType": "image/png",
+      "derivedFrom": "f9e6043d8ca56344a4886f96a700d804d6ee982f31e2b2cd3194af2a053c2710"
+    },
+    {
+      "path": "labels/IXMtest_D04_s2_w1E05C134E-BAFE-4FD7-8116-2D05E0839879.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc039-tuning.json",
+      "bytes": 14463,
+      "sha256": "9155844ac34a1b50da22cbbdfd6e34039c1d165128a6f1f3f77aa7bc3eeee940",
+      "mediaType": "image/png",
+      "derivedFrom": "f9e6043d8ca56344a4886f96a700d804d6ee982f31e2b2cd3194af2a053c2710"
+    },
+    {
+      "path": "labels/IXMtest_E23_s8_w10F1F106B-057A-482C-93BB-C9A0B044C054.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc039-tuning.json",
+      "bytes": 10128,
+      "sha256": "8f7acb002f0e7155c5bd3033068651675e502632153d510b7dc792c260792bef",
+      "mediaType": "image/png",
+      "derivedFrom": "f9e6043d8ca56344a4886f96a700d804d6ee982f31e2b2cd3194af2a053c2710"
+    },
+    {
+      "path": "labels/IXMtest_G16_s3_w1B4690283-D75E-4DFB-92B0-29419E8292C6.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc039-tuning.json",
+      "bytes": 12659,
+      "sha256": "c3d606931715a0206b5c5525b8059df6b6885e7293edc21d2cafae13867a9014",
+      "mediaType": "image/png",
+      "derivedFrom": "f9e6043d8ca56344a4886f96a700d804d6ee982f31e2b2cd3194af2a053c2710"
+    },
+    {
+      "path": "labels/IXMtest_H11_s5_w1612B789B-6279-41E1-B4C6-009BF5772334.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc039-tuning.json",
+      "bytes": 15408,
+      "sha256": "247191cdc59221388908e3cbc8f98fe48462c99b72c76593c18414f9b52d214b",
+      "mediaType": "image/png",
+      "derivedFrom": "f9e6043d8ca56344a4886f96a700d804d6ee982f31e2b2cd3194af2a053c2710"
+    },
+    {
+      "path": "labels/IXMtest_J11_s2_w1177A125B-DEBE-4CB7-8F26-53A871785BA5.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc039-tuning.json",
+      "bytes": 13338,
+      "sha256": "f83da9e6bf27e0c28cba91483a9b0ba2b515b870d30fdec6f3b402a7d1b08d77",
+      "mediaType": "image/png",
+      "derivedFrom": "f9e6043d8ca56344a4886f96a700d804d6ee982f31e2b2cd3194af2a053c2710"
+    },
+    {
+      "path": "labels/IXMtest_L01_s3_w1E7E0D198-5FB4-4E10-A27C-C46463DA9E06.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc039-tuning.json",
+      "bytes": 7196,
+      "sha256": "708c18363c6072b25bdc9cfe6706df550706781ef401be59d239c21f03203a4a",
+      "mediaType": "image/png",
+      "derivedFrom": "f9e6043d8ca56344a4886f96a700d804d6ee982f31e2b2cd3194af2a053c2710"
+    },
+    {
+      "path": "labels/IXMtest_N15_s3_w148785C31-5B78-47BA-8802-FB8F2CEA6BE2.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc039-tuning.json",
+      "bytes": 10431,
+      "sha256": "b161651fed120341c45556a702d64e878bb6635a90f4a848bcda26d714f3f7bf",
+      "mediaType": "image/png",
+      "derivedFrom": "f9e6043d8ca56344a4886f96a700d804d6ee982f31e2b2cd3194af2a053c2710"
+    },
+    {
+      "path": "labels/IXMtest_O18_s7_w19C30A212-58D3-4030-AA4F-B0C4482F1F8A.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc039-tuning.json",
+      "bytes": 12541,
+      "sha256": "08a9fc4d5a0ed564ede8b17990a6a2446d94cb178e5fd44742f1375137a59eb8",
+      "mediaType": "image/png",
+      "derivedFrom": "f9e6043d8ca56344a4886f96a700d804d6ee982f31e2b2cd3194af2a053c2710"
+    }
+  ],
+  "provenance": {
+    "sourceId": "bbbc039",
+    "originalUrl": "https://bbbc.broadinstitute.org/BBBC039",
+    "resolvedAt": "2026-12-22T04:38:56.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC0 1.0 Universal",
+    "spdx": "CC0-1.0",
+    "evidenceUrl": "https://bbbc.broadinstitute.org/BBBC039",
+    "attribution": "We used image set BBBC039v1 Caicedo et al. 2018, available from the Broad Bioimage Benchmark Collection [Ljosa et al., Nature Methods, 2012].",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": true,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Cells of the U2OS cell line. The TIFF tags name the experiment set and plate, not a donor."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "scikit-image",
+        "version": "0.26.0",
+        "operation": "nuclei.py",
+        "result": "success",
+        "notes": "Connected regions of one color in the published outline files."
+      },
+      {
+        "implementation": "SciPy",
+        "version": "1.18.1",
+        "operation": "nuclei.py",
+        "result": "success",
+        "notes": "The same regions, found one color at a time."
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 30000,
+      "maxInputBytes": 726354,
+      "maxDecodedPixels": 2000000,
+      "maxFrames": 1,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "discipline.microscopy",
+      "format.tiff",
+      "frames.single",
+      "image.bit-depth.16",
+      "image.color.gray",
+      "image.sample.unsigned",
+      "labels.instances",
+      "layout.directory-tree",
+      "oracle.replay",
+      "purejsimage.reader.tiff"
+    ],
+    "selectionReason": "Tune a nucleus counter.",
+    "priority": "high"
+  },
+  "notes": [
+    "expectations/nuclei/bbbc039.json lists every field, its nuclei and the selection rule.",
+    "Do not use the tuning and held-out fields together."
+  ]
+}
