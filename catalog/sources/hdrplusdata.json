@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "hdrplusdata",
+  "project": "HDR+ Burst Photography Dataset",
+  "homepage": "https://hdrplusdata.org/dataset.html",
+  "sourceType": "http-index",
+  "trackingRef": "https://hdrplusdata.org/dataset.html",
+  "pinnedRevision": "20171106",
+  "evidence": {
+    "sourceUrls": ["https://hdrplusdata.org/dataset.html"],
+    "licenseUrls": ["https://hdrplusdata.org/dataset.html"]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "unstable",
+  "updatePolicy": "Check each original, review rights and pin a new revision before changing bytes.",
+  "notes": [
+    "The license covers burst inputs and processing results. Select landscapes and exclude GPS tags."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "verapdf",
+  "project": "veraPDF test corpus",
+  "homepage": "https://github.com/veraPDF/veraPDF-corpus",
+  "sourceType": "github-repository",
+  "trackingRef": "master",
+  "pinnedRevision": "377728596647e40edf16003d68d620773ce96ec5",
+  "evidence": {
+    "sourceUrls": ["https://github.com/veraPDF/veraPDF-corpus"],
+    "licenseUrls": [
+      "https://github.com/veraPDF/veraPDF-corpus/blob/377728596647e40edf16003d68d620773ce96ec5/README.md"
+    ]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "repository",
+  "updatePolicy": "Check each original, review rights and pin a new revision before changing bytes.",
+  "notes": ["The README licenses the test corpus under CC BY 4.0."]
+}

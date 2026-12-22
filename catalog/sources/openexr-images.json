@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "openexr-images",
+  "project": "OpenEXR sample images",
+  "homepage": "https://github.com/AcademySoftwareFoundation/openexr-images",
+  "sourceType": "github-repository",
+  "trackingRef": "main",
+  "pinnedRevision": "e38ffb0790f62f05a6f083a6fa4cac150b3b7452",
+  "evidence": {
+    "sourceUrls": [
+      "https://github.com/AcademySoftwareFoundation/openexr-images",
+      "https://github.com/AcademySoftwareFoundation/openexr-images/blob/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/TestImages/README.rst"
+    ],
+    "licenseUrls": [
+      "https://github.com/AcademySoftwareFoundation/openexr-images/blob/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/LICENSE"
+    ]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "repository",
+  "updatePolicy": "Check each original, review rights and pin a new revision before changing bytes.",
+  "notes": [
+    "This is the image collection. The folder guides describe the samples and carry the same BSD terms."
+  ]
+}

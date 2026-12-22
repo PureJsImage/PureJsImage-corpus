@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "openjph-streams",
+  "project": "OpenJPH test codestreams",
+  "homepage": "https://github.com/aous72/jp2k_test_codestreams",
+  "sourceType": "github-repository",
+  "trackingRef": "main",
+  "pinnedRevision": "1ccd349d12dced98eafabe641e5dac8c42a7c909",
+  "evidence": {
+    "sourceUrls": [
+      "https://github.com/aous72/jp2k_test_codestreams",
+      "https://github.com/aous72/jp2k_test_codestreams/blob/1ccd349d12dced98eafabe641e5dac8c42a7c909/openjph/references/Description.txt",
+      "https://github.com/aous72/jp2k_test_codestreams/blob/1ccd349d12dced98eafabe641e5dac8c42a7c909/openjph/mse_pae.txt"
+    ],
+    "licenseUrls": [
+      "https://github.com/aous72/jp2k_test_codestreams/blob/1ccd349d12dced98eafabe641e5dac8c42a7c909/LICENSE"
+    ]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "repository",
+  "updatePolicy": "Check each original, review rights and pin a new revision before changing bytes.",
+  "notes": [
+    "The publisher licenses this collection of test data. Use only the tall_narrow tests. The reference notes identify third-party or unknown origins for the other source pictures."
+  ]
+}

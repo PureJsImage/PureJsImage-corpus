@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "jpylyzer-tests",
+  "project": "jpylyzer reference files",
+  "homepage": "https://github.com/openpreserve/jpylyzer-test-files",
+  "sourceType": "github-repository",
+  "trackingRef": "master",
+  "pinnedRevision": "b168336b8da57e1c422f8aaba2e5ad37236f2adc",
+  "evidence": {
+    "sourceUrls": [
+      "https://github.com/openpreserve/jpylyzer-test-files",
+      "https://commons.wikimedia.org/wiki/File:1783_balloonj.jpg"
+    ],
+    "licenseUrls": [
+      "https://github.com/openpreserve/jpylyzer-test-files/blob/b168336b8da57e1c422f8aaba2e5ad37236f2adc/README.md"
+    ]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "repository",
+  "updatePolicy": "Check each original, review rights and pin a new revision before changing bytes.",
+  "notes": [
+    "Only the four verified balloon encodings use the general attribution in the README. Exclude the oj- files, Tika imports and permission-only exceptions."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "imagecodecs-samples",
+  "project": "imagecodecs sample images",
+  "homepage": "https://github.com/cgohlke/imagecodecs-samples",
+  "sourceType": "github-repository",
+  "trackingRef": "main",
+  "pinnedRevision": "364ac00fd6bb74eae8bfea13f8918c47cf3fa19a",
+  "evidence": {
+    "sourceUrls": [
+      "https://github.com/cgohlke/imagecodecs-samples",
+      "https://github.com/cgohlke/imagecodecs-samples/blob/364ac00fd6bb74eae8bfea13f8918c47cf3fa19a/README.md"
+    ],
+    "licenseUrls": [
+      "https://github.com/cgohlke/imagecodecs-samples/blob/364ac00fd6bb74eae8bfea13f8918c47cf3fa19a/LICENSE"
+    ]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "repository",
+  "updatePolicy": "Check each original, review rights and pin a new revision before changing bytes.",
+  "notes": [
+    "The dataset contains synthetic images made with imagecodecs and tifffile. The license covers the sample collection."
+  ]
+}
