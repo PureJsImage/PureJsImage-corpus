@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/look-alike/07-a",
+  "caseRevision": 1,
+  "title": "Look-alike pair 07 a",
+  "description": "The Mona Lisa and the workshop copy in the Prado. 1280×1908.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg",
+    "extensions": ["jpg"],
+    "mediaTypes": ["image/jpeg"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike",
+      "oracle.picture"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "07-a.jpg",
+    "requiredPaths": ["07-a.jpg"]
+  },
+  "assets": [
+    {
+      "path": "07-a.jpg",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "wikimedia-commons",
+      "sourcePath": "wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/1280px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+      "bytes": 980329,
+      "sha256": "8056105c343c16563f8afd4615b4653067e168ec41f344ef5b7e8aaea97463ad",
+      "mediaType": "image/jpeg",
+      "resolvedUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/1280px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg"
+    }
+  ],
+  "provenance": {
+    "sourceId": "wikimedia-commons",
+    "originalUrl": "https://commons.wikimedia.org/wiki/File:Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+    "attribution": "Mona Lisa, by Leonardo da Vinci, from C2RMF retouched",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Reproduction of a painting. No GPS tags."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libjpeg-turbo",
+        "operation": "pictures.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 1280,
+      "height": 1908,
+      "mode": "RGB",
+      "progressive": false,
+      "orientation": 1,
+      "pair": "07"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 980329,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike",
+      "oracle.picture"
+    ],
+    "selectionReason": "Tell this picture from its look-alike. The Mona Lisa and the workshop copy in the Prado.",
+    "priority": "medium",
+    "redundancyGroup": "look-alike-07"
+  },
+  "notes": [
+    "Not the same picture as ordinary/look-alike/07-b. The Mona Lisa and the workshop copy in the Prado.",
+    "The bytes are a 1280 pixel rendition made by Wikimedia. It can be rendered again with other bytes.",
+    "See expectations/pictures for decoded samples and tolerances."
+  ],
+  "relationships": [
+    {
+      "type": "similar-work",
+      "caseId": "ordinary/look-alike/07-b"
+    }
+  ]
+}

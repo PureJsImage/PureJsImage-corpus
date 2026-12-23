@@ -17,7 +17,8 @@
       "image.bit-depth.16",
       "image.color.cfa",
       "image.sample.unsigned",
-      "layout.single-file"
+      "layout.single-file",
+      "motif.look-alike"
     ]
   },
   "layout": {
@@ -113,7 +114,8 @@
       "image.bit-depth.16",
       "image.color.cfa",
       "image.sample.unsigned",
-      "layout.single-file"
+      "layout.single-file",
+      "motif.look-alike"
     ],
     "selectionReason": "Read the dusk burst before merging, with a per-site black level.",
     "priority": "medium",
@@ -121,12 +123,21 @@
   },
   "notes": [
     "Writer or producer reported by the source or metadata is HDR+ 1.0.128019753r.",
-    "Black levels are numerator and denominator pairs. The raw hash precedes black subtraction and demosaicing."
+    "Black levels are numerator and denominator pairs. The raw hash precedes black subtraction and demosaicing.",
+    "Also the first picture of look-alike pair 14. scientific/dng/look-14-b is the second."
   ],
   "relationships": [
     {
       "type": "same-burst",
       "caseId": "scientific/dng/dusk-merged"
+    },
+    {
+      "type": "similar-work",
+      "caseId": "scientific/dng/look-14-b"
+    },
+    {
+      "type": "same-burst",
+      "caseId": "scientific/dng/look-14-b"
     }
   ]
 }

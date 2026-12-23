@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/dng/look-12-a",
+  "caseRevision": 1,
+  "title": "DNG look-alike 12 a",
+  "description": "look-alike 12 a, Pixel 3, 4032×3024, 16 bits, white 16368.",
+  "domain": "scientific",
+  "format": {
+    "family": "dng",
+    "extensions": ["dng"],
+    "mediaTypes": ["image/x-adobe-dng"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike",
+      "tiff.subifd"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "look12-a.dng",
+    "requiredPaths": ["look12-a.dng"]
+  },
+  "assets": [
+    {
+      "path": "look12-a.dng",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "cambridge-l314",
+      "sourcePath": "PXL_20210115_142001751.dng",
+      "bytes": 13194880,
+      "sha256": "d3f9364df30ee5fa8d51adb82b911c8052b3bb08b81adb02949d70d5226ab4e0",
+      "mediaType": "image/x-adobe-dng",
+      "resolvedUrl": "https://www.cl.cam.ac.uk/teaching/2425/L314/assignment4b/raw/PXL_20210115_142001751.dng"
+    }
+  ],
+  "provenance": {
+    "sourceId": "cambridge-l314",
+    "originalUrl": "https://www.cl.cam.ac.uk/teaching/2425/L314/assignment4b/raw/",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://www.cl.cam.ac.uk/teaching/2425/L314/assignment4b/raw/README.txt",
+    "attribution": "Markus Kuhn, University of Cambridge",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["A building or museum exhibit. No GPS coordinates."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12 with imagecodecs 2026.11.11",
+        "operation": "asarray on the CFA plane, unsigned little-endian 16-bit samples in row order",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 4032,
+      "height": 3024,
+      "bits": 16,
+      "compression": "JPEG",
+      "cfa": "02010100",
+      "whiteLevel": 16368,
+      "blackLevel": "(261888, 256, 262144, 256, 261632, 256, 261632, 256)",
+      "model": "Pixel 3",
+      "orientation": 1,
+      "rawSha256": "6c707f06524f4af01d97e807a7508e122f8c4b23d47fa9fd02a5598a7ce35094",
+      "rawMin": 917,
+      "rawMax": 10073,
+      "preview": true,
+      "activeArea": "0,0,3024,4032",
+      "rawIFD": "SubIFD 0"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 13194880,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 4,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike",
+      "tiff.subifd"
+    ],
+    "selectionReason": "Two handheld shots of one museum exhibit, a few seconds apart.",
+    "priority": "medium",
+    "redundancyGroup": "look-alike-12"
+  },
+  "notes": [
+    "Not the same picture as scientific/dng/look-12-b. Two handheld shots of one museum exhibit, a few seconds apart."
+  ],
+  "relationships": [
+    {
+      "type": "similar-work",
+      "caseId": "scientific/dng/look-12-b"
+    }
+  ]
+}

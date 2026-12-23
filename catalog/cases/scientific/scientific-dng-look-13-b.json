@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/dng/look-13-b",
+  "caseRevision": 1,
+  "title": "DNG look-alike 13 b",
+  "description": "look-alike 13 b, Pixel 3, 4032×3024, 16 bits, white 16368.",
+  "domain": "scientific",
+  "format": {
+    "family": "dng",
+    "extensions": ["dng"],
+    "mediaTypes": ["image/x-adobe-dng"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike",
+      "tiff.subifd"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "look13-b.dng",
+    "requiredPaths": ["look13-b.dng"]
+  },
+  "assets": [
+    {
+      "path": "look13-b.dng",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "cambridge-l314",
+      "sourcePath": "PXL_20210115_142033595.dng",
+      "bytes": 13358274,
+      "sha256": "cbf8a20ebb6042804be17da7713dec291ea5df34e5c0403c40b991d4c228cae5",
+      "mediaType": "image/x-adobe-dng",
+      "resolvedUrl": "https://www.cl.cam.ac.uk/teaching/2425/L314/assignment4b/raw/PXL_20210115_142033595.dng"
+    }
+  ],
+  "provenance": {
+    "sourceId": "cambridge-l314",
+    "originalUrl": "https://www.cl.cam.ac.uk/teaching/2425/L314/assignment4b/raw/",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://www.cl.cam.ac.uk/teaching/2425/L314/assignment4b/raw/README.txt",
+    "attribution": "Markus Kuhn, University of Cambridge",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["A building or museum exhibit. No GPS coordinates."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12 with imagecodecs 2026.11.11",
+        "operation": "asarray on the CFA plane, unsigned little-endian 16-bit samples in row order",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 4032,
+      "height": 3024,
+      "bits": 16,
+      "compression": "JPEG",
+      "cfa": "02010100",
+      "whiteLevel": 16368,
+      "blackLevel": "(261888, 256, 261888, 256, 261632, 256, 261632, 256)",
+      "model": "Pixel 3",
+      "orientation": 1,
+      "rawSha256": "8ee17ff908c5860000ef86234a0519fe61db910267a9ba88b084298ae7ad251b",
+      "rawMin": 1005,
+      "rawMax": 16264,
+      "preview": true,
+      "activeArea": "0,0,3024,4032",
+      "rawIFD": "SubIFD 0"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 13358274,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 4,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike",
+      "tiff.subifd"
+    ],
+    "selectionReason": "One building site photographed from two places.",
+    "priority": "medium",
+    "redundancyGroup": "look-alike-13"
+  },
+  "notes": [
+    "Not the same picture as scientific/dng/look-13-a. One building site photographed from two places."
+  ],
+  "relationships": [
+    {
+      "type": "similar-work",
+      "caseId": "scientific/dng/look-13-a"
+    }
+  ]
+}

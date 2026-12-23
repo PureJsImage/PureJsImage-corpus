@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/look-alike/16-b",
+  "caseRevision": 1,
+  "title": "Look-alike pair 16 b",
+  "description": "Two table pages with one layout from one scanned standard. 1178×1596.",
+  "domain": "ordinary",
+  "format": {
+    "family": "png",
+    "extensions": ["png"],
+    "mediaTypes": ["image/png"],
+    "features": [
+      "axes.xy",
+      "compression.deflate",
+      "format.png",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike",
+      "oracle.picture"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "16-b.png",
+    "requiredPaths": ["16-b.png"]
+  },
+  "assets": [
+    {
+      "path": "16-b.png",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "nist-publications",
+      "sourcePath": "nistpubs/Legacy/FIPS/fipspub81.pdf#page=22",
+      "bytes": 409059,
+      "sha256": "4d59a9decb716472121c978422f5f367ec1fddb483c13cb4694c082fc821e029",
+      "mediaType": "image/png",
+      "derivedFrom": "4d9d4e76a8504dc70c79be03c451bab7d48469c5e9bbc0bea06d98b24413e9d8"
+    }
+  ],
+  "provenance": {
+    "sourceId": "nist-publications",
+    "originalUrl": "https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub81.pdf",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "generated",
+    "parentSha256": "4d9d4e76a8504dc70c79be03c451bab7d48469c5e9bbc0bea06d98b24413e9d8"
+  },
+  "rights": {
+    "licenseName": "Public domain (US government work)",
+    "evidenceUrl": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+    "attribution": "National Bureau of Standards, FIPS 81",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["A table page from a published standard."]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0",
+        "operation": "pictures.py",
+        "result": "success"
+      },
+      {
+        "implementation": "libpng",
+        "version": "imagecodecs 2026.11.11 with libpng 1.6.59",
+        "operation": "pictures.py cross-check",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 1178,
+      "height": 1596,
+      "mode": "RGB",
+      "pair": "16"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 409059,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.deflate",
+      "format.png",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike",
+      "oracle.picture"
+    ],
+    "selectionReason": "Tell this picture from its look-alike. Two table pages with one layout from one scanned standard.",
+    "priority": "medium",
+    "redundancyGroup": "look-alike-16"
+  },
+  "notes": [
+    "Not the same picture as ordinary/look-alike/16-a. Two table pages with one layout from one scanned standard.",
+    "Rendered from page 22 with Poppler 26.01.0: pdftoppm -r 150 -png -f 22 -l 22 nist-fips-81-scan.pdf page. The run gave the same bytes.",
+    "See expectations/pictures for decoded samples and tolerances."
+  ],
+  "relationships": [
+    {
+      "type": "similar-work",
+      "caseId": "ordinary/look-alike/16-a"
+    },
+    {
+      "type": "derivative-of",
+      "caseId": "document/pdf/nist-fips-81-scan"
+    }
+  ]
+}

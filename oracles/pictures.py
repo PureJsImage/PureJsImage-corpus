@@ -453,7 +453,7 @@ def measure(case, folder):
     if hashlib.sha256(path.read_bytes()).hexdigest() != asset["sha256"]:
         raise ValueError(f"{case['id']}: input bytes do not match the catalog")
     first, second, *others = [*READERS["apng" if extra.get("animated") else family], None][:3]
-    if family == "jpeg" and "motif.reproduction" in case["format"]["features"]:
+    if family == "jpeg" and {"motif.reproduction", "motif.look-alike"} & set(case["format"]["features"]):
         second = ("imagecodecs", lambda: library_version("jpeg8_decode"), codec("jpeg8_decode"))
     if "reference" in extra:
         second = first

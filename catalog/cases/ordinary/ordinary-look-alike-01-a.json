@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/look-alike/01-a",
+  "caseRevision": 1,
+  "title": "Look-alike pair 01 a",
+  "description": "Monet wheat stacks: two canvases, one stack and two stacks against a winter sunset. 843×587.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg",
+    "extensions": ["jpg"],
+    "mediaTypes": ["image/jpeg"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike",
+      "oracle.picture"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "01-a.jpg",
+    "requiredPaths": ["01-a.jpg"]
+  },
+  "assets": [
+    {
+      "path": "01-a.jpg",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "art-institute-chicago",
+      "sourcePath": "iiif/2/8bd40b36-43ea-8b02-d76a-b325962b86db/full/843,/0/default.jpg",
+      "bytes": 165374,
+      "sha256": "a08564fddc76eb41134706c769bd53cd84e8e3a402b4c945be5b78486f2f8262",
+      "mediaType": "image/jpeg",
+      "resolvedUrl": "https://www.artic.edu/iiif/2/8bd40b36-43ea-8b02-d76a-b325962b86db/full/843,/0/default.jpg"
+    }
+  ],
+  "provenance": {
+    "sourceId": "art-institute-chicago",
+    "originalUrl": "https://www.artic.edu/artworks/100191",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC0-1.0",
+    "evidenceUrl": "https://www.artic.edu/image-licensing",
+    "attribution": "Art Institute of Chicago, Stack of Wheat (Thaw, Sunset)",
+    "redistribution": "allowed",
+    "spdx": "CC0-1.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Reproduction of a museum object."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libjpeg-turbo",
+        "operation": "pictures.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 843,
+      "height": 587,
+      "mode": "RGB",
+      "progressive": true,
+      "orientation": 1,
+      "pair": "01"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 165374,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike",
+      "oracle.picture"
+    ],
+    "selectionReason": "Tell this picture from its look-alike. Monet wheat stacks: two canvases, one stack and two stacks against a winter sunset.",
+    "priority": "medium",
+    "redundancyGroup": "look-alike-01"
+  },
+  "notes": [
+    "Not the same picture as ordinary/look-alike/01-b. Monet wheat stacks: two canvases, one stack and two stacks against a winter sunset.",
+    "See expectations/pictures for decoded samples and tolerances."
+  ],
+  "relationships": [
+    {
+      "type": "similar-work",
+      "caseId": "ordinary/look-alike/01-b"
+    }
+  ]
+}
