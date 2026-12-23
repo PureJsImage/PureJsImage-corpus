@@ -27,7 +27,7 @@ describe('reader originals', () => {
 
   it('ties embedded masks to exact byte ranges in licensed PDFs', async () => {
     const readers = selectCollection(await loadCatalog(), 'reader-originals');
-    const masks = readers.filter((entry) => entry.format.family === 'jbig2');
+    const masks = readers.filter((entry) => entry.format.features.includes('jbig2.embedded'));
     expect(masks.length).toBeGreaterThan(0);
     for (const mask of masks) {
       const link = mask.relationships?.find((item) => item.type === 'embedded-in');
@@ -40,5 +40,36 @@ describe('reader originals', () => {
       expect(offset).toBeGreaterThan(0);
       expect(parent?.assets[0]?.bytes).toBeGreaterThan(offset + Number(mask.assets[0]?.bytes));
     }
+  });
+
+  it('gives every standalone JBIG2 file the pixels of the reference bitmap', async () => {
+    const catalog = await loadCatalog();
+    const reference = catalog.cases.find(
+      (entry) => entry.id === 'ordinary/bmp/serenity-jbig2-reference',
+    );
+    const files = catalog.cases.filter((entry) =>
+      entry.format.features.includes('jbig2.standalone'),
+    );
+    expect(files.length).toBeGreaterThan(100);
+    for (const file of files) {
+      expect(file.expected.metadata.rawSha256).toBe(reference?.expected.metadata.rawSha256);
+      expect(file.relationships).toContainEqual({
+        type: 'equivalent-encoding',
+        caseId: reference?.id,
+      });
+    }
+  });
+
+  it('marks both pictures of every look-alike pair as similar', async () => {
+    const pictures = selectCollection(await loadCatalog(), 'look-alikes');
+    const pairs = new Set<string>();
+    for (const picture of pictures) {
+      const links = picture.relationships?.filter((link) => link.type === 'similar-work') ?? [];
+      expect(links).toHaveLength(1);
+      const other = pictures.find((entry) => entry.id === links[0]?.caseId);
+      expect(other?.relationships).toContainEqual({ type: 'similar-work', caseId: picture.id });
+      pairs.add([picture.id, other?.id].sort().join(' '));
+    }
+    expect(pairs.size).toBe(16);
   });
 });

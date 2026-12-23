@@ -56,4 +56,23 @@ The [M16 mosaic](catalog/sources/stsci-heritage-m16.json) is CC BY 4.0 under the
   Each Commons record links to its own public domain statement. The JBIG2 masks are unchanged
   byte ranges of two public domain volumes. Each mask records its parent and offset.
 
+- The [SerenityOS test inputs](catalog/sources/serenity.json) are BSD-2-Clause. They stay external.
+  `annex-h.jbig2` is the sample printed in ITU-T T.88 and is not listed.
+- [Zenodo](catalog/sources/zenodo.json) records state a license for each upload. An uploader cannot
+  license material taken from others, so each file was opened and looked at.
+- The [Art Institute of Chicago](catalog/sources/art-institute-chicago.json) marks images of public
+  domain works as CC0.
+- The two PNG pages from the [FIPS 81 scan](recipes/independent/ordinary-look-alike-16-a.json) are
+  renders of a public domain document. They are stored here because no publisher serves these bytes.
+
+These files were collected and left out on 2026-12-22:
+
+- Two ag-psd documents. The [ag-psd license](https://github.com/Agamnentzar/ag-psd/blob/2fb6ea811587bf2f3674936f293c0bdafc751fff/LICENSE)
+  excludes image files.
+- Nine OpenJPH HTJ2K pictures. The publisher's notes name third-party or unknown source pictures.
+- Two Zenodo PSD files that hold figures or clip art from others.
+- One qpdf PDF whose page pictures have no stated origin.
+- Four DNG files with GPS tags or a person's name in the metadata. One of them also states CC-BY
+  where its mirror states CC0.
+
 The [reader guide](docs/reader-originals.md) lists the limits of the review.
