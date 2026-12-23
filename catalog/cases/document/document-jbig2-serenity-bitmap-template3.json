@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "document/jbig2/serenity/bitmap-template3",
+  "caseRevision": 1,
+  "title": "JBIG2 template3",
+  "description": "Standalone JBIG2 file, 399×400: immediate lossless generic region.",
+  "domain": "document",
+  "format": {
+    "family": "jbig2",
+    "extensions": ["jbig2"],
+    "mediaTypes": ["image/x-jbig2"],
+    "features": [
+      "axes.xy",
+      "compression.jbig2",
+      "format.jbig2",
+      "image.bit-depth.1",
+      "image.color.bilevel",
+      "jbig2.standalone",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "bitmap-template3.jbig2",
+    "requiredPaths": ["bitmap-template3.jbig2"]
+  },
+  "assets": [
+    {
+      "path": "bitmap-template3.jbig2",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "serenity",
+      "sourcePath": "Tests/LibGfx/test-inputs/jbig2/bitmap-template3.jbig2",
+      "bytes": 320,
+      "sha256": "724395caf28969ee830280cbd144172c4ca77110db0c1de416481cf2e8d7b729",
+      "mediaType": "image/x-jbig2",
+      "resolvedUrl": "https://raw.githubusercontent.com/SerenityOS/serenity/25021aac6a9cdb59e1cbbeec6bcce97abec63908/Tests/LibGfx/test-inputs/jbig2/bitmap-template3.jbig2"
+    }
+  ],
+  "provenance": {
+    "sourceId": "serenity",
+    "originalUrl": "https://github.com/SerenityOS/serenity/blob/25021aac6a9cdb59e1cbbeec6bcce97abec63908/Tests/LibGfx/test-inputs/jbig2/bitmap-template3.jbig2",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "BSD-2-Clause",
+    "evidenceUrl": "https://github.com/SerenityOS/serenity/blob/25021aac6a9cdb59e1cbbeec6bcce97abec63908/LICENSE",
+    "attribution": "SerenityOS developers",
+    "redistribution": "allowed",
+    "spdx": "BSD-2-Clause"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["A simple test drawing."]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0",
+        "operation": "read bmp/bitmap.bmp, pack rows of bits with 1 for black, most significant bit first",
+        "result": "success",
+        "canonicalOutputSha256": "3078164fcd0a780514ab3752428767aa519398c007c13ffadc62cd2ef1a6c50d"
+      },
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfimages on the segments of this file wrapped in a one page PDF",
+        "result": "success",
+        "canonicalOutputSha256": "3078164fcd0a780514ab3752428767aa519398c007c13ffadc62cd2ef1a6c50d"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 399,
+      "height": 400,
+      "bits": 1,
+      "rawSha256": "3078164fcd0a780514ab3752428767aa519398c007c13ffadc62cd2ef1a6c50d",
+      "organization": "sequential",
+      "knownPageCount": true,
+      "segments": 3,
+      "heightKnownInPageInformation": true
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 320,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jbig2",
+      "format.jbig2",
+      "image.bit-depth.1",
+      "image.color.bilevel",
+      "jbig2.standalone",
+      "layout.single-file"
+    ],
+    "selectionReason": "Decode the template3 variant of one known bitmap.",
+    "priority": "medium",
+    "redundancyGroup": "serenity-jbig2"
+  },
+  "notes": [
+    "The expected pixels come from bitmap.bmp of the same folder, which is what the publisher encoded.",
+    "rawSha256 covers 399 by 400 pixels as packed rows of 50 bytes, 1 for black."
+  ],
+  "relationships": [
+    {
+      "type": "equivalent-encoding",
+      "caseId": "ordinary/bmp/serenity-jbig2-reference"
+    }
+  ]
+}

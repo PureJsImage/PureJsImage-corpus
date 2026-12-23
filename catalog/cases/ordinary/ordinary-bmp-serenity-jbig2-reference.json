@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/bmp/serenity-jbig2-reference",
+  "caseRevision": 1,
+  "title": "Bitmap behind the JBIG2 variants",
+  "description": "399×400 black and white BMP.",
+  "domain": "ordinary",
+  "format": {
+    "family": "bmp",
+    "extensions": ["bmp"],
+    "mediaTypes": ["image/bmp"],
+    "features": [
+      "axes.xy",
+      "format.bmp",
+      "image.color.bilevel",
+      "layout.single-file",
+      "oracle.picture"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "bitmap.bmp",
+    "requiredPaths": ["bitmap.bmp"]
+  },
+  "assets": [
+    {
+      "path": "bitmap.bmp",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "serenity",
+      "sourcePath": "Tests/LibGfx/test-inputs/bmp/bitmap.bmp",
+      "bytes": 20864,
+      "sha256": "331e14f1e4650c288e95e7b3a2fdbf5d5c44a099e361a4041ca69c6eff494c1c",
+      "mediaType": "image/bmp",
+      "resolvedUrl": "https://raw.githubusercontent.com/SerenityOS/serenity/25021aac6a9cdb59e1cbbeec6bcce97abec63908/Tests/LibGfx/test-inputs/bmp/bitmap.bmp"
+    }
+  ],
+  "provenance": {
+    "sourceId": "serenity",
+    "originalUrl": "https://github.com/SerenityOS/serenity/blob/25021aac6a9cdb59e1cbbeec6bcce97abec63908/Tests/LibGfx/test-inputs/bmp/bitmap.bmp",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "BSD-2-Clause",
+    "evidenceUrl": "https://github.com/SerenityOS/serenity/blob/25021aac6a9cdb59e1cbbeec6bcce97abec63908/LICENSE",
+    "attribution": "SerenityOS developers",
+    "redistribution": "allowed",
+    "spdx": "BSD-2-Clause"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["A simple test drawing."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0",
+        "operation": "open and pack rows of bits",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 399,
+      "height": 400,
+      "rawSha256": "3078164fcd0a780514ab3752428767aa519398c007c13ffadc62cd2ef1a6c50d"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 20864,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "format.bmp",
+      "image.color.bilevel",
+      "layout.single-file",
+      "oracle.picture"
+    ],
+    "selectionReason": "The independent expected pixels of the standalone JBIG2 files.",
+    "priority": "medium",
+    "redundancyGroup": "serenity-jbig2"
+  },
+  "notes": []
+}

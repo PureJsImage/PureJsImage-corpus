@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "serenity",
+  "project": "SerenityOS LibGfx test inputs",
+  "homepage": "https://github.com/SerenityOS/serenity",
+  "sourceType": "github-repository",
+  "trackingRef": "master",
+  "pinnedRevision": "25021aac6a9cdb59e1cbbeec6bcce97abec63908",
+  "evidence": {
+    "sourceUrls": ["https://github.com/SerenityOS/serenity"],
+    "licenseUrls": [
+      "https://github.com/SerenityOS/serenity/blob/25021aac6a9cdb59e1cbbeec6bcce97abec63908/LICENSE"
+    ]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "repository",
+  "updatePolicy": "Review the license and pin the new bytes before accepting a change.",
+  "notes": [
+    "Use Tests/LibGfx/test-inputs/jbig2 and bmp/bitmap.bmp. annex-h.jbig2 is the sample printed in ITU-T T.88 and is not listed."
+  ]
+}
