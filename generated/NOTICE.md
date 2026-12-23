@@ -2,6 +2,35 @@
 
 This file is generated from case-level rights records. It is evidence, not legal advice.
 
+## Apache-2.0
+
+Evidence: https://github.com/apache/pdfbox/blob/58d977c5f95574d4cfc560fe3a82a9b3813b5428/LICENSE.txt
+
+Attribution:
+
+- Apache PDFBox contributors
+
+Cases:
+
+- document/pdf/pdfbox-cmyk-jpx
+
+## Apache-2.0
+
+Evidence: https://github.com/qpdf/qpdf/blob/007cd91a12f33407b403da68f8610afaf9eefca5/LICENSE.txt
+
+Attribution:
+
+- qpdf contributors
+
+Cases:
+
+- document/pdf/qpdf-aes-128-v4
+- document/pdf/qpdf-aes-256-r6
+- document/pdf/qpdf-bad-xref-entry
+- document/pdf/qpdf-rc4-128-r3
+- document/pdf/qpdf-rc4-40-r2
+- document/pdf/qpdf-rc4-jpeg-images
+
 ## Asset license not established
 
 Evidence: https://github.com/AOMediaCodec/libavif/tree/main/tests/data
@@ -1971,6 +2000,135 @@ Cases:
 - ordinary/htj2k/rev53-x0
 - ordinary/htj2k/rev53-x1
 
+## BSD-2-Clause
+
+Evidence: https://github.com/SerenityOS/serenity/blob/25021aac6a9cdb59e1cbbeec6bcce97abec63908/LICENSE
+
+Attribution:
+
+- SerenityOS developers
+
+Cases:
+
+- document/jbig2/serenity/bitmap
+- document/jbig2/serenity/bitmap-composite-and-xnor
+- document/jbig2/serenity/bitmap-composite-and-xnor-halftone
+- document/jbig2/serenity/bitmap-composite-and-xnor-refine
+- document/jbig2/serenity/bitmap-composite-and-xnor-text
+- document/jbig2/serenity/bitmap-composite-or-xor-replace
+- document/jbig2/serenity/bitmap-composite-or-xor-replace-halftone
+- document/jbig2/serenity/bitmap-composite-or-xor-replace-refine
+- document/jbig2/serenity/bitmap-composite-or-xor-replace-text
+- document/jbig2/serenity/bitmap-customat
+- document/jbig2/serenity/bitmap-customat-tpgdon
+- document/jbig2/serenity/bitmap-halftone
+- document/jbig2/serenity/bitmap-halftone-10bpp
+- document/jbig2/serenity/bitmap-halftone-10bpp-mmr
+- document/jbig2/serenity/bitmap-halftone-composite
+- document/jbig2/serenity/bitmap-halftone-global
+- document/jbig2/serenity/bitmap-halftone-grid
+- document/jbig2/serenity/bitmap-halftone-refine
+- document/jbig2/serenity/bitmap-halftone-skip-dummy
+- document/jbig2/serenity/bitmap-halftone-skip-grid
+- document/jbig2/serenity/bitmap-halftone-skip-grid-template1
+- document/jbig2/serenity/bitmap-halftone-skip-grid-template2
+- document/jbig2/serenity/bitmap-halftone-skip-grid-template3
+- document/jbig2/serenity/bitmap-halftone-template1
+- document/jbig2/serenity/bitmap-halftone-template2
+- document/jbig2/serenity/bitmap-halftone-template3
+- document/jbig2/serenity/bitmap-initially-unknown-size
+- document/jbig2/serenity/bitmap-mmr
+- document/jbig2/serenity/bitmap-p32-eof
+- document/jbig2/serenity/bitmap-randomaccess
+- document/jbig2/serenity/bitmap-refine
+- document/jbig2/serenity/bitmap-refine-customat
+- document/jbig2/serenity/bitmap-refine-customat-tpgron
+- document/jbig2/serenity/bitmap-refine-lossless
+- document/jbig2/serenity/bitmap-refine-page
+- document/jbig2/serenity/bitmap-refine-page-subrect
+- document/jbig2/serenity/bitmap-refine-refine
+- document/jbig2/serenity/bitmap-refine-template1
+- document/jbig2/serenity/bitmap-refine-template1-tpgron
+- document/jbig2/serenity/bitmap-refine-tpgron
+- document/jbig2/serenity/bitmap-stripe
+- document/jbig2/serenity/bitmap-stripe-initially-unknown-height
+- document/jbig2/serenity/bitmap-stripe-last-implicit
+- document/jbig2/serenity/bitmap-stripe-single
+- document/jbig2/serenity/bitmap-stripe-single-no-end-of-stripe
+- document/jbig2/serenity/bitmap-symbol
+- document/jbig2/serenity/bitmap-symbol-32bit-arithint
+- document/jbig2/serenity/bitmap-symbol-big-segmentid
+- document/jbig2/serenity/bitmap-symbol-context-reuse
+- document/jbig2/serenity/bitmap-symbol-context-reuse-huffman-refagg
+- document/jbig2/serenity/bitmap-symbol-context-reuse-refagg
+- document/jbig2/serenity/bitmap-symbol-customat
+- document/jbig2/serenity/bitmap-symbol-empty
+- document/jbig2/serenity/bitmap-symbol-global
+- document/jbig2/serenity/bitmap-symbol-manyrefs
+- document/jbig2/serenity/bitmap-symbol-manysyms
+- document/jbig2/serenity/bitmap-symbol-negative-sbdsoffset
+- document/jbig2/serenity/bitmap-symbol-refine
+- document/jbig2/serenity/bitmap-symbol-symbolrefine-textrefine
+- document/jbig2/serenity/bitmap-symbol-symbolrefine-textrefine-export
+- document/jbig2/serenity/bitmap-symbol-symbolrefineone
+- document/jbig2/serenity/bitmap-symbol-symbolrefineone-customat
+- document/jbig2/serenity/bitmap-symbol-symbolrefineone-template1
+- document/jbig2/serenity/bitmap-symbol-symbolrefineseveral
+- document/jbig2/serenity/bitmap-symbol-symhuff-texthuff
+- document/jbig2/serenity/bitmap-symbol-symhuff-texthuff-manysyms
+- document/jbig2/serenity/bitmap-symbol-symhuff-texthuffb10b13
+- document/jbig2/serenity/bitmap-symbol-symhuffb5b3-texthuffb7b9b12
+- document/jbig2/serenity/bitmap-symbol-symhuffcustom-texthuffcustom
+- document/jbig2/serenity/bitmap-symbol-symhuffrefine-textrefine
+- document/jbig2/serenity/bitmap-symbol-symhuffrefine-textrefine-export
+- document/jbig2/serenity/bitmap-symbol-symhuffrefineone
+- document/jbig2/serenity/bitmap-symbol-symhuffrefineseveral
+- document/jbig2/serenity/bitmap-symbol-symhuffuncompressed-texthuff
+- document/jbig2/serenity/bitmap-symbol-template1
+- document/jbig2/serenity/bitmap-symbol-template1-customat
+- document/jbig2/serenity/bitmap-symbol-template2
+- document/jbig2/serenity/bitmap-symbol-template2-customat
+- document/jbig2/serenity/bitmap-symbol-template3
+- document/jbig2/serenity/bitmap-symbol-template3-customat
+- document/jbig2/serenity/bitmap-symbol-textbottomleft
+- document/jbig2/serenity/bitmap-symbol-textbottomlefttranspose
+- document/jbig2/serenity/bitmap-symbol-textbottomright
+- document/jbig2/serenity/bitmap-symbol-textbottomrighttranspose
+- document/jbig2/serenity/bitmap-symbol-textcomposite
+- document/jbig2/serenity/bitmap-symbol-texthuff-runcodes32-34
+- document/jbig2/serenity/bitmap-symbol-texthuff-trailingsymbols
+- document/jbig2/serenity/bitmap-symbol-texthuffrefine
+- document/jbig2/serenity/bitmap-symbol-texthuffrefineb15
+- document/jbig2/serenity/bitmap-symbol-texthuffrefinecustom
+- document/jbig2/serenity/bitmap-symbol-texthuffrefinecustomdims
+- document/jbig2/serenity/bitmap-symbol-texthuffrefinecustompos
+- document/jbig2/serenity/bitmap-symbol-texthuffrefinecustompos-global
+- document/jbig2/serenity/bitmap-symbol-texthuffrefinecustomposdims
+- document/jbig2/serenity/bitmap-symbol-texthuffrefinecustomsize
+- document/jbig2/serenity/bitmap-symbol-textrefine
+- document/jbig2/serenity/bitmap-symbol-textrefine-customat
+- document/jbig2/serenity/bitmap-symbol-textrefine-negative-delta-width
+- document/jbig2/serenity/bitmap-symbol-texttopright
+- document/jbig2/serenity/bitmap-symbol-texttoprighttranspose
+- document/jbig2/serenity/bitmap-symbol-texttranspose
+- document/jbig2/serenity/bitmap-template1
+- document/jbig2/serenity/bitmap-template1-customat
+- document/jbig2/serenity/bitmap-template1-customat-tpgdon
+- document/jbig2/serenity/bitmap-template1-tpgdon
+- document/jbig2/serenity/bitmap-template2
+- document/jbig2/serenity/bitmap-template2-customat
+- document/jbig2/serenity/bitmap-template2-customat-tpgdon
+- document/jbig2/serenity/bitmap-template2-tpgdon
+- document/jbig2/serenity/bitmap-template3
+- document/jbig2/serenity/bitmap-template3-customat
+- document/jbig2/serenity/bitmap-template3-customat-tpgdon
+- document/jbig2/serenity/bitmap-template3-tpgdon
+- document/jbig2/serenity/bitmap-tpgdon
+- document/jbig2/serenity/bitmap-trailing-7fff-stripped
+- document/jbig2/serenity/bitmap-trailing-7fff-stripped-harder
+- document/jbig2/serenity/bitmap-trailing-7fff-stripped-harder-refine
+- ordinary/bmp/serenity-jbig2-reference
+
 ## BSD-3-Clause
 
 Evidence: https://github.com/AcademySoftwareFoundation/openexr-images/blob/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/LICENSE
@@ -2015,6 +2173,30 @@ Cases:
 
 ## CC BY 4.0
 
+Evidence: https://arxiv.org/abs/1907.10121
+
+Attribution:
+
+- Pauli Virtanen and coauthors, SciPy 1.0
+
+Cases:
+
+- document/pdf/arxiv-1907.10121
+
+## CC BY 4.0
+
+Evidence: https://arxiv.org/abs/2006.10256
+
+Attribution:
+
+- Charles R. Harris and coauthors, Array programming with NumPy
+
+Cases:
+
+- document/pdf/arxiv-2006.10256
+
+## CC BY 4.0
+
 Evidence: https://github.com/cgohlke/imagecodecs-samples/blob/364ac00fd6bb74eae8bfea13f8918c47cf3fa19a/LICENSE
 
 Attribution:
@@ -2042,6 +2224,18 @@ Cases:
 
 - document/pdf/vera-a
 - document/pdf/vera-b
+
+## CC BY 4.0
+
+Evidence: https://github.com/veraPDF/veraPDF-corpus/blob/bb75f4f0073d9350dfd058c0162a367e6fadf25e/README.md
+
+Attribution:
+
+- veraPDF Consortium
+
+Cases:
+
+- document/pdf/vera-lzw
 
 ## CC BY 4.0
 
@@ -2079,6 +2273,84 @@ Cases:
 
 - document/pdf/joss-09534
 
+## CC BY 4.0
+
+Evidence: https://www.cl.cam.ac.uk/teaching/2425/L314/assignment4b/raw/README.txt
+
+Attribution:
+
+- Markus Kuhn, University of Cambridge
+
+Cases:
+
+- scientific/dng/look-12-a
+- scientific/dng/look-12-b
+- scientific/dng/look-13-a
+- scientific/dng/look-13-b
+- scientific/dng/pixel3-142238173
+- scientific/dng/pixel3-142507015
+
+## CC BY 4.0
+
+Evidence: https://zenodo.org/records/10404286
+
+Attribution:
+
+- Javier Dorador, DeepSeaCoreLam
+
+Cases:
+
+- document/psd/zenodo-core-scan-gray16
+
+## CC BY 4.0
+
+Evidence: https://zenodo.org/records/24222513
+
+Attribution:
+
+- Higor Antonio da Cunha, Casamento de Raposas
+
+Cases:
+
+- document/psd/zenodo-raposas-illustration
+
+## CC BY 4.0
+
+Evidence: https://zenodo.org/records/4267109
+
+Attribution:
+
+- Alexandre Ribas Semeler
+
+Cases:
+
+- document/psd/zenodo-venn-diagram
+
+## CC BY 4.0
+
+Evidence: https://zenodo.org/records/4497374
+
+Attribution:
+
+- Emilio Cervantes, José Javier Martín-Gómez and coauthors
+
+Cases:
+
+- document/psd/zenodo-grape-seeds-mazuela
+
+## CC BY 4.0
+
+Evidence: https://zenodo.org/records/7627409
+
+Attribution:
+
+- Feng Qian, PhotoNecf_test_dataset_1
+
+Cases:
+
+- scientific/dng/iphone-13-pro-bayer
+- scientific/dng/iphone-8-plus-bayer
+
 ## CC BY 4.0 for the primary image. Separate table rights unconfirmed.
 
 Evidence: https://esahubble.org/copyright/
@@ -2107,6 +2379,7 @@ Cases:
 - scientific/dng/fire-merged
 - scientific/dng/flowers-input
 - scientific/dng/flowers-merged
+- scientific/dng/look-14-b
 - scientific/dng/rapids-merged
 - scientific/dng/ripples-input
 - scientific/dng/ripples-merged
@@ -2320,6 +2593,53 @@ Attribution:
 Cases:
 
 - scientific/ndpi/hamamatsu-1
+
+## CC0-1.0
+
+Evidence: https://github.com/visualcommons/gamut-dng-samples/blob/795331a2b586c0141bbdcc2040cc1a52acda9c58/MANIFEST.toml
+
+Attribution:
+
+- raw.pixls.us contributor, mirrored by visualcommons/gamut-dng-samples
+
+Cases:
+
+- scientific/dng/leica-m-monochrom
+- scientific/dng/leica-m10
+- scientific/dng/ricoh-gr3x
+
+## CC0-1.0
+
+Evidence: https://www.artic.edu/image-licensing
+
+Attribution:
+
+- Art Institute of Chicago, Fish Plate
+- Art Institute of Chicago, Stack of Wheat
+- Art Institute of Chicago, Stack of Wheat (Snow Effect, Overcast Day)
+- Art Institute of Chicago, Stack of Wheat (Thaw, Sunset)
+- Art Institute of Chicago, Stacks of Wheat (End of Day, Autumn)
+- Art Institute of Chicago, Stacks of Wheat (End of Summer)
+- Art Institute of Chicago, Stacks of Wheat (Sunset, Snow Effect)
+- Art Institute of Chicago, Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series "Thirty-Six Views of Mount Fuji (Fugaku sanjurokkei)"
+- Art Institute of Chicago, Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series "Thirty-Six Views of Mount Fuji (Fugaku sanjūrokkei)"
+- Art Institute of Chicago, Waterloo Bridge, Gray Weather
+- Art Institute of Chicago, Waterloo Bridge, Sunlight Effect
+
+Cases:
+
+- ordinary/look-alike/01-a
+- ordinary/look-alike/01-b
+- ordinary/look-alike/02-a
+- ordinary/look-alike/02-b
+- ordinary/look-alike/03-a
+- ordinary/look-alike/03-b
+- ordinary/look-alike/04-a
+- ordinary/look-alike/04-b
+- ordinary/look-alike/05-a
+- ordinary/look-alike/05-b
+- ordinary/look-alike/06-a
+- ordinary/look-alike/06-b
 
 ## Copernicus Sentinel Data Legal Notice
 
@@ -2749,6 +3069,19 @@ Cases:
 
 ## MIT
 
+Evidence: https://github.com/meltingice/psd.js/blob/35c8ba457f3d046012936efd3777e3e3d61097b9/LICENSE.txt
+
+Attribution:
+
+- psd.js contributors, © 2014 Ryan LeFevre
+
+Cases:
+
+- document/psd/psdjs-example-cmyk
+- document/psd/psdjs-example16
+
+## MIT
+
 Evidence: https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/docs/contributing.rst
 
 Attribution:
@@ -2935,6 +3268,30 @@ Cases:
 
 ## Public domain
 
+Evidence: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Rouen_Cathedral%2C_West_Fa%C3%A7ade_-_Google_Art_Project.jpg
+
+Attribution:
+
+- Claude Monet - Rouen Cathedral, West Façade - Google Art Project
+
+Cases:
+
+- ordinary/look-alike/10-b
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Claude_Monet%2C_Rouen_Cathedral%2C_West_Fa%C3%A7ade%2C_Sunlight%2C_1894%2C_NGA_46654.jpg
+
+Attribution:
+
+- Claude Monet, Rouen Cathedral, West Façade, Sunlight, 1894, NGA 46654
+
+Cases:
+
+- ordinary/look-alike/10-a
+
+## Public domain
+
 Evidence: https://commons.wikimedia.org/wiki/File:Coin_de_jardin_avec_papillons_(Garden_Corner_with_Butterflies)_by_Vincent_Van_Goghs.jpg
 
 Attribution:
@@ -3003,6 +3360,18 @@ Cases:
 
 ## Public domain
 
+Evidence: https://commons.wikimedia.org/wiki/File:Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg
+
+Attribution:
+
+- Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway
+
+Cases:
+
+- ordinary/look-alike/11-a
+
+## Public domain
+
 Evidence: https://commons.wikimedia.org/wiki/File:Farmhouse_in_Provence.jpg
 
 Attribution:
@@ -3024,6 +3393,18 @@ Attribution:
 Cases:
 
 - ordinary/van-gogh/g142-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Gioconda_%28copia_del_Museo_del_Prado_restaurada%29.jpg
+
+Attribution:
+
+- Gioconda (copia del Museo del Prado restaurada)
+
+Cases:
+
+- ordinary/look-alike/07-b
 
 ## Public domain
 
@@ -3075,6 +3456,42 @@ Cases:
 
 ## Public domain
 
+Evidence: https://commons.wikimedia.org/wiki/File:Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg
+
+Attribution:
+
+- Mona Lisa, by Leonardo da Vinci, from C2RMF retouched
+
+Cases:
+
+- ordinary/look-alike/07-a
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Rotterdam%29_-_Google_Art_Project_-_edited.jpg
+
+Attribution:
+
+- Pieter Bruegel the Elder - The Tower of Babel (Rotterdam) - Google Art Project - edited
+
+Cases:
+
+- ordinary/look-alike/09-b
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg
+
+Attribution:
+
+- Pieter Bruegel the Elder - The Tower of Babel (Vienna) - Google Art Project - edited
+
+Cases:
+
+- ordinary/look-alike/09-a
+
+## Public domain
+
 Evidence: https://commons.wikimedia.org/wiki/File:The_Bedroom_1889_Vincent_van_Gogh.jpg
 
 Attribution:
@@ -3084,6 +3501,18 @@ Attribution:
 Cases:
 
 - ordinary/van-gogh/g035-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:The_Scream_Pastel.jpg
+
+Attribution:
+
+- The Scream Pastel
+
+Cases:
+
+- ordinary/look-alike/11-b
 
 ## Public domain
 
@@ -3447,6 +3876,18 @@ Cases:
 
 ## Public domain
 
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Sunflowers_-_VGM_F458.jpg
+
+Attribution:
+
+- Vincent van Gogh - Sunflowers - VGM F458
+
+Cases:
+
+- ordinary/look-alike/08-b
+
+## Public domain
+
 Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0022.jpg
 
 Attribution:
@@ -3567,6 +4008,18 @@ Cases:
 
 ## Public domain
 
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg
+
+Attribution:
+
+- Vincent Willem van Gogh 127
+
+Cases:
+
+- ordinary/look-alike/08-a
+
+## Public domain
+
 Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_134.jpg
 
 Attribution:
@@ -3648,6 +4101,48 @@ Cases:
 - document/pdf/usgs-b2
 - document/pdf/usgs-b500
 - document/pdf/usgs-fs20203001
+
+## Public domain (record license other-pd)
+
+Evidence: https://zenodo.org/records/1182315
+
+Attribution:
+
+- Tobias Steiner, Offene Bildungspraxis
+
+Cases:
+
+- document/psd/zenodo-scenarios-cmyk
+
+## Public domain (US government work)
+
+Evidence: https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications
+
+Attribution:
+
+- National Bureau of Standards
+- National Bureau of Standards, FIPS 81
+- National Institute of Standards and Technology
+
+Cases:
+
+- document/pdf/nist-fips-140-2-protected
+- document/pdf/nist-fips-81-scan
+- ordinary/look-alike/16-a
+- ordinary/look-alike/16-b
+
+## Public domain (US government work)
+
+Evidence: https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
+
+Attribution:
+
+- U.S. Geological Survey
+
+Cases:
+
+- ordinary/look-alike/15-a
+- ordinary/look-alike/15-b
 
 ## Public domain generated image file
 
@@ -3757,6 +4252,18 @@ Attribution:
 Cases:
 
 - ordinary/migrated/webp-fbi-portrait-1600x2000
+
+## Public use permitted (US government work)
+
+Evidence: https://ntrs.nasa.gov/api/citations/19930081788
+
+Attribution:
+
+- A. E. McPherson, NACA technical note 1137
+
+Cases:
+
+- document/pdf/nasa-ntrs-rotated-scan
 
 ## USGS public domain data
 

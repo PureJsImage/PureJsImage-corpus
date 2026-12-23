@@ -1,6 +1,6 @@
 # Corpus coverage
 
-Total cases: 949
+Total cases: 1125
 
 ## discipline
 
@@ -8,7 +8,7 @@ Total cases: 949
 | --- | ---: |
 | arrays | 57 |
 | astronomy | 33 |
-| cameras | 24 |
+| cameras | 36 |
 | chemistry | 7 |
 | diffraction | 39 |
 | earth | 14 |
@@ -25,7 +25,7 @@ Total cases: 949
 | Value | Cases |
 | --- | ---: |
 | regions | 668 |
-| structural | 281 |
+| structural | 457 |
 
 ## numericalEvidence
 
@@ -227,7 +227,7 @@ Total cases: 949
 | bcrf | 1 |
 | bdv | 2 |
 | blockfile | 2 |
-| bmp | 14 |
+| bmp | 15 |
 | bsb | 3 |
 | byn | 1 |
 | cbf | 2 |
@@ -239,7 +239,7 @@ Total cases: 949
 | digital-surf | 12 |
 | dm3 | 27 |
 | dm4 | 30 |
-| dng | 17 |
+| dng | 29 |
 | dsn6 | 2 |
 | dted | 2 |
 | dv | 2 |
@@ -291,11 +291,11 @@ Total cases: 949
 | iris | 1 |
 | isg | 1 |
 | isis3 | 2 |
-| jbig2 | 8 |
+| jbig2 | 125 |
 | jdem | 1 |
 | jobin-yvon | 9 |
 | jp2 | 1 |
-| jpeg | 94 |
+| jpeg | 116 |
 | jpeg-xl | 26 |
 | jpk | 2 |
 | kcd | 1 |
@@ -359,7 +359,7 @@ Total cases: 949
 | pbm | 2 |
 | pcidsk | 3 |
 | pcraster | 1 |
-| pdf | 13 |
+| pdf | 26 |
 | pds3 | 2 |
 | pds4 | 1 |
 | pfm | 2 |
@@ -367,9 +367,9 @@ Total cases: 949
 | philips-tiff | 2 |
 | plu | 1 |
 | plux | 1 |
-| png | 8 |
+| png | 10 |
 | ppm | 1 |
-| psd | 18 |
+| psd | 25 |
 | ptu | 2 |
 | qoi | 8 |
 | radiance-hdr | 1 |
@@ -394,7 +394,7 @@ Total cases: 949
 | tga | 1 |
 | tia-emi | 2 |
 | tia-ser | 2 |
-| tiff | 15 |
+| tiff | 17 |
 | tofwerk | 1 |
 | trivista | 9 |
 | tvips | 2 |
@@ -417,7 +417,7 @@ Total cases: 949
 | Value | Cases |
 | --- | ---: |
 | stac-offset-applied | 1 |
-| unspecified | 948 |
+| unspecified | 1124 |
 
 ## layoutType
 
@@ -426,35 +426,36 @@ Total cases: 949
 | archive | 2 |
 | companion-set | 94 |
 | directory-tree | 22 |
-| single-file | 831 |
+| single-file | 1007 |
 
 ## classification
 
 | Value | Cases |
 | --- | ---: |
 | invalid | 14 |
-| nonconformant | 1 |
-| valid | 934 |
+| nonconformant | 2 |
+| valid | 1109 |
 
 ## certification
 
 | Value | Cases |
 | --- | ---: |
 | generator-reviewed | 15 |
-| multi-oracle | 101 |
-| single-oracle | 810 |
+| multi-oracle | 202 |
+| single-oracle | 885 |
 | upstream-conformance-vector | 23 |
 
 ## bitDepth
 
 | Value | Cases |
 | --- | ---: |
-| 1 | 15 |
-| 8 | 203 |
+| 1 | 132 |
+| 8 | 234 |
 | 9 | 1 |
 | 10 | 1 |
 | 12 | 7 |
-| 16 | 60 |
+| 14 | 1 |
+| 16 | 73 |
 | 32 | 15 |
 | text | 1 |
 | unknown | 13 |
@@ -466,21 +467,21 @@ Total cases: 949
 | float | 34 |
 | signed | 29 |
 | unknown | 13 |
-| unsigned | 253 |
+| unsigned | 298 |
 
 ## colorModel
 
 | Value | Cases |
 | --- | ---: |
-| bilevel | 15 |
-| cfa | 17 |
-| cmyk | 3 |
+| bilevel | 133 |
+| cfa | 28 |
+| cmyk | 5 |
 | duotone | 1 |
-| gray | 47 |
+| gray | 49 |
 | indexed | 1 |
 | lab | 1 |
 | multiband | 19 |
-| rgb | 163 |
+| rgb | 193 |
 | rgba | 29 |
 | rgbe | 1 |
 | unknown | 13 |
@@ -494,20 +495,20 @@ Total cases: 949
 | ccitt | 4 |
 | ccitt-2dh | 1 |
 | ccitt-g4 | 1 |
-| deflate | 18 |
+| deflate | 20 |
 | gzip | 8 |
 | htj2k | 14 |
-| jbig2 | 10 |
-| jpeg | 99 |
-| jpeg-lossless | 11 |
+| jbig2 | 128 |
+| jpeg | 126 |
+| jpeg-lossless | 22 |
 | jpeg-xl | 26 |
-| jpeg2000 | 6 |
-| lzw | 1 |
-| none | 101 |
+| jpeg2000 | 8 |
+| lzw | 2 |
+| none | 104 |
 | piz | 6 |
 | pxr24 | 2 |
 | qoi | 8 |
-| rle | 11 |
+| rle | 16 |
 | unknown | 51 |
 | zip | 7 |
 | zips | 2 |
@@ -524,13 +525,13 @@ Total cases: 949
 | Value | Cases |
 | --- | ---: |
 | multiple | 8 |
-| single | 244 |
+| single | 270 |
 
 ## dimensionalityAndAxes
 
 | Value | Cases |
 | --- | ---: |
-| xy | 341 |
+| xy | 504 |
 | xyz | 36 |
 
 ## tiling
@@ -547,21 +548,21 @@ Total cases: 949
 
 | Value | Cases |
 | --- | ---: |
-| no | 855 |
+| no | 1031 |
 | yes | 94 |
 
 ## directoryTrees
 
 | Value | Cases |
 | --- | ---: |
-| no | 927 |
+| no | 1103 |
 | yes | 22 |
 
 ## httpRange
 
 | Value | Cases |
 | --- | ---: |
-| no | 949 |
+| no | 1125 |
 
 ## pureJsImageRegistration
 

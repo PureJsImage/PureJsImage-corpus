@@ -18,7 +18,7 @@
 
 <p>
   <a href="https://github.com/PureJsImage/PureJsImage-corpus/actions/workflows/ci.yml"><img alt="CI status" src="https://img.shields.io/github/actions/workflow/status/PureJsImage/PureJsImage-corpus/ci.yml?branch=main&amp;logo=githubactions&amp;logoColor=white&amp;label=CI&amp;labelColor=262a3e"></a>
-  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-949-d52677?labelColor=262a3e"></a>
+  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-1125-d52677?labelColor=262a3e"></a>
   <a href="generated/coverage.md"><img alt="Format families" src="https://img.shields.io/badge/format_families-196-0866cd?labelColor=262a3e"></a>
   <a href="LICENSE"><img alt="Code license MIT" src="https://img.shields.io/badge/code_license-MIT-6b57e8?labelColor=262a3e"></a>
 </p>
@@ -105,6 +105,7 @@ follow [Test PureJsImage](#test-purejsimage).
 | [`picture-references`](docs/ORACLES.md#ordinary-pictures) | Compare ordinary photos and pictures with values measured by another decoder. |
 | [`reader-originals`](docs/reader-originals.md) | Check layered documents, PDF masks, HTJ2K, OpenEXR and DNG. |
 | [`painting-matches`](docs/reader-originals.md#painting-matches) | Match reproductions of one painting and distinguish other versions. |
+| [`look-alikes`](docs/reader-originals.md#look-alike-pairs) | Keep two different pictures that look alike apart. |
 | [`nuclei-tuning`](docs/ORACLES.md#nucleus-sets) | Choose the settings of a nucleus counter on 20 labeled microscope fields. |
 | [`nuclei-held-out`](docs/ORACLES.md#nucleus-sets) | Score a nucleus counter on 70 other labeled fields. |
 | [`velox-coordinates`](docs/ORACLES.md#velox-image-coordinates) | Check rectangular images and frame order separately from spectra. |
@@ -201,7 +202,7 @@ generated; external files are checksum-checked downloads.
 | **`bcrf`** | Floating-point BCR surface maps. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`bdv`** | BigDataViewer HDF5. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`blockfile`** | NanoMegas ASTAR microscopy block data. | 2 | 2 | 0 | 2 | scientific | single-file |
-| **`bmp`** | Windows and OS/2 bitmap variants, palettes, masks, and RLE. | 14 | 14 | 0 | 14 | ordinary | single-file |
+| **`bmp`** | Windows and OS/2 bitmap variants, palettes, masks, and RLE. | 15 | 15 | 0 | 15 | ordinary | single-file |
 | **`bsb`** | BSB nautical charts with indexed colors. | 3 | 3 | 0 | 3 | geo | single-file |
 | **`byn`** | Canadian geoid grids. | 1 | 1 | 0 | 1 | geo | single-file |
 | **`cbf`** | Crystallographic Binary Format detector arrays. | 2 | 2 | 1 | 1 | scientific | single-file |
@@ -213,7 +214,7 @@ generated; external files are checksum-checked downloads.
 | **`digital-surf`** | Digital Surf surface-metrology measurements. | 12 | 12 | 0 | 12 | scientific | single-file |
 | **`dm3`** | Gatan DigitalMicrograph 3 microscopy data. | 27 | 27 | 0 | 27 | scientific | single-file |
 | **`dm4`** | Gatan DigitalMicrograph 4 microscopy data. | 30 | 30 | 0 | 30 | scientific | single-file |
-| **`dng`** | Digital Negative camera mosaics and burst results. | 17 | 17 | 0 | 17 | scientific | single-file |
+| **`dng`** | Digital Negative camera mosaics and burst results. | 29 | 29 | 0 | 29 | scientific | single-file |
 | **`dsn6`** | DSN6 / BRIX. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`dted`** | Digital Terrain Elevation Data profiles. | 2 | 2 | 0 | 2 | geo | single-file |
 | **`dv`** | DeltaVision DV. | 2 | 2 | 0 | 2 | scientific | single-file |
@@ -265,11 +266,11 @@ generated; external files are checksum-checked downloads.
 | **`iris`** | Vaisala IRIS radar data. | 1 | 1 | 0 | 1 | geo | single-file |
 | **`isg`** | International Service for the Geoid grids. | 1 | 1 | 0 | 1 | geo | single-file |
 | **`isis3`** | USGS ISIS3. | 2 | 3 | 0 | 3 | scientific | companion-set, single-file |
-| **`jbig2`** | JBIG2 image streams embedded in PDF documents. | 8 | 8 | 8 | 0 | document | single-file |
+| **`jbig2`** | JBIG2 image streams embedded in PDF documents. | 125 | 125 | 8 | 117 | document | single-file |
 | **`jdem`** | Japanese digital elevation model. | 1 | 1 | 0 | 1 | geo | single-file |
 | **`jobin-yvon`** | HORIBA Jobin Yvon Raman XML spectra and maps. | 9 | 9 | 0 | 9 | scientific | single-file |
 | **`jp2`** | JPEG 2000 images in JP2 containers. | 1 | 1 | 0 | 1 | ordinary | single-file |
-| **`jpeg`** | Baseline, progressive, metadata-rich, and color JPEG images. | 94 | 94 | 0 | 94 | ordinary | single-file |
+| **`jpeg`** | Baseline, progressive, metadata-rich, and color JPEG images. | 116 | 116 | 0 | 116 | ordinary | single-file |
 | **`jpeg-xl`** | JPEG XL images and JPEG reconstruction streams. | 26 | 77 | 0 | 77 | ordinary | companion-set, single-file |
 | **`jpk`** | JPK image TIFF. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`kcd`** | KappaCCD detector frames. | 1 | 1 | 0 | 1 | scientific | single-file |
@@ -333,7 +334,7 @@ generated; external files are checksum-checked downloads.
 | **`pbm`** | Netpbm monochrome bitmap images. | 2 | 2 | 1 | 1 | ordinary | single-file |
 | **`pcidsk`** | PCI Geomatics raster segments and tiles. | 3 | 3 | 0 | 3 | geo | single-file |
 | **`pcraster`** | PCRaster drainage maps. | 1 | 1 | 0 | 1 | geo | single-file |
-| **`pdf`** | PDF scans, figures and masks. | 13 | 13 | 0 | 13 | document | single-file |
+| **`pdf`** | PDF scans, figures and masks. | 26 | 26 | 0 | 26 | document | single-file |
 | **`pds3`** | NASA PDS3. | 2 | 4 | 0 | 4 | scientific | companion-set |
 | **`pds4`** | NASA PDS4. | 1 | 2 | 0 | 2 | scientific | companion-set |
 | **`pfm`** | Portable floating-point maps in either byte order. | 2 | 2 | 2 | 0 | ordinary | single-file |
@@ -341,9 +342,9 @@ generated; external files are checksum-checked downloads.
 | **`philips-tiff`** | Philips TIFF. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`plu`** | Sensofar PLU optical surface measurements. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`plux`** | Sensofar PLUX surface archives. | 1 | 1 | 0 | 1 | scientific | single-file |
-| **`png`** | Lossless portable images, palettes, alpha, and animation. | 8 | 66 | 30 | 36 | ordinary, scientific | directory-tree, single-file |
+| **`png`** | Lossless portable images, palettes, alpha, and animation. | 10 | 68 | 32 | 36 | ordinary, scientific | directory-tree, single-file |
 | **`ppm`** | Netpbm RGB images. | 1 | 1 | 1 | 0 | ordinary | single-file |
-| **`psd`** | Photoshop PSD and PSB documents. | 18 | 18 | 2 | 16 | document | single-file |
+| **`psd`** | Photoshop PSD and PSB documents. | 25 | 25 | 2 | 23 | document | single-file |
 | **`ptu`** | PicoQuant PTU. | 2 | 3 | 0 | 3 | scientific | single-file |
 | **`qoi`** | Quite OK Image streams and bounded parser failures. | 8 | 8 | 8 | 0 | negative, ordinary | single-file |
 | **`radiance-hdr`** | RGBE high-dynamic-range images. | 1 | 1 | 1 | 0 | ordinary | single-file |
@@ -368,7 +369,7 @@ generated; external files are checksum-checked downloads.
 | **`tga`** | Truevision TGA raster images. | 1 | 1 | 1 | 0 | ordinary | single-file |
 | **`tia-emi`** | FEI/TIA metadata paired with SER microscopy data. | 2 | 4 | 0 | 4 | scientific | companion-set |
 | **`tia-ser`** | FEI/TIA SER microscopy images and spectra. | 2 | 2 | 0 | 2 | scientific | single-file |
-| **`tiff`** | Tagged Image File Format strips, compression, and sample layouts. | 15 | 133 | 63 | 70 | negative, ordinary, scientific | directory-tree, single-file |
+| **`tiff`** | Tagged Image File Format strips, compression, and sample layouts. | 17 | 135 | 63 | 72 | negative, ordinary, scientific | directory-tree, single-file |
 | **`tofwerk`** | Tofwerk fibTOF nominal peak intensities by sputter slice, position and mass. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`trivista`** | TriVista spectroscopy and line scans. | 9 | 9 | 0 | 9 | scientific | single-file |
 | **`tvips`** | TVIPS electron microscopy frame sequences. | 2 | 2 | 0 | 2 | scientific | single-file |
@@ -385,7 +386,7 @@ generated; external files are checksum-checked downloads.
 | **`xsf`** | XCrySDen XSF. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`zarr`** | Zarr. | 2 | 7 | 0 | 7 | scientific | directory-tree |
 | **`zspy`** | HyperSpy ZSpy. | 4 | 4 | 0 | 4 | scientific | single-file |
-| **Total: 196 formats** | Logical files, including shared references | **949** | **1551** | **267** | **1284** | — | — |
+| **Total: 196 formats** | Logical files, including shared references | **1125** | **1727** | **269** | **1458** | — | — |
 
 ## Use the catalog in another tool
 
