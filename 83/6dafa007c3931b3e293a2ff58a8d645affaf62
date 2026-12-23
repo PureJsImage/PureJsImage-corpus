@@ -1,0 +1,259 @@
+catalog/cases/document/document-jbig2-serenity-bitmap-composite-and-xnor-halftone.json
+  s_2e5ebeda0985de::t_65878e1d7283fb 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-composite-and-xnor-refine.json
+  s_2e5ebeda0985de::t_25a5f9952d7044 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-composite-and-xnor-text.json
+  s_2e5ebeda0985de::t_f245ff621dcc13 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-composite-and-xnor.json
+  s_2e5ebeda0985de::t_201292a8b1a1a5 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-composite-or-xor-replace-halftone.json
+  s_2e5ebeda0985de::t_17497b4d2cbf6d 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-composite-or-xor-replace-refine.json
+  s_2e5ebeda0985de::t_730d3878791130 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-composite-or-xor-replace-text.json
+  s_2e5ebeda0985de::t_381ceac90e7a4c 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-composite-or-xor-replace.json
+  s_2e5ebeda0985de::t_74ef3dfefb2482 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-customat-tpgdon.json
+  s_2e5ebeda0985de::t_39ee546656240d 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-customat.json
+  s_2e5ebeda0985de::t_8655e49ca57b40 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-halftone-10bpp-mmr.json
+  s_2e5ebeda0985de::t_44806bb0a58785 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-halftone-10bpp.json
+  s_2e5ebeda0985de::t_95c2db9c74fb8c 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-halftone-composite.json
+  s_2e5ebeda0985de::t_a8ccc7c99ce82d 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-halftone-global.json
+  s_2e5ebeda0985de::t_c9628fcfa4bcdc 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-halftone-grid.json
+  s_2e5ebeda0985de::t_70f3b173e8684c 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-halftone-refine.json
+  s_2e5ebeda0985de::t_0c4c7f86105f17 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-halftone-skip-dummy.json
+  s_2e5ebeda0985de::t_dd7bb68ce3a4ba 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-halftone-skip-grid-template1.json
+  s_2e5ebeda0985de::t_21f0874d0c2d5d 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-halftone-skip-grid-template2.json
+  s_2e5ebeda0985de::t_584bae1cce25de 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-halftone-skip-grid-template3.json
+  s_2e5ebeda0985de::t_d87a28aaedcd4e 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-halftone-skip-grid.json
+  s_2e5ebeda0985de::t_6ce80d1fc7e1b6 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-halftone-template1.json
+  s_2e5ebeda0985de::t_a0ff78f46ea9b2 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-halftone-template2.json
+  s_2e5ebeda0985de::t_764ede1f13f610 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-halftone-template3.json
+  s_2e5ebeda0985de::t_62a11826284706 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-halftone.json
+  s_2e5ebeda0985de::t_dd91f343123f2c 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-initially-unknown-size.json
+  s_2e5ebeda0985de::t_a388849ee72783 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-mmr.json
+  s_2e5ebeda0985de::t_8de87686ea42af 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-p32-eof.json
+  s_2e5ebeda0985de::t_0f8d0f24a2d74f 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-randomaccess.json
+  s_2e5ebeda0985de::t_855cb9e0f14740 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-refine-customat-tpgron.json
+  s_2e5ebeda0985de::t_01ef7f5ec61df1 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-refine-customat.json
+  s_2e5ebeda0985de::t_09933259b53a09 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-refine-lossless.json
+  s_2e5ebeda0985de::t_7b7fb67a1ee24b 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-refine-page-subrect.json
+  s_2e5ebeda0985de::t_ec24ea81b7161c 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-refine-page.json
+  s_2e5ebeda0985de::t_8766723400b9dd 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-refine-refine.json
+  s_2e5ebeda0985de::t_a0049f13916e40 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-refine-template1-tpgron.json
+  s_2e5ebeda0985de::t_b93af17692093c 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-refine-template1.json
+  s_2e5ebeda0985de::t_02e7fceeb3017a 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-refine-tpgron.json
+  s_2e5ebeda0985de::t_4e2365ee8ce976 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-refine.json
+  s_2e5ebeda0985de::t_7ea4c0d7959831 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-stripe-initially-unknown-height.json
+  s_2e5ebeda0985de::t_d326830c73823f 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-stripe-last-implicit.json
+  s_2e5ebeda0985de::t_320a5e82f6f9de 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-stripe-single-no-end-of-stripe.json
+  s_2e5ebeda0985de::t_e5bb8952eb4aed 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-stripe-single.json
+  s_2e5ebeda0985de::t_067844dbc1f0e3 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-stripe.json
+  s_2e5ebeda0985de::t_8d8f11b8f7e924 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-32bit-arithint.json
+  s_2e5ebeda0985de::t_50dae44d9cbf42 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-big-segmentid.json
+  s_2e5ebeda0985de::t_2364ef21414679 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-context-reuse-huffman-refagg.json
+  s_2e5ebeda0985de::t_89c5a217c593c0 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-context-reuse-refagg.json
+  s_2e5ebeda0985de::t_ecaefdd9abb7a9 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-context-reuse.json
+  s_2e5ebeda0985de::t_aeaff6585a5fec 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-customat.json
+  s_2e5ebeda0985de::t_c1299e98ca4809 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-empty.json
+  s_2e5ebeda0985de::t_5f1985827397cb 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-global.json
+  s_2e5ebeda0985de::t_59cc27164b52a1 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-manyrefs.json
+  s_2e5ebeda0985de::t_97e8be6be2d3bd 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-manysyms.json
+  s_2e5ebeda0985de::t_0f5837ed3a53c0 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-negative-sbdsoffset.json
+  s_2e5ebeda0985de::t_df3a8bc0139dfc 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-refine.json
+  s_2e5ebeda0985de::t_4265edb50252b5 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-symbolrefine-textrefine-export.json
+  s_2e5ebeda0985de::t_f54bf4fa76a0a3 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-symbolrefine-textrefine.json
+  s_2e5ebeda0985de::t_89d8c6ae819dbf 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-symbolrefineone-customat.json
+  s_2e5ebeda0985de::t_bbc31680bb081b 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-symbolrefineone-template1.json
+  s_2e5ebeda0985de::t_a0c317466e7e48 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-symbolrefineone.json
+  s_2e5ebeda0985de::t_539802818f9dfc 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-symbolrefineseveral.json
+  s_2e5ebeda0985de::t_f4f6a77a4b8c5a 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-symhuff-texthuff-manysyms.json
+  s_2e5ebeda0985de::t_20f8d30ba0cab5 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-symhuff-texthuff.json
+  s_2e5ebeda0985de::t_a3d9c004ce071f 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-symhuff-texthuffb10b13.json
+  s_2e5ebeda0985de::t_15e8edf244761c 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-symhuffb5b3-texthuffb7b9b12.json
+  s_2e5ebeda0985de::t_1063380852c750 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-symhuffcustom-texthuffcustom.json
+  s_2e5ebeda0985de::t_199faccf61fd39 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-symhuffrefine-textrefine-export.json
+  s_2e5ebeda0985de::t_df699b3bb7822f 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-symhuffrefine-textrefine.json
+  s_2e5ebeda0985de::t_d58eb506575669 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-symhuffrefineone.json
+  s_2e5ebeda0985de::t_70db2a7a369e3c 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-symhuffrefineseveral.json
+  s_2e5ebeda0985de::t_9d798397803cbb 1-125
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-symhuffuncompressed-texthuff.json
+  s_2e5ebeda0985de::t_7d53b77024e13f 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-template1-customat.json
+  s_2e5ebeda0985de::t_c4f43397c03cb9 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-template1.json
+  s_2e5ebeda0985de::t_03cf4e789b583c 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-template2-customat.json
+  s_2e5ebeda0985de::t_db368713fb686b 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-template2.json
+  s_2e5ebeda0985de::t_e875395341e006 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-template3-customat.json
+  s_2e5ebeda0985de::t_64c22cd2757a61 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-template3.json
+  s_2e5ebeda0985de::t_2afadbabd67457 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-textbottomleft.json
+  s_2e5ebeda0985de::t_669f5f91a4e4ec 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-textbottomlefttranspose.json
+  s_2e5ebeda0985de::t_16d5cc3ccd671c 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-textbottomright.json
+  s_2e5ebeda0985de::t_16fdd2c2c3e787 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-textbottomrighttranspose.json
+  s_2e5ebeda0985de::t_dd5bb5ba963a52 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-textcomposite.json
+  s_2e5ebeda0985de::t_41d56f25c1b84c 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-texthuff-runcodes32-34.json
+  s_2e5ebeda0985de::t_3d3b48a948894a 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-texthuff-trailingsymbols.json
+  s_2e5ebeda0985de::t_1fca1ffcf83255 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-texthuffrefine.json
+  s_2e5ebeda0985de::t_7db91d2bc8e7b2 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-texthuffrefineb15.json
+  s_2e5ebeda0985de::t_74d975982a6992 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-texthuffrefinecustom.json
+  s_2e5ebeda0985de::t_ba420070d352f0 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-texthuffrefinecustomdims.json
+  s_2e5ebeda0985de::t_0da9f916b1ffcd 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-texthuffrefinecustompos-global.json
+  s_2e5ebeda0985de::t_2d8608541d68dd 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-texthuffrefinecustompos.json
+  s_2e5ebeda0985de::t_8251a0d11a0ed2 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-texthuffrefinecustomposdims.json
+  s_2e5ebeda0985de::t_c1b21c8f428a4e 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-texthuffrefinecustomsize.json
+  s_2e5ebeda0985de::t_c6cd968ed23ce5 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-textrefine-customat.json
+  s_2e5ebeda0985de::t_387519adb1b028 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-textrefine-negative-delta-width.json
+  s_2e5ebeda0985de::t_d4117db498f5b7 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-textrefine.json
+  s_2e5ebeda0985de::t_1441895bc599a7 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-texttopright.json
+  s_2e5ebeda0985de::t_6c80e9b1f509e7 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-texttoprighttranspose.json
+  s_2e5ebeda0985de::t_7e40984f0a083b 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol-texttranspose.json
+  s_2e5ebeda0985de::t_142ee5d4e995d7 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-symbol.json
+  s_2e5ebeda0985de::t_c8c086f4c0ac3b 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-template1-customat-tpgdon.json
+  s_2e5ebeda0985de::t_7032af5f1e0da5 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-template1-customat.json
+  s_2e5ebeda0985de::t_58ae7d0d043206 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-template1-tpgdon.json
+  s_2e5ebeda0985de::t_92cd7fdb1ce023 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-template1.json
+  s_2e5ebeda0985de::t_68870ee399fe7d 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-template2-customat-tpgdon.json
+  s_2e5ebeda0985de::t_b2022f7a3da908 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-template2-customat.json
+  s_2e5ebeda0985de::t_ad858c56ce3ce5 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-template2-tpgdon.json
+  s_2e5ebeda0985de::t_dc2c1158aa1ffa 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-template2.json
+  s_2e5ebeda0985de::t_4a388b83cad174 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-template3-customat-tpgdon.json
+  s_2e5ebeda0985de::t_211ab79fa61260 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-template3-customat.json
+  s_2e5ebeda0985de::t_2796a95676f877 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-template3-tpgdon.json
+  s_2e5ebeda0985de::t_24f21be9e1075f 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-template3.json
+  s_2e5ebeda0985de::t_5295df11a2008e 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-tpgdon.json
+  s_2e5ebeda0985de::t_2fe19cd0a93f90 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-trailing-7fff-stripped-harder-refine.json
+  s_2e5ebeda0985de::t_2b43c723412a4a 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-trailing-7fff-stripped-harder.json
+  s_2e5ebeda0985de::t_b158b2805863f1 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap-trailing-7fff-stripped.json
+  s_2e5ebeda0985de::t_4ea6e82cd10e6c 1-131
+catalog/cases/document/document-jbig2-serenity-bitmap.json
+  s_2e5ebeda0985de::t_77110bcc5015c0 1-131
+catalog/cases/ordinary/ordinary-bmp-serenity-jbig2-reference.json
+  s_2e5ebeda0985de::t_e0c49ec2de1e52 1-105
+catalog/sources/serenity.json
+  s_2e5ebeda0985de::t_52afd92436d92a 1-21
+catalog/taxonomy/features.json
+  s_2e5ebeda0985de::t_d2bdef49fe1041 266,293,304,327-329
+expectations/pictures/ordinary-bmp-serenity-jbig2-reference.json
+  s_2e5ebeda0985de::t_4f1b3f22a46d80 1-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "836dafa007c3931b3e293a2ff58a8d645affaf62",
+  "prompts": {},
+  "sessions": {
+    "s_2e5ebeda0985de": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ec2fec65-575c-471a-862c-495add3d6249",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
