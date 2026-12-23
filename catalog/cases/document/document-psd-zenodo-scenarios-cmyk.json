@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "document/psd/zenodo-scenarios-cmyk",
+  "caseRevision": 1,
+  "title": "PSD zenodo-scenarios-cmyk",
+  "description": "2605×2397 8-bit CMYK, 40 layer records. A CMYK diagram with alpha, text layers and groups.",
+  "domain": "document",
+  "format": {
+    "family": "psd",
+    "extensions": ["psd"],
+    "mediaTypes": ["image/vnd.adobe.photoshop"],
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.cmyk",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.group"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "zenodo-scenarios-cmyk.psd",
+    "requiredPaths": ["zenodo-scenarios-cmyk.psd"]
+  },
+  "assets": [
+    {
+      "path": "zenodo-scenarios-cmyk.psd",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "zenodo",
+      "sourcePath": "1182315/offene-bildungspraxis-szenarien-CMYK.psd",
+      "bytes": 6755862,
+      "sha256": "66130ae38cafbed25e917d1cdcf4dd314ef7ddbcdde948f058b4de46fb911495",
+      "mediaType": "image/vnd.adobe.photoshop",
+      "resolvedUrl": "https://zenodo.org/api/records/1182315/files/offene-bildungspraxis-szenarien-CMYK.psd/content"
+    }
+  ],
+  "provenance": {
+    "sourceId": "zenodo",
+    "originalUrl": "https://zenodo.org/records/1182315",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain (record license other-pd)",
+    "evidenceUrl": "https://zenodo.org/records/1182315",
+    "attribution": "Tobias Steiner, Offene Bildungspraxis",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Looked at the merged picture. No personal data found."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify image count and composite size",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 2605,
+      "height": 2397,
+      "depth": 8,
+      "channels": 5,
+      "mode": "CMYK",
+      "compression": "RLE",
+      "hasRealMergedData": true,
+      "layerRecords": 40,
+      "version": 1,
+      "identifyImages": 27
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 6755862,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 27,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.cmyk",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.group"
+    ],
+    "selectionReason": "A CMYK diagram with alpha, text layers and groups.",
+    "priority": "medium"
+  },
+  "notes": ["Writer reported by the source is Adobe Illustrator CC 22.0 (Windows) PSD export."]
+}

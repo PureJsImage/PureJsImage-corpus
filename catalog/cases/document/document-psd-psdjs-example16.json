@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "document/psd/psdjs-example16",
+  "caseRevision": 1,
+  "title": "PSD psdjs-example16",
+  "description": "900×600 16-bit RGB, 30 layer records. A 16 bit document with groups and vector masks.",
+  "domain": "document",
+  "format": {
+    "family": "psd",
+    "extensions": ["psd"],
+    "mediaTypes": ["image/vnd.adobe.photoshop"],
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "format.psd",
+      "image.bit-depth.16",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.group"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "psdjs-example16.psd",
+    "requiredPaths": ["psdjs-example16.psd"]
+  },
+  "assets": [
+    {
+      "path": "psdjs-example16.psd",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "psdjs",
+      "sourcePath": "examples/images/example16.psd",
+      "bytes": 3599204,
+      "sha256": "85dfa67dbe355a10006fbd8e9ce99c366b3751ce5dd28157829784bd358badd6",
+      "mediaType": "image/vnd.adobe.photoshop",
+      "resolvedUrl": "https://raw.githubusercontent.com/meltingice/psd.js/35c8ba457f3d046012936efd3777e3e3d61097b9/examples/images/example16.psd"
+    }
+  ],
+  "provenance": {
+    "sourceId": "psdjs",
+    "originalUrl": "https://github.com/meltingice/psd.js/blob/35c8ba457f3d046012936efd3777e3e3d61097b9/examples/images/example16.psd",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "MIT",
+    "evidenceUrl": "https://github.com/meltingice/psd.js/blob/35c8ba457f3d046012936efd3777e3e3d61097b9/LICENSE.txt",
+    "attribution": "psd.js contributors, © 2014 Ryan LeFevre",
+    "redistribution": "allowed",
+    "spdx": "MIT"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Looked at the merged picture. No personal data found."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify image count and composite size",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 900,
+      "height": 600,
+      "depth": 16,
+      "channels": 3,
+      "mode": "RGB",
+      "compression": "raw",
+      "hasRealMergedData": true,
+      "layerRecords": 30,
+      "version": 1,
+      "layerBlock": "Lr16",
+      "identifyImages": 13
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 3599204,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 13,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "format.psd",
+      "image.bit-depth.16",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.group"
+    ],
+    "selectionReason": "A 16 bit document with groups and vector masks.",
+    "priority": "medium"
+  },
+  "notes": ["Writer reported by the source is Adobe Photoshop CS6 (Macintosh)."]
+}

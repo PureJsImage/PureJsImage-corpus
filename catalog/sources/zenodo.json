@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "zenodo",
+  "project": "Zenodo records",
+  "homepage": "https://zenodo.org/",
+  "sourceType": "http-file",
+  "trackingRef": "https://zenodo.org/",
+  "pinnedRevision": "Numbered record versions, exact bytes and hashes in each case",
+  "evidence": {
+    "sourceUrls": ["https://zenodo.org/"],
+    "licenseUrls": ["https://zenodo.org/"]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "immutable",
+  "updatePolicy": "Review the license and pin the new bytes before accepting a change.",
+  "notes": [
+    "Each record states its own license. It cannot license material that the uploader took from others, so check the file content."
+  ]
+}

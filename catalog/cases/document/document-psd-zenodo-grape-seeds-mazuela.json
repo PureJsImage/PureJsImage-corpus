@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "document/psd/zenodo-grape-seeds-mazuela",
+  "caseRevision": 1,
+  "title": "PSD zenodo-grape-seeds-mazuela",
+  "description": "3457×1999 8-bit RGB, 32 layer records. A plate of pixel layers with very few image resources and no version record.",
+  "domain": "document",
+  "format": {
+    "family": "psd",
+    "extensions": ["psd"],
+    "mediaTypes": ["image/vnd.adobe.photoshop"],
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "zenodo-grape-seeds-mazuela.psd",
+    "requiredPaths": ["zenodo-grape-seeds-mazuela.psd"]
+  },
+  "assets": [
+    {
+      "path": "zenodo-grape-seeds-mazuela.psd",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "zenodo",
+      "sourcePath": "4497374/Mazuela.psd",
+      "bytes": 6295908,
+      "sha256": "7ad2bbcd4ca2093c30a83bdb13ed34d1861e4435ba8a775c091520879e0b732b",
+      "mediaType": "image/vnd.adobe.photoshop",
+      "resolvedUrl": "https://zenodo.org/api/records/4497374/files/Mazuela.psd/content"
+    }
+  ],
+  "provenance": {
+    "sourceId": "zenodo",
+    "originalUrl": "https://zenodo.org/records/4497374",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://zenodo.org/records/4497374",
+    "attribution": "Emilio Cervantes, José Javier Martín-Gómez and coauthors",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Looked at the merged picture. No personal data found."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify image count and composite size",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 3457,
+      "height": 1999,
+      "depth": 8,
+      "channels": 3,
+      "mode": "RGB",
+      "compression": "RLE",
+      "layerRecords": 32,
+      "version": 1,
+      "identifyImages": 33
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 6295908,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 33,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ],
+    "selectionReason": "A plate of pixel layers with very few image resources and no version record.",
+    "priority": "medium"
+  },
+  "notes": ["The writer is unknown."]
+}

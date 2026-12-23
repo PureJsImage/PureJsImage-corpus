@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "document/psd/zenodo-core-scan-gray16",
+  "caseRevision": 1,
+  "title": "PSD zenodo-core-scan-gray16",
+  "description": "1880×5216 16-bit grayscale, 4 layer records. 16 bit gray with layers in an Lr16 block and adjustment layers.",
+  "domain": "document",
+  "format": {
+    "family": "psd",
+    "extensions": ["psd"],
+    "mediaTypes": ["image/vnd.adobe.photoshop"],
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "format.psd",
+      "image.bit-depth.16",
+      "image.color.gray",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.mask"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "zenodo-core-scan-gray16.psd",
+    "requiredPaths": ["zenodo-core-scan-gray16.psd"]
+  },
+  "assets": [
+    {
+      "path": "zenodo-core-scan-gray16.psd",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "zenodo",
+      "sourcePath": "10404286/Depth001_-30.mm_Treated.psd",
+      "bytes": 30928768,
+      "sha256": "d586bdec75f07c5d18d1e2adb388d230d5caaa65f0ece5dd39bb2acf6709d00f",
+      "mediaType": "image/vnd.adobe.photoshop",
+      "resolvedUrl": "https://zenodo.org/api/records/10404286/files/Depth001_-30.mm_Treated.psd/content"
+    }
+  ],
+  "provenance": {
+    "sourceId": "zenodo",
+    "originalUrl": "https://zenodo.org/records/10404286",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://zenodo.org/records/10404286",
+    "attribution": "Javier Dorador, DeepSeaCoreLam",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Looked at the merged picture. No personal data found."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify image count and composite size",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 1880,
+      "height": 5216,
+      "depth": 16,
+      "channels": 1,
+      "mode": "grayscale",
+      "compression": "raw",
+      "hasRealMergedData": true,
+      "layerRecords": 4,
+      "version": 1,
+      "layerBlock": "Lr16",
+      "identifyImages": 2
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 30928768,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "format.psd",
+      "image.bit-depth.16",
+      "image.color.gray",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.mask"
+    ],
+    "selectionReason": "16 bit gray with layers in an Lr16 block and adjustment layers.",
+    "priority": "medium"
+  },
+  "notes": ["Writer reported by the source is Adobe Photoshop 21.0 (Windows)."]
+}
