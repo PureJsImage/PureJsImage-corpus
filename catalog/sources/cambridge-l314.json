@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "cambridge-l314",
+  "project": "Cambridge L314 raw photographs",
+  "homepage": "https://www.cl.cam.ac.uk/teaching/2425/L314/assignment4b/raw/",
+  "sourceType": "http-index",
+  "trackingRef": "https://www.cl.cam.ac.uk/teaching/2425/L314/assignment4b/raw/",
+  "pinnedRevision": "Exact bytes and hashes in each case",
+  "evidence": {
+    "sourceUrls": ["https://www.cl.cam.ac.uk/teaching/2425/L314/assignment4b/raw/"],
+    "licenseUrls": ["https://www.cl.cam.ac.uk/teaching/2425/L314/assignment4b/raw/README.txt"]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "repository",
+  "updatePolicy": "Review the license and pin the new bytes before accepting a change.",
+  "notes": ["Photographs by Markus Kuhn under CC BY 4.0."]
+}

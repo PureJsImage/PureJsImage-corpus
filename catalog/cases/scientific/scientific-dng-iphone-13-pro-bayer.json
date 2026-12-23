@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/dng/iphone-13-pro-bayer",
+  "caseRevision": 1,
+  "title": "DNG iPhone 13 Pro",
+  "description": "iPhone 13 Pro, iPhone 13 Pro, 4032×3024, 16 bits, white 4095.",
+  "domain": "scientific",
+  "format": {
+    "family": "dng",
+    "extensions": ["dng"],
+    "mediaTypes": ["image/x-adobe-dng"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "tiff.subifd"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "iphone-13-pro-bayer.dng",
+    "requiredPaths": ["iphone-13-pro-bayer.dng"]
+  },
+  "assets": [
+    {
+      "path": "iphone-13-pro-bayer.dng",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "zenodo",
+      "sourcePath": "7627409/849b2e0d2d.dng",
+      "bytes": 9852020,
+      "sha256": "cdae97f50ed5a67ed27e062ea245fe4ee870452bd4c1462788f986377dc21838",
+      "mediaType": "image/x-adobe-dng",
+      "resolvedUrl": "https://zenodo.org/api/records/7627409/files/849b2e0d2d.dng/content"
+    }
+  ],
+  "provenance": {
+    "sourceId": "zenodo",
+    "originalUrl": "https://zenodo.org/records/7627409",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://zenodo.org/records/7627409",
+    "attribution": "Feng Qian, PhotoNecf_test_dataset_1",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["A wall with a slogan. No GPS coordinates and no person name in the metadata."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12 with imagecodecs 2026.11.11",
+        "operation": "asarray on the CFA plane, unsigned little-endian 16-bit samples in row order",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 4032,
+      "height": 3024,
+      "bits": 16,
+      "compression": "JPEG",
+      "cfa": "02010100",
+      "whiteLevel": 4095,
+      "blackLevel": "528",
+      "model": "iPhone 13 Pro",
+      "orientation": 1,
+      "rawSha256": "28d72f6e0f5e48b6a75992c904bf899c0582aaa1dd580c09565f430ccf8db68e",
+      "rawMin": 524,
+      "rawMax": 4095,
+      "preview": true,
+      "activeArea": "default",
+      "rawIFD": "SubIFD 0"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 9852020,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 4,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "tiff.subifd"
+    ],
+    "selectionReason": "A Bayer raw from a phone with lossless JPEG tiles and opcodes.",
+    "priority": "medium"
+  },
+  "notes": ["Writer reported by the source is iOS 15.2."]
+}

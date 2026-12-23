@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "gamut-dng-samples",
+  "project": "gamut DNG samples from raw.pixls.us",
+  "homepage": "https://github.com/visualcommons/gamut-dng-samples",
+  "sourceType": "github-repository",
+  "trackingRef": "main",
+  "pinnedRevision": "795331a2b586c0141bbdcc2040cc1a52acda9c58",
+  "evidence": {
+    "sourceUrls": ["https://github.com/visualcommons/gamut-dng-samples"],
+    "licenseUrls": [
+      "https://github.com/visualcommons/gamut-dng-samples/blob/795331a2b586c0141bbdcc2040cc1a52acda9c58/MANIFEST.toml"
+    ]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "repository",
+  "updatePolicy": "Review the license and pin the new bytes before accepting a change.",
+  "notes": [
+    "The manifest states CC0 and the raw.pixls.us address of each file. Check each file for GPS and names before listing it."
+  ]
+}

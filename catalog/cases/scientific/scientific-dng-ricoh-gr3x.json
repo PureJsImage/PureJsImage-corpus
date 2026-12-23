@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/dng/ricoh-gr3x",
+  "caseRevision": 1,
+  "title": "DNG Ricoh GR IIIx",
+  "description": "Ricoh GR IIIx, RICOH GR IIIx, 6112×4064, 14 bits, white 16315.",
+  "domain": "scientific",
+  "format": {
+    "family": "dng",
+    "extensions": ["dng"],
+    "mediaTypes": ["image/x-adobe-dng"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.14",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "tiff.subifd"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "ricoh-gr3x.dng",
+    "requiredPaths": ["ricoh-gr3x.dng"]
+  },
+  "assets": [
+    {
+      "path": "ricoh-gr3x.dng",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "gamut-dng-samples",
+      "sourcePath": "ricoh/gr-iiix/R0001005.DNG",
+      "bytes": 31357843,
+      "sha256": "1e318af31be4baa9949f0ed4af5cfe8ffb2c180e2c12926cd75ac1d029bb0fae",
+      "mediaType": "image/x-adobe-dng",
+      "resolvedUrl": "https://raw.githubusercontent.com/visualcommons/gamut-dng-samples/795331a2b586c0141bbdcc2040cc1a52acda9c58/ricoh/gr-iiix/R0001005.DNG"
+    }
+  ],
+  "provenance": {
+    "sourceId": "gamut-dng-samples",
+    "originalUrl": "https://github.com/visualcommons/gamut-dng-samples/blob/795331a2b586c0141bbdcc2040cc1a52acda9c58/ricoh/gr-iiix/R0001005.DNG",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC0-1.0",
+    "evidenceUrl": "https://github.com/visualcommons/gamut-dng-samples/blob/795331a2b586c0141bbdcc2040cc1a52acda9c58/MANIFEST.toml",
+    "attribution": "raw.pixls.us contributor, mirrored by visualcommons/gamut-dng-samples",
+    "redistribution": "allowed",
+    "spdx": "CC0-1.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "A cyclist on a city street, face mostly out of the frame. No GPS coordinates and no person name in the metadata."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12 with imagecodecs 2026.11.11",
+        "operation": "asarray on the CFA plane, unsigned little-endian 16-bit samples in row order",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 6112,
+      "height": 4064,
+      "bits": 14,
+      "compression": "JPEG",
+      "cfa": "00010102",
+      "whiteLevel": 16315,
+      "blackLevel": "(64, 64, 64, 64)",
+      "model": "RICOH GR IIIx",
+      "orientation": 1,
+      "rawSha256": "58b0ff5b4a9ec1910c539ce0533b70a4ad63f5724bd78afe24448bd651380d25",
+      "rawMin": 0,
+      "rawMax": 16383,
+      "preview": true,
+      "activeArea": "28,58,4052,6078",
+      "rawIFD": "SubIFD 0"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 31357843,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 4,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.14",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "tiff.subifd"
+    ],
+    "selectionReason": "14 bit raw written in the camera.",
+    "priority": "medium"
+  },
+  "notes": ["Writer reported by the source is RICOH GR IIIx Ver. 1.02."]
+}
