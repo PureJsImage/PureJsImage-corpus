@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/qpdf-rc4-40-r2",
+  "caseRevision": 1,
+  "title": "PDF qpdf-rc4-40-r2",
+  "description": "30 pages, 0 image rows. RC4 40 bit, revision 2, with an empty password.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": ["format.pdf", "layout.single-file", "pdf.encrypted"]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "qpdf-rc4-40-r2.pdf",
+    "requiredPaths": ["qpdf-rc4-40-r2.pdf"]
+  },
+  "assets": [
+    {
+      "path": "qpdf-rc4-40-r2.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "qpdf",
+      "sourcePath": "qpdf/qpdf/007cd91a12f33407b403da68f8610afaf9eefca5/qpdf/qtest/qpdf/enc-R2,V1.pdf",
+      "bytes": 17143,
+      "sha256": "d657555453a8933cbfc3fc00d15853ec4d6b03f83eb1941d78a50c424bc9f55e",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/qpdf/qpdf/007cd91a12f33407b403da68f8610afaf9eefca5/qpdf/qtest/qpdf/enc-R2%2CV1.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "qpdf",
+    "originalUrl": "https://github.com/qpdf/qpdf/blob/007cd91a12f33407b403da68f8610afaf9eefca5/qpdf/qtest/qpdf/enc-R2%2CV1.pdf",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Apache-2.0",
+    "evidenceUrl": "https://github.com/qpdf/qpdf/blob/007cd91a12f33407b403da68f8610afaf9eefca5/LICENSE.txt",
+    "attribution": "qpdf contributors",
+    "redistribution": "allowed",
+    "spdx": "Apache-2.0"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published document or test file."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 30,
+      "images": 0,
+      "encrypted": "yes (print:no copy:no change:no addNotes:no algorithm:RC4)",
+      "rotation0Pages": 30
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 17143,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 30,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": ["format.pdf", "layout.single-file", "pdf.encrypted"],
+    "selectionReason": "RC4 40 bit, revision 2, with an empty password.",
+    "priority": "medium"
+  },
+  "notes": []
+}

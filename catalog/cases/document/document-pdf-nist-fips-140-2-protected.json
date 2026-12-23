@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/nist-fips-140-2-protected",
+  "caseRevision": 1,
+  "title": "PDF nist-fips-140-2-protected",
+  "description": "69 pages, 1288 image rows. A publisher protected document that opens without a password.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": ["compression.jpeg", "format.pdf", "layout.single-file", "pdf.encrypted"]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "nist-fips-140-2-protected.pdf",
+    "requiredPaths": ["nist-fips-140-2-protected.pdf"]
+  },
+  "assets": [
+    {
+      "path": "nist-fips-140-2-protected.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "nist-publications",
+      "sourcePath": "nistpubs/FIPS/NIST.FIPS.140-2.pdf",
+      "bytes": 1466246,
+      "sha256": "0df0fdd676df643874adfbbf767b8508af3cc6520aff5cfef7d39428e1c63cd4",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.140-2.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "nist-publications",
+    "originalUrl": "https://csrc.nist.gov/pubs/fips/140-2/upd2/final",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain (US government work)",
+    "evidenceUrl": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+    "attribution": "National Institute of Standards and Technology",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published document or test file."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 69,
+      "images": 1288,
+      "encrypted": "yes (print:yes copy:yes change:no addNotes:no algorithm:RC4)",
+      "imageImages": 1287,
+      "jpegImages": 1,
+      "rotation0Pages": 69,
+      "firstImageWidth": 91,
+      "firstImageHeight": 94,
+      "firstImageColor": "rgb",
+      "firstImageBits": 8,
+      "firstImageEncoding": "jpeg"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 1466246,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 69,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": ["compression.jpeg", "format.pdf", "layout.single-file", "pdf.encrypted"],
+    "selectionReason": "A publisher protected document that opens without a password.",
+    "priority": "medium"
+  },
+  "notes": ["Writer or producer reported by pdfinfo is Acrobat Distiller 5.0.5 (Windows)."]
+}

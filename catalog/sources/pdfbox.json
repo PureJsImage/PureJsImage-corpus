@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "pdfbox",
+  "project": "Apache PDFBox test files",
+  "homepage": "https://github.com/apache/pdfbox",
+  "sourceType": "github-repository",
+  "trackingRef": "main",
+  "pinnedRevision": "58d977c5f95574d4cfc560fe3a82a9b3813b5428",
+  "evidence": {
+    "sourceUrls": ["https://github.com/apache/pdfbox"],
+    "licenseUrls": [
+      "https://github.com/apache/pdfbox/blob/58d977c5f95574d4cfc560fe3a82a9b3813b5428/LICENSE.txt"
+    ]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "repository",
+  "updatePolicy": "Review the license and pin the new bytes before accepting a change.",
+  "notes": [
+    "Check the pictures inside each file. A repository license does not cover material from others."
+  ]
+}

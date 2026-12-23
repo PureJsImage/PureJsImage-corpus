@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "nasa-ntrs",
+  "project": "NASA Technical Reports Server",
+  "homepage": "https://ntrs.nasa.gov/",
+  "sourceType": "http-file",
+  "trackingRef": "https://ntrs.nasa.gov/",
+  "pinnedRevision": "Exact bytes and hashes in each case",
+  "evidence": {
+    "sourceUrls": ["https://ntrs.nasa.gov/"],
+    "licenseUrls": ["https://ntrs.nasa.gov/api/citations/19930081788"]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "repository",
+  "updatePolicy": "Review the license and pin the new bytes before accepting a change.",
+  "notes": ["Each record states its own copyright determination."]
+}

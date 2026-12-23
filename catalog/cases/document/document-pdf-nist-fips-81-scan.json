@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/nist-fips-81-scan",
+  "caseRevision": 1,
+  "title": "PDF nist-fips-81-scan",
+  "description": "34 pages, 102 image rows. A scanned standard with JPEG 2000 layers under JBIG2 masks.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": [
+      "compression.jbig2",
+      "compression.jpeg2000",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.invisible-text",
+      "pdf.mask"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "nist-fips-81-scan.pdf",
+    "requiredPaths": ["nist-fips-81-scan.pdf"]
+  },
+  "assets": [
+    {
+      "path": "nist-fips-81-scan.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "nist-publications",
+      "sourcePath": "nistpubs/Legacy/FIPS/fipspub81.pdf",
+      "bytes": 1863537,
+      "sha256": "4d9d4e76a8504dc70c79be03c451bab7d48469c5e9bbc0bea06d98b24413e9d8",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub81.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "nist-publications",
+    "originalUrl": "https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub81.pdf",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain (US government work)",
+    "evidenceUrl": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
+    "attribution": "National Bureau of Standards",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published document or test file."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 34,
+      "images": 102,
+      "encrypted": "no",
+      "hiddenTextStreams": 33,
+      "jbig2Images": 34,
+      "jpxImages": 68,
+      "masks": 34,
+      "rotation0Pages": 34,
+      "firstImageWidth": 944,
+      "firstImageHeight": 1250,
+      "firstImageColor": "rgb",
+      "firstImageBits": 8,
+      "firstImageEncoding": "jpx"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 1863537,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 34,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "compression.jbig2",
+      "compression.jpeg2000",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.invisible-text",
+      "pdf.mask"
+    ],
+    "selectionReason": "A scanned standard with JPEG 2000 layers under JBIG2 masks.",
+    "priority": "medium"
+  },
+  "notes": ["Writer or producer reported by pdfinfo is Recoded by LuraDocument PDF v2.68."]
+}

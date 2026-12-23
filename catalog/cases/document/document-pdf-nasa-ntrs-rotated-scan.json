@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/nasa-ntrs-rotated-scan",
+  "caseRevision": 1,
+  "title": "PDF nasa-ntrs-rotated-scan",
+  "description": "33 pages, 33 image rows. A scan with rotated pages, OCR text and bytes before the header.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": [
+      "compression.jpeg",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.header-offset",
+      "pdf.rotated"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "nasa-ntrs-rotated-scan.pdf",
+    "requiredPaths": ["nasa-ntrs-rotated-scan.pdf"]
+  },
+  "assets": [
+    {
+      "path": "nasa-ntrs-rotated-scan.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "nasa-ntrs",
+      "sourcePath": "api/citations/19930081788/downloads/19930081788.pdf",
+      "bytes": 10644517,
+      "sha256": "524938a4e4fd5a767f9a55c85043e600d71349b2f120ff375d6c0948c1e29138",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://ntrs.nasa.gov/api/citations/19930081788/downloads/19930081788.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "nasa-ntrs",
+    "originalUrl": "https://ntrs.nasa.gov/citations/19930081788",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public use permitted (US government work)",
+    "evidenceUrl": "https://ntrs.nasa.gov/api/citations/19930081788",
+    "attribution": "A. E. McPherson, NACA technical note 1137",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published document or test file."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 33,
+      "images": 33,
+      "encrypted": "no",
+      "jpegImages": 33,
+      "rotation0Pages": 30,
+      "rotation90Pages": 3,
+      "firstImageWidth": 2382,
+      "firstImageHeight": 3154,
+      "firstImageColor": "rgb",
+      "firstImageBits": 8,
+      "firstImageEncoding": "jpeg",
+      "headerOffset": 436
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 10644517,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 33,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "compression.jpeg",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.header-offset",
+      "pdf.rotated"
+    ],
+    "selectionReason": "A scan with rotated pages, OCR text and bytes before the header.",
+    "priority": "medium"
+  },
+  "notes": ["Writer or producer reported by pdfinfo is Adobe Acrobat 9.33 Paper Capture Plug-in."]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "nist-publications",
+  "project": "NIST and NBS publications",
+  "homepage": "https://nvlpubs.nist.gov/",
+  "sourceType": "http-file",
+  "trackingRef": "https://nvlpubs.nist.gov/",
+  "pinnedRevision": "Exact bytes and hashes in each case",
+  "evidence": {
+    "sourceUrls": ["https://csrc.nist.gov/publications"],
+    "licenseUrls": [
+      "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications"
+    ]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "repository",
+  "updatePolicy": "Review the license and pin the new bytes before accepting a change.",
+  "notes": ["Works of NIST employees are not subject to copyright in the United States."]
+}

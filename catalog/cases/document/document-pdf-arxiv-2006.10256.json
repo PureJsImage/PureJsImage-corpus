@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/arxiv-2006.10256",
+  "caseRevision": 1,
+  "title": "PDF arxiv-2006.10256",
+  "description": "19 pages, 6 image rows. Large images with soft masks next to vector drawings.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": ["format.pdf", "layout.single-file", "pdf.soft-mask"]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "arxiv-2006.10256.pdf",
+    "requiredPaths": ["arxiv-2006.10256.pdf"]
+  },
+  "assets": [
+    {
+      "path": "arxiv-2006.10256.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "arxiv",
+      "sourcePath": "pdf/2006.10256",
+      "bytes": 1437715,
+      "sha256": "c6705a2bad0a8b56e992009d1588dd6c7c2c4d657e253a11811dcee0315be791",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://arxiv.org/pdf/2006.10256"
+    }
+  ],
+  "provenance": {
+    "sourceId": "arxiv",
+    "originalUrl": "https://arxiv.org/abs/2006.10256",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://arxiv.org/abs/2006.10256",
+    "attribution": "Charles R. Harris and coauthors, Array programming with NumPy",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published document or test file."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 19,
+      "images": 6,
+      "encrypted": "no",
+      "imageImages": 6,
+      "softMasks": 3,
+      "rotation0Pages": 19,
+      "firstImageWidth": 4343,
+      "firstImageHeight": 2034,
+      "firstImageColor": "rgb",
+      "firstImageBits": 8,
+      "firstImageEncoding": "image"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 1437715,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 19,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": ["format.pdf", "layout.single-file", "pdf.soft-mask"],
+    "selectionReason": "Large images with soft masks next to vector drawings.",
+    "priority": "medium"
+  },
+  "notes": ["Writer or producer reported by pdfinfo is pdfTeX-1.40.17."]
+}
