@@ -1,0 +1,153 @@
+catalog/cases/ordinary/ordinary-look-alike-01-a.json
+  s_2e5ebeda0985de::t_196c4ae5d316b2 1-127
+catalog/cases/ordinary/ordinary-look-alike-01-b.json
+  s_2e5ebeda0985de::t_5e39eff75df2f2 1-127
+catalog/cases/ordinary/ordinary-look-alike-02-a.json
+  s_2e5ebeda0985de::t_63f51ce94db185 1-127
+catalog/cases/ordinary/ordinary-look-alike-02-b.json
+  s_2e5ebeda0985de::t_3891a083402149 1-127
+catalog/cases/ordinary/ordinary-look-alike-03-a.json
+  s_2e5ebeda0985de::t_025e44bd9a1d00 1-127
+catalog/cases/ordinary/ordinary-look-alike-03-b.json
+  s_2e5ebeda0985de::t_222fe27fac002a 1-127
+catalog/cases/ordinary/ordinary-look-alike-04-a.json
+  s_2e5ebeda0985de::t_38a351e5d6b973 1-127
+catalog/cases/ordinary/ordinary-look-alike-04-b.json
+  s_2e5ebeda0985de::t_c16504c2214091 1-127
+catalog/cases/ordinary/ordinary-look-alike-05-a.json
+  s_2e5ebeda0985de::t_5e25e361121c9f 1-127
+catalog/cases/ordinary/ordinary-look-alike-05-b.json
+  s_2e5ebeda0985de::t_cc0e255fd1a090 1-127
+catalog/cases/ordinary/ordinary-look-alike-06-a.json
+  s_2e5ebeda0985de::t_51efe338b3db5e 1-127
+catalog/cases/ordinary/ordinary-look-alike-06-b.json
+  s_2e5ebeda0985de::t_1e7050f5e1743b 1-127
+catalog/cases/ordinary/ordinary-look-alike-07-a.json
+  s_2e5ebeda0985de::t_3c5ad97dd5f24a 1-127
+catalog/cases/ordinary/ordinary-look-alike-07-b.json
+  s_2e5ebeda0985de::t_7b933e47a792c8 1-129
+catalog/cases/ordinary/ordinary-look-alike-08-a.json
+  s_2e5ebeda0985de::t_1f7ba80f07d2f3 1-127
+catalog/cases/ordinary/ordinary-look-alike-08-b.json
+  s_2e5ebeda0985de::t_133b68bb584c61 1-127
+catalog/cases/ordinary/ordinary-look-alike-09-a.json
+  s_2e5ebeda0985de::t_995ad37cad895f 1-127
+catalog/cases/ordinary/ordinary-look-alike-09-b.json
+  s_2e5ebeda0985de::t_a158598287738b 1-127
+catalog/cases/ordinary/ordinary-look-alike-10-a.json
+  s_2e5ebeda0985de::t_21e7f56bb55f35 1-127
+catalog/cases/ordinary/ordinary-look-alike-10-b.json
+  s_2e5ebeda0985de::t_fed62278c51adf 1-127
+catalog/cases/ordinary/ordinary-look-alike-11-a.json
+  s_2e5ebeda0985de::t_a246a5b93643bc 1-129
+catalog/cases/ordinary/ordinary-look-alike-11-b.json
+  s_2e5ebeda0985de::t_5eb907f79b3e0e 1-127
+catalog/cases/ordinary/ordinary-look-alike-15-a.json
+  s_d2750c08c81ddb::t_e2aa608e726fa1 1-132
+catalog/cases/ordinary/ordinary-look-alike-15-b.json
+  s_d2750c08c81ddb::t_3ed6a9c952f682 1-132
+catalog/cases/ordinary/ordinary-look-alike-16-a.json
+  s_d2750c08c81ddb::t_d7924fcee6da2a 1-136
+catalog/cases/ordinary/ordinary-look-alike-16-b.json
+  s_d2750c08c81ddb::t_9a8bb76107280f 1-136
+catalog/cases/scientific/scientific-dng-dusk-input.json
+  s_2e5ebeda0985de::t_a2a45b8e7d1c8f 20-21,117-118,126-127,133-140
+catalog/cases/scientific/scientific-dng-look-12-a.json
+  s_2e5ebeda0985de::t_ae18c11f1f26e5 1-135
+catalog/cases/scientific/scientific-dng-look-12-b.json
+  s_2e5ebeda0985de::t_bfbe56eda98191 1-135
+catalog/cases/scientific/scientific-dng-look-13-a.json
+  s_2e5ebeda0985de::t_7f5d0b8d3318f3 1-135
+catalog/cases/scientific/scientific-dng-look-13-b.json
+  s_2e5ebeda0985de::t_02aa4481ebb1ac 1-135
+catalog/cases/scientific/scientific-dng-look-14-b.json
+  s_2e5ebeda0985de::t_b4425ce1fbb089 1-138
+catalog/collections/look-alikes.json
+  s_2e5ebeda0985de::t_4cf69e7e3e5991 1-16
+catalog/sources/art-institute-chicago.json
+  s_2e5ebeda0985de::t_54694a4cf62aad 1-19
+catalog/sources/usgs-topo.json
+  s_2e5ebeda0985de::t_70e602d8efef08 1-21
+expectations/pictures/ordinary-look-alike-01-a.json
+  s_d2750c08c81ddb::t_0bc4bde43b39a2 1-94
+expectations/pictures/ordinary-look-alike-01-b.json
+  s_d2750c08c81ddb::t_2bb02933df7b95 1-94
+expectations/pictures/ordinary-look-alike-02-a.json
+  s_d2750c08c81ddb::t_e1592b73d4d735 1-94
+expectations/pictures/ordinary-look-alike-02-b.json
+  s_d2750c08c81ddb::t_4e95d6678d8551 1-94
+expectations/pictures/ordinary-look-alike-03-a.json
+  s_d2750c08c81ddb::t_ef3fac0f542978 1-94
+expectations/pictures/ordinary-look-alike-03-b.json
+  s_d2750c08c81ddb::t_92dd5e2d97befd 1-94
+expectations/pictures/ordinary-look-alike-04-a.json
+  s_d2750c08c81ddb::t_1515417d67550b 1-94
+expectations/pictures/ordinary-look-alike-04-b.json
+  s_d2750c08c81ddb::t_a9758f1c20f6fe 1-94
+expectations/pictures/ordinary-look-alike-05-a.json
+  s_d2750c08c81ddb::t_80ac2b6465bd05 1-94
+expectations/pictures/ordinary-look-alike-05-b.json
+  s_d2750c08c81ddb::t_c376ae8eb9ab4c 1-94
+expectations/pictures/ordinary-look-alike-06-a.json
+  s_d2750c08c81ddb::t_9afa0f58beb23a 1-94
+expectations/pictures/ordinary-look-alike-06-b.json
+  s_d2750c08c81ddb::t_495959540cf656 1-94
+expectations/pictures/ordinary-look-alike-07-a.json
+  s_d2750c08c81ddb::t_7d88e0dea47dc4 1-93
+expectations/pictures/ordinary-look-alike-07-b.json
+  s_d2750c08c81ddb::t_eb8a9bfef1abfe 1-93
+expectations/pictures/ordinary-look-alike-08-a.json
+  s_d2750c08c81ddb::t_89f8777dcdb069 1-94
+expectations/pictures/ordinary-look-alike-08-b.json
+  s_d2750c08c81ddb::t_a84a8e8235a0fa 1-93
+expectations/pictures/ordinary-look-alike-09-a.json
+  s_d2750c08c81ddb::t_04ee9ce565ca42 1-94
+expectations/pictures/ordinary-look-alike-09-b.json
+  s_d2750c08c81ddb::t_482f2f5aba5c5f 1-94
+expectations/pictures/ordinary-look-alike-10-a.json
+  s_d2750c08c81ddb::t_97bca520f44fd7 1-94
+expectations/pictures/ordinary-look-alike-10-b.json
+  s_d2750c08c81ddb::t_a47970472b824f 1-94
+expectations/pictures/ordinary-look-alike-11-a.json
+  s_d2750c08c81ddb::t_ab091721c16a59 1-94
+expectations/pictures/ordinary-look-alike-11-b.json
+  s_d2750c08c81ddb::t_0aefedf590ba4f 1-157
+expectations/pictures/ordinary-look-alike-15-a.json
+  s_d2750c08c81ddb::t_f7108dea45e209 1-95
+expectations/pictures/ordinary-look-alike-15-b.json
+  s_d2750c08c81ddb::t_14d6011076ca5b 1-95
+expectations/pictures/ordinary-look-alike-16-a.json
+  s_d2750c08c81ddb::t_20f7a033cff5bc 1-95
+expectations/pictures/ordinary-look-alike-16-b.json
+  s_d2750c08c81ddb::t_82c08790c0c7ca 1-95
+oracles/pictures.py
+  s_2e5ebeda0985de::t_0ee2370000d66c 456
+recipes/independent/ordinary-look-alike-16-a.json
+  s_2e5ebeda0985de::t_133c347f660381 1-13
+recipes/independent/ordinary-look-alike-16-b.json
+  s_2e5ebeda0985de::t_baea00ffb970b7 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5453abf22751a0997984c9228369b9f93011b98d",
+  "prompts": {},
+  "sessions": {
+    "s_2e5ebeda0985de": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ec2fec65-575c-471a-862c-495add3d6249",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    },
+    "s_d2750c08c81ddb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a055-52b5-70c1-9485-db75bf4b711c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
