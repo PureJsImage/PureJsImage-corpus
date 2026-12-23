@@ -1,0 +1,35 @@
+catalog/cases/scientific/scientific-dng-iphone-13-pro-bayer.json
+  s_2e5ebeda0985de::t_04aa6dd6c2ee7e 1-124
+catalog/cases/scientific/scientific-dng-iphone-8-plus-bayer.json
+  s_2e5ebeda0985de::t_fcd46e23f82488 1-124
+catalog/cases/scientific/scientific-dng-leica-m-monochrom.json
+  s_2e5ebeda0985de::t_4d6f5d37521c12 1-129
+catalog/cases/scientific/scientific-dng-leica-m10.json
+  s_2e5ebeda0985de::t_8db748267b7688 1-125
+catalog/cases/scientific/scientific-dng-pixel3-142238173.json
+  s_2e5ebeda0985de::t_b82a0c2f4df5a9 1-126
+catalog/cases/scientific/scientific-dng-pixel3-142507015.json
+  s_2e5ebeda0985de::t_6e2fb22765311f 1-126
+catalog/cases/scientific/scientific-dng-ricoh-gr3x.json
+  s_2e5ebeda0985de::t_ed7db797ca6d30 1-126
+catalog/sources/cambridge-l314.json
+  s_2e5ebeda0985de::t_c4a166d61691c4 1-17
+catalog/sources/gamut-dng-samples.json
+  s_2e5ebeda0985de::t_30ff08fb43e325 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d5d8709b211784e14cae4d06fd0d4928ac957a18",
+  "prompts": {},
+  "sessions": {
+    "s_2e5ebeda0985de": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ec2fec65-575c-471a-862c-495add3d6249",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
