@@ -2,6 +2,35 @@
 
 This file is generated from case-level rights records. It is evidence, not legal advice.
 
+## Apache-2.0
+
+Evidence: https://github.com/apache/pdfbox/blob/58d977c5f95574d4cfc560fe3a82a9b3813b5428/LICENSE.txt
+
+Attribution:
+
+- Apache PDFBox contributors
+
+Cases:
+
+- document/pdf/pdfbox-cmyk-jpx
+
+## Apache-2.0
+
+Evidence: https://github.com/qpdf/qpdf/blob/007cd91a12f33407b403da68f8610afaf9eefca5/LICENSE.txt
+
+Attribution:
+
+- qpdf contributors
+
+Cases:
+
+- document/pdf/qpdf-aes-128-v4
+- document/pdf/qpdf-aes-256-r6
+- document/pdf/qpdf-bad-xref-entry
+- document/pdf/qpdf-rc4-128-r3
+- document/pdf/qpdf-rc4-40-r2
+- document/pdf/qpdf-rc4-jpeg-images
+
 ## Asset license not established
 
 Evidence: https://github.com/AOMediaCodec/libavif/tree/main/tests/data
@@ -1956,6 +1985,372 @@ Cases:
 - ordinary/migrated/wpt-webcodecs-mozjpeg-rgb
 - ordinary/migrated/wpt-webcodecs-mozjpeg-yuv420
 
+## BSD-2-Clause
+
+Evidence: https://github.com/aous72/jp2k_test_codestreams/blob/1ccd349d12dced98eafabe641e5dac8c42a7c909/LICENSE
+
+Attribution:
+
+- Aous Naman
+
+Cases:
+
+- ordinary/htj2k/irv97-x0
+- ordinary/htj2k/irv97-x1
+- ordinary/htj2k/rev53-x0
+- ordinary/htj2k/rev53-x1
+
+## BSD-2-Clause
+
+Evidence: https://github.com/SerenityOS/serenity/blob/25021aac6a9cdb59e1cbbeec6bcce97abec63908/LICENSE
+
+Attribution:
+
+- SerenityOS developers
+
+Cases:
+
+- document/jbig2/serenity/bitmap
+- document/jbig2/serenity/bitmap-composite-and-xnor
+- document/jbig2/serenity/bitmap-composite-and-xnor-halftone
+- document/jbig2/serenity/bitmap-composite-and-xnor-refine
+- document/jbig2/serenity/bitmap-composite-and-xnor-text
+- document/jbig2/serenity/bitmap-composite-or-xor-replace
+- document/jbig2/serenity/bitmap-composite-or-xor-replace-halftone
+- document/jbig2/serenity/bitmap-composite-or-xor-replace-refine
+- document/jbig2/serenity/bitmap-composite-or-xor-replace-text
+- document/jbig2/serenity/bitmap-customat
+- document/jbig2/serenity/bitmap-customat-tpgdon
+- document/jbig2/serenity/bitmap-halftone
+- document/jbig2/serenity/bitmap-halftone-10bpp
+- document/jbig2/serenity/bitmap-halftone-10bpp-mmr
+- document/jbig2/serenity/bitmap-halftone-composite
+- document/jbig2/serenity/bitmap-halftone-global
+- document/jbig2/serenity/bitmap-halftone-grid
+- document/jbig2/serenity/bitmap-halftone-refine
+- document/jbig2/serenity/bitmap-halftone-skip-dummy
+- document/jbig2/serenity/bitmap-halftone-skip-grid
+- document/jbig2/serenity/bitmap-halftone-skip-grid-template1
+- document/jbig2/serenity/bitmap-halftone-skip-grid-template2
+- document/jbig2/serenity/bitmap-halftone-skip-grid-template3
+- document/jbig2/serenity/bitmap-halftone-template1
+- document/jbig2/serenity/bitmap-halftone-template2
+- document/jbig2/serenity/bitmap-halftone-template3
+- document/jbig2/serenity/bitmap-initially-unknown-size
+- document/jbig2/serenity/bitmap-mmr
+- document/jbig2/serenity/bitmap-p32-eof
+- document/jbig2/serenity/bitmap-randomaccess
+- document/jbig2/serenity/bitmap-refine
+- document/jbig2/serenity/bitmap-refine-customat
+- document/jbig2/serenity/bitmap-refine-customat-tpgron
+- document/jbig2/serenity/bitmap-refine-lossless
+- document/jbig2/serenity/bitmap-refine-page
+- document/jbig2/serenity/bitmap-refine-page-subrect
+- document/jbig2/serenity/bitmap-refine-refine
+- document/jbig2/serenity/bitmap-refine-template1
+- document/jbig2/serenity/bitmap-refine-template1-tpgron
+- document/jbig2/serenity/bitmap-refine-tpgron
+- document/jbig2/serenity/bitmap-stripe
+- document/jbig2/serenity/bitmap-stripe-initially-unknown-height
+- document/jbig2/serenity/bitmap-stripe-last-implicit
+- document/jbig2/serenity/bitmap-stripe-single
+- document/jbig2/serenity/bitmap-stripe-single-no-end-of-stripe
+- document/jbig2/serenity/bitmap-symbol
+- document/jbig2/serenity/bitmap-symbol-32bit-arithint
+- document/jbig2/serenity/bitmap-symbol-big-segmentid
+- document/jbig2/serenity/bitmap-symbol-context-reuse
+- document/jbig2/serenity/bitmap-symbol-context-reuse-huffman-refagg
+- document/jbig2/serenity/bitmap-symbol-context-reuse-refagg
+- document/jbig2/serenity/bitmap-symbol-customat
+- document/jbig2/serenity/bitmap-symbol-empty
+- document/jbig2/serenity/bitmap-symbol-global
+- document/jbig2/serenity/bitmap-symbol-manyrefs
+- document/jbig2/serenity/bitmap-symbol-manysyms
+- document/jbig2/serenity/bitmap-symbol-negative-sbdsoffset
+- document/jbig2/serenity/bitmap-symbol-refine
+- document/jbig2/serenity/bitmap-symbol-symbolrefine-textrefine
+- document/jbig2/serenity/bitmap-symbol-symbolrefine-textrefine-export
+- document/jbig2/serenity/bitmap-symbol-symbolrefineone
+- document/jbig2/serenity/bitmap-symbol-symbolrefineone-customat
+- document/jbig2/serenity/bitmap-symbol-symbolrefineone-template1
+- document/jbig2/serenity/bitmap-symbol-symbolrefineseveral
+- document/jbig2/serenity/bitmap-symbol-symhuff-texthuff
+- document/jbig2/serenity/bitmap-symbol-symhuff-texthuff-manysyms
+- document/jbig2/serenity/bitmap-symbol-symhuff-texthuffb10b13
+- document/jbig2/serenity/bitmap-symbol-symhuffb5b3-texthuffb7b9b12
+- document/jbig2/serenity/bitmap-symbol-symhuffcustom-texthuffcustom
+- document/jbig2/serenity/bitmap-symbol-symhuffrefine-textrefine
+- document/jbig2/serenity/bitmap-symbol-symhuffrefine-textrefine-export
+- document/jbig2/serenity/bitmap-symbol-symhuffrefineone
+- document/jbig2/serenity/bitmap-symbol-symhuffrefineseveral
+- document/jbig2/serenity/bitmap-symbol-symhuffuncompressed-texthuff
+- document/jbig2/serenity/bitmap-symbol-template1
+- document/jbig2/serenity/bitmap-symbol-template1-customat
+- document/jbig2/serenity/bitmap-symbol-template2
+- document/jbig2/serenity/bitmap-symbol-template2-customat
+- document/jbig2/serenity/bitmap-symbol-template3
+- document/jbig2/serenity/bitmap-symbol-template3-customat
+- document/jbig2/serenity/bitmap-symbol-textbottomleft
+- document/jbig2/serenity/bitmap-symbol-textbottomlefttranspose
+- document/jbig2/serenity/bitmap-symbol-textbottomright
+- document/jbig2/serenity/bitmap-symbol-textbottomrighttranspose
+- document/jbig2/serenity/bitmap-symbol-textcomposite
+- document/jbig2/serenity/bitmap-symbol-texthuff-runcodes32-34
+- document/jbig2/serenity/bitmap-symbol-texthuff-trailingsymbols
+- document/jbig2/serenity/bitmap-symbol-texthuffrefine
+- document/jbig2/serenity/bitmap-symbol-texthuffrefineb15
+- document/jbig2/serenity/bitmap-symbol-texthuffrefinecustom
+- document/jbig2/serenity/bitmap-symbol-texthuffrefinecustomdims
+- document/jbig2/serenity/bitmap-symbol-texthuffrefinecustompos
+- document/jbig2/serenity/bitmap-symbol-texthuffrefinecustompos-global
+- document/jbig2/serenity/bitmap-symbol-texthuffrefinecustomposdims
+- document/jbig2/serenity/bitmap-symbol-texthuffrefinecustomsize
+- document/jbig2/serenity/bitmap-symbol-textrefine
+- document/jbig2/serenity/bitmap-symbol-textrefine-customat
+- document/jbig2/serenity/bitmap-symbol-textrefine-negative-delta-width
+- document/jbig2/serenity/bitmap-symbol-texttopright
+- document/jbig2/serenity/bitmap-symbol-texttoprighttranspose
+- document/jbig2/serenity/bitmap-symbol-texttranspose
+- document/jbig2/serenity/bitmap-template1
+- document/jbig2/serenity/bitmap-template1-customat
+- document/jbig2/serenity/bitmap-template1-customat-tpgdon
+- document/jbig2/serenity/bitmap-template1-tpgdon
+- document/jbig2/serenity/bitmap-template2
+- document/jbig2/serenity/bitmap-template2-customat
+- document/jbig2/serenity/bitmap-template2-customat-tpgdon
+- document/jbig2/serenity/bitmap-template2-tpgdon
+- document/jbig2/serenity/bitmap-template3
+- document/jbig2/serenity/bitmap-template3-customat
+- document/jbig2/serenity/bitmap-template3-customat-tpgdon
+- document/jbig2/serenity/bitmap-template3-tpgdon
+- document/jbig2/serenity/bitmap-tpgdon
+- document/jbig2/serenity/bitmap-trailing-7fff-stripped
+- document/jbig2/serenity/bitmap-trailing-7fff-stripped-harder
+- document/jbig2/serenity/bitmap-trailing-7fff-stripped-harder-refine
+- ordinary/bmp/serenity-jbig2-reference
+
+## BSD-3-Clause
+
+Evidence: https://github.com/AcademySoftwareFoundation/openexr-images/blob/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/LICENSE
+
+Attribution:
+
+- OpenEXR contributors and Industrial Light & Magic
+
+Cases:
+
+- scientific/openexr/allhalfvalues
+- scientific/openexr/blobbies
+- scientific/openexr/brightringsnaninf
+- scientific/openexr/colorcodedlevels
+- scientific/openexr/flowers
+- scientific/openexr/fog
+- scientific/openexr/kapaa
+- scientific/openexr/leaves
+- scientific/openexr/orientationcube
+- scientific/openexr/t09
+- scientific/openexr/t13
+- scientific/openexr/t15
+- scientific/openexr/trunks
+- scientific/openexr/widecolorgamut
+- scientific/openexr/widefloatrange
+- scientific/openexr/xyz-yc
+
+## CC BY 3.0
+
+Evidence: https://github.com/openpreserve/jpylyzer-test-files/blob/b168336b8da57e1c422f8aaba2e5ad37236f2adc/README.md
+
+Attribution:
+
+- jpylyzer contributors, after the 1783 balloon illustration on Wikimedia Commons
+
+Cases:
+
+- ordinary/htj2k/grok-ht
+- ordinary/htj2k/oht-ht
+- ordinary/htj2k/oht-ht-boxed
+- ordinary/htj2k/ojph-ht
+
+## CC BY 4.0
+
+Evidence: https://arxiv.org/abs/1907.10121
+
+Attribution:
+
+- Pauli Virtanen and coauthors, SciPy 1.0
+
+Cases:
+
+- document/pdf/arxiv-1907.10121
+
+## CC BY 4.0
+
+Evidence: https://arxiv.org/abs/2006.10256
+
+Attribution:
+
+- Charles R. Harris and coauthors, Array programming with NumPy
+
+Cases:
+
+- document/pdf/arxiv-2006.10256
+
+## CC BY 4.0
+
+Evidence: https://github.com/cgohlke/imagecodecs-samples/blob/364ac00fd6bb74eae8bfea13f8918c47cf3fa19a/LICENSE
+
+Attribution:
+
+- Christoph Gohlke, imagecodecs samples
+
+Cases:
+
+- ordinary/htj2k/gray-u1
+- ordinary/htj2k/gray-u2
+- ordinary/htj2k/rgb-alpha-u1
+- ordinary/htj2k/rgb-alpha-u2
+- ordinary/htj2k/rgb-u1
+- ordinary/htj2k/rgb-u2
+
+## CC BY 4.0
+
+Evidence: https://github.com/veraPDF/veraPDF-corpus/blob/377728596647e40edf16003d68d620773ce96ec5/README.md
+
+Attribution:
+
+- veraPDF project
+
+Cases:
+
+- document/pdf/vera-a
+- document/pdf/vera-b
+
+## CC BY 4.0
+
+Evidence: https://github.com/veraPDF/veraPDF-corpus/blob/bb75f4f0073d9350dfd058c0162a367e6fadf25e/README.md
+
+Attribution:
+
+- veraPDF Consortium
+
+Cases:
+
+- document/pdf/vera-lzw
+
+## CC BY 4.0
+
+Evidence: https://joss.theoj.org/papers/10.21105/joss.06775
+
+Attribution:
+
+- Frédéric Dux
+
+Cases:
+
+- document/pdf/joss-06775
+
+## CC BY 4.0
+
+Evidence: https://joss.theoj.org/papers/10.21105/joss.08200
+
+Attribution:
+
+- Ava Polzin
+
+Cases:
+
+- document/pdf/joss-08200
+
+## CC BY 4.0
+
+Evidence: https://joss.theoj.org/papers/10.21105/joss.09534
+
+Attribution:
+
+- Christopher Añorve
+
+Cases:
+
+- document/pdf/joss-09534
+
+## CC BY 4.0
+
+Evidence: https://www.cl.cam.ac.uk/teaching/2425/L314/assignment4b/raw/README.txt
+
+Attribution:
+
+- Markus Kuhn, University of Cambridge
+
+Cases:
+
+- scientific/dng/look-12-a
+- scientific/dng/look-12-b
+- scientific/dng/look-13-a
+- scientific/dng/look-13-b
+- scientific/dng/pixel3-142238173
+- scientific/dng/pixel3-142507015
+
+## CC BY 4.0
+
+Evidence: https://zenodo.org/records/10404286
+
+Attribution:
+
+- Javier Dorador, DeepSeaCoreLam
+
+Cases:
+
+- document/psd/zenodo-core-scan-gray16
+
+## CC BY 4.0
+
+Evidence: https://zenodo.org/records/24222513
+
+Attribution:
+
+- Higor Antonio da Cunha, Casamento de Raposas
+
+Cases:
+
+- document/psd/zenodo-raposas-illustration
+
+## CC BY 4.0
+
+Evidence: https://zenodo.org/records/4267109
+
+Attribution:
+
+- Alexandre Ribas Semeler
+
+Cases:
+
+- document/psd/zenodo-venn-diagram
+
+## CC BY 4.0
+
+Evidence: https://zenodo.org/records/4497374
+
+Attribution:
+
+- Emilio Cervantes, José Javier Martín-Gómez and coauthors
+
+Cases:
+
+- document/psd/zenodo-grape-seeds-mazuela
+
+## CC BY 4.0
+
+Evidence: https://zenodo.org/records/7627409
+
+Attribution:
+
+- Feng Qian, PhotoNecf_test_dataset_1
+
+Cases:
+
+- scientific/dng/iphone-13-pro-bayer
+- scientific/dng/iphone-8-plus-bayer
+
 ## CC BY 4.0 for the primary image. Separate table rights unconfirmed.
 
 Evidence: https://esahubble.org/copyright/
@@ -1967,6 +2362,61 @@ Attribution:
 Cases:
 
 - scientific/fits/eagle-f656n
+
+## CC BY-SA 4.0
+
+Evidence: https://hdrplusdata.org/dataset.html
+
+Attribution:
+
+- Samuel W. Hasinoff, Dillon Sharlet, Ryan Geiss, Andrew Adams, Jonathan T. Barron, Florian Kainz, Jiawen Chen and Marc Levoy, HDR+ Burst Photography Dataset
+
+Cases:
+
+- scientific/dng/dusk-input
+- scientific/dng/dusk-merged
+- scientific/dng/fire-input
+- scientific/dng/fire-merged
+- scientific/dng/flowers-input
+- scientific/dng/flowers-merged
+- scientific/dng/look-14-b
+- scientific/dng/rapids-merged
+- scientific/dng/ripples-input
+- scientific/dng/ripples-merged
+- scientific/dng/rocks-input
+- scientific/dng/rocks-merged
+- scientific/dng/shore-input
+- scientific/dng/shore-merged
+- scientific/dng/trees-input
+- scientific/dng/trees-merged
+- scientific/dng/waterfall-input
+- scientific/dng/waterfall-merged
+
+## CC0 1.0 Universal
+
+Evidence: https://bbbc.broadinstitute.org/BBBC038
+
+Attribution:
+
+- We used image set BBBC038v1, available from the Broad Bioimage Benchmark Collection [Caicedo et al., Nature Methods, 2019].
+
+Cases:
+
+- scientific/bbbc038/held-out
+- scientific/bbbc038/tuning
+
+## CC0 1.0 Universal
+
+Evidence: https://bbbc.broadinstitute.org/BBBC039
+
+Attribution:
+
+- We used image set BBBC039v1 Caicedo et al. 2018, available from the Broad Bioimage Benchmark Collection [Ljosa et al., Nature Methods, 2012].
+
+Cases:
+
+- scientific/bbbc039/held-out
+- scientific/bbbc039/tuning
 
 ## CC0 1.0 Universal
 
@@ -2101,6 +2551,39 @@ Cases:
 
 ## CC0 1.0 Universal
 
+Evidence: https://github.com/libjxl/conformance/blob/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/README.md
+
+Attribution:
+
+- The JPEG XL Project Authors, libjxl/conformance
+
+Cases:
+
+- ordinary/jxl-conformance/alpha-nonpremultiplied
+- ordinary/jxl-conformance/alpha-premultiplied
+- ordinary/jxl-conformance/alpha-triangles
+- ordinary/jxl-conformance/animation-icos4d
+- ordinary/jxl-conformance/animation-spline
+- ordinary/jxl-conformance/bench-oriented-brg
+- ordinary/jxl-conformance/bicycles
+- ordinary/jxl-conformance/blendmodes
+- ordinary/jxl-conformance/cmyk-layers
+- ordinary/jxl-conformance/delta-palette
+- ordinary/jxl-conformance/grayscale
+- ordinary/jxl-conformance/grayscale-jpeg
+- ordinary/jxl-conformance/lossless-pfm
+- ordinary/jxl-conformance/lz77-flower
+- ordinary/jxl-conformance/mul-no-extra-channels
+- ordinary/jxl-conformance/noise
+- ordinary/jxl-conformance/opsin-inverse
+- ordinary/jxl-conformance/patches
+- ordinary/jxl-conformance/patches-lossless
+- ordinary/jxl-conformance/spot
+- ordinary/jxl-conformance/sunset-logo
+- ordinary/png/mac-screen-profile
+
+## CC0 1.0 Universal
+
 Evidence: https://openslide.cs.cmu.edu/download/openslide-testdata/Hamamatsu/
 
 Attribution:
@@ -2110,6 +2593,53 @@ Attribution:
 Cases:
 
 - scientific/ndpi/hamamatsu-1
+
+## CC0-1.0
+
+Evidence: https://github.com/visualcommons/gamut-dng-samples/blob/795331a2b586c0141bbdcc2040cc1a52acda9c58/MANIFEST.toml
+
+Attribution:
+
+- raw.pixls.us contributor, mirrored by visualcommons/gamut-dng-samples
+
+Cases:
+
+- scientific/dng/leica-m-monochrom
+- scientific/dng/leica-m10
+- scientific/dng/ricoh-gr3x
+
+## CC0-1.0
+
+Evidence: https://www.artic.edu/image-licensing
+
+Attribution:
+
+- Art Institute of Chicago, Fish Plate
+- Art Institute of Chicago, Stack of Wheat
+- Art Institute of Chicago, Stack of Wheat (Snow Effect, Overcast Day)
+- Art Institute of Chicago, Stack of Wheat (Thaw, Sunset)
+- Art Institute of Chicago, Stacks of Wheat (End of Day, Autumn)
+- Art Institute of Chicago, Stacks of Wheat (End of Summer)
+- Art Institute of Chicago, Stacks of Wheat (Sunset, Snow Effect)
+- Art Institute of Chicago, Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series "Thirty-Six Views of Mount Fuji (Fugaku sanjurokkei)"
+- Art Institute of Chicago, Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series "Thirty-Six Views of Mount Fuji (Fugaku sanjūrokkei)"
+- Art Institute of Chicago, Waterloo Bridge, Gray Weather
+- Art Institute of Chicago, Waterloo Bridge, Sunlight Effect
+
+Cases:
+
+- ordinary/look-alike/01-a
+- ordinary/look-alike/01-b
+- ordinary/look-alike/02-a
+- ordinary/look-alike/02-b
+- ordinary/look-alike/03-a
+- ordinary/look-alike/03-b
+- ordinary/look-alike/04-a
+- ordinary/look-alike/04-b
+- ordinary/look-alike/05-a
+- ordinary/look-alike/05-b
+- ordinary/look-alike/06-a
+- ordinary/look-alike/06-b
 
 ## Copernicus Sentinel Data Legal Notice
 
@@ -2122,6 +2652,30 @@ Attribution:
 Cases:
 
 - geo/sentinel2/t10seg-20240625
+
+## Creative Commons Attribution 3.0
+
+Evidence: https://github.com/libjxl/conformance/blob/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/README.md
+
+Attribution:
+
+- Arnold and Richter Cine Technik GmbH; The JPEG XL Project Authors, libjxl/conformance
+
+Cases:
+
+- ordinary/jxl-conformance/grayscale-public-university
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://archive.stsci.edu/publishing/data-use
+
+Attribution:
+
+- Z. G. Levay and the Hubble Heritage project, Space Telescope Science Institute (HST program 13926), obtained from the Mikulski Archive for Space Telescopes (MAST)
+
+Cases:
+
+- scientific/fits/hubble-m16-f657n
 
 ## Creative Commons Attribution 4.0 International
 
@@ -2149,6 +2703,50 @@ Cases:
 - ordinary/migrated/libultrahdr-apple-gainmap-new
 - ordinary/migrated/libultrahdr-minnie-rgb
 - ordinary/migrated/libultrahdr-minnie-yuv-icc
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://github.com/libjxl/testdata/blob/73695d303670c90e4d506ea89d9901b081385089/LICENSE
+
+Attribution:
+
+- The JPEG XL Project Authors, libjxl/testdata (CC BY 4.0)
+
+Cases:
+
+- ordinary/jxl-flower/cropped
+- ordinary/jxl-flower/original
+- ordinary/jxl-flower/q85-420
+- ordinary/jxl-flower/q85-420-progressive
+- ordinary/jxl-flower/q85-420-restart
+- ordinary/jxl-flower/q85-422
+- ordinary/jxl-flower/q85-440
+- ordinary/jxl-flower/q85-444
+- ordinary/jxl-flower/q85-444-1x2
+- ordinary/jxl-flower/q85-asymmetric
+- ordinary/jxl-flower/q85-gray
+- ordinary/jxl-flower/q85-luma-subsampled
+- ordinary/jxl-flower/q85-rgb
+- ordinary/jxl-flower/q85-rgb-blue-subsampled
+- ordinary/jxl-flower/small-420-mixed-scans
+- ordinary/jxl-flower/small-420-separate-scans
+- ordinary/jxl-flower/small-444-mixed-scans
+- ordinary/jxl-flower/small-444-separate-scans
+- ordinary/jxl-flower/small-cmyk
+- ordinary/jxl-flower/small-original
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://github.com/MishaalRahmanGH/Ultra_HDR_Samples/blob/de109721ca479b2b0f31cc709e70b614531b413f/README.md
+
+Attribution:
+
+- Mishaal Rahman and Dylan Raga, Ultra HDR Samples (CC BY 4.0)
+
+Cases:
+
+- ordinary/ultrahdr/parking-lot
+- ordinary/ultrahdr/pond
 
 ## Creative Commons Attribution 4.0 International
 
@@ -2308,6 +2906,19 @@ Cases:
 
 - scientific/bcf/apollo-79221
 
+## Creative Commons Attribution-ShareAlike 3.0
+
+Evidence: https://github.com/libjxl/conformance/blob/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/README.md
+
+Attribution:
+
+- The JPEG XL Project Authors, libjxl/conformance. The README links the original file on Wikimedia Commons.
+
+Cases:
+
+- ordinary/jxl-conformance/animation-newtons-cradle
+- ordinary/jxl-conformance/upsampling
+
 ## Creative Commons Attribution-ShareAlike 3.0 Unported
 
 Evidence: https://developers.google.com/speed/webp/gallery1
@@ -2333,6 +2944,18 @@ Attribution:
 Cases:
 
 - ordinary/migrated/webp-lossy-alpha-800x600
+
+## Creative Commons Attribution-ShareAlike 4.0 International
+
+Evidence: https://github.com/link-u/avif-sample-images/blob/c666a368b73006246694919b5dbcc078317af6cc/README.md
+
+Attribution:
+
+- Kaede Fujisaki, link-u/avif-sample-images (CC BY-SA 4.0)
+
+Cases:
+
+- ordinary/link-u/hato-12-bit
 
 ## Download and use without restrictions per source page
 
@@ -2432,6 +3055,60 @@ Cases:
 
 - ordinary/migrated/libtiff-deflate-extra-strip-data
 
+## Microsoft custom license, see testcases/progressive/source
+
+Evidence: https://github.com/libjxl/conformance/blob/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/README.md
+
+Attribution:
+
+- Copyright Microsoft; The JPEG XL Project Authors, libjxl/conformance
+
+Cases:
+
+- ordinary/jxl-conformance/progressive
+
+## MIT
+
+Evidence: https://github.com/meltingice/psd.js/blob/35c8ba457f3d046012936efd3777e3e3d61097b9/LICENSE.txt
+
+Attribution:
+
+- psd.js contributors, © 2014 Ryan LeFevre
+
+Cases:
+
+- document/psd/psdjs-example-cmyk
+- document/psd/psdjs-example16
+
+## MIT
+
+Evidence: https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/docs/contributing.rst
+
+Attribution:
+
+- psd-tools contributors, © 2019 Kota Yamaguchi
+
+Cases:
+
+- document/psd/100x20-1bit-bitmap-rle
+- document/psd/32bit5x5
+- document/psd/4x4-16bit-cmyk
+- document/psd/4x4-16bit-grayscale
+- document/psd/4x4-16bit-lab
+- document/psd/4x4-32bit-rgb
+- document/psd/4x4-8bit-duotone
+- document/psd/4x4-8bit-index-color
+- document/psd/adjustment-fillers
+- document/psd/adjustment-nested-composition-1
+- document/psd/blend-and-clipping
+- document/psd/clipping-mask
+- document/psd/gradient-styles
+- document/psd/group
+- document/psd/hidden-groups
+- document/psd/layer-name-emoji
+- document/psd/mask-density-layervectormask
+- document/psd/transparentbg-gimp
+
 ## MIT
 
 Evidence: https://github.com/recurser/exif-orientation-examples/blob/master/Landscape_6.jpg
@@ -2483,6 +3160,914 @@ Cases:
 
 ## Public domain
 
+Evidence: https://commons.wikimedia.org/wiki/File:Alyscamps_van_gogh.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g125-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Amandelbloesem.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g008-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Bedroom_of_Van_Gogh_in_Arles.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g036-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Blossoming_Almond_Branch_in_a_Glass_with_a_Book_-_My_Dream.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g039-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Blossoming_Chestnut_Branches.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g040-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Boulevard_de_Clichy_-_s0094V1962_-_Van_Gogh_Museum.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g046-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Bouquet_of_Flowers_in_a_Vase.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g047-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Bridge_in_the_rain_-_KONB11-S0114V-A4-RGB300-080805.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g054-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Chiesa_Vincent_van_Gogh.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g067-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Rouen_Cathedral%2C_West_Fa%C3%A7ade_-_Google_Art_Project.jpg
+
+Attribution:
+
+- Claude Monet - Rouen Cathedral, West Façade - Google Art Project
+
+Cases:
+
+- ordinary/look-alike/10-b
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Claude_Monet%2C_Rouen_Cathedral%2C_West_Fa%C3%A7ade%2C_Sunlight%2C_1894%2C_NGA_46654.jpg
+
+Attribution:
+
+- Claude Monet, Rouen Cathedral, West Façade, Sunlight, 1894, NGA 46654
+
+Cases:
+
+- ordinary/look-alike/10-a
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Coin_de_jardin_avec_papillons_(Garden_Corner_with_Butterflies)_by_Vincent_Van_Goghs.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g186-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Crab_on_its_Back_-_My_Dream.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g092-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Cypresses_(Van_Gogh).jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g094-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Descriptive_notes_on_Papuan_plants_(IA_DescriptivenoteIIMuel).pdf
+
+Attribution:
+
+- Ferdinand von Mueller, Internet Archive
+
+Cases:
+
+- document/jbig2/papuan-ii-p2
+- document/jbig2/papuan-ii-p74
+- document/jbig2/papuan-ii-p77
+- document/pdf/papuan-ii
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Descriptive_notes_on_Papuan_plants_(IA_DescriptivenoteIMuel).pdf
+
+Attribution:
+
+- Ferdinand von Mueller, Internet Archive
+
+Cases:
+
+- document/jbig2/papuan-i-p130
+- document/jbig2/papuan-i-p22
+- document/jbig2/papuan-i-p4
+- document/jbig2/papuan-i-p45
+- document/jbig2/papuan-i-p7
+- document/pdf/papuan-i
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg
+
+Attribution:
+
+- Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway
+
+Cases:
+
+- ordinary/look-alike/11-a
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Farmhouse_in_Provence.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g129-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Fishing_in_the_Spring,_Pont_de_Clichy_1887_Vincent_van_Gogh.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g142-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Gioconda_%28copia_del_Museo_del_Prado_restaurada%29.jpg
+
+Attribution:
+
+- Gioconda (copia del Museo del Prado restaurada)
+
+Cases:
+
+- ordinary/look-alike/07-b
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Gogh4.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g058-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:L%27%C3%A9glise_d%27Auvers-sur-Oise.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g067-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Les_vaches_Van_Gogh.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g090-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Les_vaches,_d%27apr%C3%A8s_Jacob_Jordaens_et_Van_Ryssel.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g090-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg
+
+Attribution:
+
+- Mona Lisa, by Leonardo da Vinci, from C2RMF retouched
+
+Cases:
+
+- ordinary/look-alike/07-a
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Rotterdam%29_-_Google_Art_Project_-_edited.jpg
+
+Attribution:
+
+- Pieter Bruegel the Elder - The Tower of Babel (Rotterdam) - Google Art Project - edited
+
+Cases:
+
+- ordinary/look-alike/09-b
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg
+
+Attribution:
+
+- Pieter Bruegel the Elder - The Tower of Babel (Vienna) - Google Art Project - edited
+
+Cases:
+
+- ordinary/look-alike/09-a
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:The_Bedroom_1889_Vincent_van_Gogh.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g035-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:The_Scream_Pastel.jpg
+
+Attribution:
+
+- The Scream Pastel
+
+Cases:
+
+- ordinary/look-alike/11-b
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Boulvard_de_Chlichy.jpeg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g046-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Der_Garten_von_Daubigny2.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g100-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Die_Br%C3%BCcke_im_Regen_(nach_Hiroshige).jpeg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g054-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Rasenst%C3%BCck_mit_Schmetterlingen.jpeg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g186-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Seineufer_im_Fr%C3%BChling_an_der_Pont_de_Clichy.jpeg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g023-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Still_Life_with_Absinthe.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g059-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Stillleben_mit_Apfelkorb2.jpeg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g025-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Vase_mit_Chrysanthemen_und_Feldblumen.jpeg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g047-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_gogh_alyscamps_other.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g126-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van_Gogh_Green_Corn.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g191-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Van-gogh_church.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g067-06
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:VanGogh_Bedroom_Arles.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g036-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:VanGogh_Room.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g036-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:VanGogh-starry_night.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g000-17
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_A_crab_on_its_back_-_Google_Art_Project.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g092-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Almond_Blossom_-_VGM_F671.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g008-03
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Banks_of_the_Seine_with_the_Pont_de_Clichy_in_the_Spring_(1887).jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g023-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Basket_of_apples_-_Google_Art_Project.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g025-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Blossoming_Almond_Branch_in_a_Glass_with_a_Book.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g039-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Branches_de_marronnier_en_fleur_-_53_-_Foundation_E.G._B%C3%BChrle_Collection.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g040-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Branches_of_an_Almond_Tree_in_Blossom_(F671).jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g008-05
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Bridges_across_the_Seine_at_Asnieres.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g056-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Cafe_Table_with_Absinth.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g059-03
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project_adjusted.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g034-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Farmhouse_in_Provence.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g129-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Fisherman_and_boats_from_the_Pont_de_Clichy.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g142-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Green_Field_-_Google_Art_Project.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g191-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Green_Wheat_Field_with_Cypress.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g191-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Les_Ponts_d%27Asni%C3%A8res_-_50_-_Foundation_E.G._B%C3%BChrle_Collection.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g056-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Orchard_in_Blossom_(Apricot_Trees)_-_NG_2217_-_National_Galleries_of_Scotland.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g152-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Sunflowers_-_VGM_F458.jpg
+
+Attribution:
+
+- Vincent van Gogh - Sunflowers - VGM F458
+
+Cases:
+
+- ordinary/look-alike/08-b
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0022.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g038-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_Cypresses.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g094-03
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_Starry_Night.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g000-20
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh,_LES_ALYSCAMPS_(LA_CHUTE_DES_FEUILLES)_2.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g126-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh,_LES_ALYSCAMPS_(LA_CHUTE_DES_FEUILLES).jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g125-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_(Yorck).jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g058-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_012.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g152-00
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_021.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g100-01
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_034.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g067-07
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_074.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g038-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg
+
+Attribution:
+
+- Vincent Willem van Gogh 127
+
+Cases:
+
+- ordinary/look-alike/08-a
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_134.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g129-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_135.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g035-02
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_137.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g034-11
+
+## Public domain
+
+Evidence: https://commons.wikimedia.org/wiki/File:Vista_Ponte2_Vincent_van_Gogh.jpg
+
+Attribution:
+
+- Vincent van Gogh
+
+Cases:
+
+- ordinary/van-gogh/g056-03
+
+## Public domain
+
 Evidence: https://developers.google.com/speed/webp/gallery2
 
 Attribution:
@@ -2494,6 +4079,70 @@ Cases:
 
 - ordinary/migrated/webp-lossless-rose-400x301
 - ordinary/migrated/webp-lossless-tux-386x395
+
+## Public domain
+
+Evidence: https://pubs.usgs.gov/documentation/faq
+
+Attribution:
+
+- Albert Williams Jr.
+- Charles D. Walcott
+- Charles H. Thorman, Harald Drewes, Michael Lane
+- David W. Houseknecht, Katherine J. Whidden, Christopher D. Connors, Richard O. Lease, Christopher J. Schenk, Tracey J. Mercier, William A. Rouse, Palma J. Botterell, Rebecca A. Smith, Margaret M. Sanders, William H. Craddock, Christina A. DeVera, Christopher P. Garrity, Marc L. Buursink, C. Özgen Karacan, Samuel J. Heller, Thomas E. Moore, Julie A. Dumoulin, Marilyn E. Tennyson, Katherine L. French, Cheryl A. Woodall, Ronald M. Drake II, Kristen R. Marra, Thomas M. Finn, Scott A. Kinney, Chilisa M. Shorten
+- George Curtis Martin, Frank James Katz
+- Whitman Cross, Samuel Franklin Emmons
+
+Cases:
+
+- document/pdf/usgs-b1
+- document/pdf/usgs-b10
+- document/pdf/usgs-b1500
+- document/pdf/usgs-b2
+- document/pdf/usgs-b500
+- document/pdf/usgs-fs20203001
+
+## Public domain (record license other-pd)
+
+Evidence: https://zenodo.org/records/1182315
+
+Attribution:
+
+- Tobias Steiner, Offene Bildungspraxis
+
+Cases:
+
+- document/psd/zenodo-scenarios-cmyk
+
+## Public domain (US government work)
+
+Evidence: https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications
+
+Attribution:
+
+- National Bureau of Standards
+- National Bureau of Standards, FIPS 81
+- National Institute of Standards and Technology
+
+Cases:
+
+- document/pdf/nist-fips-140-2-protected
+- document/pdf/nist-fips-81-scan
+- ordinary/look-alike/16-a
+- ordinary/look-alike/16-b
+
+## Public domain (US government work)
+
+Evidence: https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
+
+Attribution:
+
+- U.S. Geological Survey
+
+Cases:
+
+- ordinary/look-alike/15-a
+- ordinary/look-alike/15-b
 
 ## Public domain generated image file
 
@@ -2556,6 +4205,18 @@ Cases:
 
 - ordinary/migrated/earthrise-2400x2400
 
+## Public domain, simple geometry
+
+Evidence: https://commons.wikimedia.org/wiki/File:B%26W_squares_3536x3536px_in_1-bit_palette_with_CCITT_G4_fax_encoding.tif
+
+Attribution:
+
+- Wikimedia Commons file page
+
+Cases:
+
+- ordinary/wikimedia/ccitt-g4-squares
+
 ## Public domain, United States Department of Agriculture
 
 Evidence: https://commons.wikimedia.org/wiki/File:Tundra_Landscape_(31354285547).jpg
@@ -2591,6 +4252,18 @@ Attribution:
 Cases:
 
 - ordinary/migrated/webp-fbi-portrait-1600x2000
+
+## Public use permitted (US government work)
+
+Evidence: https://ntrs.nasa.gov/api/citations/19930081788
+
+Attribution:
+
+- A. E. McPherson, NACA technical note 1137
+
+Cases:
+
+- document/pdf/nasa-ntrs-rotated-scan
 
 ## USGS public domain data
 

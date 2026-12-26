@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/jxl-flower/q85-luma-subsampled",
+  "caseRevision": 2,
+  "title": "Flower photo: q85 luma subsampled",
+  "description": "luma stored smaller than chroma, from the test data of libjxl.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg",
+    "extensions": ["jpg"],
+    "mediaTypes": ["image/jpeg"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture",
+      "purejsimage.reader.jpeg"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "q85-luma-subsampled.jpg",
+    "requiredPaths": ["q85-luma-subsampled.jpg"]
+  },
+  "assets": [
+    {
+      "path": "q85-luma-subsampled.jpg",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "libjxl-testdata",
+      "sourcePath": "jxl/flower/flower.png.im_q85_luma_subsample.jpg",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/testdata/73695d303670c90e4d506ea89d9901b081385089/jxl/flower/flower.png.im_q85_luma_subsample.jpg",
+      "bytes": 400724,
+      "sha256": "aef49d1d1e9d99516c5735283e86600cde1c987ad390b5e87beaa134babaaebb",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "provenance": {
+    "sourceId": "libjxl-testdata",
+    "originalUrl": "https://github.com/libjxl/testdata/blob/73695d303670c90e4d506ea89d9901b081385089/jxl/flower/flower.png.im_q85_luma_subsample.jpg",
+    "resolvedAt": "2026-12-22T04:42:47.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://github.com/libjxl/testdata/blob/73695d303670c90e4d506ea89d9901b081385089/LICENSE",
+    "attribution": "The JPEG XL Project Authors, libjxl/testdata (CC BY 4.0)",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Ordinary picture, not medical data."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libjpeg-turbo 3.2.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "FFmpeg",
+        "version": "8.0.1-3ubuntu2",
+        "operation": "pictures.py",
+        "result": "implementation-defined",
+        "notes": "Second reader. It is outside the tolerance, with a largest cell difference of 0.6849 levels."
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 2268,
+      "height": 1512
+    },
+    "resourceLimits": {
+      "timeoutMs": 120000,
+      "maxInputBytes": 400724,
+      "maxDecodedPixels": 100000000,
+      "maxFrames": 1000,
+      "maxHeapMiB": 2048
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture",
+      "purejsimage.reader.jpeg"
+    ],
+    "selectionReason": "Compare one photo across JPEG sampling, scan and color layouts.",
+    "priority": "high"
+  },
+  "relationships": [
+    {
+      "type": "compressed-version-of",
+      "caseId": "ordinary/jxl-flower/original"
+    }
+  ],
+  "notes": [
+    "Reference values are in expectations/pictures/ordinary-jxl-flower-q85-luma-subsampled.json."
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/dng/pixel3-142507015",
+  "caseRevision": 1,
+  "title": "DNG Pixel 3 142507015",
+  "description": "Pixel 3 142507015, Pixel 3, 4032×3024, 16 bits, white 16368.",
+  "domain": "scientific",
+  "format": {
+    "family": "dng",
+    "extensions": ["dng"],
+    "mediaTypes": ["image/x-adobe-dng"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "tiff.subifd"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "pixel3-142507015.dng",
+    "requiredPaths": ["pixel3-142507015.dng"]
+  },
+  "assets": [
+    {
+      "path": "pixel3-142507015.dng",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "cambridge-l314",
+      "sourcePath": "PXL_20210115_142507015.dng",
+      "bytes": 12608528,
+      "sha256": "117ef9f2a17fafcd8863cf51af61c8751ceb12257f726383346f07d478aef257",
+      "mediaType": "image/x-adobe-dng",
+      "resolvedUrl": "https://www.cl.cam.ac.uk/teaching/2425/L314/assignment4b/raw/PXL_20210115_142507015.dng"
+    }
+  ],
+  "provenance": {
+    "sourceId": "cambridge-l314",
+    "originalUrl": "https://www.cl.cam.ac.uk/teaching/2425/L314/assignment4b/raw/",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://www.cl.cam.ac.uk/teaching/2425/L314/assignment4b/raw/README.txt",
+    "attribution": "Markus Kuhn, University of Cambridge",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "A university courtyard. No GPS coordinates and no person name in the metadata other than the credited author."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12 with imagecodecs 2026.11.11",
+        "operation": "asarray on the CFA plane, unsigned little-endian 16-bit samples in row order",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 4032,
+      "height": 3024,
+      "bits": 16,
+      "compression": "JPEG",
+      "cfa": "02010100",
+      "whiteLevel": 16368,
+      "blackLevel": "(261888, 256, 261888, 256, 261632, 256, 261632, 256)",
+      "model": "Pixel 3",
+      "orientation": 1,
+      "rawSha256": "8a9ba170bae41b975803049cb8c59e09e1ef11fd0f3bbcdbf18d091e2c6cf5be",
+      "rawMin": 1000,
+      "rawMax": 15991,
+      "preview": true,
+      "activeArea": "0,0,3024,4032",
+      "rawIFD": "SubIFD 0"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 12608528,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 4,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "tiff.subifd"
+    ],
+    "selectionReason": "DNG 1.4 with tiles and two opcode lists.",
+    "priority": "medium"
+  },
+  "notes": ["Writer reported by the source is Google Camera, HDR+ 1.0.345618096zd."]
+}

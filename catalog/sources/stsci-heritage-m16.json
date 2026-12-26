@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "stsci-heritage-m16",
+  "project": "Hubble Heritage, WFC3 images of M16, high-level science products at MAST",
+  "homepage": "https://archive.stsci.edu/prepds/heritage/m16/",
+  "sourceType": "http-file",
+  "trackingRef": "https://archive.stsci.edu/pub/hlsp/heritage/m16/hlsp_heritage_hst_wfc3-uvis_m16_f657n_v1_drz.fits",
+  "pinnedRevision": "sha256:c810719f35fa953cae3166e7829ed9dac73a946ca81ddf92dcc86d8cf5ef436c",
+  "evidence": {
+    "sourceUrls": [
+      "https://archive.stsci.edu/prepds/heritage/m16/",
+      "https://archive.stsci.edu/pub/hlsp/heritage/m16/hlsp_heritage_hst_wfc3_m16_all_v1_readme.txt",
+      "https://archive.stsci.edu/pub/hlsp/heritage/m16/hlsp_heritage_hst_wfc3-uvis_m16_f657n_v1_drz.fits"
+    ],
+    "licenseUrls": [
+      "https://archive.stsci.edu/publishing/data-use",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "unstable",
+  "updatePolicy": "Check the file hash, the data use page and the measurements before adding a new revision.",
+  "notes": [
+    "The product page calls these files High-Level Science Products. The MAST data use page puts such products under CC BY 4.0 and asks users to acknowledge the creators and MAST.",
+    "For scientific use the README asks for this reference: Levay, Z. G. et al. 2015, bibcode 2015AAS..22543602L, New Hubble Space Telescope Multi-Wavelength Imaging of the Eagle Nebula."
+  ]
+}

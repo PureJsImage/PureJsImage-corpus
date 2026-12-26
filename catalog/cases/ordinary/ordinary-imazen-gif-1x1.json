@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/imazen/gif-1x1",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "Imazen generated GIF 1 by 1",
   "description": "Imazen generated GIF 1 by 1, pinned by SHA-256 and exact upstream revision where available.",
   "domain": "ordinary",
@@ -14,10 +14,11 @@
       "compression.unknown",
       "format.gif",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.gif"
     ]
   },
@@ -63,8 +64,25 @@
     "notes": ["No human-derived medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "6186530e872ac29959a0c223aed23944f12c6b609e64a0a8bd1be20b5006a8b2",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "FFmpeg",
+        "version": "8.0.1-3ubuntu2",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "6186530e872ac29959a0c223aed23944f12c6b609e64a0a8bd1be20b5006a8b2",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -73,7 +91,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 1,
+      "height": 1
+    },
     "resourceLimits": {
       "timeoutMs": 5000,
       "maxInputBytes": 43,
@@ -88,16 +109,18 @@
       "compression.unknown",
       "format.gif",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.gif"
     ],
     "selectionReason": "Exercises the real gif reader with independently hashed upstream bytes.",
     "priority": "high"
   },
   "notes": [
-    "Kept external to keep the committed ordinary seed small; redistribution evidence is recorded."
+    "Kept external to keep the committed ordinary seed small; redistribution evidence is recorded.",
+    "Reference values are in expectations/pictures/ordinary-imazen-gif-1x1.json."
   ]
 }

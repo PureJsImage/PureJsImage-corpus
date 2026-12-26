@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/jxl-conformance/alpha-premultiplied",
+  "caseRevision": 2,
+  "title": "JPEG XL conformance: alpha premultiplied",
+  "description": "Official JPEG XL conformance bitstream: 12-bit color premultiplied by 16-bit alpha.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg-xl",
+    "extensions": ["jxl"],
+    "mediaTypes": ["image/jxl"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg-xl",
+      "format.jpeg-xl",
+      "frames.single",
+      "image.bit-depth.12",
+      "image.color.rgba",
+      "image.sample.unsigned",
+      "layout.companion-set",
+      "oracle.picture",
+      "purejsimage.reader.jpeg-xl"
+    ]
+  },
+  "layout": {
+    "kind": "companion-set",
+    "entrypoint": "input.jxl",
+    "requiredPaths": ["input.jxl"]
+  },
+  "assets": [
+    {
+      "path": "input.jxl",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/alpha_premultiplied/input.jxl",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/alpha_premultiplied/input.jxl",
+      "bytes": 8772,
+      "sha256": "5028e630dc358bf4031cbf06e8a80f2bfbfa21fd0d088af74d83b473d3dd540a",
+      "mediaType": "image/jxl"
+    },
+    {
+      "path": "ref.png",
+      "role": "expected-output",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/alpha_premultiplied/ref.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/alpha_premultiplied/ref.png",
+      "bytes": 300488,
+      "sha256": "e86a0dd0b477f7b894b092af931e3517e8bdd42e6fc140fd2793c04069ebb072",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "test.json",
+      "role": "sidecar",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/alpha_premultiplied/test.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/alpha_premultiplied/test.json",
+      "bytes": 551,
+      "sha256": "25e183fea4c96583f1d17f63e7547392f6d4f7f7047509c5ba1e42f8e1245fde",
+      "mediaType": "application/json"
+    }
+  ],
+  "provenance": {
+    "sourceId": "libjxl-conformance",
+    "originalUrl": "https://github.com/libjxl/conformance/tree/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/alpha_premultiplied",
+    "resolvedAt": "2026-12-22T04:42:26.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC0 1.0 Universal",
+    "spdx": "CC0-1.0",
+    "evidenceUrl": "https://github.com/libjxl/conformance/blob/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/README.md",
+    "attribution": "The JPEG XL Project Authors, libjxl/conformance",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Ordinary picture, not medical data."]
+  },
+  "certification": {
+    "status": "upstream-conformance-vector",
+    "evidence": [
+      {
+        "implementation": "libjxl/conformance",
+        "version": "libjxl/conformance b1d0f990",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "libjxl",
+        "version": "imagecodecs 2026.11.11 with libjxl 0.13.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Second reader. It agrees, with a largest cell difference of 1.9866 levels."
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 1024,
+      "height": 1024
+    },
+    "resourceLimits": {
+      "timeoutMs": 120000,
+      "maxInputBytes": 8772,
+      "maxDecodedPixels": 100000000,
+      "maxFrames": 1000,
+      "maxHeapMiB": 2048
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg-xl",
+      "format.jpeg-xl",
+      "frames.single",
+      "image.bit-depth.12",
+      "image.color.rgba",
+      "image.sample.unsigned",
+      "layout.companion-set",
+      "oracle.picture",
+      "purejsimage.reader.jpeg-xl"
+    ],
+    "selectionReason": "Check 12-bit color premultiplied by 16-bit alpha against the published decoded picture.",
+    "priority": "high"
+  },
+  "notes": [
+    "Reference values are in expectations/pictures/ordinary-jxl-conformance-alpha-premultiplied.json."
+  ]
+}

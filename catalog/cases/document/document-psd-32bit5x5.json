@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "document/psd/32bit5x5",
+  "caseRevision": 1,
+  "title": "PSB 32bit5x5",
+  "description": "5×5 32-bit RGB, 3 channels, raw image data, 32bit5x5, 3 layer records.",
+  "domain": "document",
+  "format": {
+    "family": "psd",
+    "extensions": ["psb"],
+    "mediaTypes": ["image/vnd.adobe.photoshop"],
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "format.psd",
+      "image.bit-depth.32",
+      "image.color.rgb",
+      "image.sample.float",
+      "layout.single-file",
+      "photoshop.psb"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "32bit5x5.psb",
+    "requiredPaths": ["32bit5x5.psb"]
+  },
+  "assets": [
+    {
+      "path": "32bit5x5.psb",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "psd-tools",
+      "sourcePath": "tests/psd_files/32bit5x5.psb",
+      "bytes": 20954,
+      "sha256": "cd506872a4b1dc48bf7f64e10d321b99ea950c557cd3a83e303288e8ef6bf481",
+      "mediaType": "image/vnd.adobe.photoshop",
+      "resolvedUrl": "https://raw.githubusercontent.com/psd-tools/psd-tools/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/32bit5x5.psb"
+    }
+  ],
+  "provenance": {
+    "sourceId": "psd-tools",
+    "originalUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/32bit5x5.psb",
+    "resolvedAt": "2026-12-22T23:26:50Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "MIT",
+    "evidenceUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/docs/contributing.rst",
+    "attribution": "psd-tools contributors, © 2019 Kota Yamaguchi",
+    "redistribution": "allowed",
+    "spdx": "MIT"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Small test document for an editor feature."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify image count and composite size",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 5,
+      "height": 5,
+      "depth": 32,
+      "channels": 3,
+      "mode": "RGB",
+      "compression": "raw",
+      "hasRealMergedData": true,
+      "layerRecords": 3,
+      "version": 2,
+      "identifyImages": 1
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 20954,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 4,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "format.psd",
+      "image.bit-depth.32",
+      "image.color.rgb",
+      "image.sample.float",
+      "layout.single-file",
+      "photoshop.psb"
+    ],
+    "selectionReason": "Check the PSB header and layer count for 5×5 32-bit RGB, 3 channels, raw image data, 32bit5x5, 3 layer records.",
+    "priority": "medium"
+  },
+  "notes": ["Writer or producer reported by the source or metadata is Adobe Photoshop CS3 Windows."]
+}

@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/jxl-flower/small-444-mixed-scans",
+  "caseRevision": 2,
+  "title": "Flower photo: small 444 mixed scans",
+  "description": "4:4:4 chroma with luma in its own scan, from the test data of libjxl.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg",
+    "extensions": ["jpg"],
+    "mediaTypes": ["image/jpeg"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture",
+      "purejsimage.reader.jpeg"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "small-444-mixed-scans.jpg",
+    "requiredPaths": ["small-444-mixed-scans.jpg"]
+  },
+  "assets": [
+    {
+      "path": "small-444-mixed-scans.jpg",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "libjxl-testdata",
+      "sourcePath": "jxl/flower/flower_small.q85_444_partially_interleaved.jpg",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/testdata/73695d303670c90e4d506ea89d9901b081385089/jxl/flower/flower_small.q85_444_partially_interleaved.jpg",
+      "bytes": 64775,
+      "sha256": "f098366b67a72f780abc9ca6112d2083c83ed05a1527105db6da18ac891d1512",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "provenance": {
+    "sourceId": "libjxl-testdata",
+    "originalUrl": "https://github.com/libjxl/testdata/blob/73695d303670c90e4d506ea89d9901b081385089/jxl/flower/flower_small.q85_444_partially_interleaved.jpg",
+    "resolvedAt": "2026-12-22T04:42:49.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://github.com/libjxl/testdata/blob/73695d303670c90e4d506ea89d9901b081385089/LICENSE",
+    "attribution": "The JPEG XL Project Authors, libjxl/testdata (CC BY 4.0)",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Ordinary picture, not medical data."]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libjpeg-turbo 3.2.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "FFmpeg",
+        "version": "8.0.1-3ubuntu2",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0.1264 levels."
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 510,
+      "height": 532
+    },
+    "resourceLimits": {
+      "timeoutMs": 120000,
+      "maxInputBytes": 64775,
+      "maxDecodedPixels": 100000000,
+      "maxFrames": 1000,
+      "maxHeapMiB": 2048
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture",
+      "purejsimage.reader.jpeg"
+    ],
+    "selectionReason": "Compare one photo across JPEG sampling, scan and color layouts.",
+    "priority": "high"
+  },
+  "relationships": [
+    {
+      "type": "compressed-version-of",
+      "caseId": "ordinary/jxl-flower/small-original"
+    }
+  ],
+  "notes": [
+    "Reference values are in expectations/pictures/ordinary-jxl-flower-small-444-mixed-scans.json."
+  ]
+}

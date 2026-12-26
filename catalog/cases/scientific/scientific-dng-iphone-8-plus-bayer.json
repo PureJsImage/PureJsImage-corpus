@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/dng/iphone-8-plus-bayer",
+  "caseRevision": 1,
+  "title": "DNG iPhone 8 Plus",
+  "description": "iPhone 8 Plus, iPhone 8 Plus, 4032×3024, 16 bits, white 4095.",
+  "domain": "scientific",
+  "format": {
+    "family": "dng",
+    "extensions": ["dng"],
+    "mediaTypes": ["image/x-adobe-dng"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "tiff.subifd"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "iphone-8-plus-bayer.dng",
+    "requiredPaths": ["iphone-8-plus-bayer.dng"]
+  },
+  "assets": [
+    {
+      "path": "iphone-8-plus-bayer.dng",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "zenodo",
+      "sourcePath": "7627409/01b40f8e7a.dng",
+      "bytes": 10641887,
+      "sha256": "1c171e4f3dd2d1a4bc55d9eb035dd1e99cb05cb9b4f8ad3fffa180c7cfc368c6",
+      "mediaType": "image/x-adobe-dng",
+      "resolvedUrl": "https://zenodo.org/api/records/7627409/files/01b40f8e7a.dng/content"
+    }
+  ],
+  "provenance": {
+    "sourceId": "zenodo",
+    "originalUrl": "https://zenodo.org/records/7627409",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://zenodo.org/records/7627409",
+    "attribution": "Feng Qian, PhotoNecf_test_dataset_1",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["A ball on a floor. No GPS coordinates and no person name in the metadata."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12 with imagecodecs 2026.11.11",
+        "operation": "asarray on the CFA plane, unsigned little-endian 16-bit samples in row order",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 4032,
+      "height": 3024,
+      "bits": 16,
+      "compression": "JPEG",
+      "cfa": "00010102",
+      "whiteLevel": 4095,
+      "blackLevel": "528",
+      "model": "iPhone 8 Plus",
+      "orientation": 6,
+      "rawSha256": "0b729028673c755649278297414802fccdf2cbeae929cc9af80c4cf3b00daeea",
+      "rawMin": 515,
+      "rawMax": 1639,
+      "preview": true,
+      "activeArea": "default",
+      "rawIFD": "SubIFD 0"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 10641887,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 4,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "tiff.subifd"
+    ],
+    "selectionReason": "A Bayer raw from a telephoto phone camera.",
+    "priority": "medium"
+  },
+  "notes": ["Writer reported by the source is iOS 14.8.1."]
+}

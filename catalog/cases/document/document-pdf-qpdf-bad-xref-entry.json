@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/qpdf-bad-xref-entry",
+  "caseRevision": 1,
+  "title": "PDF qpdf-bad-xref-entry",
+  "description": "1 pages, 0 image rows. A damaged cross-reference entry that a reader has to repair.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": ["format.pdf", "layout.single-file", "pdf.damaged-xref"]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "qpdf-bad-xref-entry.pdf",
+    "requiredPaths": ["qpdf-bad-xref-entry.pdf"]
+  },
+  "assets": [
+    {
+      "path": "qpdf-bad-xref-entry.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "qpdf",
+      "sourcePath": "qpdf/qpdf/007cd91a12f33407b403da68f8610afaf9eefca5/qpdf/qtest/qpdf/bad-xref-entry.pdf",
+      "bytes": 1113,
+      "sha256": "1d3b6ed9362c92c3f24f6ee7650e1768387204b1bbb66327a4eba226ce801bb4",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/qpdf/qpdf/007cd91a12f33407b403da68f8610afaf9eefca5/qpdf/qtest/qpdf/bad-xref-entry.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "qpdf",
+    "originalUrl": "https://github.com/qpdf/qpdf/blob/007cd91a12f33407b403da68f8610afaf9eefca5/qpdf/qtest/qpdf/bad-xref-entry.pdf",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Apache-2.0",
+    "evidenceUrl": "https://github.com/qpdf/qpdf/blob/007cd91a12f33407b403da68f8610afaf9eefca5/LICENSE.txt",
+    "attribution": "qpdf contributors",
+    "redistribution": "allowed",
+    "spdx": "Apache-2.0"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published document or test file."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "nonconformant",
+    "outcome": "implementation-defined",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 1,
+      "images": 0,
+      "encrypted": "no",
+      "rotation0Pages": 1
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 1113,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": ["format.pdf", "layout.single-file", "pdf.damaged-xref"],
+    "selectionReason": "A damaged cross-reference entry that a reader has to repair.",
+    "priority": "medium"
+  },
+  "notes": ["Poppler reports the damage and rebuilds the table."]
+}

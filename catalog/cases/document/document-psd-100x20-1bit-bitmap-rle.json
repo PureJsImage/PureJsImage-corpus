@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "document/psd/100x20-1bit-bitmap-rle",
+  "caseRevision": 1,
+  "title": "PSD 100x20 1bit bitmap rle",
+  "description": "100×20 1-bit bitmap, 1 channel, RLE image data, 100x20 1bit bitmap rle, 0 layer records.",
+  "domain": "document",
+  "format": {
+    "family": "psd",
+    "extensions": ["psd"],
+    "mediaTypes": ["image/vnd.adobe.photoshop"],
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.1",
+      "image.color.bilevel",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "100x20-1bit-bitmap-rle.psd",
+    "requiredPaths": ["100x20-1bit-bitmap-rle.psd"]
+  },
+  "assets": [
+    {
+      "path": "100x20-1bit-bitmap-rle.psd",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "psd-tools",
+      "sourcePath": "tests/psd_files/colormodes/100x20_1bit_bitmap_rle.psd",
+      "bytes": 19008,
+      "sha256": "579787b33f69062b1cec82c3ddeeff1da33303f3379c96f516fdd07eab834fc6",
+      "mediaType": "image/vnd.adobe.photoshop",
+      "resolvedUrl": "https://raw.githubusercontent.com/psd-tools/psd-tools/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/colormodes/100x20_1bit_bitmap_rle.psd"
+    }
+  ],
+  "provenance": {
+    "sourceId": "psd-tools",
+    "originalUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/colormodes/100x20_1bit_bitmap_rle.psd",
+    "resolvedAt": "2026-12-22T23:26:43Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "MIT",
+    "evidenceUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/docs/contributing.rst",
+    "attribution": "psd-tools contributors, © 2019 Kota Yamaguchi",
+    "redistribution": "allowed",
+    "spdx": "MIT"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Small test document for an editor feature."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify image count and composite size",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 100,
+      "height": 20,
+      "depth": 1,
+      "channels": 1,
+      "mode": "bitmap",
+      "compression": "RLE",
+      "hasRealMergedData": true,
+      "layerRecords": 0,
+      "version": 1,
+      "identifyImages": 1
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 19008,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.1",
+      "image.color.bilevel",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ],
+    "selectionReason": "Check the PSD header and layer count for 100×20 1-bit bitmap, 1 channel, RLE image data, 100x20 1bit bitmap rle, 0 layer records.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is Adobe Photoshop 27.9 (Macintosh)."
+  ]
+}

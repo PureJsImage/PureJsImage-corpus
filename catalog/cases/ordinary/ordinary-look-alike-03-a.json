@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/look-alike/03-a",
+  "caseRevision": 1,
+  "title": "Look-alike pair 03 a",
+  "description": "Monet wheat stacks: one stack in snow on two canvases. 843×593.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg",
+    "extensions": ["jpg"],
+    "mediaTypes": ["image/jpeg"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike",
+      "oracle.picture"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "03-a.jpg",
+    "requiredPaths": ["03-a.jpg"]
+  },
+  "assets": [
+    {
+      "path": "03-a.jpg",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "art-institute-chicago",
+      "sourcePath": "iiif/2/27c1d720-8ca5-79a4-5e51-530bf75c1591/full/843,/0/default.jpg",
+      "bytes": 215474,
+      "sha256": "65cbe0a1ae7c0198933d76a4a052c1b75b07e7f0e811ace069b8c1e58b474667",
+      "mediaType": "image/jpeg",
+      "resolvedUrl": "https://www.artic.edu/iiif/2/27c1d720-8ca5-79a4-5e51-530bf75c1591/full/843,/0/default.jpg"
+    }
+  ],
+  "provenance": {
+    "sourceId": "art-institute-chicago",
+    "originalUrl": "https://www.artic.edu/artworks/111318",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC0-1.0",
+    "evidenceUrl": "https://www.artic.edu/image-licensing",
+    "attribution": "Art Institute of Chicago, Stack of Wheat",
+    "redistribution": "allowed",
+    "spdx": "CC0-1.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Reproduction of a museum object."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libjpeg-turbo",
+        "operation": "pictures.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 843,
+      "height": 593,
+      "mode": "RGB",
+      "progressive": true,
+      "orientation": 1,
+      "pair": "03"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 215474,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike",
+      "oracle.picture"
+    ],
+    "selectionReason": "Tell this picture from its look-alike. Monet wheat stacks: one stack in snow on two canvases.",
+    "priority": "medium",
+    "redundancyGroup": "look-alike-03"
+  },
+  "notes": [
+    "Not the same picture as ordinary/look-alike/03-b. Monet wheat stacks: one stack in snow on two canvases.",
+    "See expectations/pictures for decoded samples and tolerances."
+  ],
+  "relationships": [
+    {
+      "type": "similar-work",
+      "caseId": "ordinary/look-alike/03-b"
+    }
+  ]
+}

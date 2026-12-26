@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/dng/shore-input",
+  "caseRevision": 1,
+  "title": "DNG shore input",
+  "description": "shore input, Nexus 5, 3280×2464, 16 bits, white 1023.",
+  "domain": "scientific",
+  "format": {
+    "family": "dng",
+    "extensions": ["dng"],
+    "mediaTypes": ["image/x-adobe-dng"],
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "shore-input.dng",
+    "requiredPaths": ["shore-input.dng"]
+  },
+  "assets": [
+    {
+      "path": "shore-input.dng",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "hdrplusdata",
+      "sourcePath": "hdrplusdata/20171106/bursts/5a9e_20150328_160520_398/payload_N000.dng",
+      "bytes": 16184616,
+      "sha256": "913a70c776e99861934386b1074ebed9168b9a520feb1c00e6072f3f2394e374",
+      "mediaType": "image/x-adobe-dng",
+      "resolvedUrl": "https://storage.googleapis.com/hdrplusdata/20171106/bursts/5a9e_20150328_160520_398/payload_N000.dng"
+    }
+  ],
+  "provenance": {
+    "sourceId": "hdrplusdata",
+    "originalUrl": "https://hdrplusdata.org/dataset.html",
+    "resolvedAt": "2026-12-22T23:40:09Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "evidenceUrl": "https://hdrplusdata.org/dataset.html",
+    "attribution": "Samuel W. Hasinoff, Dillon Sharlet, Ryan Geiss, Andrew Adams, Jonathan T. Barron, Florian Kainz, Jiawen Chen and Marc Levoy, HDR+ Burst Photography Dataset",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-SA-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Reviewed the published result of the burst and excluded GPS tags."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12 with imagecodecs 2026.11.11",
+        "operation": "asarray on the CFA plane, unsigned little-endian 16-bit samples in row order",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 3280,
+      "height": 2464,
+      "bits": 16,
+      "compression": "NONE",
+      "cfa": "00010102",
+      "whiteLevel": 1023,
+      "blackLevel": "(64, 1, 64, 1, 64, 1, 64, 1)",
+      "model": "Nexus 5",
+      "orientation": 1,
+      "rawSha256": "bd105bf2a26d85c0dab350cad7543b69f8e3e85a664ec0fbe9f03505821f8e46",
+      "rawMin": 61,
+      "rawMax": 1023,
+      "preview": false,
+      "activeArea": "default",
+      "rawIFD": "IFD 0"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 16184616,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ],
+    "selectionReason": "Read the shore burst before merging, with a per-site black level.",
+    "priority": "medium",
+    "redundancyGroup": "hdrplus-shore"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is HDR+ 1.0.",
+    "Black levels are numerator and denominator pairs. The raw hash precedes black subtraction and demosaicing."
+  ],
+  "relationships": [
+    {
+      "type": "same-burst",
+      "caseId": "scientific/dng/shore-merged"
+    }
+  ]
+}

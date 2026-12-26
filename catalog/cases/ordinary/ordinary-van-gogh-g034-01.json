@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/van-gogh/g034-01",
+  "caseRevision": 1,
+  "title": "Bedroom in Arles (Amsterdam) (g034-01)",
+  "description": "Bedroom in Arles (Amsterdam), 1280×1016, sequential.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg",
+    "extensions": ["jpg"],
+    "mediaTypes": ["image/jpeg"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.reproduction",
+      "oracle.picture"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "g034-01.jpg",
+    "requiredPaths": ["g034-01.jpg"]
+  },
+  "assets": [
+    {
+      "path": "g034-01.jpg",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "wikimedia-commons",
+      "sourcePath": "wikipedia/commons/2/25/Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project_adjusted.jpg",
+      "bytes": 1386214,
+      "sha256": "440b9f311829c39564ee634e0013abfe751fd35fcf1882ad90187f73703139c7",
+      "mediaType": "image/jpeg",
+      "resolvedUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project_adjusted.jpg"
+    }
+  ],
+  "provenance": {
+    "sourceId": "wikimedia-commons",
+    "originalUrl": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project_adjusted.jpg",
+    "resolvedAt": "2026-12-22T23:30:39Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project_adjusted.jpg",
+    "attribution": "Vincent van Gogh",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Public-domain painting. Checked the reproduction and excluded GPS tags."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libjpeg-turbo 3.2.0",
+        "operation": "pictures.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 1280,
+      "height": 1016,
+      "mode": "RGB",
+      "progressive": false,
+      "orientation": 1,
+      "group": "Bedroom in Arles (Amsterdam)"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 1386214,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.reproduction",
+      "oracle.picture"
+    ],
+    "selectionReason": "Match this 1280 by 1016 reproduction of Bedroom in Arles (Amsterdam) across changes in color or framing.",
+    "priority": "medium",
+    "redundancyGroup": "van-gogh-g034"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is Adobe Photoshop Elements 9.0 Macintosh.",
+    "See expectations/pictures for decoded samples and tolerances."
+  ],
+  "relationships": [
+    {
+      "type": "same-work",
+      "caseId": "ordinary/van-gogh/g034-11"
+    },
+    {
+      "type": "similar-work",
+      "caseId": "ordinary/van-gogh/g035-01"
+    },
+    {
+      "type": "similar-work",
+      "caseId": "ordinary/van-gogh/g035-02"
+    },
+    {
+      "type": "similar-work",
+      "caseId": "ordinary/van-gogh/g036-00"
+    },
+    {
+      "type": "similar-work",
+      "caseId": "ordinary/van-gogh/g036-01"
+    },
+    {
+      "type": "similar-work",
+      "caseId": "ordinary/van-gogh/g036-02"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/usgs-b1500",
+  "caseRevision": 1,
+  "title": "USGS B1500",
+  "description": "76 pages, 2 jpeg, 40 other, 74 ccitt images, Mineral resources of the Rincon wilderness study area, Pima County, Arizona, 69 streams with invisible text.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": [
+      "compression.ccitt",
+      "compression.jpeg",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.invisible-text"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "usgs-b1500.pdf",
+    "requiredPaths": ["usgs-b1500.pdf"]
+  },
+  "assets": [
+    {
+      "path": "usgs-b1500.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "usgs-publications",
+      "sourcePath": "bul/1500/report.pdf",
+      "bytes": 4643226,
+      "sha256": "6ba03d7631670a5b08cb1f081f2d9513271d92cefca6e99c4d1e27ee59aa0b9a",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://pubs.usgs.gov/bul/1500/report.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "usgs-publications",
+    "originalUrl": "https://pubs.usgs.gov/publication/b1500",
+    "resolvedAt": "2026-12-22T23:26:15Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "evidenceUrl": "https://pubs.usgs.gov/documentation/faq",
+    "attribution": "Charles H. Thorman, Harald Drewes, Michael Lane",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published technical document or conformance test."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 76,
+      "images": 116,
+      "encrypted": "no",
+      "hiddenTextStreams": 69,
+      "jpegImages": 2,
+      "otherImages": 40,
+      "ccittImages": 74,
+      "rotation0Pages": 76,
+      "firstImageWidth": 2171,
+      "firstImageHeight": 3562,
+      "firstImageColor": "rgb",
+      "firstImageBits": 8,
+      "firstImageEncoding": "jpeg"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 4643226,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 116,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "compression.ccitt",
+      "compression.jpeg",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.invisible-text"
+    ],
+    "selectionReason": "Check 76 pages, 2 jpeg, 40 other, 74 ccitt images, Mineral resources of the Rincon wilderness study area, Pima County, Arizona, 69 streams with invisible text.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is Adobe Acrobat 10.1 Paper Capture Plug-in."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "bbbc039",
+  "project": "BBBC039v1, nuclei of U2OS cells in a chemical screen",
+  "homepage": "https://bbbc.broadinstitute.org/BBBC039",
+  "sourceType": "archive",
+  "trackingRef": "https://bbbc.broadinstitute.org/BBBC039",
+  "pinnedRevision": "BBBC039v1",
+  "evidence": {
+    "sourceUrls": ["https://bbbc.broadinstitute.org/BBBC039"],
+    "licenseUrls": ["https://bbbc.broadinstitute.org/BBBC039"]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Resolve explicitly, review license evidence, and accept changed bytes only by command.",
+  "notes": [
+    "The set page puts the images and the ground truth under CC0.",
+    "A small part of these fields also appears in BBBC038. The page asks users to keep the published training, validation and test lists."
+  ]
+}

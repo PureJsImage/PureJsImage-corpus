@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/dng/leica-m-monochrom",
+  "caseRevision": 1,
+  "title": "DNG Leica M Monochrom",
+  "description": "Leica M Monochrom, M Monochrom, 5216×3472, 16 bits, white 16383.",
+  "domain": "scientific",
+  "format": {
+    "family": "dng",
+    "extensions": ["dng"],
+    "mediaTypes": ["image/x-adobe-dng"],
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.gray",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "tiff.subifd"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "leica-m-monochrom.dng",
+    "requiredPaths": ["leica-m-monochrom.dng"]
+  },
+  "assets": [
+    {
+      "path": "leica-m-monochrom.dng",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "gamut-dng-samples",
+      "sourcePath": "leica/m-monochrom/L1000622.DNG",
+      "bytes": 36433408,
+      "sha256": "149d5b3fbd5cd40d51c1f56d5e392a81870d129e047a6c8a596447590e7a0e4f",
+      "mediaType": "image/x-adobe-dng",
+      "resolvedUrl": "https://raw.githubusercontent.com/visualcommons/gamut-dng-samples/795331a2b586c0141bbdcc2040cc1a52acda9c58/leica/m-monochrom/L1000622.DNG"
+    }
+  ],
+  "provenance": {
+    "sourceId": "gamut-dng-samples",
+    "originalUrl": "https://github.com/visualcommons/gamut-dng-samples/blob/795331a2b586c0141bbdcc2040cc1a52acda9c58/leica/m-monochrom/L1000622.DNG",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC0-1.0",
+    "evidenceUrl": "https://github.com/visualcommons/gamut-dng-samples/blob/795331a2b586c0141bbdcc2040cc1a52acda9c58/MANIFEST.toml",
+    "attribution": "raw.pixls.us contributor, mirrored by visualcommons/gamut-dng-samples",
+    "redistribution": "allowed",
+    "spdx": "CC0-1.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "A street with parked cars. License plates are visible. No GPS coordinates and no person name in the metadata."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12 with imagecodecs 2026.11.11",
+        "operation": "asarray on the CFA plane, unsigned little-endian 16-bit samples in row order",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 5216,
+      "height": 3472,
+      "bits": 16,
+      "compression": "none",
+      "cfa": "none",
+      "whiteLevel": 16383,
+      "blackLevel": "220",
+      "model": "M Monochrom",
+      "orientation": 1,
+      "rawSha256": "22eae88559ca1e0e289dd6b1a7fae7f02a85059d0451f264b85a692d84e40afe",
+      "rawMin": 108,
+      "rawMax": 16383,
+      "preview": true,
+      "activeArea": "default",
+      "rawIFD": "SubIFD 0"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 36433408,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 4,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.gray",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "tiff.subifd"
+    ],
+    "selectionReason": "Uncompressed monochrome raw data with no color filter.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Writer reported by the source is Leica M Monochrom firmware 1.008.",
+    "The metadata holds the serial number of the camera."
+  ]
+}

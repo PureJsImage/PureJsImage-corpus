@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/look-alike/15-a",
+  "caseRevision": 1,
+  "title": "Look-alike pair 15 a",
+  "description": "Two editions, 1951 and 1956, of one USGS 1:24,000 map sheet. 6488×8079.",
+  "domain": "ordinary",
+  "format": {
+    "family": "tiff",
+    "extensions": ["tif"],
+    "mediaTypes": ["image/tiff"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.tiff",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike",
+      "oracle.picture"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "15-a.tif",
+    "requiredPaths": ["15-a.tif"]
+  },
+  "assets": [
+    {
+      "path": "15-a.tif",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "usgs-topo",
+      "sourcePath": "StagedProducts/Maps/HistoricalTopo/GeoTIFF/DC/DC_Washington West_256983_1951_24000_geo.tif",
+      "bytes": 16828366,
+      "sha256": "f1d77daf3b252db3f5a05528f337db75c08178a4b3d1b576f08c96dd7d44d5d8",
+      "mediaType": "image/tiff",
+      "resolvedUrl": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/DC/DC_Washington%20West_256983_1951_24000_geo.tif"
+    }
+  ],
+  "provenance": {
+    "sourceId": "usgs-topo",
+    "originalUrl": "https://www.usgs.gov/programs/national-geospatial-program/historical-topographic-maps-preserving-past",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain (US government work)",
+    "evidenceUrl": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+    "attribution": "U.S. Geological Survey",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Printed map."]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12",
+        "operation": "pictures.py",
+        "result": "success"
+      },
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libtiff 4.7.2",
+        "operation": "pictures.py cross-check",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 6488,
+      "height": 8079,
+      "mode": "RGB",
+      "orientation": 1,
+      "pair": "15"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 16828366,
+      "maxDecodedPixels": 52416552,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.tiff",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike",
+      "oracle.picture"
+    ],
+    "selectionReason": "Tell this picture from its look-alike. Two editions, 1951 and 1956, of one USGS 1:24,000 map sheet.",
+    "priority": "medium",
+    "redundancyGroup": "look-alike-15"
+  },
+  "notes": [
+    "Not the same picture as ordinary/look-alike/15-b. Two editions, 1951 and 1956, of one USGS 1:24,000 map sheet.",
+    "The file is a GeoTIFF. This case checks the pixels only.",
+    "See expectations/pictures for decoded samples and tolerances."
+  ],
+  "relationships": [
+    {
+      "type": "similar-work",
+      "caseId": "ordinary/look-alike/15-b"
+    }
+  ]
+}

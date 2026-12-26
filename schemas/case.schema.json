@@ -43,7 +43,7 @@
       "minLength": 1
     },
     "domain": {
-      "enum": ["ordinary", "scientific", "geo", "negative"]
+      "enum": ["ordinary", "document", "scientific", "geo", "negative"]
     },
     "format": {
       "$ref": "#/$defs/format"
@@ -87,6 +87,10 @@
             "enum": [
               "parent",
               "derivative-of",
+              "same-work",
+              "similar-work",
+              "same-burst",
+              "embedded-in",
               "mutated-from",
               "equivalent-encoding",
               "compressed-version-of",

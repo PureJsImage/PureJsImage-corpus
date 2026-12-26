@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/openexr/colorcodedlevels",
+  "caseRevision": 1,
+  "title": "OpenEXR MultiResolution/ColorCodedLevels",
+  "description": "MultiResolution/ColorCodedLevels, 512×512, PXR24, tiledimage, A HALF, B HALF, G HALF, R HALF.",
+  "domain": "scientific",
+  "format": {
+    "family": "openexr",
+    "extensions": ["exr"],
+    "mediaTypes": ["image/x-exr"],
+    "features": [
+      "axes.xy",
+      "compression.pxr24",
+      "exr.mipmap",
+      "format.openexr",
+      "image.sample.float",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "colorcodedlevels.exr",
+    "requiredPaths": ["colorcodedlevels.exr"]
+  },
+  "assets": [
+    {
+      "path": "colorcodedlevels.exr",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "openexr-images",
+      "sourcePath": "MultiResolution/ColorCodedLevels.exr",
+      "bytes": 53298,
+      "sha256": "ba836f7d37ea268ef9e96d7f0e28d035f4f197be12356133676282c578ada643",
+      "mediaType": "image/x-exr",
+      "resolvedUrl": "https://raw.githubusercontent.com/AcademySoftwareFoundation/openexr-images/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/MultiResolution/ColorCodedLevels.exr"
+    }
+  ],
+  "provenance": {
+    "sourceId": "openexr-images",
+    "originalUrl": "https://github.com/AcademySoftwareFoundation/openexr-images/blob/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/MultiResolution/ColorCodedLevels.exr",
+    "resolvedAt": "2026-12-22T23:28:35Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "BSD-3-Clause",
+    "evidenceUrl": "https://github.com/AcademySoftwareFoundation/openexr-images/blob/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/LICENSE",
+    "attribution": "OpenEXR contributors and Industrial Light & Magic",
+    "redistribution": "allowed",
+    "spdx": "BSD-3-Clause"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published OpenEXR demonstration or test image."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify -ping data dimensions, checked against the first OpenEXR header",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 512,
+      "height": 512,
+      "compression": "PXR24",
+      "parts": "tiledimage",
+      "channels": "A HALF, B HALF, G HALF, R HALF",
+      "displayWindow": "0, 0, 511, 511",
+      "dataWindow": "0, 0, 511, 511",
+      "pixelAspectRatio": 1.0,
+      "tiles": "64, 64, 1",
+      "dataWidth": 512,
+      "dataHeight": 512
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 53298,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.pxr24",
+      "exr.mipmap",
+      "format.openexr",
+      "image.sample.float",
+      "layout.single-file"
+    ],
+    "selectionReason": "Check color-coded mip levels.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Width and height describe the display window. Channels and data bounds refer to the first part."
+  ]
+}

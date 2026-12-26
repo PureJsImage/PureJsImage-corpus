@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/dng/look-14-b",
+  "caseRevision": 1,
+  "title": "DNG look-alike 14 b",
+  "description": "look-alike 14 b, sailfish, 4048×3044, 16 bits, white 1023.",
+  "domain": "scientific",
+  "format": {
+    "family": "dng",
+    "extensions": ["dng"],
+    "mediaTypes": ["image/x-adobe-dng"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "look14-b.dng",
+    "requiredPaths": ["look14-b.dng"]
+  },
+  "assets": [
+    {
+      "path": "look14-b.dng",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "hdrplusdata",
+      "sourcePath": "hdrplusdata/20171106/bursts/0006_20160721_193344_227/payload_N001.dng",
+      "bytes": 6281898,
+      "sha256": "4bbfdfeaa00a03bcbed175ad0cb66731d4de686c0b27da91e7569c8e8cd5419e",
+      "mediaType": "image/x-adobe-dng",
+      "resolvedUrl": "https://storage.googleapis.com/hdrplusdata/20171106/bursts/0006_20160721_193344_227/payload_N001.dng"
+    }
+  ],
+  "provenance": {
+    "sourceId": "hdrplusdata",
+    "originalUrl": "https://hdrplusdata.org/dataset.html",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "evidenceUrl": "https://hdrplusdata.org/dataset.html",
+    "attribution": "Samuel W. Hasinoff, Dillon Sharlet, Ryan Geiss, Andrew Adams, Jonathan T. Barron, Florian Kainz, Jiawen Chen and Marc Levoy, HDR+ Burst Photography Dataset",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-SA-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Frame of a landscape burst. No GPS tags."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12 with imagecodecs 2026.11.11",
+        "operation": "asarray on the CFA plane, unsigned little-endian 16-bit samples in row order",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 4048,
+      "height": 3044,
+      "bits": 16,
+      "compression": "JPEG",
+      "cfa": "02010100",
+      "whiteLevel": 1023,
+      "blackLevel": "(16320, 256, 16256, 256, 16256, 256, 16320, 256)",
+      "model": "sailfish",
+      "orientation": 1,
+      "rawSha256": "08390cec8a1dc019b4a1b8892eb93174bd9035f54f898de19f7e2d107f1e9912",
+      "rawMin": 60,
+      "rawMax": 1023,
+      "preview": false,
+      "activeArea": "default",
+      "rawIFD": "IFD 0"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 6281898,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 4,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike"
+    ],
+    "selectionReason": "Frames 0 and 1 of one HDR+ burst, nearly identical with different exposure.",
+    "priority": "medium",
+    "redundancyGroup": "look-alike-14"
+  },
+  "notes": [
+    "Not the same picture as scientific/dng/dusk-input. Frames 0 and 1 of one HDR+ burst, nearly identical with different exposure.",
+    "The first frame of this burst is scientific/dng/dusk-input, so it is not listed twice."
+  ],
+  "relationships": [
+    {
+      "type": "similar-work",
+      "caseId": "scientific/dng/dusk-input"
+    },
+    {
+      "type": "same-burst",
+      "caseId": "scientific/dng/dusk-input"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "libjxl-conformance",
+  "project": "JPEG XL conformance bitstreams",
+  "homepage": "https://github.com/libjxl/conformance",
+  "sourceType": "github-repository",
+  "trackingRef": "master",
+  "pinnedRevision": "b1d0f990b03e57bf6d137c365cd5dc8b470b9191",
+  "evidence": {
+    "sourceUrls": ["https://github.com/libjxl/conformance"],
+    "licenseUrls": [
+      "https://github.com/libjxl/conformance/blob/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/README.md",
+      "https://github.com/libjxl/conformance/blob/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/LICENSE"
+    ]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "repository",
+  "updatePolicy": "Resolve explicitly, review license evidence, and accept changed bytes only by command.",
+  "notes": [
+    "testcases/README.md gives a license for each test case. The BSD license of the repository covers its scripts.",
+    "bike and cafe use the ITU-T T.24 terms and are left out. The Level 5 folders repeat the same bitstreams through links."
+  ]
+}

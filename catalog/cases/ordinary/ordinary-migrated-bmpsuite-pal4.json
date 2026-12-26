@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/migrated/bmpsuite-pal4",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "bmpsuite pal4",
   "description": "Migrated without changing source bytes from PureJsImage benchmark/corpus/manifest.json.",
   "domain": "ordinary",
@@ -14,10 +14,11 @@
       "compression.unknown",
       "format.bmp",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.bmp"
     ]
   },
@@ -62,8 +63,25 @@
     "notes": ["No human-derived medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "22e914df05d9653dff2b603810cd0ad5e45237e820187db3e789322f7e8d9580",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "imagecodecs",
+        "version": "imagecodecs 2026.11.11",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "22e914df05d9653dff2b603810cd0ad5e45237e820187db3e789322f7e8d9580",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -90,14 +108,18 @@
       "compression.unknown",
       "format.bmp",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.bmp"
     ],
     "selectionReason": "Preserves an existing PureJsImage benchmark and regression input.",
     "priority": "medium"
   },
-  "notes": ["Original PureJsImage manifest ID: bmpsuite-pal4"]
+  "notes": [
+    "Original PureJsImage manifest ID: bmpsuite-pal4",
+    "Reference values are in expectations/pictures/ordinary-migrated-bmpsuite-pal4.json."
+  ]
 }

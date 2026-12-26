@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/migrated/libtiff-packbits-gray-alpha",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "libtiff packbits gray alpha",
   "description": "Migrated without changing source bytes from PureJsImage benchmark/corpus/manifest.json.",
   "domain": "ordinary",
@@ -14,10 +14,11 @@
       "compression.unknown",
       "format.tiff",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgba",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.tiff"
     ]
   },
@@ -62,8 +63,23 @@
     "notes": ["No human-derived medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libtiff 4.7.2",
+        "operation": "pictures.py",
+        "result": "implementation-defined",
+        "notes": "Second reader. It is outside the tolerance, with a largest cell difference of 255 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -90,14 +106,18 @@
       "compression.unknown",
       "format.tiff",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgba",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.tiff"
     ],
     "selectionReason": "Preserves an existing PureJsImage benchmark and regression input.",
     "priority": "medium"
   },
-  "notes": ["Original PureJsImage manifest ID: libtiff-packbits-gray-alpha"]
+  "notes": [
+    "Original PureJsImage manifest ID: libtiff-packbits-gray-alpha",
+    "Reference values are in expectations/pictures/ordinary-migrated-libtiff-packbits-gray-alpha.json."
+  ]
 }

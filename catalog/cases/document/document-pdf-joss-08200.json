@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/joss-08200",
+  "caseRevision": 1,
+  "title": "JOSS 08200",
+  "description": "spike: A Tool to Drizzle HST, JWST, and Roman PSFs for Improved Analyses, 18 image rows across 7 pages.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": ["format.pdf", "layout.single-file", "pdf.soft-mask"]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "joss-08200.pdf",
+    "requiredPaths": ["joss-08200.pdf"]
+  },
+  "assets": [
+    {
+      "path": "joss-08200.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "joss",
+      "sourcePath": "papers/10.21105/joss.08200.pdf",
+      "bytes": 688245,
+      "sha256": "11bd39c0233017e8e501d65d0ab05cf7e9b9ab6f9cb7650f01fbc5b2eda50782",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://joss.theoj.org/papers/10.21105/joss.08200.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "joss",
+    "originalUrl": "https://joss.theoj.org/papers/10.21105/joss.08200",
+    "resolvedAt": "2026-12-22T23:40:42Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://joss.theoj.org/papers/10.21105/joss.08200",
+    "attribution": "Ava Polzin",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published technical document or conformance test."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 7,
+      "images": 18,
+      "encrypted": "no",
+      "softMaskRows": 9,
+      "distinctImageObjects": 3,
+      "otherImages": 18,
+      "rotation0Pages": 7,
+      "firstImageWidth": 650,
+      "firstImageHeight": 249,
+      "firstImageColor": "rgb",
+      "firstImageBits": 8,
+      "firstImageEncoding": "image"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 688245,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 18,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": ["format.pdf", "layout.single-file", "pdf.soft-mask"],
+    "selectionReason": "Separate masked astronomy figures from the repeated journal logo.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is LuaHBTeX, Version 1.18.0 (TeX Live 2024)."
+  ]
+}

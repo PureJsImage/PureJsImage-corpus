@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "id": "document/psd/layer-name-emoji",
+  "caseRevision": 1,
+  "title": "PSD layer name emoji",
+  "description": "4×4 8-bit RGB, 3 channels, raw image data, layer name emoji, 1 layer record, no real merged data.",
+  "domain": "document",
+  "format": {
+    "family": "psd",
+    "extensions": ["psd"],
+    "mediaTypes": ["image/vnd.adobe.photoshop"],
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.no-merged-image"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "layer-name-emoji.psd",
+    "requiredPaths": ["layer-name-emoji.psd"]
+  },
+  "assets": [
+    {
+      "path": "layer-name-emoji.psd",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "psd-tools",
+      "sourcePath": "tests/psd_files/layer-name-emoji.psd",
+      "bytes": 20824,
+      "sha256": "2ed49149deeffbccb89aebbf8c5a19dee12a864b17641c7bc03a89e957f3eaa8",
+      "mediaType": "image/vnd.adobe.photoshop",
+      "resolvedUrl": "https://raw.githubusercontent.com/psd-tools/psd-tools/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/layer-name-emoji.psd"
+    }
+  ],
+  "provenance": {
+    "sourceId": "psd-tools",
+    "originalUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/layer-name-emoji.psd",
+    "resolvedAt": "2026-12-22T23:26:52Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "MIT",
+    "evidenceUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/docs/contributing.rst",
+    "attribution": "psd-tools contributors, © 2019 Kota Yamaguchi",
+    "redistribution": "allowed",
+    "spdx": "MIT"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Small test document for an editor feature."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify image count and composite size",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 4,
+      "height": 4,
+      "depth": 8,
+      "channels": 3,
+      "mode": "RGB",
+      "compression": "raw",
+      "hasRealMergedData": false,
+      "layerRecords": 1,
+      "version": 1,
+      "identifyImages": 2
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 20824,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.no-merged-image"
+    ],
+    "selectionReason": "Check the PSD header and layer count for 4×4 8-bit RGB, 3 channels, raw image data, layer name emoji, 1 layer record, no real merged data.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is Adobe Photoshop CC 2018 (Macintosh).",
+    "Resource 1057 marks the image data as a placeholder. Read the layers for the picture."
+  ]
+}

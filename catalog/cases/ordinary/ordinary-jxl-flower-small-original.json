@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/jxl-flower/small-original",
+  "caseRevision": 2,
+  "title": "Flower photo: small original",
+  "description": "Lossless small original, 510 by 532 pixels, from the test data of libjxl.",
+  "domain": "ordinary",
+  "format": {
+    "family": "png",
+    "extensions": ["png"],
+    "mediaTypes": ["image/png"],
+    "features": [
+      "axes.xy",
+      "compression.deflate",
+      "format.png",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture",
+      "purejsimage.reader.png"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "small-original.png",
+    "requiredPaths": ["small-original.png"]
+  },
+  "assets": [
+    {
+      "path": "small-original.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "libjxl-testdata",
+      "sourcePath": "jxl/flower/flower_small.rgb.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/testdata/73695d303670c90e4d506ea89d9901b081385089/jxl/flower/flower_small.rgb.png",
+      "bytes": 391884,
+      "sha256": "ed99863517085c53d54d7399469f5effcf1b10055ba3b163963852f9f843c0f9",
+      "mediaType": "image/png"
+    }
+  ],
+  "provenance": {
+    "sourceId": "libjxl-testdata",
+    "originalUrl": "https://github.com/libjxl/testdata/blob/73695d303670c90e4d506ea89d9901b081385089/jxl/flower/flower_small.rgb.png",
+    "resolvedAt": "2026-12-22T04:42:49.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://github.com/libjxl/testdata/blob/73695d303670c90e4d506ea89d9901b081385089/LICENSE",
+    "attribution": "The JPEG XL Project Authors, libjxl/testdata (CC BY 4.0)",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "present",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "The published Exif holds the position where the photo was taken. There are no people."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "fd2477a8f5395e218dfb9862ced2af631c0391480f9974443016814424f5a01c",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "libpng",
+        "version": "imagecodecs 2026.11.11 with libpng 1.6.59",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "fd2477a8f5395e218dfb9862ced2af631c0391480f9974443016814424f5a01c",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0 levels."
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 510,
+      "height": 532
+    },
+    "resourceLimits": {
+      "timeoutMs": 120000,
+      "maxInputBytes": 391884,
+      "maxDecodedPixels": 100000000,
+      "maxFrames": 1000,
+      "maxHeapMiB": 2048
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.deflate",
+      "format.png",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture",
+      "purejsimage.reader.png"
+    ],
+    "selectionReason": "Give the JPEG files of this set their lossless source.",
+    "priority": "high"
+  },
+  "relationships": [
+    {
+      "type": "derivative-of",
+      "caseId": "ordinary/jxl-flower/original"
+    }
+  ],
+  "notes": [
+    "Reference values are in expectations/pictures/ordinary-jxl-flower-small-original.json."
+  ]
+}

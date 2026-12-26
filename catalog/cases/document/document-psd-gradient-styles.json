@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "document/psd/gradient-styles",
+  "caseRevision": 1,
+  "title": "PSD gradient styles",
+  "description": "160×182 8-bit RGB, 4 channels, RLE image data, gradient styles, 28 layer records.",
+  "domain": "document",
+  "format": {
+    "family": "psd",
+    "extensions": ["psd"],
+    "mediaTypes": ["image/vnd.adobe.photoshop"],
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "gradient-styles.psd",
+    "requiredPaths": ["gradient-styles.psd"]
+  },
+  "assets": [
+    {
+      "path": "gradient-styles.psd",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "psd-tools",
+      "sourcePath": "tests/psd_files/gradient-styles.psd",
+      "bytes": 156939,
+      "sha256": "9c5e709a1659b9d65ebe5bec6719191bf7dedae72b224fbb63414225f812b018",
+      "mediaType": "image/vnd.adobe.photoshop",
+      "resolvedUrl": "https://raw.githubusercontent.com/psd-tools/psd-tools/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/gradient-styles.psd"
+    }
+  ],
+  "provenance": {
+    "sourceId": "psd-tools",
+    "originalUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/gradient-styles.psd",
+    "resolvedAt": "2026-12-22T23:38:07Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "MIT",
+    "evidenceUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/docs/contributing.rst",
+    "attribution": "psd-tools contributors, © 2019 Kota Yamaguchi",
+    "redistribution": "allowed",
+    "spdx": "MIT"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Small test document for an editor feature."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify image count and composite size",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 160,
+      "height": 182,
+      "depth": 8,
+      "channels": 4,
+      "mode": "RGB",
+      "compression": "RLE",
+      "hasRealMergedData": true,
+      "layerRecords": 28,
+      "version": 1,
+      "identifyImages": 21
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 156939,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 29,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ],
+    "selectionReason": "Check the PSD header and layer count for 160×182 8-bit RGB, 4 channels, RLE image data, gradient styles, 28 layer records.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is Adobe Photoshop CC 2019 (Macintosh)."
+  ]
+}

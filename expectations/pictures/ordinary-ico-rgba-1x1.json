@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "caseId": "ordinary/ico/rgba-1x1",
+  "input": {
+    "path": "rgba-1x1.ico",
+    "bytes": 70,
+    "sha256": "7f3878109a7a11c4546a7fe29fae762d492f68520ad92b273221c8536fbd00b3"
+  },
+  "reader": { "name": "Pillow", "version": "13.0.0" },
+  "stored": {
+    "width": 1,
+    "height": 1,
+    "orientation": 1,
+    "bitDepth": 8,
+    "channels": 3,
+    "sampleType": "unsigned"
+  },
+  "display": { "width": 1, "height": 1 },
+  "frames": 1,
+  "renderings": [
+    {
+      "color": "stored",
+      "tolerance": { "mean": 0.001, "cell": 0.001, "sample": 0.001 },
+      "frames": [
+        {
+          "frame": 0,
+          "channels": 3,
+          "mean": [128.0, 64.0, 32.0],
+          "grid": [1, 1],
+          "cells": [[128.0], [64.0], [32.0]],
+          "samples": [{ "x": 0, "y": 0, "value": [128.0, 64.0, 32.0] }],
+          "sha256": "6e03bcd928fbd34fa413f0f9bc9af5e0f5289b2c9e68fb8c6e30aada0a28c88f"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "ImageMagick",
+      "version": "7.1.2-18",
+      "result": "agrees",
+      "meanDifference": [0.0, 0.0, 0.0],
+      "largestCellDifference": 0.0
+    }
+  ]
+}

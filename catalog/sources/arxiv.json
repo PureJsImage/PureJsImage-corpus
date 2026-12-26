@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "arxiv",
+  "project": "arXiv papers",
+  "homepage": "https://arxiv.org/",
+  "sourceType": "http-file",
+  "trackingRef": "https://arxiv.org/",
+  "pinnedRevision": "Exact bytes and hashes in each case",
+  "evidence": {
+    "sourceUrls": ["https://arxiv.org/"],
+    "licenseUrls": ["https://arxiv.org/help/license"]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "unstable",
+  "updatePolicy": "Review the license and pin the new bytes before accepting a change.",
+  "notes": [
+    "Each paper has its own license. Check the abstract page. A new version can change the bytes."
+  ]
+}

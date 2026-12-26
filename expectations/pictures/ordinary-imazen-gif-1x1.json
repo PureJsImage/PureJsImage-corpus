@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "caseId": "ordinary/imazen/gif-1x1",
+  "input": {
+    "path": "1x1.gif",
+    "bytes": 43,
+    "sha256": "e4c8efe0cd4a34ef45c313760fe5bd92c0d0d61cf444ca99d53519d9d3657608"
+  },
+  "reader": { "name": "Pillow", "version": "13.0.0" },
+  "stored": {
+    "width": 1,
+    "height": 1,
+    "orientation": 1,
+    "bitDepth": 8,
+    "channels": 3,
+    "sampleType": "unsigned"
+  },
+  "display": { "width": 1, "height": 1 },
+  "frames": 1,
+  "renderings": [
+    {
+      "color": "stored",
+      "tolerance": { "mean": 0.001, "cell": 0.001, "sample": 0.001 },
+      "frames": [
+        {
+          "frame": 0,
+          "channels": 3,
+          "mean": [0.0, 0.0, 0.0],
+          "grid": [1, 1],
+          "cells": [[0.0], [0.0], [0.0]],
+          "samples": [{ "x": 0, "y": 0, "value": [0.0, 0.0, 0.0] }],
+          "sha256": "6186530e872ac29959a0c223aed23944f12c6b609e64a0a8bd1be20b5006a8b2"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "FFmpeg",
+      "version": "8.0.1-3ubuntu2",
+      "result": "agrees",
+      "meanDifference": [0.0, 0.0, 0.0],
+      "largestCellDifference": 0.0,
+      "frames": 1
+    }
+  ]
+}

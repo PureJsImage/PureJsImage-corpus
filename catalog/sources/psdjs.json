@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "psdjs",
+  "project": "psd.js example documents",
+  "homepage": "https://github.com/meltingice/psd.js",
+  "sourceType": "github-repository",
+  "trackingRef": "master",
+  "pinnedRevision": "35c8ba457f3d046012936efd3777e3e3d61097b9",
+  "evidence": {
+    "sourceUrls": ["https://github.com/meltingice/psd.js"],
+    "licenseUrls": [
+      "https://github.com/meltingice/psd.js/blob/35c8ba457f3d046012936efd3777e3e3d61097b9/LICENSE.txt"
+    ]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "repository",
+  "updatePolicy": "Review the license and pin the new bytes before accepting a change.",
+  "notes": ["Use examples/images. The logos in them are example art and imply no endorsement."]
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/tiff/gray-2x2",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "TIFF grayscale 2 by 2",
   "description": "TIFF grayscale 2 by 2, written by the transparent generator tiff.",
   "domain": "ordinary",
@@ -19,6 +19,7 @@
       "image.color.gray",
       "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.tiff"
     ]
   },
@@ -63,8 +64,25 @@
     "notes": ["No human-derived medical data."]
   },
   "certification": {
-    "status": "generator-reviewed",
-    "evidence": []
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "f0dd1e404a1bd640af2aee2116ed5c4351f7f0b1aebfd3d5d92a30e59130f27f",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libtiff 4.7.2",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "f0dd1e404a1bd640af2aee2116ed5c4351f7f0b1aebfd3d5d92a30e59130f27f",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -73,7 +91,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 2,
+      "height": 2
+    },
     "resourceLimits": {
       "timeoutMs": 5000,
       "maxInputBytes": 138,
@@ -93,10 +114,14 @@
       "image.color.gray",
       "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.tiff"
     ],
     "selectionReason": "Provides a small independently written tiff case for tiff.",
     "priority": "high"
   },
-  "notes": ["The generator is independent of PureJsImage codec implementations."]
+  "notes": [
+    "The generator is independent of PureJsImage codec implementations.",
+    "Reference values are in expectations/pictures/ordinary-tiff-gray-2x2.json."
+  ]
 }

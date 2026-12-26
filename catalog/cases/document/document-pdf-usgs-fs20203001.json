@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/usgs-fs20203001",
+  "caseRevision": 1,
+  "title": "USGS FS20203001",
+  "description": "4 pages, 5 jpx images, Assessment of undiscovered oil and gas resources in the Central North Slope of Alaska, 2020, soft mask.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": ["compression.jpeg2000", "format.pdf", "layout.single-file", "pdf.soft-mask"]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "usgs-fs20203001.pdf",
+    "requiredPaths": ["usgs-fs20203001.pdf"]
+  },
+  "assets": [
+    {
+      "path": "usgs-fs20203001.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "usgs-publications",
+      "sourcePath": "fs/2020/3001/fs20203001.pdf",
+      "bytes": 1316547,
+      "sha256": "025940c0e214ac4a5b9746a258d2288683fbe11de0091a86fdee0c58cef54c66",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://pubs.usgs.gov/fs/2020/3001/fs20203001.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "usgs-publications",
+    "originalUrl": "https://pubs.usgs.gov/publication/fs20203001",
+    "resolvedAt": "2026-12-22T23:26:15Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "evidenceUrl": "https://pubs.usgs.gov/documentation/faq",
+    "attribution": "David W. Houseknecht, Katherine J. Whidden, Christopher D. Connors, Richard O. Lease, Christopher J. Schenk, Tracey J. Mercier, William A. Rouse, Palma J. Botterell, Rebecca A. Smith, Margaret M. Sanders, William H. Craddock, Christina A. DeVera, Christopher P. Garrity, Marc L. Buursink, C. Özgen Karacan, Samuel J. Heller, Thomas E. Moore, Julie A. Dumoulin, Marilyn E. Tennyson, Katherine L. French, Cheryl A. Woodall, Ronald M. Drake II, Kristen R. Marra, Thomas M. Finn, Scott A. Kinney, Chilisa M. Shorten",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published technical document or conformance test."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 4,
+      "images": 5,
+      "encrypted": "no",
+      "hiddenTextStreams": 0,
+      "softMaskRows": 1,
+      "distinctImageObjects": 4,
+      "jpxImages": 5,
+      "rotation0Pages": 4,
+      "firstImageWidth": 1171,
+      "firstImageHeight": 136,
+      "firstImageColor": "gray",
+      "firstImageBits": 8,
+      "firstImageEncoding": "jpx"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 1316547,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 5,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": ["compression.jpeg2000", "format.pdf", "layout.single-file", "pdf.soft-mask"],
+    "selectionReason": "Check 4 pages, 5 jpx images, Assessment of undiscovered oil and gas resources in the Central North Slope of Alaska, 2020, soft mask.",
+    "priority": "medium"
+  },
+  "notes": ["Writer or producer reported by the source or metadata is Adobe PDF Library 15.0."]
+}

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "generated/ordinary-look-alike-16-a",
+  "kind": "generated",
+  "caseId": "ordinary/look-alike/16-a",
+  "description": "Render one page of the FIPS 81 scan.",
+  "generator": "pdftoppm -r 150 -png -f 20 -l 20 nist-fips-81-scan.pdf page",
+  "parameters": {
+    "poppler": "26.01.0",
+    "parentSha256": "4d9d4e76a8504dc70c79be03c451bab7d48469c5e9bbc0bea06d98b24413e9d8",
+    "outputSha256": "199b8a8102c01ee8947bc4605444f5b4e43c2a9d6b5a65d43ac587495ee95ad1"
+  }
+}

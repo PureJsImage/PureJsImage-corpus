@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/look-alike/02-b",
+  "caseRevision": 1,
+  "title": "Look-alike pair 02 b",
+  "description": "Monet wheat stacks: the same composition at the end of summer and at the end of an autumn day. 843×548.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg",
+    "extensions": ["jpg"],
+    "mediaTypes": ["image/jpeg"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike",
+      "oracle.picture"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "02-b.jpg",
+    "requiredPaths": ["02-b.jpg"]
+  },
+  "assets": [
+    {
+      "path": "02-b.jpg",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "art-institute-chicago",
+      "sourcePath": "iiif/2/4c364c64-2108-4e19-5fc5-1ab26ba924a7/full/843,/0/default.jpg",
+      "bytes": 127415,
+      "sha256": "947194e128cb8a84f149d37c2c11af58e03f145175aa3974edb4f9f46db820fe",
+      "mediaType": "image/jpeg",
+      "resolvedUrl": "https://www.artic.edu/iiif/2/4c364c64-2108-4e19-5fc5-1ab26ba924a7/full/843,/0/default.jpg"
+    }
+  ],
+  "provenance": {
+    "sourceId": "art-institute-chicago",
+    "originalUrl": "https://www.artic.edu/artworks/14624",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC0-1.0",
+    "evidenceUrl": "https://www.artic.edu/image-licensing",
+    "attribution": "Art Institute of Chicago, Stacks of Wheat (End of Day, Autumn)",
+    "redistribution": "allowed",
+    "spdx": "CC0-1.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Reproduction of a museum object."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libjpeg-turbo",
+        "operation": "pictures.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 843,
+      "height": 548,
+      "mode": "RGB",
+      "progressive": true,
+      "orientation": 1,
+      "pair": "02"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 127415,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike",
+      "oracle.picture"
+    ],
+    "selectionReason": "Tell this picture from its look-alike. Monet wheat stacks: the same composition at the end of summer and at the end of an autumn day.",
+    "priority": "medium",
+    "redundancyGroup": "look-alike-02"
+  },
+  "notes": [
+    "Not the same picture as ordinary/look-alike/02-a. Monet wheat stacks: the same composition at the end of summer and at the end of an autumn day.",
+    "See expectations/pictures for decoded samples and tolerances."
+  ],
+  "relationships": [
+    {
+      "type": "similar-work",
+      "caseId": "ordinary/look-alike/02-a"
+    }
+  ]
+}

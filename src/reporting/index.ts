@@ -1,9 +1,9 @@
-import { preservation, uniqueSize } from './preservation.js';
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import type { Catalog, CorpusCase } from '../catalog/types.js';
 import { loadCatalog } from '../catalog/load.js';
 import { fromRoot } from '../catalog/paths.js';
+import type { Catalog, CorpusCase } from '../catalog/types.js';
+import { preservation, uniqueSize } from './preservation.js';
 
 const README_FORMAT_TABLE_TOKEN = '{{FORMAT_TABLE}}';
 const README_CASE_COUNT_TOKEN = '{{CASE_COUNT}}';
@@ -25,6 +25,7 @@ const FORMAT_DESCRIPTIONS: Record<string, string> = {
   czi: 'Zeiss CZI.',
   datx: 'Zygo DATX surface metrology.',
   delmic: 'Delmic SPARC cathodoluminescence acquisitions.',
+  dng: 'Digital Negative camera mosaics and burst results.',
   dsn6: 'DSN6 / BRIX.',
   dted: 'Digital Terrain Elevation Data profiles.',
   dv: 'DeltaVision DV.',
@@ -57,12 +58,14 @@ const FORMAT_DESCRIPTIONS: Record<string, string> = {
   hdf5: 'HDF5.',
   hfa: 'Erdas Imagine hierarchical raster files.',
   hspy: 'HyperSpy HSpy.',
+  htj2k: 'High-throughput JPEG 2000 codestreams.',
   'igor-binary-wave': 'Igor Binary Wave v5.',
   ims: 'Imaris IMS.',
   imzml: 'imzML + IBD.',
   iris: 'Vaisala IRIS radar data.',
   isg: 'International Service for the Geoid grids.',
   isis3: 'USGS ISIS3.',
+  jbig2: 'JBIG2 image streams embedded in PDF documents.',
   jdem: 'Japanese digital elevation model.',
   'jobin-yvon': 'HORIBA Jobin Yvon Raman XML spectra and maps.',
   jpk: 'JPK image TIFF.',
@@ -107,15 +110,18 @@ const FORMAT_DESCRIPTIONS: Record<string, string> = {
   opd: 'Wyko optical profiler maps.',
   opdx: 'Dektak OPDx profilometry.',
   opendx: 'OpenDX.',
+  openexr: 'OpenEXR scanlines, tiles, views and deep samples.',
   'panta-rhei': 'Panta Rhei electron microscopy archives.',
   'par-rec': 'Philips PAR + REC.',
   pcidsk: 'PCI Geomatics raster segments and tiles.',
   pcraster: 'PCRaster drainage maps.',
+  pdf: 'PDF scans, figures and masks.',
   pds3: 'NASA PDS3.',
   pds4: 'NASA PDS4.',
   'philips-tiff': 'Philips TIFF.',
   plu: 'Sensofar PLU optical surface measurements.',
   plux: 'Sensofar PLUX surface archives.',
+  psd: 'Photoshop PSD and PSB documents.',
   ptu: 'PicoQuant PTU.',
   rmf: 'Raster Matrix Format maps and elevations.',
   scanimage: 'ScanImage TIFF.',

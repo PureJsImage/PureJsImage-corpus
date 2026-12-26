@@ -1,20 +1,20 @@
 # Corpus coverage
 
-Total cases: 745
+Total cases: 1125
 
 ## discipline
 
 | Value | Cases |
 | --- | ---: |
 | arrays | 57 |
-| astronomy | 32 |
-| cameras | 7 |
+| astronomy | 33 |
+| cameras | 36 |
 | chemistry | 7 |
 | diffraction | 39 |
 | earth | 14 |
 | geo | 116 |
 | medical | 21 |
-| microscopy | 179 |
+| microscopy | 183 |
 | planetary | 19 |
 | spectroscopy | 73 |
 | surfaces | 56 |
@@ -24,15 +24,15 @@ Total cases: 745
 
 | Value | Cases |
 | --- | ---: |
-| regions | 667 |
-| structural | 78 |
+| regions | 668 |
+| structural | 457 |
 
 ## numericalEvidence
 
 | Value | Cases |
 | --- | ---: |
 | published | 75 |
-| replay | 593 |
+| replay | 594 |
 
 ## numericalCasesByFamily
 
@@ -79,7 +79,7 @@ Total cases: 745
 | evt3 | 1 |
 | fit2d | 2 |
 | fit2d-mask | 2 |
-| fits | 21 |
+| fits | 22 |
 | flir | 2 |
 | frt | 2 |
 | gaussian-cube | 2 |
@@ -221,13 +221,13 @@ Total cases: 745
 | arina | 1 |
 | asdf | 6 |
 | astro-zarr | 2 |
-| avif | 1 |
+| avif | 2 |
 | bag | 4 |
 | bcf | 9 |
 | bcrf | 1 |
 | bdv | 2 |
 | blockfile | 2 |
-| bmp | 14 |
+| bmp | 15 |
 | bsb | 3 |
 | byn | 1 |
 | cbf | 2 |
@@ -239,6 +239,7 @@ Total cases: 745
 | digital-surf | 12 |
 | dm3 | 27 |
 | dm4 | 30 |
+| dng | 29 |
 | dsn6 | 2 |
 | dted | 2 |
 | dv | 2 |
@@ -258,7 +259,7 @@ Total cases: 745
 | evt3 | 1 |
 | fit2d | 2 |
 | fit2d-mask | 2 |
-| fits | 21 |
+| fits | 22 |
 | flir | 2 |
 | frt | 2 |
 | gaussian-cube | 2 |
@@ -281,6 +282,7 @@ Total cases: 745
 | heic | 4 |
 | hfa | 5 |
 | hspy | 9 |
+| htj2k | 14 |
 | ico | 1 |
 | igor-binary-wave | 5 |
 | image-world-file | 3 |
@@ -289,11 +291,12 @@ Total cases: 745
 | iris | 1 |
 | isg | 1 |
 | isis3 | 2 |
+| jbig2 | 125 |
 | jdem | 1 |
 | jobin-yvon | 9 |
 | jp2 | 1 |
-| jpeg | 11 |
-| jpeg-xl | 1 |
+| jpeg | 116 |
+| jpeg-xl | 26 |
 | jpk | 2 |
 | kcd | 1 |
 | lan | 2 |
@@ -349,12 +352,14 @@ Total cases: 745
 | opd | 2 |
 | opdx | 2 |
 | opendx | 1 |
+| openexr | 16 |
 | pam | 1 |
 | panta-rhei | 2 |
 | par-rec | 2 |
 | pbm | 2 |
 | pcidsk | 3 |
 | pcraster | 1 |
+| pdf | 26 |
 | pds3 | 2 |
 | pds4 | 1 |
 | pfm | 2 |
@@ -362,8 +367,9 @@ Total cases: 745
 | philips-tiff | 2 |
 | plu | 1 |
 | plux | 1 |
-| png | 3 |
+| png | 10 |
 | ppm | 1 |
+| psd | 25 |
 | ptu | 2 |
 | qoi | 8 |
 | radiance-hdr | 1 |
@@ -388,7 +394,7 @@ Total cases: 745
 | tga | 1 |
 | tia-emi | 2 |
 | tia-ser | 2 |
-| tiff | 12 |
+| tiff | 17 |
 | tofwerk | 1 |
 | trivista | 9 |
 | tvips | 2 |
@@ -411,100 +417,121 @@ Total cases: 745
 | Value | Cases |
 | --- | ---: |
 | stac-offset-applied | 1 |
-| unspecified | 744 |
+| unspecified | 1124 |
 
 ## layoutType
 
 | Value | Cases |
 | --- | ---: |
 | archive | 2 |
-| companion-set | 69 |
-| directory-tree | 18 |
-| single-file | 656 |
+| companion-set | 94 |
+| directory-tree | 22 |
+| single-file | 1007 |
 
 ## classification
 
 | Value | Cases |
 | --- | ---: |
 | invalid | 14 |
-| nonconformant | 1 |
-| valid | 730 |
+| nonconformant | 2 |
+| valid | 1109 |
 
 ## certification
 
 | Value | Cases |
 | --- | ---: |
-| generator-reviewed | 26 |
-| multi-oracle | 9 |
-| single-oracle | 658 |
-| uncertified | 52 |
+| generator-reviewed | 15 |
+| multi-oracle | 202 |
+| single-oracle | 885 |
+| upstream-conformance-vector | 23 |
 
 ## bitDepth
 
 | Value | Cases |
 | --- | ---: |
-| 1 | 2 |
-| 8 | 26 |
-| 16 | 36 |
-| 32 | 11 |
+| 1 | 132 |
+| 8 | 234 |
+| 9 | 1 |
+| 10 | 1 |
+| 12 | 7 |
+| 14 | 1 |
+| 16 | 73 |
+| 32 | 15 |
 | text | 1 |
-| unknown | 65 |
+| unknown | 13 |
 
 ## sampleType
 
 | Value | Cases |
 | --- | ---: |
-| float | 14 |
+| float | 34 |
 | signed | 29 |
-| unknown | 65 |
-| unsigned | 38 |
+| unknown | 13 |
+| unsigned | 298 |
 
 ## colorModel
 
 | Value | Cases |
 | --- | ---: |
-| bilevel | 2 |
-| gray | 33 |
-| multiband | 17 |
-| rgb | 4 |
-| rgba | 13 |
+| bilevel | 133 |
+| cfa | 28 |
+| cmyk | 5 |
+| duotone | 1 |
+| gray | 49 |
+| indexed | 1 |
+| lab | 1 |
+| multiband | 19 |
+| rgb | 193 |
+| rgba | 29 |
 | rgbe | 1 |
-| unknown | 65 |
+| unknown | 13 |
 
 ## compression
 
 | Value | Cases |
 | --- | ---: |
+| av1 | 2 |
+| b44 | 1 |
+| ccitt | 4 |
 | ccitt-2dh | 1 |
-| deflate | 13 |
+| ccitt-g4 | 1 |
+| deflate | 20 |
 | gzip | 8 |
-| jpeg2000 | 1 |
-| lzw | 1 |
-| none | 84 |
+| htj2k | 14 |
+| jbig2 | 128 |
+| jpeg | 126 |
+| jpeg-lossless | 22 |
+| jpeg-xl | 26 |
+| jpeg2000 | 8 |
+| lzw | 2 |
+| none | 104 |
+| piz | 6 |
+| pxr24 | 2 |
 | qoi | 8 |
-| rle | 1 |
-| unknown | 64 |
-| zip | 2 |
+| rle | 16 |
+| unknown | 51 |
+| zip | 7 |
+| zips | 2 |
 
 ## endianness
 
 | Value | Cases |
 | --- | ---: |
-| big | 29 |
+| big | 30 |
 | little | 59 |
 
 ## frameCount
 
 | Value | Cases |
 | --- | ---: |
-| multiple | 5 |
-| single | 118 |
+| multiple | 8 |
+| single | 270 |
 
 ## dimensionalityAndAxes
 
 | Value | Cases |
 | --- | ---: |
-| xy | 150 |
+| xy | 504 |
 | xyz | 36 |
 
 ## tiling
@@ -521,21 +548,21 @@ Total cases: 745
 
 | Value | Cases |
 | --- | ---: |
-| no | 676 |
-| yes | 69 |
+| no | 1031 |
+| yes | 94 |
 
 ## directoryTrees
 
 | Value | Cases |
 | --- | ---: |
-| no | 727 |
-| yes | 18 |
+| no | 1103 |
+| yes | 22 |
 
 ## httpRange
 
 | Value | Cases |
 | --- | ---: |
-| no | 745 |
+| no | 1125 |
 
 ## pureJsImageRegistration
 
@@ -545,7 +572,7 @@ Total cases: 745
 | aperio-svs | 1 |
 | asdf | 6 |
 | astro-zarr | 2 |
-| avif | 1 |
+| avif | 2 |
 | bcf | 9 |
 | bdv | 2 |
 | blockfile | 2 |
@@ -569,7 +596,7 @@ Total cases: 745
 | envi | 7 |
 | esri-ascii-grid | 1 |
 | evt3 | 1 |
-| fits | 21 |
+| fits | 22 |
 | flir | 2 |
 | gaussian-cube | 2 |
 | geo-envi | 3 |
@@ -590,8 +617,8 @@ Total cases: 745
 | imzml | 2 |
 | isis3 | 2 |
 | jp2 | 1 |
-| jpeg | 11 |
-| jpeg-xl | 1 |
+| jpeg | 31 |
+| jpeg-xl | 26 |
 | jpk | 2 |
 | landsat | 4 |
 | lif | 3 |
@@ -635,7 +662,7 @@ Total cases: 745
 | pds3 | 2 |
 | pds4 | 1 |
 | philips-tiff | 2 |
-| png | 3 |
+| png | 8 |
 | ptu | 2 |
 | qoi | 8 |
 | radiance-hdr | 1 |
@@ -654,7 +681,7 @@ Total cases: 745
 | tga | 1 |
 | tia-emi | 2 |
 | tia-ser | 2 |
-| tiff | 12 |
+| tiff | 15 |
 | tofwerk | 1 |
 | velox-emd | 9 |
 | ventana | 1 |

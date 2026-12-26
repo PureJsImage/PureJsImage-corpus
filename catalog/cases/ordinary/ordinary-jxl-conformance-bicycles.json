@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/jxl-conformance/bicycles",
+  "caseRevision": 2,
+  "title": "JPEG XL conformance: bicycles",
+  "description": "Official JPEG XL conformance bitstream: lossy photo.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg-xl",
+    "extensions": ["jxl"],
+    "mediaTypes": ["image/jxl"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg-xl",
+      "format.jpeg-xl",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.companion-set",
+      "oracle.picture",
+      "purejsimage.reader.jpeg-xl"
+    ]
+  },
+  "layout": {
+    "kind": "companion-set",
+    "entrypoint": "input.jxl",
+    "requiredPaths": ["input.jxl"]
+  },
+  "assets": [
+    {
+      "path": "input.jxl",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/bicycles/input.jxl",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/bicycles/input.jxl",
+      "bytes": 73501,
+      "sha256": "8ef03ccccb45bdb5f3d37c9a4c392f745e3e4ad7f4ffc2cbc1e1ba68487a75a6",
+      "mediaType": "image/jxl"
+    },
+    {
+      "path": "ref.png",
+      "role": "expected-output",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/bicycles/ref.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/bicycles/ref.png",
+      "bytes": 899234,
+      "sha256": "6181db5095602d6cb1843b3746bf16fce2eedcacda9073b47977b9c36d1f9493",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "test.json",
+      "role": "sidecar",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/bicycles/test.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/bicycles/test.json",
+      "bytes": 524,
+      "sha256": "3e4c70d88f4ae4cff21150a0946b1cd4532ab3dc2103f0901c8a174d2c126463",
+      "mediaType": "application/json"
+    }
+  ],
+  "provenance": {
+    "sourceId": "libjxl-conformance",
+    "originalUrl": "https://github.com/libjxl/conformance/tree/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/bicycles",
+    "resolvedAt": "2026-12-22T04:42:30.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC0 1.0 Universal",
+    "spdx": "CC0-1.0",
+    "evidenceUrl": "https://github.com/libjxl/conformance/blob/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/README.md",
+    "attribution": "The JPEG XL Project Authors, libjxl/conformance",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Ordinary picture, not medical data."]
+  },
+  "certification": {
+    "status": "upstream-conformance-vector",
+    "evidence": [
+      {
+        "implementation": "libjxl/conformance",
+        "version": "libjxl/conformance b1d0f990",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "libjxl",
+        "version": "imagecodecs 2026.11.11 with libjxl 0.13.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0.0156 levels."
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 1024,
+      "height": 631
+    },
+    "resourceLimits": {
+      "timeoutMs": 120000,
+      "maxInputBytes": 73501,
+      "maxDecodedPixels": 100000000,
+      "maxFrames": 1000,
+      "maxHeapMiB": 2048
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg-xl",
+      "format.jpeg-xl",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.companion-set",
+      "oracle.picture",
+      "purejsimage.reader.jpeg-xl"
+    ],
+    "selectionReason": "Check lossy photo against the published decoded picture.",
+    "priority": "high"
+  },
+  "notes": ["Reference values are in expectations/pictures/ordinary-jxl-conformance-bicycles.json."]
+}

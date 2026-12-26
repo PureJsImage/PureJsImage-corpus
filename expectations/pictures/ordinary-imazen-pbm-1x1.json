@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "caseId": "ordinary/imazen/pbm-1x1",
+  "input": {
+    "path": "1x1_black_ascii.pbm",
+    "bytes": 9,
+    "sha256": "4b27344ec7524986ebaaff41983e258fdda048382154588334592cbf85878389"
+  },
+  "reader": { "name": "Pillow", "version": "13.0.0" },
+  "stored": {
+    "width": 1,
+    "height": 1,
+    "orientation": 1,
+    "bitDepth": 1,
+    "channels": 1,
+    "sampleType": "unsigned"
+  },
+  "display": { "width": 1, "height": 1 },
+  "frames": 1,
+  "renderings": [
+    {
+      "color": "stored",
+      "tolerance": { "mean": 0.001, "cell": 0.001, "sample": 0.001 },
+      "frames": [
+        {
+          "frame": 0,
+          "channels": 1,
+          "mean": [0.0],
+          "grid": [1, 1],
+          "cells": [[0.0]],
+          "samples": [{ "x": 0, "y": 0, "value": [0.0] }],
+          "sha256": "6186530e872ac29959a0c223aed23944f12c6b609e64a0a8bd1be20b5006a8b2"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "ImageMagick",
+      "version": "7.1.2-18",
+      "result": "agrees",
+      "meanDifference": [0.0, 0.0, 0.0],
+      "largestCellDifference": 0.0
+    }
+  ]
+}

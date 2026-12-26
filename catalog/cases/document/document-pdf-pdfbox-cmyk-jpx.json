@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/pdfbox-cmyk-jpx",
+  "caseRevision": 1,
+  "title": "PDF pdfbox-cmyk-jpx",
+  "description": "1 pages, 2 image rows. A CMYK JPEG 2000 image with a soft mask.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": ["compression.jpeg2000", "format.pdf", "layout.single-file", "pdf.soft-mask"]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "pdfbox-cmyk-jpx.pdf",
+    "requiredPaths": ["pdfbox-cmyk-jpx.pdf"]
+  },
+  "assets": [
+    {
+      "path": "pdfbox-cmyk-jpx.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "pdfbox",
+      "sourcePath": "apache/pdfbox/58d977c5f95574d4cfc560fe3a82a9b3813b5428/tools/src/test/resources/input/ImageIOUtil/JPXTestCMYK.pdf",
+      "bytes": 403469,
+      "sha256": "b37f0229370f5ac04ebfd98b3c678d33f4fa3c87ee914a5a5f1c54bf7ca7994d",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/apache/pdfbox/58d977c5f95574d4cfc560fe3a82a9b3813b5428/tools/src/test/resources/input/ImageIOUtil/JPXTestCMYK.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "pdfbox",
+    "originalUrl": "https://github.com/apache/pdfbox/blob/58d977c5f95574d4cfc560fe3a82a9b3813b5428/tools/src/test/resources/input/ImageIOUtil/JPXTestCMYK.pdf",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Apache-2.0",
+    "evidenceUrl": "https://github.com/apache/pdfbox/blob/58d977c5f95574d4cfc560fe3a82a9b3813b5428/LICENSE.txt",
+    "attribution": "Apache PDFBox contributors",
+    "redistribution": "allowed",
+    "spdx": "Apache-2.0"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published document or test file."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 1,
+      "images": 2,
+      "encrypted": "no",
+      "imageImages": 1,
+      "jpxImages": 1,
+      "softMasks": 1,
+      "rotation0Pages": 1,
+      "firstImageWidth": 1377,
+      "firstImageHeight": 443,
+      "firstImageColor": "cmyk",
+      "firstImageBits": 8,
+      "firstImageEncoding": "jpx"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 403469,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": ["compression.jpeg2000", "format.pdf", "layout.single-file", "pdf.soft-mask"],
+    "selectionReason": "A CMYK JPEG 2000 image with a soft mask.",
+    "priority": "medium"
+  },
+  "notes": ["Writer or producer reported by pdfinfo is Adobe PDF library 9.90."]
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/htj2k/grok-ht",
+  "caseRevision": 1,
+  "title": "HTJ2K grok-ht.jhc",
+  "description": "1783 balloon print, 500×681, 3 components at 8 bits, raw.",
+  "domain": "ordinary",
+  "format": {
+    "family": "htj2k",
+    "extensions": ["jhc"],
+    "mediaTypes": ["image/jphc"],
+    "features": [
+      "axes.xy",
+      "compression.htj2k",
+      "format.htj2k",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "grok-ht.jhc",
+    "requiredPaths": ["grok-ht.jhc"]
+  },
+  "assets": [
+    {
+      "path": "grok-ht.jhc",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "jpylyzer-tests",
+      "sourcePath": "files/grok-ht.jhc",
+      "bytes": 300898,
+      "sha256": "63c59704e971f3f39b91c5cbf73e2bbdbaa065fb807ab98699e2a2a1c54e36c5",
+      "mediaType": "image/jphc",
+      "resolvedUrl": "https://raw.githubusercontent.com/openpreserve/jpylyzer-test-files/b168336b8da57e1c422f8aaba2e5ad37236f2adc/files/grok-ht.jhc"
+    }
+  ],
+  "provenance": {
+    "sourceId": "jpylyzer-tests",
+    "originalUrl": "https://github.com/openpreserve/jpylyzer-test-files/blob/b168336b8da57e1c422f8aaba2e5ad37236f2adc/files/grok-ht.jhc",
+    "resolvedAt": "2026-12-22T23:37:25Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 3.0",
+    "evidenceUrl": "https://github.com/openpreserve/jpylyzer-test-files/blob/b168336b8da57e1c422f8aaba2e5ad37236f2adc/README.md",
+    "attribution": "jpylyzer contributors, after the 1783 balloon illustration on Wikimedia Commons",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-3.0"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Illustration and printed description of a balloon from the 18th century."]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "imagecodecs",
+        "version": "2026.11.11 with openjpeg 2.5.4",
+        "operation": "jpeg2k_decode",
+        "result": "success"
+      },
+      {
+        "implementation": "OpenJPH",
+        "version": "0.33.0",
+        "operation": "imagecodecs.htj2k_decode",
+        "result": "success",
+        "notes": "See expectations/pictures for the difference from OpenJPEG."
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 500,
+      "height": 681,
+      "components": 3,
+      "depth": 8,
+      "transform": "irv97",
+      "container": "raw",
+      "codestreamOffset": 0
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 300898,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.htj2k",
+      "format.htj2k",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture"
+    ],
+    "selectionReason": "Read the Grok 11.0.0 balloon as a bare codestream.",
+    "priority": "medium",
+    "redundancyGroup": "balloon-1783"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is Grok 11.0.0.",
+    "OpenJPH and OpenJPEG disagree at clipped highlights. Check the stored comparison before using these lossy samples."
+  ]
+}

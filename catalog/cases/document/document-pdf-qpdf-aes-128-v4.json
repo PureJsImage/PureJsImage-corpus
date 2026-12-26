@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/qpdf-aes-128-v4",
+  "caseRevision": 1,
+  "title": "PDF qpdf-aes-128-v4",
+  "description": "30 pages, 0 image rows. AES 128 bit crypt filters with an empty password.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": ["format.pdf", "layout.single-file", "pdf.encrypted"]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "qpdf-aes-128-v4.pdf",
+    "requiredPaths": ["qpdf-aes-128-v4.pdf"]
+  },
+  "assets": [
+    {
+      "path": "qpdf-aes-128-v4.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "qpdf",
+      "sourcePath": "qpdf/qpdf/007cd91a12f33407b403da68f8610afaf9eefca5/qpdf/qtest/qpdf/V4-aes.pdf",
+      "bytes": 16474,
+      "sha256": "1d8a812844b8d8c7ba085a627eb3b7ab52aa651c6143ca07315084220a113240",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/qpdf/qpdf/007cd91a12f33407b403da68f8610afaf9eefca5/qpdf/qtest/qpdf/V4-aes.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "qpdf",
+    "originalUrl": "https://github.com/qpdf/qpdf/blob/007cd91a12f33407b403da68f8610afaf9eefca5/qpdf/qtest/qpdf/V4-aes.pdf",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Apache-2.0",
+    "evidenceUrl": "https://github.com/qpdf/qpdf/blob/007cd91a12f33407b403da68f8610afaf9eefca5/LICENSE.txt",
+    "attribution": "qpdf contributors",
+    "redistribution": "allowed",
+    "spdx": "Apache-2.0"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published document or test file."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 30,
+      "images": 0,
+      "encrypted": "yes (print:yes copy:yes change:yes addNotes:yes algorithm:AES)",
+      "rotation0Pages": 30
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 16474,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 30,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": ["format.pdf", "layout.single-file", "pdf.encrypted"],
+    "selectionReason": "AES 128 bit crypt filters with an empty password.",
+    "priority": "medium"
+  },
+  "notes": []
+}

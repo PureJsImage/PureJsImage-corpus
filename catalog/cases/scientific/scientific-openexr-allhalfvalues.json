@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/openexr/allhalfvalues",
+  "caseRevision": 1,
+  "title": "OpenEXR TestImages/AllHalfValues",
+  "description": "TestImages/AllHalfValues, 256×256, PIZ, scanlineimage, B HALF, G HALF, R HALF.",
+  "domain": "scientific",
+  "format": {
+    "family": "openexr",
+    "extensions": ["exr"],
+    "mediaTypes": ["image/x-exr"],
+    "features": [
+      "axes.xy",
+      "compression.piz",
+      "format.openexr",
+      "image.sample.float",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "allhalfvalues.exr",
+    "requiredPaths": ["allhalfvalues.exr"]
+  },
+  "assets": [
+    {
+      "path": "allhalfvalues.exr",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "openexr-images",
+      "sourcePath": "TestImages/AllHalfValues.exr",
+      "bytes": 70769,
+      "sha256": "eede573a0b59b79f21de15ee9d3b7649d58d8f2a8e7787ea34f192db3b3c84a4",
+      "mediaType": "image/x-exr",
+      "resolvedUrl": "https://raw.githubusercontent.com/AcademySoftwareFoundation/openexr-images/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/TestImages/AllHalfValues.exr"
+    }
+  ],
+  "provenance": {
+    "sourceId": "openexr-images",
+    "originalUrl": "https://github.com/AcademySoftwareFoundation/openexr-images/blob/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/TestImages/AllHalfValues.exr",
+    "resolvedAt": "2026-12-22T23:28:30Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "BSD-3-Clause",
+    "evidenceUrl": "https://github.com/AcademySoftwareFoundation/openexr-images/blob/e38ffb0790f62f05a6f083a6fa4cac150b3b7452/LICENSE",
+    "attribution": "OpenEXR contributors and Industrial Light & Magic",
+    "redistribution": "allowed",
+    "spdx": "BSD-3-Clause"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published OpenEXR demonstration or test image."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify -ping data dimensions, checked against the first OpenEXR header",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 256,
+      "height": 256,
+      "compression": "PIZ",
+      "parts": "scanlineimage",
+      "channels": "B HALF, G HALF, R HALF",
+      "displayWindow": "0, 0, 255, 255",
+      "dataWindow": "0, 0, 255, 255",
+      "pixelAspectRatio": 1.0,
+      "dataWidth": 256,
+      "dataHeight": 256
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 70769,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.piz",
+      "format.openexr",
+      "image.sample.float",
+      "layout.single-file"
+    ],
+    "selectionReason": "Check all half-float bit patterns.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Width and height describe the display window. Channels and data bounds refer to the first part."
+  ]
+}

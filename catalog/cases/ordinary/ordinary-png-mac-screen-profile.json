@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/png/mac-screen-profile",
+  "caseRevision": 1,
+  "title": "PNG with a Mac screen profile",
+  "description": "The published decoded picture of a JPEG XL conformance file. Its cHRM red point has x plus y of 1.00001, a rounding error, and it also has an ICC profile. Other readers accept it.",
+  "domain": "ordinary",
+  "format": {
+    "family": "png",
+    "extensions": ["png"],
+    "mediaTypes": ["image/png"],
+    "features": [
+      "axes.xy",
+      "color.icc",
+      "compression.deflate",
+      "format.png",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture",
+      "purejsimage.reader.png"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "input.png",
+    "requiredPaths": ["input.png"]
+  },
+  "assets": [
+    {
+      "path": "input.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "libjxl-conformance",
+      "sourcePath": "testcases/patches_lossless/ref.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/libjxl/conformance/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/patches_lossless/ref.png",
+      "bytes": 226166,
+      "sha256": "6030401957cb0e74b03d0b3474d4d49ab9a7b8ef306c0009bbccbfb7e965a28b",
+      "mediaType": "image/png"
+    }
+  ],
+  "provenance": {
+    "sourceId": "libjxl-conformance",
+    "originalUrl": "https://github.com/libjxl/conformance/tree/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/patches_lossless",
+    "resolvedAt": "2026-12-22T04:42:39.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC0 1.0 Universal",
+    "spdx": "CC0-1.0",
+    "evidenceUrl": "https://github.com/libjxl/conformance/blob/b1d0f990b03e57bf6d137c365cd5dc8b470b9191/testcases/README.md",
+    "attribution": "The JPEG XL Project Authors, libjxl/conformance",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Ordinary picture, not medical data."]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "64d42855ba78042ad1f2bfabceed012866e7a695791ae0b96df20af657c9648a",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "libpng",
+        "version": "imagecodecs 2026.11.11 with libpng 1.6.59",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "64d42855ba78042ad1f2bfabceed012866e7a695791ae0b96df20af657c9648a",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0 levels."
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 1600,
+      "height": 1096
+    },
+    "resourceLimits": {
+      "timeoutMs": 120000,
+      "maxInputBytes": 226166,
+      "maxDecodedPixels": 100000000,
+      "maxFrames": 1000,
+      "maxHeapMiB": 2048
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "color.icc",
+      "compression.deflate",
+      "format.png",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture",
+      "purejsimage.reader.png"
+    ],
+    "selectionReason": "Check that a color point that is slightly out of range through rounding does not stop the picture from opening.",
+    "priority": "high"
+  },
+  "notes": [
+    "The bytes are also the expected output of ordinary/jxl-conformance/patches-lossless.",
+    "Reference values are in expectations/pictures/ordinary-png-mac-screen-profile.json."
+  ],
+  "relationships": [
+    {
+      "type": "equivalent-encoding",
+      "caseId": "ordinary/jxl-conformance/patches-lossless"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/look-alike/07-b",
+  "caseRevision": 1,
+  "title": "Look-alike pair 07 b",
+  "description": "The Mona Lisa and the workshop copy in the Prado. 1280×1667.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg",
+    "extensions": ["jpg"],
+    "mediaTypes": ["image/jpeg"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike",
+      "oracle.picture"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "07-b.jpg",
+    "requiredPaths": ["07-b.jpg"]
+  },
+  "assets": [
+    {
+      "path": "07-b.jpg",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "wikimedia-commons",
+      "sourcePath": "wikipedia/commons/thumb/9/99/Gioconda_%28copia_del_Museo_del_Prado_restaurada%29.jpg/1280px-Gioconda_%28copia_del_Museo_del_Prado_restaurada%29.jpg",
+      "bytes": 546795,
+      "sha256": "467af59fd2f409e9961761eef04672c706c5542a873c59f0dcbefca4eeded582",
+      "mediaType": "image/jpeg",
+      "resolvedUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Gioconda_%28copia_del_Museo_del_Prado_restaurada%29.jpg/1280px-Gioconda_%28copia_del_Museo_del_Prado_restaurada%29.jpg"
+    }
+  ],
+  "provenance": {
+    "sourceId": "wikimedia-commons",
+    "originalUrl": "https://commons.wikimedia.org/wiki/File:Gioconda_%28copia_del_Museo_del_Prado_restaurada%29.jpg",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Gioconda_%28copia_del_Museo_del_Prado_restaurada%29.jpg",
+    "attribution": "Gioconda (copia del Museo del Prado restaurada)",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Reproduction of a painting. No GPS tags. The metadata names the photographer of the reproduction, as the published file does."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libjpeg-turbo",
+        "operation": "pictures.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 1280,
+      "height": 1667,
+      "mode": "RGB",
+      "progressive": false,
+      "orientation": 1,
+      "pair": "07"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 546795,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.look-alike",
+      "oracle.picture"
+    ],
+    "selectionReason": "Tell this picture from its look-alike. The Mona Lisa and the workshop copy in the Prado.",
+    "priority": "medium",
+    "redundancyGroup": "look-alike-07"
+  },
+  "notes": [
+    "Not the same picture as ordinary/look-alike/07-a. The Mona Lisa and the workshop copy in the Prado.",
+    "The bytes are a 1280 pixel rendition made by Wikimedia. It can be rendered again with other bytes.",
+    "See expectations/pictures for decoded samples and tolerances."
+  ],
+  "relationships": [
+    {
+      "type": "similar-work",
+      "caseId": "ordinary/look-alike/07-a"
+    }
+  ]
+}

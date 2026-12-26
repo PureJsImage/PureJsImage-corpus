@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/arxiv-1907.10121",
+  "caseRevision": 1,
+  "title": "PDF arxiv-1907.10121",
+  "description": "22 pages, 12 image rows. A 22 page paper from pdfTeX with images, soft masks and vector drawings.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": ["format.pdf", "layout.single-file", "pdf.soft-mask"]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "arxiv-1907.10121.pdf",
+    "requiredPaths": ["arxiv-1907.10121.pdf"]
+  },
+  "assets": [
+    {
+      "path": "arxiv-1907.10121.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "arxiv",
+      "sourcePath": "pdf/1907.10121",
+      "bytes": 1365093,
+      "sha256": "920cc79315fd277699ca61ba5f580595c60392a22908c8f06d5962a897550d1a",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://arxiv.org/pdf/1907.10121"
+    }
+  ],
+  "provenance": {
+    "sourceId": "arxiv",
+    "originalUrl": "https://arxiv.org/abs/1907.10121",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://arxiv.org/abs/1907.10121",
+    "attribution": "Pauli Virtanen and coauthors, SciPy 1.0",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published document or test file."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 22,
+      "images": 12,
+      "encrypted": "no",
+      "imageImages": 12,
+      "softMasks": 6,
+      "rotation0Pages": 22,
+      "firstImageWidth": 64,
+      "firstImageHeight": 64,
+      "firstImageColor": "rgb",
+      "firstImageBits": 8,
+      "firstImageEncoding": "image"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 1365093,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 22,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": ["format.pdf", "layout.single-file", "pdf.soft-mask"],
+    "selectionReason": "A 22 page paper from pdfTeX with images, soft masks and vector drawings.",
+    "priority": "medium"
+  },
+  "notes": ["Writer or producer reported by pdfinfo is pdfTeX-1.40.17."]
+}

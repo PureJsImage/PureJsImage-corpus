@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "nuclei-tuning",
+  "title": "Nucleus fields for tuning",
+  "description": "Microscope fields with a label image for each one. The tuning and held-out collections share no field.",
+  "intendedUse": "Choose the parameters of a nucleus counter",
+  "networkPolicy": "required",
+  "maximumVendoredBytes": 1048576,
+  "caseIds": ["scientific/bbbc039/tuning", "scientific/bbbc038/tuning"],
+  "selectors": [],
+  "exclusions": []
+}

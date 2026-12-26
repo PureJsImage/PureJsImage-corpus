@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/usgs-b1",
+  "caseRevision": 1,
+  "title": "USGS B1",
+  "description": "50 pages, 50 jpeg, 25 other images, On hypersthene andesite and on triclinic pyroxene in augitic rocks, 44 streams with invisible text.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": ["compression.jpeg", "format.pdf", "layout.single-file", "pdf.invisible-text"]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "usgs-b1.pdf",
+    "requiredPaths": ["usgs-b1.pdf"]
+  },
+  "assets": [
+    {
+      "path": "usgs-b1.pdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "usgs-publications",
+      "sourcePath": "bul/0001/report.pdf",
+      "bytes": 12264346,
+      "sha256": "fb13f7eac8583693b260f2a19942435801af83237103cbc6d8c0577f45486968",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://pubs.usgs.gov/bul/0001/report.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "usgs-publications",
+    "originalUrl": "https://pubs.usgs.gov/publication/b1",
+    "resolvedAt": "2026-12-22T23:25:50Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "evidenceUrl": "https://pubs.usgs.gov/documentation/faq",
+    "attribution": "Whitman Cross, Samuel Franklin Emmons",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Published technical document or conformance test."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "pdfinfo page rotations and pdfimages -list image rows",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 50,
+      "images": 75,
+      "encrypted": "no",
+      "hiddenTextStreams": 44,
+      "jpegImages": 50,
+      "otherImages": 25,
+      "rotation0Pages": 50,
+      "firstImageWidth": 1633,
+      "firstImageHeight": 2775,
+      "firstImageColor": "rgb",
+      "firstImageBits": 8,
+      "firstImageEncoding": "jpeg"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 12264346,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 75,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": ["compression.jpeg", "format.pdf", "layout.single-file", "pdf.invisible-text"],
+    "selectionReason": "Check 50 pages, 50 jpeg, 25 other images, On hypersthene andesite and on triclinic pyroxene in augitic rocks, 44 streams with invisible text.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is Adobe Acrobat 10.1.9 Paper Capture Plug-in."
+  ]
+}

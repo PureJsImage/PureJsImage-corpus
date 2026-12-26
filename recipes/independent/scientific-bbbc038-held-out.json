@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "generated/scientific-bbbc038-held-out",
+  "kind": "generated",
+  "caseId": "scientific/bbbc038/held-out",
+  "description": "Label images made from the published ground truth. Replay with oracles/nuclei.py check in the pinned Python environment.",
+  "generator": "oracles/nuclei.py:generate",
+  "parameters": {
+    "set": "bbbc038",
+    "split": "held-out",
+    "imagecodecs": "2026.11.11",
+    "numpy": "2.5.5",
+    "scikitImage": "0.26.0",
+    "scipy": "1.18.1"
+  }
+}

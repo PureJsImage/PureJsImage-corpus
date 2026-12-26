@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ultra-hdr-samples",
+  "project": "Ultra HDR Samples",
+  "homepage": "https://github.com/MishaalRahmanGH/Ultra_HDR_Samples",
+  "sourceType": "github-repository",
+  "trackingRef": "main",
+  "pinnedRevision": "de109721ca479b2b0f31cc709e70b614531b413f",
+  "evidence": {
+    "sourceUrls": ["https://github.com/MishaalRahmanGH/Ultra_HDR_Samples"],
+    "licenseUrls": [
+      "https://github.com/MishaalRahmanGH/Ultra_HDR_Samples/blob/de109721ca479b2b0f31cc709e70b614531b413f/LICENSE",
+      "https://github.com/MishaalRahmanGH/Ultra_HDR_Samples/blob/de109721ca479b2b0f31cc709e70b614531b413f/README.md"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "repository",
+  "updatePolicy": "Resolve explicitly, review license evidence, and accept changed bytes only by command.",
+  "notes": ["The repository license and README both put the photos under CC BY 4.0."]
+}

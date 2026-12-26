@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "wikimedia-commons",
+  "project": "Wikimedia Commons",
+  "homepage": "https://commons.wikimedia.org/",
+  "sourceType": "http-file",
+  "trackingRef": "https://commons.wikimedia.org/",
+  "pinnedRevision": "File revision identified by its SHA-1 on the file page",
+  "evidence": {
+    "sourceUrls": ["https://commons.wikimedia.org/"],
+    "licenseUrls": ["https://commons.wikimedia.org/wiki/Commons:Licensing"]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "unstable",
+  "updatePolicy": "Resolve explicitly, review license evidence, and accept changed bytes only by command.",
+  "notes": [
+    "Each case records the license of its own file page. Another upload can replace a file at the same address."
+  ]
+}

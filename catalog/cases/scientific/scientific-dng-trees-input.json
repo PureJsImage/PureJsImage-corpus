@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/dng/trees-input",
+  "caseRevision": 1,
+  "title": "DNG trees input",
+  "description": "trees input, Pixel XL, 4048×3036, 16 bits, white 1023.",
+  "domain": "scientific",
+  "format": {
+    "family": "dng",
+    "extensions": ["dng"],
+    "mediaTypes": ["image/x-adobe-dng"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "trees-input.dng",
+    "requiredPaths": ["trees-input.dng"]
+  },
+  "assets": [
+    {
+      "path": "trees-input.dng",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "hdrplusdata",
+      "sourcePath": "hdrplusdata/20171106/bursts/0043_20160825_193900_964/payload_N000.dng",
+      "bytes": 7470224,
+      "sha256": "745b35922be268e134560e3f9d68d3b364810247178080312409fa57e2d72982",
+      "mediaType": "image/x-adobe-dng",
+      "resolvedUrl": "https://storage.googleapis.com/hdrplusdata/20171106/bursts/0043_20160825_193900_964/payload_N000.dng"
+    }
+  ],
+  "provenance": {
+    "sourceId": "hdrplusdata",
+    "originalUrl": "https://hdrplusdata.org/dataset.html",
+    "resolvedAt": "2026-12-22T23:40:12Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "evidenceUrl": "https://hdrplusdata.org/dataset.html",
+    "attribution": "Samuel W. Hasinoff, Dillon Sharlet, Ryan Geiss, Andrew Adams, Jonathan T. Barron, Florian Kainz, Jiawen Chen and Marc Levoy, HDR+ Burst Photography Dataset",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-SA-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Reviewed the published result of the burst and excluded GPS tags."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12 with imagecodecs 2026.11.11",
+        "operation": "asarray on the CFA plane, unsigned little-endian 16-bit samples in row order",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 4048,
+      "height": 3036,
+      "bits": 16,
+      "compression": "JPEG",
+      "cfa": "02010100",
+      "whiteLevel": 1023,
+      "blackLevel": "(16320, 256, 16256, 256, 16256, 256, 16320, 256)",
+      "model": "Pixel XL",
+      "orientation": 1,
+      "rawSha256": "9ec6697371d30e93acafb60e6109fa799588164ab81c0ec638d0420c82decc2e",
+      "rawMin": 63,
+      "rawMax": 519,
+      "preview": false,
+      "activeArea": "default",
+      "rawIFD": "IFD 0"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 7470224,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ],
+    "selectionReason": "Read the trees burst before merging, with a per-site black level.",
+    "priority": "medium",
+    "redundancyGroup": "hdrplus-trees"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is HDR+ 1.0.131080502n.",
+    "Black levels are numerator and denominator pairs. The raw hash precedes black subtraction and demosaicing."
+  ],
+  "relationships": [
+    {
+      "type": "same-burst",
+      "caseId": "scientific/dng/trees-merged"
+    }
+  ]
+}

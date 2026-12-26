@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "document/psd/4x4-8bit-index-color",
+  "caseRevision": 1,
+  "title": "PSD 4x4 8bit index color",
+  "description": "4×4 8-bit indexed, 1 channel, raw image data, 0 layer records.",
+  "domain": "document",
+  "format": {
+    "family": "psd",
+    "extensions": ["psd"],
+    "mediaTypes": ["image/vnd.adobe.photoshop"],
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.indexed",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "4x4-8bit-index-color.psd",
+    "requiredPaths": ["4x4-8bit-index-color.psd"]
+  },
+  "assets": [
+    {
+      "path": "4x4-8bit-index-color.psd",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "psd-tools",
+      "sourcePath": "tests/psd_files/colormodes/4x4_8bit_index_color.psd",
+      "bytes": 22084,
+      "sha256": "1da88234b4c1d33ef2fed6a3a496f68e3c28c0bce420400917736e9b72f194cc",
+      "mediaType": "image/vnd.adobe.photoshop",
+      "resolvedUrl": "https://raw.githubusercontent.com/psd-tools/psd-tools/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/colormodes/4x4_8bit_index_color.psd"
+    }
+  ],
+  "provenance": {
+    "sourceId": "psd-tools",
+    "originalUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/colormodes/4x4_8bit_index_color.psd",
+    "resolvedAt": "2026-12-22T23:24:44Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "MIT",
+    "evidenceUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/docs/contributing.rst",
+    "attribution": "psd-tools contributors, © 2019 Kota Yamaguchi",
+    "redistribution": "allowed",
+    "spdx": "MIT"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Small test document for an editor feature."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify image count and composite size",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 4,
+      "height": 4,
+      "depth": 8,
+      "channels": 1,
+      "mode": "indexed",
+      "compression": "raw",
+      "hasRealMergedData": true,
+      "layerRecords": 0,
+      "version": 1,
+      "identifyImages": 1
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 22084,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.indexed",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ],
+    "selectionReason": "Check the PSD header and layer count for 4×4 8-bit indexed, 1 channel, raw image data, 0 layer records.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is Adobe Photoshop CC 2018 (Macintosh)."
+  ]
+}

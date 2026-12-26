@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/van-gogh/g186-00",
+  "caseRevision": 1,
+  "title": "Grass and Butterflies (F460) (g186-00)",
+  "description": "Grass and Butterflies (F460), 1500×1224, progressive.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg",
+    "extensions": ["jpg"],
+    "mediaTypes": ["image/jpeg"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "jpeg.progressive",
+      "layout.single-file",
+      "motif.reproduction",
+      "oracle.picture"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "g186-00.jpg",
+    "requiredPaths": ["g186-00.jpg"]
+  },
+  "assets": [
+    {
+      "path": "g186-00.jpg",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "wikimedia-commons",
+      "sourcePath": "wikipedia/commons/9/96/Coin_de_jardin_avec_papillons_%28Garden_Corner_with_Butterflies%29_by_Vincent_Van_Goghs.jpg",
+      "bytes": 2701119,
+      "sha256": "aa4d0bdc5c7a700dbeb8e60414c415cc148454b627bd9f41cadbd382ba065fa1",
+      "mediaType": "image/jpeg",
+      "resolvedUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Coin_de_jardin_avec_papillons_%28Garden_Corner_with_Butterflies%29_by_Vincent_Van_Goghs.jpg"
+    }
+  ],
+  "provenance": {
+    "sourceId": "wikimedia-commons",
+    "originalUrl": "https://commons.wikimedia.org/wiki/File:Coin_de_jardin_avec_papillons_(Garden_Corner_with_Butterflies)_by_Vincent_Van_Goghs.jpg",
+    "resolvedAt": "2026-12-22T23:30:39Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Coin_de_jardin_avec_papillons_(Garden_Corner_with_Butterflies)_by_Vincent_Van_Goghs.jpg",
+    "attribution": "Vincent van Gogh",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Public-domain painting. Checked the reproduction and excluded GPS tags."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libjpeg-turbo 3.2.0",
+        "operation": "pictures.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 1500,
+      "height": 1224,
+      "mode": "RGB",
+      "progressive": true,
+      "orientation": 1,
+      "group": "Grass and Butterflies (F460)"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 2701119,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "jpeg.progressive",
+      "layout.single-file",
+      "motif.reproduction",
+      "oracle.picture"
+    ],
+    "selectionReason": "Match this 1500 by 1224 reproduction of Grass and Butterflies (F460) across changes in color or framing.",
+    "priority": "medium",
+    "redundancyGroup": "van-gogh-g186"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is Adobe Photoshop CC 2018 (Macintosh).",
+    "See expectations/pictures for decoded samples and tolerances."
+  ],
+  "relationships": [
+    {
+      "type": "same-work",
+      "caseId": "ordinary/van-gogh/g186-01"
+    }
+  ]
+}

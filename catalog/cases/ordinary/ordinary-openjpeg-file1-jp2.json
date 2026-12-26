@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/openjpeg/file1-jp2",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "OpenJPEG conformance file1 JP2",
   "description": "OpenJPEG conformance file1 JP2, pinned by SHA-256 and exact upstream revision where available.",
   "domain": "ordinary",
@@ -14,10 +14,11 @@
       "compression.unknown",
       "format.jp2",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.jp2"
     ]
   },
@@ -62,8 +63,25 @@
     "notes": ["No human-derived medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with OpenJPEG 2.5.4",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "f90464835529bf0839fac1345542468f2db0ff568423a90ddb3369c4e64fff4f",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "FFmpeg",
+        "version": "8.0.1-3ubuntu2",
+        "operation": "pictures.py",
+        "result": "success",
+        "canonicalOutputSha256": "f90464835529bf0839fac1345542468f2db0ff568423a90ddb3369c4e64fff4f",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -72,7 +90,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 768,
+      "height": 512
+    },
     "resourceLimits": {
       "timeoutMs": 5000,
       "maxInputBytes": 650678,
@@ -87,14 +108,18 @@
       "compression.unknown",
       "format.jp2",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.jp2"
     ],
     "selectionReason": "Exercises the real jp2 reader with independently hashed upstream bytes.",
     "priority": "high"
   },
-  "notes": ["External because asset-level redistribution rights are not established."]
+  "notes": [
+    "External because asset-level redistribution rights are not established.",
+    "Reference values are in expectations/pictures/ordinary-openjpeg-file1-jp2.json."
+  ]
 }

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/htj2k/gray-u2",
+  "caseRevision": 1,
+  "title": "HTJ2K gray_u2.jph",
+  "description": "Synthetic test, .jph extension on a raw stream, 31×32, 1 component at 12 bits, raw.",
+  "domain": "ordinary",
+  "format": {
+    "family": "htj2k",
+    "extensions": ["jph"],
+    "mediaTypes": ["image/jphc"],
+    "features": [
+      "axes.xy",
+      "compression.htj2k",
+      "format.htj2k",
+      "frames.single",
+      "image.bit-depth.12",
+      "image.color.gray",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "gray_u2.jph",
+    "requiredPaths": ["gray_u2.jph"]
+  },
+  "assets": [
+    {
+      "path": "gray_u2.jph",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "imagecodecs-samples",
+      "sourcePath": "images/htj2k/gray_u2.jph",
+      "bytes": 1159,
+      "sha256": "b8de2ce8af387a5df06fa886171060833a56487b127c667d428d5cf546230e66",
+      "mediaType": "image/jphc",
+      "resolvedUrl": "https://raw.githubusercontent.com/cgohlke/imagecodecs-samples/364ac00fd6bb74eae8bfea13f8918c47cf3fa19a/images/htj2k/gray_u2.jph"
+    }
+  ],
+  "provenance": {
+    "sourceId": "imagecodecs-samples",
+    "originalUrl": "https://github.com/cgohlke/imagecodecs-samples/blob/364ac00fd6bb74eae8bfea13f8918c47cf3fa19a/images/htj2k/gray_u2.jph",
+    "resolvedAt": "2026-12-22T23:37:27Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://github.com/cgohlke/imagecodecs-samples/blob/364ac00fd6bb74eae8bfea13f8918c47cf3fa19a/LICENSE",
+    "attribution": "Christoph Gohlke, imagecodecs samples",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Synthetic test image."]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "imagecodecs",
+        "version": "2026.11.11 with openjpeg 2.5.4",
+        "operation": "jpeg2k_decode",
+        "result": "success"
+      },
+      {
+        "implementation": "OpenJPH",
+        "version": "0.33.0",
+        "operation": "imagecodecs.htj2k_decode",
+        "result": "success",
+        "notes": "See expectations/pictures for the difference from OpenJPEG."
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 31,
+      "height": 32,
+      "components": 1,
+      "depth": 12,
+      "transform": "rev53",
+      "container": "raw",
+      "codestreamOffset": 0
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 1159,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.htj2k",
+      "format.htj2k",
+      "frames.single",
+      "image.bit-depth.12",
+      "image.color.gray",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture"
+    ],
+    "selectionReason": "Read a bare 12-bit stream despite its .jph extension. It has 1 component.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is imagecodecs with OpenJPH 0.33.0."
+  ]
+}

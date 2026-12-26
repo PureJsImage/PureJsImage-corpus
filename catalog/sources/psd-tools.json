@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "psd-tools",
+  "project": "psd-tools test documents",
+  "homepage": "https://github.com/psd-tools/psd-tools",
+  "sourceType": "github-repository",
+  "trackingRef": "main",
+  "pinnedRevision": "9ca55aa09f35504ff93eed0057ae882accedd8bb",
+  "evidence": {
+    "sourceUrls": ["https://github.com/psd-tools/psd-tools"],
+    "licenseUrls": [
+      "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/docs/contributing.rst",
+      "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/LICENSE"
+    ]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "repository",
+  "updatePolicy": "Check each original, review rights and pin a new revision before changing bytes.",
+  "notes": [
+    "The fixture policy names tests/psd_files and the MIT license. These are isolated feature tests. Exclude user documents and issue attachments."
+  ]
+}

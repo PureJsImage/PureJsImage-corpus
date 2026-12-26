@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "document/psd/clipping-mask",
+  "caseRevision": 1,
+  "title": "PSB clipping mask",
+  "description": "360×200 8-bit RGB, 3 channels, RLE image data, clipping mask, 9 layer records.",
+  "domain": "document",
+  "format": {
+    "family": "psd",
+    "extensions": ["psb"],
+    "mediaTypes": ["image/vnd.adobe.photoshop"],
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.mask",
+      "photoshop.psb"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "clipping-mask.psb",
+    "requiredPaths": ["clipping-mask.psb"]
+  },
+  "assets": [
+    {
+      "path": "clipping-mask.psb",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "psd-tools",
+      "sourcePath": "tests/psd_files/clipping-mask.psb",
+      "bytes": 107613,
+      "sha256": "92b54b07d584d65924cb2944bc44b0dac7ede671c3e667202fcf6d067837eccb",
+      "mediaType": "image/vnd.adobe.photoshop",
+      "resolvedUrl": "https://raw.githubusercontent.com/psd-tools/psd-tools/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/clipping-mask.psb"
+    }
+  ],
+  "provenance": {
+    "sourceId": "psd-tools",
+    "originalUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/clipping-mask.psb",
+    "resolvedAt": "2026-12-22T23:26:49Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "MIT",
+    "evidenceUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/docs/contributing.rst",
+    "attribution": "psd-tools contributors, © 2019 Kota Yamaguchi",
+    "redistribution": "allowed",
+    "spdx": "MIT"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Small test document for an editor feature."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify image count and composite size",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 360,
+      "height": 200,
+      "depth": 8,
+      "channels": 3,
+      "mode": "RGB",
+      "compression": "RLE",
+      "hasRealMergedData": true,
+      "layerRecords": 9,
+      "version": 2,
+      "identifyImages": 6
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 107613,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 10,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.mask",
+      "photoshop.psb"
+    ],
+    "selectionReason": "Check the PSB header and layer count for 360×200 8-bit RGB, 3 channels, RLE image data, clipping mask, 9 layer records.",
+    "priority": "medium"
+  },
+  "notes": ["Writer or producer reported by the source or metadata is Adobe Photoshop CS3 Windows."]
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "document/psd/zenodo-raposas-illustration",
+  "caseRevision": 1,
+  "title": "PSD zenodo-raposas-illustration",
+  "description": "1920×1080 8-bit RGB, 105 layer records. A painting with many layers, groups, masks, clipping and blend modes.",
+  "domain": "document",
+  "format": {
+    "family": "psd",
+    "extensions": ["psd"],
+    "mediaTypes": ["image/vnd.adobe.photoshop"],
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.group",
+      "photoshop.mask"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "zenodo-raposas-illustration.psd",
+    "requiredPaths": ["zenodo-raposas-illustration.psd"]
+  },
+  "assets": [
+    {
+      "path": "zenodo-raposas-illustration.psd",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "zenodo",
+      "sourcePath": "24222513/Casamentoderaposas_2024_projeto.psd",
+      "bytes": 45667765,
+      "sha256": "9ecdb9d0562673d08e9fc61ea4706fe8585e84a9277f3b826aa85982ac7d3b77",
+      "mediaType": "image/vnd.adobe.photoshop",
+      "resolvedUrl": "https://zenodo.org/api/records/24222513/files/Casamentoderaposas_2024_projeto.psd/content"
+    }
+  ],
+  "provenance": {
+    "sourceId": "zenodo",
+    "originalUrl": "https://zenodo.org/records/24222513",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://zenodo.org/records/24222513",
+    "attribution": "Higor Antonio da Cunha, Casamento de Raposas",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Looked at the merged picture. No personal data found."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify image count and composite size",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 1920,
+      "height": 1080,
+      "depth": 8,
+      "channels": 3,
+      "mode": "RGB",
+      "compression": "RLE",
+      "hasRealMergedData": true,
+      "layerRecords": 105,
+      "version": 1,
+      "identifyImages": 58
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 45667765,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 58,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.group",
+      "photoshop.mask"
+    ],
+    "selectionReason": "A painting with many layers, groups, masks, clipping and blend modes.",
+    "priority": "medium"
+  },
+  "notes": ["Writer reported by the source is Adobe Photoshop 25.3 (Windows)."]
+}

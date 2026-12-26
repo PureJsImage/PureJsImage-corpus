@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "caseId": "scientific/fits/hubble-m16-f657n",
+  "reader": {
+    "name": "astropy",
+    "version": "8.0.3",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "rules": [
+    "Rows are in stored order. The first stored row is y = 0.",
+    "Border means zeros that touch the image edge through left, right, up or down neighbors.",
+    "Measured means every pixel outside the border.",
+    "Percentiles use linear interpolation between sorted values. Sums are exact and rounded once.",
+    "The SHA-256 covers all samples in stored order as big-endian float32."
+  ],
+  "statistics": {
+    "width": 8000,
+    "height": 8400,
+    "sampleType": "float32",
+    "byteOrder": "big",
+    "dataOffset": 115200,
+    "sha256": "d6df2f9e661b8169f3ca254c214a424c1a7dd61e89ae02aab898f66ecd47ae2b",
+    "notFinite": 0,
+    "border": {
+      "value": 0,
+      "pixels": 6888255,
+      "zerosInside": 0,
+      "firstColumn": 237,
+      "lastColumn": 7842,
+      "firstRow": 141,
+      "lastRow": 8399
+    },
+    "measured": {
+      "pixels": 60311745,
+      "negative": 993,
+      "sum": 9424649.068993537,
+      "mean": 0.15626556766005587,
+      "percentiles": {
+        "0.1": 0.08281641453504562,
+        "1": 0.09815946459770203,
+        "5": 0.12178112715482711,
+        "25": 0.1854272037744522,
+        "50": 0.2315373718738556,
+        "75": 0.2733321785926819,
+        "95": 0.3532601594924927,
+        "99": 0.5280378794670106,
+        "99.9": 1.485953614234936
+      }
+    },
+    "allPixels": {
+      "sum": 9424649.068993537,
+      "percentiles": {
+        "0.1": 0.0,
+        "1": 0.0,
+        "5": 0.0,
+        "25": 0.1638506054878235,
+        "50": 0.22288471460342407,
+        "75": 0.268583744764328,
+        "95": 0.34159216433763495,
+        "99": 0.5111727726459501,
+        "99.9": 1.3603266550302653
+      }
+    },
+    "lowest": {
+      "x": 1071,
+      "y": 2828,
+      "value": -444234.5625
+    },
+    "highest": {
+      "x": 941,
+      "y": 2556,
+      "value": 25237.349609375
+    },
+    "points": [
+      {
+        "x": 0,
+        "y": 0,
+        "value": 0.0
+      },
+      {
+        "x": 5200,
+        "y": 3100,
+        "value": 0.2855605483055115
+      },
+      {
+        "x": 3100,
+        "y": 5200,
+        "value": 0.5102289319038391
+      },
+      {
+        "x": 4000,
+        "y": 4200,
+        "value": 0.4374467134475708
+      },
+      {
+        "x": 7999,
+        "y": 8399,
+        "value": 0.0
+      }
+    ]
+  }
+}

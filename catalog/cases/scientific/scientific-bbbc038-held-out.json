@@ -1,0 +1,710 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/bbbc038/held-out",
+  "caseRevision": 1,
+  "title": "BBBC038 nuclei, held-out set",
+  "description": "20 microscope images of nuclei of ten kinds with 894 outlined nuclei.",
+  "domain": "scientific",
+  "format": {
+    "family": "png",
+    "extensions": ["png"],
+    "mediaTypes": ["image/png"],
+    "features": [
+      "axes.xy",
+      "compression.deflate",
+      "discipline.microscopy",
+      "format.png",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgba",
+      "image.sample.unsigned",
+      "labels.instances",
+      "layout.directory-tree",
+      "oracle.replay",
+      "purejsimage.reader.png"
+    ]
+  },
+  "layout": {
+    "kind": "directory-tree",
+    "entrypoint": "images/fdda64c47361b0d1a146e5b7b48dc6b7de615ea80b31f01227a3b16469589528.png",
+    "requiredPaths": [
+      "images/fdda64c47361b0d1a146e5b7b48dc6b7de615ea80b31f01227a3b16469589528.png",
+      "images/fec226e45f49ab81ab71e0eaa1248ba09b56a328338dce93a43f4044eababed5.png",
+      "images/feffce59a1a3eb0a6a05992bb7423c39c7d52865846da36d89e2a72c379e5398.png",
+      "images/ff3e512b5fb860e5855d0c05b6cf5a6bcc7792e4be1f0bdab5a00af0e18435c0.png",
+      "images/ef3ef194e5657fda708ecbd3eb6530286ed2ba23c88efb9f1715298975c73548.png",
+      "images/f4b7c24baf69b8752c49d0eb5db4b7b5e1524945d48e54925bff401d5658045d.png",
+      "images/f7e5dcfc9c93183c668c5a4ab028d5faad54fb54298711f2caae0508aa978300.png",
+      "images/f952cc65376009cfad8249e53b9b2c0daaa3553e897096337d143c625c2df886.png",
+      "images/f9ea1a1159c33f39bbe5f18bb278d961188b40508277eab7c0b4b91219b37b5d.png",
+      "images/ff599c7301daa1f783924ac8cbe3ce7b42878f15a39c2d19659189951f540f48.png",
+      "images/df53d0b6c2c4e45d759b2c474011e2b2b32552cd100ca4b22388ab9ca1750ee2.png",
+      "images/fe80a2cf3c93dafad8c364fdd1646b0ba4db056cdb7bdb81474f957064812bba.png",
+      "images/ff3407842ada5bc18be79ae453e5bdaa1b68afc842fc22fa618ac6e6599d0bb3.png",
+      "images/8f94a80b95a881d0efdec36affc915dca9609f4cba8134c4a91b219d418778aa.png",
+      "images/c395870ad9f5a3ae651b50efab9b20c3e6b9aea15d4c731eb34c0cf9e3800a72.png",
+      "images/df5cdd0ebe1bdf8dc870bc294b8f08961e083bc7f9be69e268454aa9091808b9.png",
+      "images/f728de04267283f0b4daab9a840e7433b2c6034baf195fd526850439c9297687.png",
+      "images/f4c4db3df4ff0de90f44b027fc2e28c16bf7e5c75ea75b0a9762bbb7ac86e7a3.png",
+      "images/d256b32adda37f2301c9e46f34b7f9a36cce273256369ceb5dc2c73c3007e3c4.png",
+      "images/c901794d1a421d52e5734500c0a2a8ca84651fb93b19cec2f411855e70cae339.png",
+      "labels/fdda64c47361b0d1a146e5b7b48dc6b7de615ea80b31f01227a3b16469589528.png",
+      "labels/fec226e45f49ab81ab71e0eaa1248ba09b56a328338dce93a43f4044eababed5.png",
+      "labels/feffce59a1a3eb0a6a05992bb7423c39c7d52865846da36d89e2a72c379e5398.png",
+      "labels/ff3e512b5fb860e5855d0c05b6cf5a6bcc7792e4be1f0bdab5a00af0e18435c0.png",
+      "labels/ef3ef194e5657fda708ecbd3eb6530286ed2ba23c88efb9f1715298975c73548.png",
+      "labels/f4b7c24baf69b8752c49d0eb5db4b7b5e1524945d48e54925bff401d5658045d.png",
+      "labels/f7e5dcfc9c93183c668c5a4ab028d5faad54fb54298711f2caae0508aa978300.png",
+      "labels/f952cc65376009cfad8249e53b9b2c0daaa3553e897096337d143c625c2df886.png",
+      "labels/f9ea1a1159c33f39bbe5f18bb278d961188b40508277eab7c0b4b91219b37b5d.png",
+      "labels/ff599c7301daa1f783924ac8cbe3ce7b42878f15a39c2d19659189951f540f48.png",
+      "labels/df53d0b6c2c4e45d759b2c474011e2b2b32552cd100ca4b22388ab9ca1750ee2.png",
+      "labels/fe80a2cf3c93dafad8c364fdd1646b0ba4db056cdb7bdb81474f957064812bba.png",
+      "labels/ff3407842ada5bc18be79ae453e5bdaa1b68afc842fc22fa618ac6e6599d0bb3.png",
+      "labels/8f94a80b95a881d0efdec36affc915dca9609f4cba8134c4a91b219d418778aa.png",
+      "labels/c395870ad9f5a3ae651b50efab9b20c3e6b9aea15d4c731eb34c0cf9e3800a72.png",
+      "labels/df5cdd0ebe1bdf8dc870bc294b8f08961e083bc7f9be69e268454aa9091808b9.png",
+      "labels/f728de04267283f0b4daab9a840e7433b2c6034baf195fd526850439c9297687.png",
+      "labels/f4c4db3df4ff0de90f44b027fc2e28c16bf7e5c75ea75b0a9762bbb7ac86e7a3.png",
+      "labels/d256b32adda37f2301c9e46f34b7f9a36cce273256369ceb5dc2c73c3007e3c4.png",
+      "labels/c901794d1a421d52e5734500c0a2a8ca84651fb93b19cec2f411855e70cae339.png"
+    ]
+  },
+  "assets": [
+    {
+      "path": "images/fdda64c47361b0d1a146e5b7b48dc6b7de615ea80b31f01227a3b16469589528.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 29855,
+      "sha256": "0919d99b033c5a0b6fb10f0432b2cf78db39b5938dd6f58dbf6d822c92a734ca",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "fdda64c47361b0d1a146e5b7b48dc6b7de615ea80b31f01227a3b16469589528/images/fdda64c47361b0d1a146e5b7b48dc6b7de615ea80b31f01227a3b16469589528.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "images/fec226e45f49ab81ab71e0eaa1248ba09b56a328338dce93a43f4044eababed5.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 39079,
+      "sha256": "2b1cb69f07643d23fa1c9b6efafc643cd217e4d12aa9b437cc5367d001371fc4",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "fec226e45f49ab81ab71e0eaa1248ba09b56a328338dce93a43f4044eababed5/images/fec226e45f49ab81ab71e0eaa1248ba09b56a328338dce93a43f4044eababed5.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "images/feffce59a1a3eb0a6a05992bb7423c39c7d52865846da36d89e2a72c379e5398.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 45788,
+      "sha256": "fe36f034207b8cecf002bfd4abd3a731b79716a80b3bb752eedb38e55482ecd7",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "feffce59a1a3eb0a6a05992bb7423c39c7d52865846da36d89e2a72c379e5398/images/feffce59a1a3eb0a6a05992bb7423c39c7d52865846da36d89e2a72c379e5398.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "images/ff3e512b5fb860e5855d0c05b6cf5a6bcc7792e4be1f0bdab5a00af0e18435c0.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 30291,
+      "sha256": "6bb61d363729d2860ae1ffa7f14a601f7a09892f144eb85fc7f556b02fc1f92c",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "ff3e512b5fb860e5855d0c05b6cf5a6bcc7792e4be1f0bdab5a00af0e18435c0/images/ff3e512b5fb860e5855d0c05b6cf5a6bcc7792e4be1f0bdab5a00af0e18435c0.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "images/ef3ef194e5657fda708ecbd3eb6530286ed2ba23c88efb9f1715298975c73548.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 146735,
+      "sha256": "eddbb86065c4a0e59ca6488ee74b116e736976c9f75830e59cf6b502afee51d8",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "ef3ef194e5657fda708ecbd3eb6530286ed2ba23c88efb9f1715298975c73548/images/ef3ef194e5657fda708ecbd3eb6530286ed2ba23c88efb9f1715298975c73548.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "images/f4b7c24baf69b8752c49d0eb5db4b7b5e1524945d48e54925bff401d5658045d.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 131374,
+      "sha256": "822bc66390df3e68e52089cd8afcc0abe1fc2a843e7f241a70b11dd0d2036499",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "f4b7c24baf69b8752c49d0eb5db4b7b5e1524945d48e54925bff401d5658045d/images/f4b7c24baf69b8752c49d0eb5db4b7b5e1524945d48e54925bff401d5658045d.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "images/f7e5dcfc9c93183c668c5a4ab028d5faad54fb54298711f2caae0508aa978300.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 117975,
+      "sha256": "8e7ebaadbaa1c6919dd2575b3e662c4e382af63e69d8eb15fa11753f76f46d0d",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "f7e5dcfc9c93183c668c5a4ab028d5faad54fb54298711f2caae0508aa978300/images/f7e5dcfc9c93183c668c5a4ab028d5faad54fb54298711f2caae0508aa978300.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "images/f952cc65376009cfad8249e53b9b2c0daaa3553e897096337d143c625c2df886.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 134849,
+      "sha256": "13c45397fd063d3f828e6700ed0d295661296a769369526fb2d7dc3e4d3405be",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "f952cc65376009cfad8249e53b9b2c0daaa3553e897096337d143c625c2df886/images/f952cc65376009cfad8249e53b9b2c0daaa3553e897096337d143c625c2df886.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "images/f9ea1a1159c33f39bbe5f18bb278d961188b40508277eab7c0b4b91219b37b5d.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 57486,
+      "sha256": "a528bdee82bf865ac512e646a58c64be7761bed2ea9fcea32e336b92b9e37923",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "f9ea1a1159c33f39bbe5f18bb278d961188b40508277eab7c0b4b91219b37b5d/images/f9ea1a1159c33f39bbe5f18bb278d961188b40508277eab7c0b4b91219b37b5d.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "images/ff599c7301daa1f783924ac8cbe3ce7b42878f15a39c2d19659189951f540f48.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 59773,
+      "sha256": "0b17449f1f5abf730bd5ef0b898a69e96f43eca76f996f1003c302e7b94c0dbe",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "ff599c7301daa1f783924ac8cbe3ce7b42878f15a39c2d19659189951f540f48/images/ff599c7301daa1f783924ac8cbe3ce7b42878f15a39c2d19659189951f540f48.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "images/df53d0b6c2c4e45d759b2c474011e2b2b32552cd100ca4b22388ab9ca1750ee2.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 77564,
+      "sha256": "7bad71e2166a870b8228280a40eb5d6e1f2e7d85c35d6e2652ad3233a88c9778",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "df53d0b6c2c4e45d759b2c474011e2b2b32552cd100ca4b22388ab9ca1750ee2/images/df53d0b6c2c4e45d759b2c474011e2b2b32552cd100ca4b22388ab9ca1750ee2.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "images/fe80a2cf3c93dafad8c364fdd1646b0ba4db056cdb7bdb81474f957064812bba.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 162824,
+      "sha256": "afa8bae9cd6e4c9d3e7d75bd107a09ab0a01b1a2207a40bf38feb28e7afeb119",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "fe80a2cf3c93dafad8c364fdd1646b0ba4db056cdb7bdb81474f957064812bba/images/fe80a2cf3c93dafad8c364fdd1646b0ba4db056cdb7bdb81474f957064812bba.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "images/ff3407842ada5bc18be79ae453e5bdaa1b68afc842fc22fa618ac6e6599d0bb3.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 168251,
+      "sha256": "524ac476431a1d55578f44973f01eaa354ae9ef576fd1566475040def4c4d761",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "ff3407842ada5bc18be79ae453e5bdaa1b68afc842fc22fa618ac6e6599d0bb3/images/ff3407842ada5bc18be79ae453e5bdaa1b68afc842fc22fa618ac6e6599d0bb3.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "images/8f94a80b95a881d0efdec36affc915dca9609f4cba8134c4a91b219d418778aa.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 827382,
+      "sha256": "a2efb619957b595a0f7bf4100437cc86c5aebc386b5ef1defb72f4cb4858b978",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "8f94a80b95a881d0efdec36affc915dca9609f4cba8134c4a91b219d418778aa/images/8f94a80b95a881d0efdec36affc915dca9609f4cba8134c4a91b219d418778aa.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "images/c395870ad9f5a3ae651b50efab9b20c3e6b9aea15d4c731eb34c0cf9e3800a72.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 842414,
+      "sha256": "c447f293322ccf1ea740cae887b32ab2a5104a2ebc1109cc4fce12658179c37d",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "c395870ad9f5a3ae651b50efab9b20c3e6b9aea15d4c731eb34c0cf9e3800a72/images/c395870ad9f5a3ae651b50efab9b20c3e6b9aea15d4c731eb34c0cf9e3800a72.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "images/df5cdd0ebe1bdf8dc870bc294b8f08961e083bc7f9be69e268454aa9091808b9.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 174792,
+      "sha256": "8a454fbf103d1bcba4b55b5402db735b019d0493b95d6d31a4a8439c47a6e110",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "df5cdd0ebe1bdf8dc870bc294b8f08961e083bc7f9be69e268454aa9091808b9/images/df5cdd0ebe1bdf8dc870bc294b8f08961e083bc7f9be69e268454aa9091808b9.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "images/f728de04267283f0b4daab9a840e7433b2c6034baf195fd526850439c9297687.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 178041,
+      "sha256": "5e739afddc7e90eab270bbeb0e97d70dc45d2d846b02e12e6c7f78be4f01246f",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "f728de04267283f0b4daab9a840e7433b2c6034baf195fd526850439c9297687/images/f728de04267283f0b4daab9a840e7433b2c6034baf195fd526850439c9297687.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "images/f4c4db3df4ff0de90f44b027fc2e28c16bf7e5c75ea75b0a9762bbb7ac86e7a3.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 85128,
+      "sha256": "e789622b9f4dda65fd7fe44ad0056e2131a45c3fb14f21f5ca37deb6987b3dfc",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "f4c4db3df4ff0de90f44b027fc2e28c16bf7e5c75ea75b0a9762bbb7ac86e7a3/images/f4c4db3df4ff0de90f44b027fc2e28c16bf7e5c75ea75b0a9762bbb7ac86e7a3.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "images/d256b32adda37f2301c9e46f34b7f9a36cce273256369ceb5dc2c73c3007e3c4.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 46211,
+      "sha256": "eed7fbfd70f181901c316fad12ac31a7c884904797590d96b37d2b0c97850c77",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "d256b32adda37f2301c9e46f34b7f9a36cce273256369ceb5dc2c73c3007e3c4/images/d256b32adda37f2301c9e46f34b7f9a36cce273256369ceb5dc2c73c3007e3c4.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "images/c901794d1a421d52e5734500c0a2a8ca84651fb93b19cec2f411855e70cae339.png",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "bbbc038",
+      "sourcePath": "stage1_train.zip",
+      "resolvedUrl": "https://data.broadinstitute.org/bbbc/BBBC038/stage1_train.zip",
+      "bytes": 725353,
+      "sha256": "4098ce0e8b2f84f62165f1db22083991e881ed42f66e45de50058e38903f5c05",
+      "mediaType": "image/png",
+      "archive": {
+        "kind": "zip",
+        "member": "c901794d1a421d52e5734500c0a2a8ca84651fb93b19cec2f411855e70cae339/images/c901794d1a421d52e5734500c0a2a8ca84651fb93b19cec2f411855e70cae339.png",
+        "bytes": 82923446,
+        "sha256": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+      }
+    },
+    {
+      "path": "labels/fdda64c47361b0d1a146e5b7b48dc6b7de615ea80b31f01227a3b16469589528.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 2229,
+      "sha256": "22fa508430469bcacc1ec08c040e4458fdd45d3281764142ebb3eb6762fafed9",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    },
+    {
+      "path": "labels/fec226e45f49ab81ab71e0eaa1248ba09b56a328338dce93a43f4044eababed5.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 893,
+      "sha256": "ca790c725c733601e2dc42522d89c9a32ea6bbc791e276be0648e82fc897f44d",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    },
+    {
+      "path": "labels/feffce59a1a3eb0a6a05992bb7423c39c7d52865846da36d89e2a72c379e5398.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 1600,
+      "sha256": "9bc58052a50943aa67e4d40724c804a480732b6bfb2e197421ffd8e8ae467100",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    },
+    {
+      "path": "labels/ff3e512b5fb860e5855d0c05b6cf5a6bcc7792e4be1f0bdab5a00af0e18435c0.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 869,
+      "sha256": "b0a20ae3a00202ad517575c12298e03f4f59ab861c35ad1280c27a6369dddf20",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    },
+    {
+      "path": "labels/ef3ef194e5657fda708ecbd3eb6530286ed2ba23c88efb9f1715298975c73548.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 5387,
+      "sha256": "5a194aa067dd47f46b38edaee423d80d909517af15bdf80ae88102f57bb8c7ef",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    },
+    {
+      "path": "labels/f4b7c24baf69b8752c49d0eb5db4b7b5e1524945d48e54925bff401d5658045d.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 1513,
+      "sha256": "87918ce880a0fddb7ae888e19642b4e68e21f7ad9e6decc94f570340fdb10b01",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    },
+    {
+      "path": "labels/f7e5dcfc9c93183c668c5a4ab028d5faad54fb54298711f2caae0508aa978300.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 2585,
+      "sha256": "f2c10dba1268ac2303d5ec3a33d1c5de71a88c8c754058dbc6b79389b4bf7e20",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    },
+    {
+      "path": "labels/f952cc65376009cfad8249e53b9b2c0daaa3553e897096337d143c625c2df886.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 6845,
+      "sha256": "9db4b3aa22bfa43b0e8e7bac5eb058296c2bbd942dda6acd0afc3d43762de0ab",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    },
+    {
+      "path": "labels/f9ea1a1159c33f39bbe5f18bb278d961188b40508277eab7c0b4b91219b37b5d.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 2704,
+      "sha256": "6bd425d7392fadcfc7748b8f8cb659ef1db67715aaa1199f8a59a74dfa496d6c",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    },
+    {
+      "path": "labels/ff599c7301daa1f783924ac8cbe3ce7b42878f15a39c2d19659189951f540f48.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 3598,
+      "sha256": "557b8aca0af7c3efd9c19a0f19ffda580b45da4c3b2f4cbb9ea94bd3abfcf817",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    },
+    {
+      "path": "labels/df53d0b6c2c4e45d759b2c474011e2b2b32552cd100ca4b22388ab9ca1750ee2.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 3960,
+      "sha256": "1fc7920e06904600f49ab4bec39d8e1478af37703d0f1da183178dfd8c70caba",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    },
+    {
+      "path": "labels/fe80a2cf3c93dafad8c364fdd1646b0ba4db056cdb7bdb81474f957064812bba.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 2652,
+      "sha256": "d625dab6faab745d95f8005a6581ef83ac831262b859f455e5a45516c92e627c",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    },
+    {
+      "path": "labels/ff3407842ada5bc18be79ae453e5bdaa1b68afc842fc22fa618ac6e6599d0bb3.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 3762,
+      "sha256": "4ace8b6716fa50c8c85ce3d21bd5199229f3e8b9681c26e92c636688dce6d9aa",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    },
+    {
+      "path": "labels/8f94a80b95a881d0efdec36affc915dca9609f4cba8134c4a91b219d418778aa.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 6758,
+      "sha256": "c03d22ca2ce3b354bb15966b6669078dbad47434078352cfb13d4a150046eedd",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    },
+    {
+      "path": "labels/c395870ad9f5a3ae651b50efab9b20c3e6b9aea15d4c731eb34c0cf9e3800a72.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 9331,
+      "sha256": "8567d43545981853ac5824ac2c1a11db1d61098dcce3d067d3ad45bbdd9cc0f4",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    },
+    {
+      "path": "labels/df5cdd0ebe1bdf8dc870bc294b8f08961e083bc7f9be69e268454aa9091808b9.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 3263,
+      "sha256": "2a40902329e552b0c08d15195e057488cf4344ada78a2608dd22c56a2373fba4",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    },
+    {
+      "path": "labels/f728de04267283f0b4daab9a840e7433b2c6034baf195fd526850439c9297687.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 6563,
+      "sha256": "b0da66e257d9b396b7196264cf43d60087b654cfe132a4c4f442df26f736311f",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    },
+    {
+      "path": "labels/f4c4db3df4ff0de90f44b027fc2e28c16bf7e5c75ea75b0a9762bbb7ac86e7a3.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 4858,
+      "sha256": "8fd3760dbfd02ca63fcc02d457df172af39ad5372550391a50f60df9951c284b",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    },
+    {
+      "path": "labels/d256b32adda37f2301c9e46f34b7f9a36cce273256369ceb5dc2c73c3007e3c4.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 2855,
+      "sha256": "8fbaa508212fe2e0b9b822edc93fae34c7868d6f85ba8d3bbb5a129c0d07e41d",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    },
+    {
+      "path": "labels/c901794d1a421d52e5734500c0a2a8ca84651fb93b19cec2f411855e70cae339.png",
+      "role": "label",
+      "storage": "generated",
+      "sourceId": "purejsimage-corpus-generated",
+      "sourcePath": "recipes/independent/scientific-bbbc038-held-out.json",
+      "bytes": 7694,
+      "sha256": "9afa141dce88081a780fb9488627a3b0e78d85ffe62ca5eab0991ea41dfb22d4",
+      "mediaType": "image/png",
+      "derivedFrom": "dcb6edc2690f137406638b2309581a71522c4dff19157d118453b448dcddcb68"
+    }
+  ],
+  "provenance": {
+    "sourceId": "bbbc038",
+    "originalUrl": "https://bbbc.broadinstitute.org/BBBC038",
+    "resolvedAt": "2026-12-22T04:42:25.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC0 1.0 Universal",
+    "spdx": "CC0-1.0",
+    "evidenceUrl": "https://bbbc.broadinstitute.org/BBBC038",
+    "attribution": "We used image set BBBC038v1, available from the Broad Bioimage Benchmark Collection [Caicedo et al., Nature Methods, 2019].",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": true,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "unknown",
+    "notes": [
+      "Published research images of cells and tissue. Every selected image was viewed. None has text, and the PNG files carry no text chunks."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "imagecodecs with libpng",
+        "version": "2026.11.11",
+        "operation": "nuclei.py",
+        "result": "success",
+        "notes": "One published mask file for each nucleus, checked for overlaps."
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 30000,
+      "maxInputBytes": 842414,
+      "maxDecodedPixels": 2000000,
+      "maxFrames": 1,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.deflate",
+      "discipline.microscopy",
+      "format.png",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgba",
+      "image.sample.unsigned",
+      "labels.instances",
+      "layout.directory-tree",
+      "oracle.replay",
+      "purejsimage.reader.png"
+    ],
+    "selectionReason": "Score a nucleus counter on fields that were not used for tuning.",
+    "priority": "high"
+  },
+  "notes": [
+    "expectations/nuclei/bbbc038.json lists every field, its nuclei and the selection rule.",
+    "Do not choose parameters on these fields."
+  ]
+}

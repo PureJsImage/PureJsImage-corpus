@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "caseId": "ordinary/libjxl/jpeg-reconstruction-1x1",
+  "input": {
+    "path": "1x1_exif_xmp.jxl",
+    "bytes": 4104,
+    "sha256": "30966de3d58f38a4b9f29a26483f5839b32c283c69552cf5d6aa1ec18e5f77b2"
+  },
+  "reader": { "name": "libjxl", "version": "imagecodecs 2026.11.11 with libjxl 0.13.0" },
+  "stored": {
+    "width": 1,
+    "height": 1,
+    "orientation": 1,
+    "bitDepth": 8,
+    "channels": 3,
+    "sampleType": "unsigned"
+  },
+  "display": { "width": 1, "height": 1 },
+  "frames": 1,
+  "renderings": [
+    {
+      "color": "stored",
+      "tolerance": { "mean": 1, "cell": 2.5, "sample": 8 },
+      "frames": [
+        {
+          "frame": 0,
+          "channels": 3,
+          "mean": [255.0, 255.0, 255.0],
+          "grid": [1, 1],
+          "cells": [[255.0], [255.0], [255.0]],
+          "samples": [{ "x": 0, "y": 0, "value": [255.0, 255.0, 255.0] }]
+        }
+      ]
+    }
+  ],
+  "checks": []
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/ultrahdr/pond",
+  "caseRevision": 2,
+  "title": "Ultra HDR phone photo: ducks at a pond",
+  "description": "Ducks at a pond, a 4080 by 3072 Pixel 6 Pro JPEG in Display P3 with a gain map as a second JPEG.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg",
+    "extensions": ["jpg"],
+    "mediaTypes": ["image/jpeg"],
+    "features": [
+      "axes.xy",
+      "color.gain-map",
+      "color.icc",
+      "compression.jpeg",
+      "format.jpeg",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture",
+      "purejsimage.reader.jpeg"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "pond.jpg",
+    "requiredPaths": ["pond.jpg"]
+  },
+  "assets": [
+    {
+      "path": "pond.jpg",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "ultra-hdr-samples",
+      "sourcePath": "Originals/Ultra_HDR_Samples_Originals_03.jpg",
+      "resolvedUrl": "https://raw.githubusercontent.com/MishaalRahmanGH/Ultra_HDR_Samples/de109721ca479b2b0f31cc709e70b614531b413f/Originals/Ultra_HDR_Samples_Originals_03.jpg",
+      "bytes": 7110323,
+      "sha256": "6fb57153c98cebd36a2571f309b102350e5d25c732e3fd4c24278fdc3ebf1fcd",
+      "mediaType": "image/jpeg"
+    }
+  ],
+  "provenance": {
+    "sourceId": "ultra-hdr-samples",
+    "originalUrl": "https://github.com/MishaalRahmanGH/Ultra_HDR_Samples/blob/de109721ca479b2b0f31cc709e70b614531b413f/Originals/Ultra_HDR_Samples_Originals_03.jpg",
+    "resolvedAt": "2026-12-22T04:38:54.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://github.com/MishaalRahmanGH/Ultra_HDR_Samples/blob/de109721ca479b2b0f31cc709e70b614531b413f/README.md",
+    "attribution": "Mishaal Rahman and Dylan Raga, Ultra HDR Samples (CC BY 4.0)",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "pending",
+    "containsHumanData": true,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "present",
+    "deidentified": "not-applicable",
+    "notes": [
+      "A small figure is cut off at the right edge. Keep the file external until someone reviews it for storage in Git.",
+      "The Exif GPS block has a time and an altitude but no position."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libjpeg-turbo 3.2.0",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "FFmpeg",
+        "version": "8.0.1-3ubuntu2",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0.0837 levels."
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 4080,
+      "height": 3072
+    },
+    "resourceLimits": {
+      "timeoutMs": 120000,
+      "maxInputBytes": 7110323,
+      "maxDecodedPixels": 100000000,
+      "maxFrames": 1000,
+      "maxHeapMiB": 2048
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "color.gain-map",
+      "color.icc",
+      "compression.jpeg",
+      "format.jpeg",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture",
+      "purejsimage.reader.jpeg"
+    ],
+    "selectionReason": "Check the base picture, the Display P3 profile and the gain map of an unedited phone photo.",
+    "priority": "high"
+  },
+  "notes": ["Reference values are in expectations/pictures/ordinary-ultrahdr-pond.json."]
+}

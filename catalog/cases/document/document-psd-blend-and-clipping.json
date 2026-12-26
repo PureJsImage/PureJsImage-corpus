@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "id": "document/psd/blend-and-clipping",
+  "caseRevision": 1,
+  "title": "PSD blend and clipping",
+  "description": "512×512 8-bit RGB, 3 channels, RLE image data, blend and clipping, 13 layer records, no real merged data.",
+  "domain": "document",
+  "format": {
+    "family": "psd",
+    "extensions": ["psd"],
+    "mediaTypes": ["image/vnd.adobe.photoshop"],
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.no-merged-image"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "blend-and-clipping.psd",
+    "requiredPaths": ["blend-and-clipping.psd"]
+  },
+  "assets": [
+    {
+      "path": "blend-and-clipping.psd",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "psd-tools",
+      "sourcePath": "tests/psd_files/blend-and-clipping.psd",
+      "bytes": 173476,
+      "sha256": "3bf2015eeb25319fd365711f9b5ea52bf1099f7f767dd1bea47d08283cc0eaa8",
+      "mediaType": "image/vnd.adobe.photoshop",
+      "resolvedUrl": "https://raw.githubusercontent.com/psd-tools/psd-tools/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/blend-and-clipping.psd"
+    }
+  ],
+  "provenance": {
+    "sourceId": "psd-tools",
+    "originalUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/blend-and-clipping.psd",
+    "resolvedAt": "2026-12-22T23:38:07Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "MIT",
+    "evidenceUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/docs/contributing.rst",
+    "attribution": "psd-tools contributors, © 2019 Kota Yamaguchi",
+    "redistribution": "allowed",
+    "spdx": "MIT"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Small test document for an editor feature."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify image count and composite size",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 512,
+      "height": 512,
+      "depth": 8,
+      "channels": 3,
+      "mode": "RGB",
+      "compression": "RLE",
+      "hasRealMergedData": false,
+      "layerRecords": 13,
+      "version": 1,
+      "identifyImages": 6
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 173476,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 14,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.no-merged-image"
+    ],
+    "selectionReason": "Check the PSD header and layer count for 512×512 8-bit RGB, 3 channels, RLE image data, blend and clipping, 13 layer records, no real merged data.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is Adobe Photoshop CC 2017 (Macintosh).",
+    "Resource 1057 marks the image data as a placeholder. Read the layers for the picture."
+  ]
+}

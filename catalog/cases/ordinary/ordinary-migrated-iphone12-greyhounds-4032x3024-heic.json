@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/migrated/iphone12-greyhounds-4032x3024-heic",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "iphone12 greyhounds 4032x3024 heic",
   "description": "Migrated without changing source bytes from PureJsImage benchmark/corpus/manifest.json.",
   "domain": "ordinary",
@@ -11,13 +11,15 @@
     "mediaTypes": ["application/octet-stream"],
     "features": [
       "axes.xy",
+      "color.icc",
       "compression.unknown",
       "format.heic",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.heic"
     ]
   },
@@ -62,8 +64,23 @@
     "notes": ["No human-derived medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "FFmpeg",
+        "version": "8.0.1-3ubuntu2",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "libheif",
+        "version": "ImageMagick 7.1.2-18",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0.2411 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -87,17 +104,22 @@
   "coverage": {
     "features": [
       "axes.xy",
+      "color.icc",
       "compression.unknown",
       "format.heic",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.heic"
     ],
     "selectionReason": "Preserves an existing PureJsImage benchmark and regression input.",
     "priority": "medium"
   },
-  "notes": ["Original PureJsImage manifest ID: iphone12-greyhounds-4032x3024-heic"]
+  "notes": [
+    "Original PureJsImage manifest ID: iphone12-greyhounds-4032x3024-heic",
+    "Reference values are in expectations/pictures/ordinary-migrated-iphone12-greyhounds-4032x3024-heic.json."
+  ]
 }

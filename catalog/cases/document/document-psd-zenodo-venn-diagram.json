@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "document/psd/zenodo-venn-diagram",
+  "caseRevision": 1,
+  "title": "PSD zenodo-venn-diagram",
+  "description": "1890×1700 8-bit RGB, 24 layer records. A diagram with difference blending, layer effects, masks and text.",
+  "domain": "document",
+  "format": {
+    "family": "psd",
+    "extensions": ["psd"],
+    "mediaTypes": ["image/vnd.adobe.photoshop"],
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.group",
+      "photoshop.mask"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "zenodo-venn-diagram.psd",
+    "requiredPaths": ["zenodo-venn-diagram.psd"]
+  },
+  "assets": [
+    {
+      "path": "zenodo-venn-diagram.psd",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "zenodo",
+      "sourcePath": "4267109/Venn_diagram_final.psd",
+      "bytes": 1552667,
+      "sha256": "6f104be1fc9c9ae72aec6e9de1392b47ed3e79fb705b6ffd8e324d61b2f203d1",
+      "mediaType": "image/vnd.adobe.photoshop",
+      "resolvedUrl": "https://zenodo.org/api/records/4267109/files/Venn_diagram_final.psd/content"
+    }
+  ],
+  "provenance": {
+    "sourceId": "zenodo",
+    "originalUrl": "https://zenodo.org/records/4267109",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://zenodo.org/records/4267109",
+    "attribution": "Alexandre Ribas Semeler",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Looked at the merged picture. No personal data found."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify image count and composite size",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 1890,
+      "height": 1700,
+      "depth": 8,
+      "channels": 3,
+      "mode": "RGB",
+      "compression": "RLE",
+      "hasRealMergedData": true,
+      "layerRecords": 24,
+      "version": 1,
+      "identifyImages": 15
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 1552667,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 15,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.rle",
+      "format.psd",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "photoshop.group",
+      "photoshop.mask"
+    ],
+    "selectionReason": "A diagram with difference blending, layer effects, masks and text.",
+    "priority": "medium"
+  },
+  "notes": ["Writer reported by the source is Adobe Photoshop CC 2015 (Windows)."]
+}

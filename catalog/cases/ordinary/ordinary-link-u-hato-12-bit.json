@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/link-u/hato-12-bit",
+  "caseRevision": 2,
+  "title": "12-bit AVIF photo of a pigeon",
+  "description": "A 3078 by 2048 AV1 profile 2 photo with 12 bits a channel and 4:2:2 chroma.",
+  "domain": "ordinary",
+  "format": {
+    "family": "avif",
+    "extensions": ["avif"],
+    "mediaTypes": ["image/avif"],
+    "features": [
+      "axes.xy",
+      "compression.av1",
+      "format.avif",
+      "frames.single",
+      "image.bit-depth.12",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture",
+      "purejsimage.reader.avif"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "hato.avif",
+    "requiredPaths": ["hato.avif"]
+  },
+  "assets": [
+    {
+      "path": "hato.avif",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "link-u-avif",
+      "sourcePath": "hato.profile2.12bpc.yuv422.avif",
+      "resolvedUrl": "https://raw.githubusercontent.com/link-u/avif-sample-images/c666a368b73006246694919b5dbcc078317af6cc/hato.profile2.12bpc.yuv422.avif",
+      "bytes": 380045,
+      "sha256": "ad361ac7d94fbc6af7ef30cbd3601ff366bc360c304480387a58a4c6fecee9b6",
+      "mediaType": "image/avif"
+    }
+  ],
+  "provenance": {
+    "sourceId": "link-u-avif",
+    "originalUrl": "https://github.com/link-u/avif-sample-images/blob/c666a368b73006246694919b5dbcc078317af6cc/hato.profile2.12bpc.yuv422.avif",
+    "resolvedAt": "2026-12-22T04:42:49.000Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "spdx": "CC-BY-SA-4.0",
+    "evidenceUrl": "https://github.com/link-u/avif-sample-images/blob/c666a368b73006246694919b5dbcc078317af6cc/README.md",
+    "attribution": "Kaede Fujisaki, link-u/avif-sample-images (CC BY-SA 4.0)",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Ordinary picture, not medical data."]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "libavif",
+        "version": "imagecodecs 2026.11.11 with libavif 1.4.2",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "libgav1",
+        "version": "Version: 1.3.0 (dav1d [dec]:1.5.3, libgav1 [dec]:0.20.0, aom [enc/dec]:v3.13.1)",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0.0002 levels."
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 3078,
+      "height": 2048
+    },
+    "resourceLimits": {
+      "timeoutMs": 120000,
+      "maxInputBytes": 380045,
+      "maxDecodedPixels": 100000000,
+      "maxFrames": 1000,
+      "maxHeapMiB": 2048
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.av1",
+      "format.avif",
+      "frames.single",
+      "image.bit-depth.12",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.picture",
+      "purejsimage.reader.avif"
+    ],
+    "selectionReason": "Check a real 12-bit photo in an AVIF file.",
+    "priority": "high"
+  },
+  "notes": ["Reference values are in expectations/pictures/ordinary-link-u-hato-12-bit.json."]
+}

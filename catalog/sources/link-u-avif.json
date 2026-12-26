@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "link-u-avif",
+  "project": "AVIF sample images",
+  "homepage": "https://github.com/link-u/avif-sample-images",
+  "sourceType": "github-repository",
+  "trackingRef": "master",
+  "pinnedRevision": "c666a368b73006246694919b5dbcc078317af6cc",
+  "evidence": {
+    "sourceUrls": ["https://github.com/link-u/avif-sample-images"],
+    "licenseUrls": [
+      "https://github.com/link-u/avif-sample-images/blob/c666a368b73006246694919b5dbcc078317af6cc/README.md"
+    ]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "repository",
+  "updatePolicy": "Resolve explicitly, review license evidence, and accept changed bytes only by command.",
+  "notes": ["The README names the author and license of each original photo."]
+}

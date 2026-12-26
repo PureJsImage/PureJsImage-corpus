@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "usgs-topo",
+  "project": "USGS historical topographic maps",
+  "homepage": "https://www.usgs.gov/programs/national-geospatial-program/historical-topographic-maps-preserving-past",
+  "sourceType": "http-file",
+  "trackingRef": "https://www.usgs.gov/programs/national-geospatial-program/historical-topographic-maps-preserving-past",
+  "pinnedRevision": "Exact bytes and hashes in each case",
+  "evidence": {
+    "sourceUrls": [
+      "https://www.usgs.gov/programs/national-geospatial-program/historical-topographic-maps-preserving-past"
+    ],
+    "licenseUrls": [
+      "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+    ]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "repository",
+  "updatePolicy": "Review the license and pin the new bytes before accepting a change.",
+  "notes": ["US government work."]
+}

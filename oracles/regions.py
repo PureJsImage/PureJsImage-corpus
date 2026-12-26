@@ -567,6 +567,8 @@ def verify(case, root):
     options = {}
     if any(e["operation"] == "real_demos.py" for e in case["certification"]["evidence"]):
         from real_demos import reference as measure_case
+    elif any(e["operation"] == "hubble_m16.py" for e in case["certification"]["evidence"]):
+        from hubble_m16 import reference as measure_case
     elif any(e["operation"] == "ome_stack.py" for e in case["certification"]["evidence"]):
         from ome_stack import reference as measure_case
     elif any(e["operation"] == "stac_control.py" for e in case["certification"]["evidence"]):
@@ -705,7 +707,7 @@ if __name__ == "__main__":
     catalog = json.loads(Path("generated/catalog.json").read_text())
     scripts = {"inspection_variants.py", "real_demos.py", "acquisition_variants.py", "microanalysis.py", "regions.py",
                "additional.py", "satellites.py", "mission_products.py", "weather.py", "cloud_zarr.py",
-               "instrument_maps.py", "hdf5_windows.py", "stac_control.py", "ome_stack.py"}
+               "instrument_maps.py", "hdf5_windows.py", "stac_control.py", "ome_stack.py", "hubble_m16.py"}
     for case in selected_cases(catalog, args.case, args.collection):
         if args.local and any(a["storage"] == "external" for a in case["assets"]):
             continue

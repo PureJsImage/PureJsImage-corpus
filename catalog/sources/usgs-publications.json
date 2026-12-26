@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "usgs-publications",
+  "project": "USGS Publications Warehouse",
+  "homepage": "https://pubs.usgs.gov/",
+  "sourceType": "http-index",
+  "trackingRef": "https://pubs.usgs.gov/",
+  "pinnedRevision": "Report editions identified by publication code and measured SHA-256",
+  "evidence": {
+    "sourceUrls": ["https://pubs.usgs.gov/"],
+    "licenseUrls": ["https://pubs.usgs.gov/documentation/faq"]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "unstable",
+  "updatePolicy": "Check each original, review rights and pin a new revision before changing bytes.",
+  "notes": [
+    "The FAQ covers USGS reports. It does not cover every publication indexed by this service."
+  ]
+}

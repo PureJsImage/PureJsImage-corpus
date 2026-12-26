@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "ordinary/libavif/irot-alpha",
-  "caseRevision": 1,
+  "caseRevision": 2,
   "title": "libavif rotation and alpha case",
   "description": "libavif rotation and alpha case, pinned by SHA-256 and exact upstream revision where available.",
   "domain": "ordinary",
@@ -11,13 +11,14 @@
     "mediaTypes": ["application/octet-stream"],
     "features": [
       "axes.xy",
-      "compression.unknown",
+      "compression.av1",
       "format.avif",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgba",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.avif"
     ]
   },
@@ -62,8 +63,23 @@
     "notes": ["No human-derived medical data."]
   },
   "certification": {
-    "status": "uncertified",
-    "evidence": []
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "libavif",
+        "version": "imagecodecs 2026.11.11 with libavif 1.4.2",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Reference values in expectations/pictures."
+      },
+      {
+        "implementation": "libgav1",
+        "version": "Version: 1.3.0 (dav1d [dec]:1.5.3, libgav1 [dec]:0.20.0, aom [enc/dec]:v3.13.1)",
+        "operation": "pictures.py",
+        "result": "success",
+        "notes": "Second reader. It agrees, with a largest cell difference of 0 levels."
+      }
+    ]
   },
   "expected": {
     "classification": "valid",
@@ -72,7 +88,10 @@
     "comparison": {
       "method": "structural"
     },
-    "metadata": {},
+    "metadata": {
+      "width": 512,
+      "height": 256
+    },
     "resourceLimits": {
       "timeoutMs": 5000,
       "maxInputBytes": 10597,
@@ -84,17 +103,21 @@
   "coverage": {
     "features": [
       "axes.xy",
-      "compression.unknown",
+      "compression.av1",
       "format.avif",
       "frames.single",
-      "image.bit-depth.unknown",
-      "image.color.unknown",
-      "image.sample.unknown",
+      "image.bit-depth.8",
+      "image.color.rgba",
+      "image.sample.unsigned",
       "layout.single-file",
+      "oracle.picture",
       "purejsimage.reader.avif"
     ],
     "selectionReason": "Exercises the real avif reader with independently hashed upstream bytes.",
     "priority": "high"
   },
-  "notes": ["External because asset-level redistribution rights are not established."]
+  "notes": [
+    "External because asset-level redistribution rights are not established.",
+    "Reference values are in expectations/pictures/ordinary-libavif-irot-alpha.json."
+  ]
 }

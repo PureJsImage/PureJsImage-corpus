@@ -26,6 +26,12 @@ changes and limits. For a new observation, run the harness with
 `--output .cache/pinned` and review `.cache/pinned.summary.json`. Expect new
 timestamps and runtime measurements.
 
+## Ordinary pictures
+
+The [picture run](d28c987-pictures.json) compares a build of revision `d28c987` with the
+[reference values](../../docs/ORACLES.md#ordinary-pictures). It keeps every difference, with
+its sign. It is an observation and not an accepted baseline.
+
 ## Pinned package smoke test
 
 The [0.17.0 baseline](0.17-smoke.json) covers all 45 cases in the original

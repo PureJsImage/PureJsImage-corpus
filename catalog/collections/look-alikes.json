@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "look-alikes",
+  "title": "Pairs of pictures that look alike",
+  "description": "Sixteen pairs of different pictures or shots that look alike.",
+  "intendedUse": "Check that a matcher does not call two different pictures the same.",
+  "networkPolicy": "optional",
+  "maximumVendoredBytes": 1048576,
+  "caseIds": [],
+  "selectors": [
+    {
+      "feature": "motif.look-alike"
+    }
+  ],
+  "exclusions": []
+}

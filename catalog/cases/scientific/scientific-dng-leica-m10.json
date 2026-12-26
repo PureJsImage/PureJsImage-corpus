@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/dng/leica-m10",
+  "caseRevision": 1,
+  "title": "DNG Leica M10",
+  "description": "Leica M10, LEICA M10, 5984×3992, 16 bits, white 15000.",
+  "domain": "scientific",
+  "format": {
+    "family": "dng",
+    "extensions": ["dng"],
+    "mediaTypes": ["image/x-adobe-dng"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "leica-m10.dng",
+    "requiredPaths": ["leica-m10.dng"]
+  },
+  "assets": [
+    {
+      "path": "leica-m10.dng",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "gamut-dng-samples",
+      "sourcePath": "leica/m10/f5381888.dng",
+      "bytes": 34209792,
+      "sha256": "26be5e06dfb53a2938dab3ca8f06024533a9c0dd0c652938f39eb48bc325f95e",
+      "mediaType": "image/x-adobe-dng",
+      "resolvedUrl": "https://raw.githubusercontent.com/visualcommons/gamut-dng-samples/795331a2b586c0141bbdcc2040cc1a52acda9c58/leica/m10/f5381888.dng"
+    }
+  ],
+  "provenance": {
+    "sourceId": "gamut-dng-samples",
+    "originalUrl": "https://github.com/visualcommons/gamut-dng-samples/blob/795331a2b586c0141bbdcc2040cc1a52acda9c58/leica/m10/f5381888.dng",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC0-1.0",
+    "evidenceUrl": "https://github.com/visualcommons/gamut-dng-samples/blob/795331a2b586c0141bbdcc2040cc1a52acda9c58/MANIFEST.toml",
+    "attribution": "raw.pixls.us contributor, mirrored by visualcommons/gamut-dng-samples",
+    "redistribution": "allowed",
+    "spdx": "CC0-1.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["A brick building. No GPS coordinates and no person name in the metadata."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12 with imagecodecs 2026.11.11",
+        "operation": "asarray on the CFA plane, unsigned little-endian 16-bit samples in row order",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 5984,
+      "height": 3992,
+      "bits": 16,
+      "compression": "JPEG",
+      "cfa": "00010102",
+      "whiteLevel": 15000,
+      "blackLevel": "0",
+      "model": "LEICA M10",
+      "orientation": 1,
+      "rawSha256": "376a178c2f363416510c14217dd1aac4f7a27ca13b88c81ed347a23fb44521de",
+      "rawMin": 81,
+      "rawMax": 16383,
+      "preview": true,
+      "activeArea": "default",
+      "rawIFD": "IFD 0"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 34209792,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 4,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg-lossless",
+      "discipline.cameras",
+      "format.dng",
+      "image.bit-depth.16",
+      "image.color.cfa",
+      "image.sample.unsigned",
+      "layout.single-file"
+    ],
+    "selectionReason": "The raw image in IFD 0 with three previews.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Writer reported by the source is Leica M10 firmware 1.9.4.0.",
+    "The metadata holds the serial number of the camera."
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "ordinary/van-gogh/g142-01",
+  "caseRevision": 1,
+  "title": "Fishing in Spring, the Pont de Clichy (g142-01)",
+  "description": "Fishing in Spring, the Pont de Clichy, 1145×960, sequential.",
+  "domain": "ordinary",
+  "format": {
+    "family": "jpeg",
+    "extensions": ["jpg"],
+    "mediaTypes": ["image/jpeg"],
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.reproduction",
+      "oracle.picture"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "g142-01.jpg",
+    "requiredPaths": ["g142-01.jpg"]
+  },
+  "assets": [
+    {
+      "path": "g142-01.jpg",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "wikimedia-commons",
+      "sourcePath": "wikipedia/commons/e/e3/Fishing_in_the_Spring%2C_Pont_de_Clichy_1887_Vincent_van_Gogh.jpg",
+      "bytes": 322021,
+      "sha256": "61f6ce6f7b9c6052caf2dbfe29e50f84591813c773359abb36f11aa294be6538",
+      "mediaType": "image/jpeg",
+      "resolvedUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Fishing_in_the_Spring%2C_Pont_de_Clichy_1887_Vincent_van_Gogh.jpg"
+    }
+  ],
+  "provenance": {
+    "sourceId": "wikimedia-commons",
+    "originalUrl": "https://commons.wikimedia.org/wiki/File:Fishing_in_the_Spring,_Pont_de_Clichy_1887_Vincent_van_Gogh.jpg",
+    "resolvedAt": "2026-12-22T23:30:39Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Fishing_in_the_Spring,_Pont_de_Clichy_1887_Vincent_van_Gogh.jpg",
+    "attribution": "Vincent van Gogh",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Public-domain painting. Checked the reproduction and excluded GPS tags."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0 with libjpeg-turbo 3.2.0",
+        "operation": "pictures.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 1145,
+      "height": 960,
+      "mode": "RGB",
+      "progressive": false,
+      "orientation": 1,
+      "group": "Fishing in Spring, the Pont de Clichy"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 322021,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jpeg",
+      "format.jpeg",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.rgb",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "motif.reproduction",
+      "oracle.picture"
+    ],
+    "selectionReason": "Match this 1145 by 960 reproduction of Fishing in Spring, the Pont de Clichy across changes in color or framing.",
+    "priority": "medium",
+    "redundancyGroup": "van-gogh-g142"
+  },
+  "notes": ["See expectations/pictures for decoded samples and tolerances."],
+  "relationships": [
+    {
+      "type": "same-work",
+      "caseId": "ordinary/van-gogh/g142-02"
+    }
+  ]
+}

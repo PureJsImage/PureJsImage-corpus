@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "picture-references",
+  "title": "Ordinary pictures with reference values",
+  "description": "Ordinary pictures whose size, frames and samples were measured by another decoder.",
+  "intendedUse": "Check decoded pictures against expectations/pictures",
+  "networkPolicy": "optional",
+  "maximumVendoredBytes": 1048576,
+  "caseIds": [],
+  "selectors": [
+    {
+      "feature": "oracle.picture"
+    }
+  ],
+  "exclusions": []
+}

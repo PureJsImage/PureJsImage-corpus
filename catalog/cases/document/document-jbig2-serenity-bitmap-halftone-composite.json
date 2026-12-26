@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "document/jbig2/serenity/bitmap-halftone-composite",
+  "caseRevision": 1,
+  "title": "JBIG2 halftone-composite",
+  "description": "Standalone JBIG2 file, 399×400: immediate lossless halftone region, pattern dictionary.",
+  "domain": "document",
+  "format": {
+    "family": "jbig2",
+    "extensions": ["jbig2"],
+    "mediaTypes": ["image/x-jbig2"],
+    "features": [
+      "axes.xy",
+      "compression.jbig2",
+      "format.jbig2",
+      "image.bit-depth.1",
+      "image.color.bilevel",
+      "jbig2.standalone",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "bitmap-halftone-composite.jbig2",
+    "requiredPaths": ["bitmap-halftone-composite.jbig2"]
+  },
+  "assets": [
+    {
+      "path": "bitmap-halftone-composite.jbig2",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "serenity",
+      "sourcePath": "Tests/LibGfx/test-inputs/jbig2/bitmap-halftone-composite.jbig2",
+      "bytes": 885,
+      "sha256": "1ec957dfdde25fe2b25526dcd9d84f26a5168d48df323023b6d9186da6a59451",
+      "mediaType": "image/x-jbig2",
+      "resolvedUrl": "https://raw.githubusercontent.com/SerenityOS/serenity/25021aac6a9cdb59e1cbbeec6bcce97abec63908/Tests/LibGfx/test-inputs/jbig2/bitmap-halftone-composite.jbig2"
+    }
+  ],
+  "provenance": {
+    "sourceId": "serenity",
+    "originalUrl": "https://github.com/SerenityOS/serenity/blob/25021aac6a9cdb59e1cbbeec6bcce97abec63908/Tests/LibGfx/test-inputs/jbig2/bitmap-halftone-composite.jbig2",
+    "resolvedAt": "2026-12-22T23:59:00Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "BSD-2-Clause",
+    "evidenceUrl": "https://github.com/SerenityOS/serenity/blob/25021aac6a9cdb59e1cbbeec6bcce97abec63908/LICENSE",
+    "attribution": "SerenityOS developers",
+    "redistribution": "allowed",
+    "spdx": "BSD-2-Clause"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["A simple test drawing."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "Pillow",
+        "version": "13.0.0",
+        "operation": "read bmp/bitmap.bmp, pack rows of bits with 1 for black, most significant bit first",
+        "result": "success",
+        "canonicalOutputSha256": "3078164fcd0a780514ab3752428767aa519398c007c13ffadc62cd2ef1a6c50d"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "full-decode"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 399,
+      "height": 400,
+      "bits": 1,
+      "rawSha256": "3078164fcd0a780514ab3752428767aa519398c007c13ffadc62cd2ef1a6c50d",
+      "organization": "sequential",
+      "knownPageCount": true,
+      "segments": 12,
+      "heightKnownInPageInformation": true
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 885,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.jbig2",
+      "format.jbig2",
+      "image.bit-depth.1",
+      "image.color.bilevel",
+      "jbig2.standalone",
+      "layout.single-file"
+    ],
+    "selectionReason": "Decode the halftone-composite variant of one known bitmap.",
+    "priority": "medium",
+    "redundancyGroup": "serenity-jbig2"
+  },
+  "notes": [
+    "The expected pixels come from bitmap.bmp of the same folder, which is what the publisher encoded.",
+    "rawSha256 covers 399 by 400 pixels as packed rows of 50 bytes, 1 for black.",
+    "Poppler does not give these pixels when the segments are wrapped in a PDF, so there is one reference."
+  ],
+  "relationships": [
+    {
+      "type": "equivalent-encoding",
+      "caseId": "ordinary/bmp/serenity-jbig2-reference"
+    }
+  ]
+}

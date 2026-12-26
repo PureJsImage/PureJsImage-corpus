@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "document/psd/4x4-32bit-rgb",
+  "caseRevision": 1,
+  "title": "PSD 4x4 32bit rgb",
+  "description": "4×4 32-bit RGB, 3 channels, raw image data, 2 layer records.",
+  "domain": "document",
+  "format": {
+    "family": "psd",
+    "extensions": ["psd"],
+    "mediaTypes": ["image/vnd.adobe.photoshop"],
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "format.psd",
+      "image.bit-depth.32",
+      "image.color.rgb",
+      "image.sample.float",
+      "layout.single-file"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "4x4-32bit-rgb.psd",
+    "requiredPaths": ["4x4-32bit-rgb.psd"]
+  },
+  "assets": [
+    {
+      "path": "4x4-32bit-rgb.psd",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "psd-tools",
+      "sourcePath": "tests/psd_files/colormodes/4x4_32bit_rgb.psd",
+      "bytes": 20902,
+      "sha256": "7104010764a3223399c3c1c797d64502be4391d266645edf0e600b75ea77e1f5",
+      "mediaType": "image/vnd.adobe.photoshop",
+      "resolvedUrl": "https://raw.githubusercontent.com/psd-tools/psd-tools/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/colormodes/4x4_32bit_rgb.psd"
+    }
+  ],
+  "provenance": {
+    "sourceId": "psd-tools",
+    "originalUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/tests/psd_files/colormodes/4x4_32bit_rgb.psd",
+    "resolvedAt": "2026-12-22T23:24:45Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "MIT",
+    "evidenceUrl": "https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/docs/contributing.rst",
+    "attribution": "psd-tools contributors, © 2019 Kota Yamaguchi",
+    "redistribution": "allowed",
+    "spdx": "MIT"
+  },
+  "privacy": {
+    "reviewStatus": "not-required",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "unknown",
+    "gps": "none",
+    "faces": "unknown",
+    "deidentified": "not-applicable",
+    "notes": ["Small test document for an editor feature."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "ImageMagick",
+        "version": "7.1.2-18 Q16",
+        "operation": "identify image count and composite size",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "width": 4,
+      "height": 4,
+      "depth": 32,
+      "channels": 3,
+      "mode": "RGB",
+      "compression": "raw",
+      "hasRealMergedData": true,
+      "layerRecords": 2,
+      "version": 1,
+      "identifyImages": 1
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 20902,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 3,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "format.psd",
+      "image.bit-depth.32",
+      "image.color.rgb",
+      "image.sample.float",
+      "layout.single-file"
+    ],
+    "selectionReason": "Check the PSD header and layer count for 4×4 32-bit RGB, 3 channels, raw image data, 2 layer records.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Writer or producer reported by the source or metadata is Adobe Photoshop CC 2018 (Macintosh)."
+  ]
+}
