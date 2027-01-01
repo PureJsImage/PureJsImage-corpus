@@ -1,0 +1,118 @@
+# Published papers and reports
+
+The collection `real-papers` holds 13 whole PDF files: seven papers and six federal reports, 68 pages
+and 13,085,861 bytes. All files are in Git, so a test needs no network.
+
+Use it to test what a reader does with a real document: the size and rotation of a page, the place of
+a picture, the text beside a figure, and pages that have no text at all.
+
+```sh
+npm run corpus -- verify --collection real-papers --offline
+npm run corpus -- sync --collection real-papers --offline
+```
+
+The files appear in `.cache/materialized/document/pdf/`. Each PDF also works without the catalog. Its bytes
+are at `assets/vendored/sha256/<first two digits>/<sha256>`.
+
+## The files
+
+| Case | What it tests |
+| --- | --- |
+| `document/pdf/plos-0232992` | Two figures made of several electron micrographs. Panel letters and scale bars exist only as pixels. |
+| `document/pdf/joss-08457` | One picture object with a photograph beside a computed surface. |
+| `document/pdf/joss-05177` | A table that exists only as a picture, and Miller indices with a minus sign. |
+| `document/pdf/joss-11170` | Figures drawn as vectors, without a picture object. A text table with negative powers of ten. |
+| `document/pdf/joss-09267` | Palettes of 1, 2 and 8 bits. One picture is placed twice, and the second copy is clipped away. |
+| `document/pdf/usgs-mcs2025-germanium-v1-0` | A replaced edition. Do not quote it as current. |
+| `document/pdf/usgs-mcs2025-germanium-v1-1` | The corrected edition. One statement about imports changed. |
+| `document/pdf/usgs-mcs2025-gallium` | The same layout for another metal. |
+| `document/pdf/usgs-ofr79580-scan` | A scan without text. A table lies sideways on a page that is not rotated. |
+| `document/pdf/usgs-ofr69137-rotated` | Page rotations of 90, 180 and 270 degrees. Its text layer has reading mistakes. |
+| `document/pdf/usgs-fs06699-crop` | A crop box of 612 by 792 points inside a page of 792 by 792. |
+| `document/pdf/beilstein-bjnano-11-57` | Microscope and X-ray figures with soft masks. Powers of ten in the text. |
+| `document/pdf/copernicus-jsss-10-171-2021` | Uncertainties in nm and pm. A logo is placed twice on the same spot. |
+
+The feature `document.published` marks a real publication. The feature `document.conformance` marks a
+file that somebody made to test a PDF reader. Every PDF case has one of the two.
+
+## Reference records
+
+[`expectations/documents`](../expectations/documents) has one record for each file. It holds
+
+- the box, rotation and displayed size of every page, and if the page stores text,
+- every picture object with its size, bits, color, encoding and soft mask, and each place where it is drawn,
+- a few short lines of text with their boxes.
+
+Check a reader against these values. The [schema](../schemas/document.schema.json) describes each
+field, and `loadDocuments` in [documents.ts](../src/purejsimage/documents.ts) reads the records.
+
+### Coordinates
+
+Every box is `[left, top, right, bottom]` in points. One point is 1/72 inch. The origin is the top left
+corner of the displayed page, after the crop and the page rotation, and y goes down. Only the boxes
+below `stored` keep the numbers of the file in its own coordinates, where y goes up.
+
+To find a box in a picture of the page, multiply it by the scale of that picture. At 144 dots per inch
+the scale is 2.
+
+`visible` is the part of a placed picture that is left after clipping. It is `null` when nothing is
+left. It is missing when nothing is clipped.
+
+### How the values were made
+
+MuPDF gives the values and Poppler reads the same file. The record keeps the largest difference, the
+tolerance and every disagreement. Over all 13 files the largest difference is 0.009 points, except
+for one line. MuPDF and Poppler give another top edge and height to the title on page 1 of
+`usgs-fs06699-crop`, so the tolerance for the top and bottom of a line is 4 points.
+
+`visible` comes from MuPDF alone. When it is `null`, a drawing made by Poppler has to agree that nothing
+is there. All boxes were also drawn on their pages and looked at.
+
+```sh
+python3 -m venv .cache/documents
+.cache/documents/bin/python -m pip install -r oracles/documents-environment.txt
+.cache/documents/bin/python -B oracles/documents.py
+.cache/documents/bin/python -B oracles/documents.py --sheets .cache/sheets --case joss-09267
+```
+
+The third command measures all files again and compares the result with the records. It needs Poppler 26.01.0.
+The last one draws the boxes on pictures of the pages.
+
+## Licenses and credit
+
+The MIT license of this repository does not cover the PDF files. The papers are CC BY 4.0. The federal
+reports are in the public domain in the United States, and the credit line of each case names the
+Geological Survey. Copy the `attribution` of the case when you show a page or a part of it, and say what you changed.
+
+Read the `notes` of the case before you make a preview picture. Three rules come from them:
+
+- Do not use the banner on page 1 of `usgs-fs06699-crop`. It holds the USGS logo.
+- Show page 1 of `joss-11170` only as a whole, scaled page. Its ROR logos may not be edited.
+- Name both papers beside a cut of Figure 1 in `copernicus-jsss-10-171-2021`.
+
+A contact line that a publisher or agency printed in its own publication may stay, whatever the mail
+provider. Private addresses, account names of people who are not authors of the record, and patient data
+keep a file out.
+
+## Add a paper
+
+1. Take the file from the publisher or the archive that hosts it. Keep the bytes as they are.
+2. Read the license in the file and on its page. Look at every figure for a note about another owner,
+   and read the document properties for private data. An open license of the journal does not cover a
+   picture that the authors took from somebody else.
+3. Ask a second person to decide about the rights before the file enters Git.
+4. Say which question the file answers that no other file here does. Stay below 2.5 MB when you can.
+   Raise `maximumVendoredBytes` of the collection only with a reason.
+5. Write the case as described in [Adding cases](ADDING_CASES.md) and give it `document.published`. The
+   collection picks it up when its file is in Git.
+6. Add the case and its lines of text to `oracles/documents.json`. Run `oracles/documents.py` with
+   `--write`, and look at the sheets before you commit the record. Quote at most 15 words for a line.
+7. Write down a replaced edition in the title and the description.
+
+Candidates that were left out, with the reasons, are in the
+[milestone](milestones/real-papers.md#left-out).
+
+## Measurement files beside the papers
+
+The collection `real-measurements` holds seven small acquisitions from open research records, also in
+Git. [ORACLES.md](ORACLES.md#files-from-open-research-records) describes how their values were measured.
