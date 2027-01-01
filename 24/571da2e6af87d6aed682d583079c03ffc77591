@@ -1,0 +1,31 @@
+catalog/cases/document/document-pdf-beilstein-bjnano-11-57.json
+  s_8ccd3553d86d61::t_0a77db56b99109 46
+catalog/cases/document/document-pdf-joss-09267.json
+  s_8ccd3553d86d61::t_6635aa74abf2ff 129
+catalog/cases/scientific/scientific-x3p-mahr-ps10-profile.json
+  s_8ccd3553d86d61::t_b99b3a5efe742c 61-63
+docs/documents.md
+  s_8ccd3553d86d61::t_6ee1d806b0b79e 153
+generated/NOTICE.md
+  s_8ccd3553d86d61::t_3621f02d016ea2 2349
+generated/cases.jsonl
+  s_8ccd3553d86d61::t_1aad04bda54dba 128,134,1146
+generated/catalog.json
+  s_8ccd3553d86d61::t_b8e03e8fd0fce9 22000,22874,226910
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "24571da2e6af87d6aed682d583079c03ffc77591",
+  "prompts": {},
+  "sessions": {
+    "s_8ccd3553d86d61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "957b7cf0-828a-4515-8e05-f72b90f2f850",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
