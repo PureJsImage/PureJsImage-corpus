@@ -33,6 +33,37 @@ export interface DocumentPicture {
   placements: { page: number; box: DocumentBox; visible?: DocumentBox | null }[];
 }
 
+/** A panel of a figure and the original picture that it shows. */
+export interface DocumentPanel {
+  letter: string;
+  page: number;
+  /** PDF object number of the stored picture that holds the panel. */
+  object: number;
+  /** Place in the stored picture, in its pixels. */
+  pixels: DocumentBox;
+  /** Place on the displayed page, in points. */
+  box: DocumentBox;
+  /** `pixels` is the part of the original that the panel shows. */
+  source: { caseId: string; path: string; pixels: DocumentBox };
+  /** Pixels of the stored picture for one pixel of the original, across and down. */
+  scale: [number, number];
+  match: {
+    correlation: number;
+    /** Correlation after the gray curve. */
+    withCurve: number;
+    /** Root mean square of what differs after the gray curve, in gray values from 0 to 255. */
+    difference: number;
+    /** The largest shift of one of nine parts, in pixels of the stored picture. */
+    largestShift: number;
+    /** The best correlation with another original. */
+    otherOriginal: number;
+  };
+  /** Gray values of the original and the values that the paper shows for them. */
+  grayCurve: [number, number][];
+  /** Lengths in pixels of the original (`original`) and of the stored picture. */
+  scaleBar: { micrometers: number; original: number; expected: number; drawn: number };
+}
+
 export interface DocumentDifferences {
   page: number;
   picture: number;
@@ -66,6 +97,8 @@ export interface DocumentRecord {
   pages: DocumentPage[];
   pictures: DocumentPicture[];
   lines: { page: number; text: string; box: DocumentBox }[];
+  /** Left out when no original of a figure is in the catalog. */
+  panels?: DocumentPanel[];
 }
 
 /** Read and validate the PDF records of expectations/documents. */
@@ -90,6 +123,42 @@ const inside = ([left, top, right, bottom]: DocumentBox, outer: DocumentBox) =>
   top >= outer[1] - 0.02 &&
   right <= outer[2] + 0.02 &&
   bottom <= outer[3] + 0.02;
+
+const apart = (one: number[], other: number[]) =>
+  Math.max(...one.map((value, index) => Math.abs(value - (other[index] ?? Number.NaN))));
+
+/** Compare the three places of a panel: in the stored picture, on the page and in the original. */
+function panelProblems({ panels = [], pictures }: DocumentRecord): string[] {
+  const problems: string[] = [];
+  for (const { box, letter, object, page, pixels, scale, source } of panels) {
+    const picture = pictures.find((entry) => entry.object === object);
+    const place = picture?.placements.find((placed) => placed.page === page)?.box;
+    if (!picture || !place) {
+      problems.push(`panel ${letter} is in picture ${object}, which is not on page ${page}`);
+      continue;
+    }
+    const [left, top, right, bottom] = pixels;
+    if (!inside(pixels, [0, 0, picture.width, picture.height]))
+      problems.push(`panel ${letter} leaves picture ${object}`);
+    const across = (place[2] - place[0]) / picture.width;
+    const down = (place[3] - place[1]) / picture.height;
+    const onPage = [
+      place[0] + left * across,
+      place[1] + top * down,
+      place[0] + right * across,
+      place[1] + bottom * down,
+    ];
+    if (!(apart(onPage, box) <= 0.02))
+      problems.push(`the box of panel ${letter} does not fit its pixels`);
+    const shown = [
+      (right - left) / (source.pixels[2] - source.pixels[0]),
+      (bottom - top) / (source.pixels[3] - source.pixels[1]),
+    ];
+    if (!(apart(shown, scale) <= 0.001))
+      problems.push(`the scale of panel ${letter} does not fit its original`);
+  }
+  return problems;
+}
 
 /** List what the schema cannot check in a record. This does not open the PDF. */
 export function documentProblems(document: DocumentRecord): string[] {
@@ -120,5 +189,5 @@ export function documentProblems(document: DocumentRecord): string[] {
   for (const key of ['page', 'picture', 'lineSide', 'lineEdge'] as const)
     if (check.largestDifference[key] > tolerance[key])
       problems.push(`the largest difference of ${key} is over the tolerance`);
-  return problems;
+  return [...problems, ...panelProblems(document)];
 }

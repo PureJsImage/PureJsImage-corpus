@@ -80,6 +80,49 @@ describe('document references', () => {
     expect(scan.lines).toEqual([]);
   });
 
+  it('links each panel to the exact file that the catalog has as its original', () => {
+    const linked = documents.flatMap(({ caseId, panels = [] }) =>
+      panels.map((panel) => ({ caseId, ...panel })),
+    );
+    expect(linked.map(({ letter, source }) => [letter, source.path])).toEqual([
+      ['B', 'j_petal_13.tif'],
+      ['C', 'j_petal_3.tif'],
+    ]);
+    for (const { caseId, letter, match, source } of linked) {
+      const original = catalog.cases.find(({ id }) => id === source.caseId);
+      const paper = catalog.cases.find(({ id }) => id === caseId);
+      expect(original?.assets.map(({ path }) => path)).toContain(source.path);
+      expect(original?.relationships).toContainEqual({ type: 'same-work', caseId });
+      expect(paper?.relationships).toContainEqual({ type: 'same-work', caseId: source.caseId });
+      expect(original?.description).toContain(`panel ${letter}, in ${caseId}`);
+      const comparison = original?.expected.comparison;
+      const axes = comparison?.method === 'regions' ? comparison.regions[0]?.axes : undefined;
+      const [width = 0, height = 0] = axes?.map(({ length }) => length ?? 0) ?? [];
+      const [left, top, right, bottom] = source.pixels;
+      expect(left >= 0 && top >= 0 && right <= width && bottom <= height).toBe(true);
+      expect(match.correlation).toBeGreaterThan(0.98);
+      expect(match.otherOriginal).toBeLessThan(0.5);
+    }
+  });
+
+  it('notices a panel with a wrong picture, box or scale', () => {
+    const problemsAfter = (change: object) => {
+      const copy = structuredClone(find('plos-0232992'));
+      Object.assign(copy.panels?.[1] ?? {}, change);
+      return documentProblems(copy);
+    };
+    expect(problemsAfter({})).toEqual([]);
+    expect(problemsAfter({ object: 30 })).toEqual([
+      'panel C is in picture 30, which is not on page 4',
+    ]);
+    expect(problemsAfter({ box: [446.16, 285.45, 575, 457.99] })).toEqual([
+      'the box of panel C does not fit its pixels',
+    ]);
+    expect(problemsAfter({ scale: [0.7291, 0.7535] })).toEqual([
+      'the scale of panel C does not fit its original',
+    ]);
+  });
+
   it('marks every PDF as a published document or as a conformance file', () => {
     for (const entry of catalog.cases.filter((candidate) => candidate.format.family === 'pdf')) {
       const kinds = ['document.published', 'document.conformance'].filter((feature) =>

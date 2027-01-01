@@ -13,6 +13,8 @@ MuPDF alone. When nothing is left, the SVG that Poppler writes has to agree.
   python -B oracles/documents.py --write        measure again and store the records
   python -B oracles/documents.py --sheets DIR   draw every box on a picture of its page
 
+The field `panels` comes from panels.py and stays as it is.
+
 Install the package in documents-environment.txt and Poppler 26.01.0.
 """
 import argparse
@@ -355,6 +357,9 @@ def main():
             continue
         record, path = measure(catalog[case_id], lines)
         target = STORE / f"{case_id.replace('/', '-')}.json"
+        stored = json.loads(target.read_text()) if target.exists() else {}
+        if "panels" in stored:
+            record["panels"] = stored["panels"]
         if options.sheets:
             sheets(record, path, options.sheets)
         if options.write:
@@ -362,7 +367,7 @@ def main():
             target.write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n")
             state = "stored"
         else:
-            state = "same" if target.exists() and json.loads(target.read_text()) == record else "DIFFERENT"
+            state = "same" if stored == record else "DIFFERENT"
             failed += state != "same"
         check = record["check"]
         print(f"{case_id}: {state}, {len(record['pages'])} pages, {len(record['pictures'])} picture objects, "

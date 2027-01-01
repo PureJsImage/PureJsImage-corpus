@@ -207,5 +207,61 @@
       "text": "embedded in an Epon-Araldite mixture. Ultra-thin sections (approximately 70 nm) were cut",
       "box": [200.01, 360.39, 567.2, 370.39]
     }
+  ],
+  "panels": [
+    {
+      "letter": "B",
+      "page": 4,
+      "object": 42,
+      "pixels": [1140, 12, 1660, 732],
+      "box": [316.8, 285.21, 441.6, 457.99],
+      "source": {
+        "caseId": "scientific/tiff/lavender-petal-13",
+        "path": "j_petal_13.tif",
+        "pixels": [311.3, 2.3, 1024.5, 957.9]
+      },
+      "scale": [0.7291, 0.7535],
+      "match": {
+        "correlation": 0.9843,
+        "withCurve": 0.9948,
+        "difference": 3.7,
+        "largestShift": 0.06,
+        "otherOriginal": 0.25
+      },
+      "grayCurve": [[64, 74], [96, 127], [128, 181], [160, 222], [192, 251]],
+      "scaleBar": {
+        "micrometers": 10,
+        "original": 107,
+        "expected": 78.0,
+        "drawn": 77.5
+      }
+    },
+    {
+      "letter": "C",
+      "page": 4,
+      "object": 42,
+      "pixels": [1679, 13, 2202, 732],
+      "box": [446.16, 285.45, 571.68, 457.99],
+      "source": {
+        "caseId": "scientific/tiff/lavender-petal-3",
+        "path": "j_petal_3.tif",
+        "pixels": [277.6, 2.7, 973.0, 956.9]
+      },
+      "scale": [0.7521, 0.7535],
+      "match": {
+        "correlation": 0.9941,
+        "withCurve": 0.9955,
+        "difference": 3.0,
+        "largestShift": 0.04,
+        "otherOriginal": 0.25
+      },
+      "grayCurve": [[64, 47], [96, 65], [128, 106], [160, 151], [192, 192]],
+      "scaleBar": {
+        "micrometers": 10,
+        "original": 107,
+        "expected": 80.5,
+        "drawn": 77.6
+      }
+    }
   ]
 }
