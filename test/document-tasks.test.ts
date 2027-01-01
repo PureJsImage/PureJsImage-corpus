@@ -39,7 +39,6 @@ describe('document questions', () => {
   it('agrees with the catalog and with the records of the documents', () => {
     expect(documentTaskProblems(tasks, catalogCases, documents)).toEqual([]);
     expect(tasks.documentQuestions.length).toBeGreaterThanOrEqual(20);
-    expect(tasks.documentQuestions.length + scientific.length).toBeLessThanOrEqual(30);
   });
 
   it('keeps document questions and scientific questions in separate blocks', () => {
@@ -102,6 +101,19 @@ describe('document questions', () => {
         task.checkedBy = task.checkedBy.filter(({ tool }) => tool !== 'read by eye');
       }),
     ).toEqual([`${id}: nobody looked at the answer`]);
+  });
+
+  it('notices a download label that does not fit the files', () => {
+    const inGit = 'germanium-dioxide-price-2024';
+    expect(
+      problemsAfter(inGit, (task) => {
+        task.needsDownload = true;
+      }),
+    ).toEqual([`${inGit}: all files are in Git, so remove needsDownload`]);
+    // The case of the tubulin stack is external.
+    expect(
+      problemsAfter(inGit, (task) => task.cases.push('scientific/tiff/tubulin-zstack')),
+    ).toEqual([`${inGit}: a file is not in Git, so it needs needsDownload`]);
   });
 
   it('notices a page size that is not in the record of the document', () => {

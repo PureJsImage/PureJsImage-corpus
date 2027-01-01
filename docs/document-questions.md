@@ -14,6 +14,7 @@ learn what goes wrong, to write your own tests, and to check a reader by hand.
 | --- | --- |
 | `id`, `kind` | A fixed name, and the kind of difficulty. |
 | `cases` | Catalog IDs of the files that the question needs. |
+| `needsDownload` | `true` when a file of the cases is not in Git. Otherwise it is left out. |
 | `question` | The question in plain words. |
 | `answer` | One of the five types below. |
 | `where` | The places that hold the answer. |
@@ -58,6 +59,17 @@ The kinds are:
 | `stack-position`, `spectrum-position` | The position comes from a plane or channel number and a step. |
 | `original-of-figure` | One of two similar files is the original of a panel. |
 
+## Questions that need a download
+
+Most questions use only files that are in Git, so they work without a network. Questions with
+`needsDownload` use files that are not in Git. Download the files of a case like this:
+
+```sh
+npm run corpus -- sync --case scientific/mi/keysight-grid
+```
+
+The command checks the size and the hash of each file.
+
 ## Places
 
 Pages count from 1. A page box is `[left, top, right, bottom]` in points. The
@@ -87,14 +99,15 @@ The questions about scientific files are in the block `scientificQuestions`. You
 can remove the whole block and the file stays valid.
 
 When you add a question, look for the answer in two ways and name both in
-`checkedBy`. Quote at most 15 words. Then run:
+`checkedBy`. Quote at most 15 words. Add `"needsDownload": true` when a file of its
+cases is not in Git. Then run:
 
 ```sh
 npx vitest run --dir test document-tasks
 ```
 
 The test checks the file against its
-[schema](../schemas/document-tasks.schema.json), the cases and their files, and
+[schema](../schemas/document-tasks.schema.json), the cases and their files, the download labels, and
 the reference records of the documents: page sizes, picture sizes and picture
 places. It also compares each value with its printed form. It does not open the
 documents, so it cannot tell if an answer is correct.
