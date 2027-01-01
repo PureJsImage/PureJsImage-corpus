@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "cutoffBytes": 100000000,
   "external": {
-    "references": 1458,
+    "references": 1476,
     "members": {
-      "objects": 1447,
-      "bytes": 15928778558
+      "objects": 1465,
+      "bytes": 16058382819
     },
     "transports": {
-      "objects": 1325,
-      "bytes": 15204338633
+      "objects": 1343,
+      "bytes": 15317903818
     }
   },
   "belowCutoff": {
-    "references": 1446,
+    "references": 1464,
     "members": {
-      "objects": 1435,
-      "bytes": 5889854662
+      "objects": 1453,
+      "bytes": 6019458923
     },
     "transports": {
-      "objects": 1314,
-      "bytes": 5187552852
+      "objects": 1332,
+      "bytes": 5301118037
     }
   },
   "dispositions": {
@@ -29,16 +29,16 @@
       "bytes": 0
     },
     "candidate": {
-      "objects": 537,
-      "bytes": 3258726859
+      "objects": 545,
+      "bytes": 3307288119
     },
     "size-review": {
       "objects": 3,
       "bytes": 480721791
     },
     "upstream-only": {
-      "objects": 785,
-      "bytes": 11464889983
+      "objects": 795,
+      "bytes": 11529893908
     }
   },
   "soleExternalCases": [
@@ -59,7 +59,6 @@
     "scientific/al3d/al3d-1-al3d",
     "scientific/aperio-svs/cmu-small-region",
     "scientific/arina/test-00-master-h5",
-    "scientific/bcrf/bcrf-1-bcrf",
     "scientific/chgcar/chgcar-nospin",
     "scientific/ebsp/patterns-ebsp",
     "scientific/eer/falcon-eer",
@@ -73,21 +72,17 @@
     "scientific/mat5/test3dmatrix-7-4-glnx86-mat",
     "scientific/mdt/mdt-1-mdt",
     "scientific/micro-manager/mmstack-pos0-ome-tif",
-    "scientific/mla-xpoints/kindisch-3",
     "scientific/mpa/mpa-test-mpa",
     "scientific/nanonis-3ds/bias-spectroscopy-3ds",
     "scientific/neuroglancer/cells-info",
-    "scientific/nid/nid-1-nid",
     "scientific/odim-h5/71-20181220-060628-pvol-h5",
     "scientific/opendx/freq-dx",
     "scientific/pds4/nafc0002-0667129561-000rasln0010052aut-04096-0a02i3j02-xml",
     "scientific/plu/plu-1-plu",
-    "scientific/plux/plux-1-plux",
     "scientific/scanimage/test-file1-tif",
     "scientific/sdt/tcspc-sdt",
     "scientific/sfrm/nacl-10-01-0009-sfrm",
     "scientific/smv/mb-lp-1-001-img",
-    "scientific/tofwerk/pfib-opened",
     "scientific/ventana/ventana-1-bif",
     "scientific/xsf/labr3-00001-xsf"
   ],
@@ -108,7 +103,6 @@
     "ordinary/openjpeg/file1-jp2",
     "scientific/al3d/al3d-1-al3d",
     "scientific/arina/test-00-master-h5",
-    "scientific/bcrf/bcrf-1-bcrf",
     "scientific/chgcar/chgcar-nospin",
     "scientific/ebsp/patterns-ebsp",
     "scientific/eer/falcon-eer",
@@ -125,17 +119,14 @@
     "scientific/mpa/mpa-test-mpa",
     "scientific/nanonis-3ds/bias-spectroscopy-3ds",
     "scientific/neuroglancer/cells-info",
-    "scientific/nid/nid-1-nid",
     "scientific/odim-h5/71-20181220-060628-pvol-h5",
     "scientific/opendx/freq-dx",
     "scientific/pds4/nafc0002-0667129561-000rasln0010052aut-04096-0a02i3j02-xml",
     "scientific/plu/plu-1-plu",
-    "scientific/plux/plux-1-plux",
     "scientific/scanimage/test-file1-tif",
     "scientific/sdt/tcspc-sdt",
     "scientific/sfrm/nacl-10-01-0009-sfrm",
     "scientific/smv/mb-lp-1-001-img",
-    "scientific/tofwerk/pfib-opened",
     "scientific/xsf/labr3-00001-xsf"
   ],
   "objects": [
@@ -166,6 +157,21 @@
       ],
       "reasons": [],
       "disposition": "candidate"
+    },
+    {
+      "sha256": "00dde44d8dbf9efb9a2fc6e346bef47630d25f2d86f8b7863210187796b578d3",
+      "bytes": 598924,
+      "references": [
+        {
+          "caseId": "scientific/mla-xpoints/south-mountain-ab1c",
+          "path": "ab-1c-sel.xpoints",
+          "memberSha256": "14b2356325b6250b6cb0aed2899893347888f0e92fbbcb4939da9303fc3e7cc1"
+        }
+      ],
+      "reasons": [
+        "whole-archive-review"
+      ],
+      "disposition": "upstream-only"
     },
     {
       "sha256": "00e24cc453cdf84897d62b0aafc7a9f7024205bbce1922e99d7ad0003759ae7c",
@@ -309,6 +315,19 @@
         "rights-unknown"
       ],
       "disposition": "upstream-only"
+    },
+    {
+      "sha256": "034add18c5f0862e0cce11fbd463e7b5cf1323e5b2455b8a6bc03ab64ea74c75",
+      "bytes": 10522904,
+      "references": [
+        {
+          "caseId": "scientific/bcf/intercalation-film-tem-eds",
+          "path": "figure-4b.bcf",
+          "memberSha256": "034add18c5f0862e0cce11fbd463e7b5cf1323e5b2455b8a6bc03ab64ea74c75"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
     },
     {
       "sha256": "03696fdd9d40621aa9e127ba123e7f7d40daf9aa69f3fec78c555c4795c151b4",
@@ -488,6 +507,21 @@
       "disposition": "upstream-only"
     },
     {
+      "sha256": "0658c33854a73c36ffc9d570f777170f0c4d1219e34a72e09b1d0376579d40dd",
+      "bytes": 56476415,
+      "references": [
+        {
+          "caseId": "scientific/dm3/gold-hrtem-330kx-03",
+          "path": "gold-hrtem.dm3",
+          "memberSha256": "a7b29f9bd501cd8167a246cef284cbf0035fe199971019284e3759fe1572a0de"
+        }
+      ],
+      "reasons": [
+        "whole-archive-review"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
       "sha256": "066298ce2d99f783ac9be5477a3d136bf589534125451f8a2b76d6ba7110ea7e",
       "bytes": 1719089,
       "references": [
@@ -508,6 +542,19 @@
           "caseId": "ordinary/van-gogh/g008-00",
           "path": "g008-00.jpg",
           "memberSha256": "06b01cf554bfa226bd12217a84f019e6d4b383c80fc4dc2c8f4d5448353c1a91"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
+    },
+    {
+      "sha256": "06ee36689763efba23ad1bef61dc9048e8c6a99407a937eaf26521902b536e20",
+      "bytes": 3163213,
+      "references": [
+        {
+          "caseId": "scientific/nid/zno-phema-down-scan",
+          "path": "zno-phema.nid",
+          "memberSha256": "06ee36689763efba23ad1bef61dc9048e8c6a99407a937eaf26521902b536e20"
         }
       ],
       "reasons": [],
@@ -1106,6 +1153,19 @@
           "caseId": "document/pdf/joss-08200",
           "path": "joss-08200.pdf",
           "memberSha256": "11bd39c0233017e8e501d65d0ab05cf7e9b9ab6f9cb7650f01fbc5b2eda50782"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
+    },
+    {
+      "sha256": "11fa77e589de9c8d340e0f8216d06f46b9f45a422d630e6bfbe9b18c81282fce",
+      "bytes": 2426530,
+      "references": [
+        {
+          "caseId": "scientific/tofwerk/figaero-peg-1",
+          "path": "figaero-peg-1.h5",
+          "memberSha256": "11fa77e589de9c8d340e0f8216d06f46b9f45a422d630e6bfbe9b18c81282fce"
         }
       ],
       "reasons": [],
@@ -5986,6 +6046,19 @@
       "disposition": "candidate"
     },
     {
+      "sha256": "524dc5b4bfc0962a432c38d86adfea73dd8a69e1dc8f1c8047fedba6e1ee1300",
+      "bytes": 6590674,
+      "references": [
+        {
+          "caseId": "scientific/lsm/acridine-orange-nih-lambda",
+          "path": "nih-fixed-lambda.lsm",
+          "memberSha256": "524dc5b4bfc0962a432c38d86adfea73dd8a69e1dc8f1c8047fedba6e1ee1300"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
+    },
+    {
       "sha256": "5289ab5efaf5780b1d420633ceead02af329ad9ae55ef34d3759fecc108f26d5",
       "bytes": 12490334,
       "references": [
@@ -6516,6 +6589,21 @@
       ],
       "reasons": [],
       "disposition": "candidate"
+    },
+    {
+      "sha256": "57cd8277d4be8a863a76a439226acf6a73660ee8ae0e8ed888b5829c0d57f50a",
+      "bytes": 50658,
+      "references": [
+        {
+          "caseId": "scientific/dm3/gold-hrtem-330kx-03",
+          "path": "gold-hrtem-label.png",
+          "memberSha256": "3e0fe12d18ce79af4daefd0679ccaa504ba1acdbe01fa4444c812b27d6427cdb"
+        }
+      ],
+      "reasons": [
+        "whole-archive-review"
+      ],
+      "disposition": "upstream-only"
     },
     {
       "sha256": "5919a32db3bf1825163b08d4a62a5754ea003d3527594104a80e72e8743d9522",
@@ -7979,6 +8067,21 @@
       ],
       "reasons": [
         "rights-unknown",
+        "whole-archive-review"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
+      "sha256": "6ac5c14ead34d2510cda8faf0acbbf6095ebf3a7d69d27bcc3e458461ad02d74",
+      "bytes": 1375258,
+      "references": [
+        {
+          "caseId": "scientific/ome-tiff/visiview-companion-sg1-s1",
+          "path": "20250910_Test4ch_2ROI_3Z_1_w2confmCherry_sg1_s1.ome.tif",
+          "memberSha256": "216be601226f9e311c07e3f95d07080879e3aa9f004728ea0f374555361515fd"
+        }
+      ],
+      "reasons": [
         "whole-archive-review"
       ],
       "disposition": "upstream-only"
@@ -10024,6 +10127,19 @@
       "disposition": "candidate"
     },
     {
+      "sha256": "7f6ead35cb6c371e975795001e057b00f21da39d08cb7d06f9785e646e815feb",
+      "bytes": 1052672,
+      "references": [
+        {
+          "caseId": "scientific/bcrf/hecn-indent-triboscan",
+          "path": "indent.bcrf",
+          "memberSha256": "7f6ead35cb6c371e975795001e057b00f21da39d08cb7d06f9785e646e815feb"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
+    },
+    {
       "sha256": "7f8b363e4936c0666a25f64f3a92fda10bd8e5453be4592530b65a55dd98f3f2",
       "bytes": 718114,
       "references": [
@@ -10824,6 +10940,21 @@
       "disposition": "upstream-only"
     },
     {
+      "sha256": "89ba8d969a387fa7cf3f99f1399140729db6013ca9432c2e465c2998f36e8470",
+      "bytes": 1290096,
+      "references": [
+        {
+          "caseId": "scientific/ome-tiff/visiview-companion-sg1-s1",
+          "path": "20250910_Test4ch_2ROI_3Z_1_w3confGFP_sg1_s1.ome.tif",
+          "memberSha256": "321f300231c424f4f882dca140a53aead878478225428f7900200c852973fb48"
+        }
+      ],
+      "reasons": [
+        "whole-archive-review"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
       "sha256": "89ea534849f1113fa25c83abbca74b888c833db0c588fd7a7cdaadf45a3212f1",
       "bytes": 557,
       "references": [
@@ -10939,6 +11070,19 @@
         "rights-unknown"
       ],
       "disposition": "upstream-only"
+    },
+    {
+      "sha256": "8c047712feb1474a972e19d1d2ef0d0c28d605d8a79e0c77131bc11c89491fca",
+      "bytes": 2151716,
+      "references": [
+        {
+          "caseId": "scientific/tiff/tubulin-zstack",
+          "path": "tubulin.tif",
+          "memberSha256": "8c047712feb1474a972e19d1d2ef0d0c28d605d8a79e0c77131bc11c89491fca"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
     },
     {
       "sha256": "8c4f8f1c6022966e632e4d63d3dc35149595a13307f8cd7f7053c87e94e9f8a2",
@@ -12244,6 +12388,21 @@
       "disposition": "upstream-only"
     },
     {
+      "sha256": "9d03e4483e3992ba0370d40437072baa2950c20c056bbdc0027bcc8f4fa6a9d7",
+      "bytes": 1154441,
+      "references": [
+        {
+          "caseId": "scientific/ome-tiff/visiview-companion-sg1-s1",
+          "path": "20250910_Test4ch_2ROI_3Z_1_w4confDAPI_sg1_s1.ome.tif",
+          "memberSha256": "2118ee825dd691beeada3e74b5d4d7a44e1d45d7ff0cf539ee9708aab0b98a03"
+        }
+      ],
+      "reasons": [
+        "whole-archive-review"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
       "sha256": "9d212baa95495e2fcd93aaaa58ddb9fe044dbd862cbf233127005a355ab4513b",
       "bytes": 3936,
       "references": [
@@ -12449,8 +12608,10 @@
           "memberSha256": "9f6c9ad93a462ad8a9c3c28debd5cf6ab80c60e7a8fe3b12e802b8e53aa0b1d4"
         }
       ],
-      "reasons": [],
-      "disposition": "candidate"
+      "reasons": [
+        "rights-unknown"
+      ],
+      "disposition": "upstream-only"
     },
     {
       "sha256": "9fbec4990572aebe765b9c1bd4094d94ea9de98c790edb9b7c5d0077095a0087",
@@ -14307,6 +14468,19 @@
       "disposition": "upstream-only"
     },
     {
+      "sha256": "b67d4b7b20bd39dae58650c5ed49a313a9fb90710f318bc1fa669435aee4ddf1",
+      "bytes": 3378856,
+      "references": [
+        {
+          "caseId": "scientific/sdf/hecn-indent-gwyddion",
+          "path": "indent.sdf",
+          "memberSha256": "b67d4b7b20bd39dae58650c5ed49a313a9fb90710f318bc1fa669435aee4ddf1"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
+    },
+    {
       "sha256": "b6c04f4fd5c2a4e5194d17d02042517a3f057a28c73541302fa10e18cff6b0ef",
       "bytes": 748,
       "references": [
@@ -14406,6 +14580,21 @@
       ],
       "reasons": [
         "rights-unknown"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
+      "sha256": "b8965bcdedcfd88a47c9e6e82ce36b12297293255ff90d47875df75bb447935e",
+      "bytes": 2951357,
+      "references": [
+        {
+          "caseId": "geo/netcdf-classic/odemar-bathymetry",
+          "path": "odemar-bathymetry.grd",
+          "memberSha256": "5b175825df9acb3765b16acedb6434621a4d93fcc05bf9c7187a47f8e2088490"
+        }
+      ],
+      "reasons": [
+        "whole-archive-review"
       ],
       "disposition": "upstream-only"
     },
@@ -16620,6 +16809,19 @@
       "disposition": "upstream-only"
     },
     {
+      "sha256": "dadee341b5855a4ec19565d8ea7b9534f267a9d0ba7d17eeb1b85d6f5d22c6d9",
+      "bytes": 9719895,
+      "references": [
+        {
+          "caseId": "scientific/plux/sensofar-csi-1",
+          "path": "sensofar-csi-1.plux",
+          "memberSha256": "dadee341b5855a4ec19565d8ea7b9534f267a9d0ba7d17eeb1b85d6f5d22c6d9"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
+    },
+    {
       "sha256": "db1563c228c50c541f3a5a6b5c01f67b9a80e0d49c479036b52e79610acd0e97",
       "bytes": 33595,
       "references": [
@@ -17864,6 +18066,34 @@
       "disposition": "upstream-only"
     },
     {
+      "sha256": "e83a9454e98f8948b828a89c4c8f9981c514592ee96ff59c6940bdfcb1b75b90",
+      "bytes": 1008115,
+      "references": [
+        {
+          "caseId": "scientific/ome-tiff/visiview-companion-sg1-s1",
+          "path": "20250910_Test4ch_2ROI_3Z_1_w1confCy5_sg1_s1.ome.tif",
+          "memberSha256": "44f581d1f411465b47bfe75615899ba7682a385f8a77edc8409114d98700caf7"
+        }
+      ],
+      "reasons": [
+        "whole-archive-review"
+      ],
+      "disposition": "upstream-only"
+    },
+    {
+      "sha256": "e84cd22fb7e31a62ba78f1d7f7500c05e04392c1938e64a0d9a480ba40429eac",
+      "bytes": 9605019,
+      "references": [
+        {
+          "caseId": "scientific/opdx/eli-np-vsi-damage",
+          "path": "vsi-damage.opdx",
+          "memberSha256": "e84cd22fb7e31a62ba78f1d7f7500c05e04392c1938e64a0d9a480ba40429eac"
+        }
+      ],
+      "reasons": [],
+      "disposition": "candidate"
+    },
+    {
       "sha256": "e86a0dd0b477f7b894b092af931e3517e8bdd42e6fc140fd2793c04069ebb072",
       "bytes": 300488,
       "references": [
@@ -18696,6 +18926,21 @@
       ],
       "reasons": [],
       "disposition": "candidate"
+    },
+    {
+      "sha256": "f29dfb4d484a896edbf2be9270fa994155d912e11d2d1e8854ba1047d7201e16",
+      "bytes": 48442,
+      "references": [
+        {
+          "caseId": "scientific/ome-tiff/visiview-companion-sg1-s1",
+          "path": "20250910_test4ch_2roi_3z_1_sg1.companion.ome",
+          "memberSha256": "497f9d20f08e1f13fa81923e75ac7aea362d1effe119775089f0a8b9bf87267e"
+        }
+      ],
+      "reasons": [
+        "whole-archive-review"
+      ],
+      "disposition": "upstream-only"
     },
     {
       "sha256": "f2b5802b3d035296b7550ac3d5e068d0979ac02d465cfe6b8823380597aaedd1",
