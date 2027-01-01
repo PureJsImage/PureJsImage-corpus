@@ -1,0 +1,71 @@
+catalog/cases/document/document-pdf-arxiv-1907.10121.json
+  s_8ccd3553d86d61::t_0b6dde008b2c0f 12,95
+catalog/cases/document/document-pdf-arxiv-2006.10256.json
+  s_8ccd3553d86d61::t_4edbd09e878cc5 12,41,95
+catalog/cases/document/document-pdf-joss-06775.json
+  s_8ccd3553d86d61::t_8a81201bd370e9 12-18,47,103-109
+catalog/cases/document/document-pdf-joss-08200.json
+  s_8ccd3553d86d61::t_fbc2f2cbb50077 12,41,96
+catalog/cases/document/document-pdf-joss-09534.json
+  s_8ccd3553d86d61::t_1cfdf08b8e5100 12,41,96
+catalog/cases/document/document-pdf-nasa-ntrs-rotated-scan.json
+  s_8ccd3553d86d61::t_5283f60d43ffca 14,104
+catalog/cases/document/document-pdf-nist-fips-140-2-protected.json
+  s_8ccd3553d86d61::t_df1ed922ef0ffb 12-18,100-106
+catalog/cases/document/document-pdf-nist-fips-81-scan.json
+  s_8ccd3553d86d61::t_3b744a74cb021c 15,49,107
+catalog/cases/document/document-pdf-papuan-i.json
+  s_8ccd3553d86d61::t_9e84f863565d83 15,104
+catalog/cases/document/document-pdf-papuan-ii.json
+  s_8ccd3553d86d61::t_37b4cb14921080 15,104
+catalog/cases/document/document-pdf-pdfbox-cmyk-jpx.json
+  s_8ccd3553d86d61::t_7c8caea841538c 12-18,46-47,102-108
+catalog/cases/document/document-pdf-qpdf-aes-128-v4.json
+  s_8ccd3553d86d61::t_67e1dee1b74c11 12,40-41,88
+catalog/cases/document/document-pdf-qpdf-aes-256-r6.json
+  s_8ccd3553d86d61::t_c7f71bab5b6613 12,40-41,88
+catalog/cases/document/document-pdf-qpdf-bad-xref-entry.json
+  s_8ccd3553d86d61::t_473b5ae556b50e 12,40-41,88
+catalog/cases/document/document-pdf-qpdf-rc4-128-r3.json
+  s_8ccd3553d86d61::t_ebf3ce44ce232b 12,40-41,88
+catalog/cases/document/document-pdf-qpdf-rc4-40-r2.json
+  s_8ccd3553d86d61::t_7f33d68a13f44a 12,40-41,88
+catalog/cases/document/document-pdf-qpdf-rc4-jpeg-images.json
+  s_8ccd3553d86d61::t_8a20b26f4ad4cf 12-18,45-48,99-105,111
+catalog/cases/document/document-pdf-usgs-b1.json
+  s_8ccd3553d86d61::t_475acf6c5f1dc0 12-18,101-107
+catalog/cases/document/document-pdf-usgs-b10.json
+  s_8ccd3553d86d61::t_37b6cd1aa9463d 15,105
+catalog/cases/document/document-pdf-usgs-b1500.json
+  s_8ccd3553d86d61::t_ccc89f596185e2 15,106
+catalog/cases/document/document-pdf-usgs-b2.json
+  s_8ccd3553d86d61::t_08cf92909d519c 12-18,47,100-106
+catalog/cases/document/document-pdf-usgs-b500.json
+  s_8ccd3553d86d61::t_dc994fb61af832 15,107
+catalog/cases/document/document-pdf-usgs-fs20203001.json
+  s_8ccd3553d86d61::t_ce01912d4a6880 12-18,102-108
+catalog/cases/document/document-pdf-vera-a.json
+  s_8ccd3553d86d61::t_3a91276eade4ba 12,95-100
+catalog/cases/document/document-pdf-vera-b.json
+  s_8ccd3553d86d61::t_f3c490e061f5b4 12,95-100
+catalog/cases/document/document-pdf-vera-lzw.json
+  s_8ccd3553d86d61::t_2eb1ab5293cb43 12,41,88
+catalog/taxonomy/features.json
+  s_8ccd3553d86d61::t_bd2e6cb9090675 47-48,329-330,336,339
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3b8ac52920599e7b52fb1ac5fd94c416d924206f",
+  "prompts": {},
+  "sessions": {
+    "s_8ccd3553d86d61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "957b7cf0-828a-4515-8e05-f72b90f2f850",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
