@@ -1,0 +1,23 @@
+docs/milestones/real-papers.md
+  s_8ccd3553d86d61::t_d4828a262c2524 56,58-60
+expectations/purejsimage/0.34.0-real-papers.json
+  s_8ccd3553d86d61::t_22c286511c7d62 1-188
+expectations/purejsimage/README.md
+  s_8ccd3553d86d61::t_2c4a8e692f09a7 35-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c81085c72a38cd49ef7cdaad445543d58b3c9645",
+  "prompts": {},
+  "sessions": {
+    "s_8ccd3553d86d61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "957b7cf0-828a-4515-8e05-f72b90f2f850",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
