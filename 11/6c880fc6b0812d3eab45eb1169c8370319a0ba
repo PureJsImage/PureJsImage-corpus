@@ -1,0 +1,53 @@
+catalog/cases/document/document-pdf-beilstein-bjnano-11-57.json
+  s_8ccd3553d86d61::t_e8786920db1bf1 1-126
+catalog/cases/document/document-pdf-copernicus-jsss-10-171-2021.json
+  s_8ccd3553d86d61::t_7d0e1f82bf5249 1-128
+catalog/cases/document/document-pdf-joss-05177.json
+  s_8ccd3553d86d61::t_5ca987edb9b8e8 1-115
+catalog/cases/document/document-pdf-joss-08457.json
+  s_8ccd3553d86d61::t_d409ba7a93d0b6 1-115
+catalog/cases/document/document-pdf-joss-09267.json
+  s_8ccd3553d86d61::t_46b5b2febbd1e8 1-131
+catalog/cases/document/document-pdf-joss-11170.json
+  s_8ccd3553d86d61::t_e4a016bcebe075 1-128
+catalog/cases/document/document-pdf-plos-0232992.json
+  s_8ccd3553d86d61::t_5d5be1c4033ef2 1-113
+catalog/cases/document/document-pdf-usgs-fs06699-crop.json
+  s_8ccd3553d86d61::t_2608520c67d057 1-128
+catalog/cases/document/document-pdf-usgs-mcs2025-gallium.json
+  s_8ccd3553d86d61::t_84154a69bc7f6f 1-114
+catalog/cases/document/document-pdf-usgs-mcs2025-germanium-v1-0.json
+  s_8ccd3553d86d61::t_30a06aab66369f 1-111
+catalog/cases/document/document-pdf-usgs-mcs2025-germanium-v1-1.json
+  s_8ccd3553d86d61::t_ee260b154badb6 1-114
+catalog/cases/document/document-pdf-usgs-ofr69137-rotated.json
+  s_8ccd3553d86d61::t_5c0f931e8af8b4 1-127
+catalog/cases/document/document-pdf-usgs-ofr79580-scan.json
+  s_8ccd3553d86d61::t_6347b71a4ae061 1-123
+catalog/collections/reader-originals.json
+  s_8ccd3553d86d61::t_c6c04f7ec0a6d5 8
+catalog/sources/beilstein.json
+  s_8ccd3553d86d61::t_d13fecb0bc6bb8 1-18
+catalog/sources/copernicus.json
+  s_8ccd3553d86d61::t_e8de4952f4bc8d 1-16
+catalog/sources/joss.json
+  s_8ccd3553d86d61::t_a41b82f5b10bf5 10,13-16,19,22-25
+catalog/sources/plos.json
+  s_8ccd3553d86d61::t_91e15a419581ba 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "116c880fc6b0812d3eab45eb1169c8370319a0ba",
+  "prompts": {},
+  "sessions": {
+    "s_8ccd3553d86d61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "957b7cf0-828a-4515-8e05-f72b90f2f850",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
