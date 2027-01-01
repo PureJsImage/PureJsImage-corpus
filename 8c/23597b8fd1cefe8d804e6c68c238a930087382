@@ -1,0 +1,29 @@
+expectations/documents/document-pdf-plos-0232992.json
+  s_8ccd3553d86d61::t_94b2df236d395d 210-265
+oracles/documents.py
+  s_8ccd3553d86d61::t_b02569d45dd139 16-17,360-362,370
+oracles/panels.py
+  s_8ccd3553d86d61::t_a268a959222656 1-203
+schemas/document.schema.json
+  s_8ccd3553d86d61::t_20fda70688f4ec 323-474
+src/purejsimage/documents.ts
+  s_8ccd3553d86d61::t_f5df90b4e2b2ba 36-66,100-101,127-162,192
+test/documents.test.ts
+  s_8ccd3553d86d61::t_a4b6e9c77a3005 83-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8c23597b8fd1cefe8d804e6c68c238a930087382",
+  "prompts": {},
+  "sessions": {
+    "s_8ccd3553d86d61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "957b7cf0-828a-4515-8e05-f72b90f2f850",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
