@@ -1,0 +1,57 @@
+expectations/documents/document-pdf-beilstein-bjnano-11-57.json
+  s_8ccd3553d86d61::t_233de94a3d28b5 1-277
+expectations/documents/document-pdf-copernicus-jsss-10-171-2021.json
+  s_8ccd3553d86d61::t_4eff972774e160 1-360
+expectations/documents/document-pdf-joss-05177.json
+  s_8ccd3553d86d61::t_3a4766001ccf0d 1-239
+expectations/documents/document-pdf-joss-08457.json
+  s_8ccd3553d86d61::t_0231ad7d211656 1-168
+expectations/documents/document-pdf-joss-09267.json
+  s_8ccd3553d86d61::t_179c507fa763a7 1-272
+expectations/documents/document-pdf-joss-11170.json
+  s_8ccd3553d86d61::t_a6e3580c136550 1-180
+expectations/documents/document-pdf-plos-0232992.json
+  s_8ccd3553d86d61::t_920bd68126fde6 1-211
+expectations/documents/document-pdf-usgs-fs06699-crop.json
+  s_8ccd3553d86d61::t_35ba5b5803d767 1-176
+expectations/documents/document-pdf-usgs-mcs2025-gallium.json
+  s_8ccd3553d86d61::t_cdd65751607daa 1-81
+expectations/documents/document-pdf-usgs-mcs2025-germanium-v1-0.json
+  s_8ccd3553d86d61::t_96b9efb7cb9838 1-91
+expectations/documents/document-pdf-usgs-mcs2025-germanium-v1-1.json
+  s_8ccd3553d86d61::t_7617afe868d583 1-91
+expectations/documents/document-pdf-usgs-ofr69137-rotated.json
+  s_8ccd3553d86d61::t_2e502a85b6a644 1-271
+expectations/documents/document-pdf-usgs-ofr79580-scan.json
+  s_8ccd3553d86d61::t_9acebddf525b6c 1-172
+oracles/documents-environment.txt
+  s_8ccd3553d86d61::t_ca190c7d406893 1
+oracles/documents.json
+  s_8ccd3553d86d61::t_bd503f9bfe49df 1-97
+oracles/documents.py
+  s_8ccd3553d86d61::t_d9bb1531dc3e2b 1-374
+schemas/document.schema.json
+  s_8ccd3553d86d61::t_a3a3bd77e75490 1-333
+src/purejsimage/documents.ts
+  s_8ccd3553d86d61::t_8db48e68dd11d9 1-82
+src/validation/schema.ts
+  s_8ccd3553d86d61::t_9ce82812090d49 12,46,53,61
+test/documents.test.ts
+  s_8ccd3553d86d61::t_938a439f3543fe 1-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9ec2c818e8d3e22201bdb4bf35ceaff05783e15a",
+  "prompts": {},
+  "sessions": {
+    "s_8ccd3553d86d61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "957b7cf0-828a-4515-8e05-f72b90f2f850",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
