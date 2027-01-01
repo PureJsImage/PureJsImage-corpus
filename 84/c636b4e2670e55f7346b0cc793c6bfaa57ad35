@@ -1,0 +1,21 @@
+catalog/cases/scientific/scientific-mi-keysight-grid.json
+  s_8ccd3553d86d61::t_ebc7d4500ab9d9 4,6,57,191-385,393-394,411-412
+oracles/inspection_variants.py
+  s_8ccd3553d86d61::t_9e10f0e79cebd6 9,94-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "84c636b4e2670e55f7346b0cc793c6bfaa57ad35",
+  "prompts": {},
+  "sessions": {
+    "s_8ccd3553d86d61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "957b7cf0-828a-4515-8e05-f72b90f2f850",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
