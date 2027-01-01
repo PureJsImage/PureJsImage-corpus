@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "caseId": "document/pdf/joss-05177",
+  "input": {
+    "path": "joss-05177.pdf",
+    "bytes": 500009,
+    "sha256": "575ddfe19fb28aae253c827c7db25a65fe6f7415a08178821b91b50ecfc45c1e"
+  },
+  "coordinates": {
+    "unit": "pt",
+    "origin": "top-left",
+    "y": "down",
+    "page": "displayed",
+    "order": ["left", "top", "right", "bottom"]
+  },
+  "reader": {
+    "name": "MuPDF",
+    "version": "1.28.7"
+  },
+  "check": {
+    "name": "Poppler",
+    "version": "26.01.0",
+    "largestDifference": {
+      "page": 0.004,
+      "picture": 0.005,
+      "lineSide": 0.005,
+      "lineEdge": 0.003
+    },
+    "disagreements": []
+  },
+  "tolerance": {
+    "page": 0.01,
+    "picture": 0.05,
+    "lineSide": 1,
+    "lineEdge": 4
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.28, 841.89],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.28, 841.89],
+        "cropBox": [0.0, 0.0, 595.28, 841.89]
+      },
+      "storedText": true
+    },
+    {
+      "page": 2,
+      "width": 595.28,
+      "height": 841.89,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.28, 841.89],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.28, 841.89],
+        "cropBox": [0.0, 0.0, 595.28, 841.89]
+      },
+      "storedText": true
+    },
+    {
+      "page": 3,
+      "width": 595.28,
+      "height": 841.89,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.28, 841.89],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.28, 841.89],
+        "cropBox": [0.0, 0.0, 595.28, 841.89]
+      },
+      "storedText": true
+    },
+    {
+      "page": 4,
+      "width": 595.28,
+      "height": 841.89,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.28, 841.89],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.28, 841.89],
+        "cropBox": [0.0, 0.0, 595.28, 841.89]
+      },
+      "storedText": true
+    },
+    {
+      "page": 5,
+      "width": 595.28,
+      "height": 841.89,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.28, 841.89],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.28, 841.89],
+        "cropBox": [0.0, 0.0, 595.28, 841.89]
+      },
+      "storedText": true
+    }
+  ],
+  "pictures": [
+    {
+      "object": 50,
+      "width": 650,
+      "height": 249,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "softMask": {
+        "object": 67,
+        "width": 650,
+        "height": 249,
+        "bits": 8
+      },
+      "placements": [
+        {
+          "page": 1,
+          "box": [18.05, 11.94, 173.96, 71.67]
+        },
+        {
+          "page": 2,
+          "box": [18.05, 11.94, 173.96, 71.67]
+        },
+        {
+          "page": 3,
+          "box": [18.05, 11.94, 173.96, 71.67]
+        },
+        {
+          "page": 4,
+          "box": [18.05, 11.94, 173.96, 71.67]
+        },
+        {
+          "page": 5,
+          "box": [18.05, 11.94, 173.96, 71.67]
+        }
+      ]
+    },
+    {
+      "object": 72,
+      "width": 1460,
+      "height": 572,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "softMask": {
+        "object": 86,
+        "width": 1460,
+        "height": 572,
+        "bits": 8
+      },
+      "placements": [
+        {
+          "page": 2,
+          "box": [166.87, 257.53, 552.75, 408.71]
+        }
+      ]
+    },
+    {
+      "object": 74,
+      "width": 685,
+      "height": 325,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "softMask": {
+        "object": 87,
+        "width": 685,
+        "height": 325,
+        "bits": 8
+      },
+      "placements": [
+        {
+          "page": 2,
+          "box": [166.87, 522.34, 552.75, 705.43]
+        }
+      ]
+    },
+    {
+      "object": 88,
+      "width": 977,
+      "height": 597,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "softMask": {
+        "object": 98,
+        "width": 977,
+        "height": 597,
+        "bits": 8
+      },
+      "placements": [
+        {
+          "page": 3,
+          "box": [166.87, 208.49, 552.75, 444.29]
+        }
+      ]
+    },
+    {
+      "object": 90,
+      "width": 1039,
+      "height": 640,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "softMask": {
+        "object": 116,
+        "width": 1039,
+        "height": 640,
+        "bits": 8
+      },
+      "placements": [
+        {
+          "page": 4,
+          "box": [172.79, 99.21, 546.83, 329.61]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "page": 1,
+      "text": "Dark-field X-ray microscopy visualization",
+      "box": [166.86, 131.15, 459.84, 156.34]
+    },
+    {
+      "page": 2,
+      "text": "Figure 1: Attenuation length and transmission of a 150 µm LiNbO3 sample.",
+      "box": [216.79, 416.0, 502.83, 429.82]
+    },
+    {
+      "page": 3,
+      "text": "Figure 3: Alignment of the (1,0,-2) reflection of a LiNbO3 sample cut",
+      "box": [188.88, 451.58, 452.18, 465.4]
+    },
+    {
+      "page": 4,
+      "text": "Figure 4: Various distances for positioning the lens.",
+      "box": [262.7, 336.9, 456.92, 350.02]
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "caseId": "document/pdf/joss-09267",
+  "input": {
+    "path": "joss-09267.pdf",
+    "bytes": 1505581,
+    "sha256": "f2080641bc99919ee1d5fe516d1f9e6e5fb374b740ccf64691c5be2e77c2fe10"
+  },
+  "coordinates": {
+    "unit": "pt",
+    "origin": "top-left",
+    "y": "down",
+    "page": "displayed",
+    "order": ["left", "top", "right", "bottom"]
+  },
+  "reader": {
+    "name": "MuPDF",
+    "version": "1.28.7"
+  },
+  "check": {
+    "name": "Poppler",
+    "version": "26.01.0",
+    "largestDifference": {
+      "page": 0.004,
+      "picture": 0.005,
+      "lineSide": 0.004,
+      "lineEdge": 0.005
+    },
+    "disagreements": []
+  },
+  "tolerance": {
+    "page": 0.01,
+    "picture": 0.05,
+    "lineSide": 1,
+    "lineEdge": 4
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.28, 841.89],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.28, 841.89],
+        "cropBox": [0.0, 0.0, 595.28, 841.89]
+      },
+      "storedText": true
+    },
+    {
+      "page": 2,
+      "width": 595.28,
+      "height": 841.89,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.28, 841.89],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.28, 841.89],
+        "cropBox": [0.0, 0.0, 595.28, 841.89]
+      },
+      "storedText": true
+    },
+    {
+      "page": 3,
+      "width": 595.28,
+      "height": 841.89,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.28, 841.89],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.28, 841.89],
+        "cropBox": [0.0, 0.0, 595.28, 841.89]
+      },
+      "storedText": true
+    },
+    {
+      "page": 4,
+      "width": 595.28,
+      "height": 841.89,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.28, 841.89],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.28, 841.89],
+        "cropBox": [0.0, 0.0, 595.28, 841.89]
+      },
+      "storedText": true
+    },
+    {
+      "page": 5,
+      "width": 595.28,
+      "height": 841.89,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.28, 841.89],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.28, 841.89],
+        "cropBox": [0.0, 0.0, 595.28, 841.89]
+      },
+      "storedText": true
+    }
+  ],
+  "pictures": [
+    {
+      "object": 62,
+      "width": 650,
+      "height": 249,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "softMask": {
+        "object": 78,
+        "width": 650,
+        "height": 249,
+        "bits": 8
+      },
+      "placements": [
+        {
+          "page": 1,
+          "box": [18.05, 11.94, 173.96, 71.67]
+        },
+        {
+          "page": 2,
+          "box": [18.05, 11.94, 173.96, 71.67]
+        },
+        {
+          "page": 3,
+          "box": [18.05, 11.94, 173.96, 71.67]
+        },
+        {
+          "page": 4,
+          "box": [18.05, 11.94, 173.96, 71.67]
+        },
+        {
+          "page": 5,
+          "box": [18.05, 11.94, 173.96, 71.67]
+        }
+      ]
+    },
+    {
+      "object": 208,
+      "width": 2341,
+      "height": 2341,
+      "bits": 8,
+      "colorSpace": "Indexed",
+      "encoding": "flate",
+      "paletteColors": 139,
+      "placements": [
+        {
+          "page": 3,
+          "box": [207.48, 202.57, 277.95, 273.04]
+        }
+      ]
+    },
+    {
+      "object": 210,
+      "width": 2341,
+      "height": 2341,
+      "bits": 8,
+      "colorSpace": "Indexed",
+      "encoding": "flate",
+      "paletteColors": 148,
+      "placements": [
+        {
+          "page": 3,
+          "box": [282.8, 202.57, 353.14, 273.04]
+        }
+      ]
+    },
+    {
+      "object": 213,
+      "width": 2341,
+      "height": 2341,
+      "bits": 8,
+      "colorSpace": "Indexed",
+      "encoding": "flate",
+      "paletteColors": 232,
+      "placements": [
+        {
+          "page": 3,
+          "box": [207.47, 275.58, 277.82, 345.94]
+        }
+      ]
+    },
+    {
+      "object": 215,
+      "width": 2341,
+      "height": 2341,
+      "bits": 1,
+      "colorSpace": "Indexed",
+      "encoding": "flate",
+      "paletteColors": 2,
+      "placements": [
+        {
+          "page": 3,
+          "box": [207.47, 348.79, 277.82, 419.13],
+          "visible": [207.47, 348.8, 277.81, 419.13]
+        }
+      ]
+    },
+    {
+      "object": 217,
+      "width": 2279,
+      "height": 2279,
+      "bits": 2,
+      "colorSpace": "Indexed",
+      "encoding": "flate",
+      "paletteColors": 4,
+      "placements": [
+        {
+          "page": 3,
+          "box": [381.89, 202.57, 452.44, 273.11],
+          "visible": [381.89, 202.59, 452.42, 273.11]
+        },
+        {
+          "page": 3,
+          "box": [381.84, 200.52, 452.39, 271.06],
+          "visible": null
+        }
+      ]
+    },
+    {
+      "object": 222,
+      "width": 2341,
+      "height": 2341,
+      "bits": 8,
+      "colorSpace": "Indexed",
+      "encoding": "flate",
+      "paletteColors": 232,
+      "placements": [
+        {
+          "page": 3,
+          "box": [282.8, 275.59, 353.14, 345.93]
+        }
+      ]
+    },
+    {
+      "object": 224,
+      "width": 2341,
+      "height": 2341,
+      "bits": 1,
+      "colorSpace": "Indexed",
+      "encoding": "flate",
+      "paletteColors": 2,
+      "placements": [
+        {
+          "page": 3,
+          "box": [282.8, 348.79, 353.14, 419.13],
+          "visible": [282.8, 348.8, 353.14, 419.13]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "page": 1,
+      "text": "multiphoton microscopy data",
+      "box": [166.86, 174.99, 376.27, 200.17]
+    },
+    {
+      "page": 1,
+      "text": "Table 1. Comparison of MotilA with commonly used alternatives for microglial motility analysis.",
+      "box": [166.86, 704.03, 554.7, 718.61]
+    },
+    {
+      "page": 2,
+      "text": "interaction required.",
+      "box": [382.45, 128.81, 466.31, 143.39]
+    },
+    {
+      "page": 3,
+      "text": "Figure 1: Example analysis with MotilA. a) z-projected microglial images at two consecutive time points",
+      "box": [166.86, 433.44, 552.75, 446.56]
+    }
+  ]
+}

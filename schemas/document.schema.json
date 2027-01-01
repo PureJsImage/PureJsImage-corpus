@@ -1,0 +1,333 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/a-r-d/purejsimage-corpus/schemas/document.schema.json",
+  "title": "Reference values for one PDF document",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "caseId",
+    "input",
+    "coordinates",
+    "reader",
+    "check",
+    "tolerance",
+    "pages",
+    "pictures",
+    "lines"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "caseId": {
+      "type": "string",
+      "pattern": "^document/pdf/"
+    },
+    "input": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "bytes", "sha256"],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "coordinates": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["unit", "origin", "y", "page", "order"],
+      "properties": {
+        "unit": {
+          "const": "pt"
+        },
+        "origin": {
+          "const": "top-left"
+        },
+        "y": {
+          "const": "down"
+        },
+        "page": {
+          "const": "displayed"
+        },
+        "order": {
+          "const": ["left", "top", "right", "bottom"]
+        }
+      }
+    },
+    "reader": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "version"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "check": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "version", "largestDifference", "disagreements"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "largestDifference": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["page", "picture", "lineSide", "lineEdge"],
+          "properties": {
+            "page": {
+              "type": "number",
+              "minimum": 0
+            },
+            "picture": {
+              "type": "number",
+              "minimum": 0
+            },
+            "lineSide": {
+              "type": "number",
+              "minimum": 0
+            },
+            "lineEdge": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        },
+        "disagreements": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["page", "item", "mupdf", "poppler"],
+            "properties": {
+              "page": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "item": {
+                "type": "string",
+                "minLength": 1
+              },
+              "mupdf": {
+                "type": "string"
+              },
+              "poppler": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "tolerance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["page", "picture", "lineSide", "lineEdge"],
+      "properties": {
+        "page": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "picture": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "lineSide": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "lineEdge": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "pages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["page", "width", "height", "rotation", "mediaBox", "stored", "storedText"],
+        "properties": {
+          "page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "width": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "height": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "rotation": {
+            "enum": [0, 90, 180, 270]
+          },
+          "mediaBox": {
+            "$ref": "#/$defs/box"
+          },
+          "stored": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["mediaBox", "cropBox"],
+            "properties": {
+              "mediaBox": {
+                "$ref": "#/$defs/box"
+              },
+              "cropBox": {
+                "$ref": "#/$defs/box"
+              }
+            }
+          },
+          "storedText": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "pictures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["object", "width", "height", "bits", "colorSpace", "encoding", "placements"],
+        "properties": {
+          "object": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "width": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "height": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "bits": {
+            "enum": [1, 2, 4, 8, 16]
+          },
+          "colorSpace": {
+            "type": "string",
+            "minLength": 1
+          },
+          "encoding": {
+            "enum": ["flate", "jpeg", "ccitt", "jbig2", "jpx"]
+          },
+          "paletteColors": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 256
+          },
+          "softMask": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["object", "width", "height", "bits"],
+            "properties": {
+              "object": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "width": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "height": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "bits": {
+                "enum": [1, 2, 4, 8, 16]
+              }
+            }
+          },
+          "placements": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["page", "box"],
+              "properties": {
+                "page": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "box": {
+                  "$ref": "#/$defs/box"
+                },
+                "visible": {
+                  "oneOf": [
+                    {
+                      "$ref": "#/$defs/box"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "lines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["page", "text", "box"],
+        "properties": {
+          "page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "box": {
+            "$ref": "#/$defs/box"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "box": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "number"
+      }
+    }
+  }
+}

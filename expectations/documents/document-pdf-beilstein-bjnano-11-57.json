@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "caseId": "document/pdf/beilstein-bjnano-11-57",
+  "input": {
+    "path": "beilstein-bjnano-11-57.pdf",
+    "bytes": 1822370,
+    "sha256": "420193126be2c17d170a3a65394a8e097c4147ddbab6f0a93bc873b3fbf8db76"
+  },
+  "coordinates": {
+    "unit": "pt",
+    "origin": "top-left",
+    "y": "down",
+    "page": "displayed",
+    "order": ["left", "top", "right", "bottom"]
+  },
+  "reader": {
+    "name": "MuPDF",
+    "version": "1.28.7"
+  },
+  "check": {
+    "name": "Poppler",
+    "version": "26.01.0",
+    "largestDifference": {
+      "page": 0.0,
+      "picture": 0.0,
+      "lineSide": 0.005,
+      "lineEdge": 0.008
+    },
+    "disagreements": []
+  },
+  "tolerance": {
+    "page": 0.01,
+    "picture": 0.05,
+    "lineSide": 1,
+    "lineEdge": 4
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width": 595.0,
+      "height": 842.0,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.0, 842.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.0, 842.0],
+        "cropBox": [0.0, 0.0, 595.0, 842.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 2,
+      "width": 595.0,
+      "height": 842.0,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.0, 842.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.0, 842.0],
+        "cropBox": [0.0, 0.0, 595.0, 842.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 3,
+      "width": 595.0,
+      "height": 842.0,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.0, 842.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.0, 842.0],
+        "cropBox": [0.0, 0.0, 595.0, 842.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 4,
+      "width": 595.0,
+      "height": 842.0,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.0, 842.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.0, 842.0],
+        "cropBox": [0.0, 0.0, 595.0, 842.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 5,
+      "width": 595.0,
+      "height": 842.0,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.0, 842.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.0, 842.0],
+        "cropBox": [0.0, 0.0, 595.0, 842.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 6,
+      "width": 595.0,
+      "height": 842.0,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.0, 842.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.0, 842.0],
+        "cropBox": [0.0, 0.0, 595.0, 842.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 7,
+      "width": 595.0,
+      "height": 842.0,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.0, 842.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.0, 842.0],
+        "cropBox": [0.0, 0.0, 595.0, 842.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 8,
+      "width": 595.0,
+      "height": 842.0,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.0, 842.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.0, 842.0],
+        "cropBox": [0.0, 0.0, 595.0, 842.0]
+      },
+      "storedText": true
+    }
+  ],
+  "pictures": [
+    {
+      "object": 35,
+      "width": 962,
+      "height": 705,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "softMask": {
+        "object": 34,
+        "width": 962,
+        "height": 705,
+        "bits": 8
+      },
+      "placements": [
+        {
+          "page": 2,
+          "box": [310.07, 526.77, 529.03, 687.24]
+        }
+      ]
+    },
+    {
+      "object": 68,
+      "width": 1199,
+      "height": 1189,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "softMask": {
+        "object": 67,
+        "width": 1199,
+        "height": 1189,
+        "bits": 8
+      },
+      "placements": [
+        {
+          "page": 3,
+          "box": [310.07, 110.12, 529.03, 327.26]
+        }
+      ]
+    },
+    {
+      "object": 80,
+      "width": 1769,
+      "height": 1373,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "jpeg",
+      "placements": [
+        {
+          "page": 4,
+          "box": [120.81, 112.04, 474.19, 386.34]
+        }
+      ]
+    },
+    {
+      "object": 81,
+      "width": 1557,
+      "height": 1248,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "jpeg",
+      "placements": [
+        {
+          "page": 4,
+          "box": [110.66, 438.43, 484.34, 737.95]
+        }
+      ]
+    },
+    {
+      "object": 86,
+      "width": 1408,
+      "height": 1051,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "softMask": {
+        "object": 85,
+        "width": 1408,
+        "height": 1051,
+        "bits": 8
+      },
+      "placements": [
+        {
+          "page": 5,
+          "box": [65.97, 279.77, 284.93, 443.22]
+        }
+      ]
+    },
+    {
+      "object": 116,
+      "width": 1566,
+      "height": 1030,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "softMask": {
+        "object": 115,
+        "width": 1566,
+        "height": 1030,
+        "bits": 8
+      },
+      "placements": [
+        {
+          "page": 6,
+          "box": [65.97, 237.68, 284.93, 381.7]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "page": 1,
+      "text": "conductive ITO/Al–Ag/ITO multilayer contact",
+      "box": [59.5, 198.48, 397.56, 214.48]
+    },
+    {
+      "page": 2,
+      "text": "Figure 1: XRD spectra of as-deposited and annealed IAAI films.",
+      "box": [309.57, 699.17, 508.08, 706.17]
+    },
+    {
+      "page": 4,
+      "text": "Beilstein J. Nanotechnol. 2020, 11, 695–702.",
+      "box": [394.28, 68.13, 533.5, 75.16]
+    },
+    {
+      "page": 5,
+      "text": "1.64 × 10−4",
+      "box": [223.16, 706.49, 263.89, 716.0]
+    },
+    {
+      "page": 5,
+      "text": "8.9 × 1021",
+      "box": [455.19, 730.97, 491.32, 740.48]
+    },
+    {
+      "page": 6,
+      "text": "of 86.1% at 450 nm with a low sheet resistance of 2.93 Ω/sq",
+      "box": [59.5, 520.95, 291.4, 529.95]
+    }
+  ]
+}

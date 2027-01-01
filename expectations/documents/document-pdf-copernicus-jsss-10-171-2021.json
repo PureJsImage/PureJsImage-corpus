@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 1,
+  "caseId": "document/pdf/copernicus-jsss-10-171-2021",
+  "input": {
+    "path": "copernicus-jsss-10-171-2021.pdf",
+    "bytes": 1987519,
+    "sha256": "3a308031fdf36359555cd5414a91c89c6f34d44207db6b378900ce083619eb8f"
+  },
+  "coordinates": {
+    "unit": "pt",
+    "origin": "top-left",
+    "y": "down",
+    "page": "displayed",
+    "order": ["left", "top", "right", "bottom"]
+  },
+  "reader": {
+    "name": "MuPDF",
+    "version": "1.28.7"
+  },
+  "check": {
+    "name": "Poppler",
+    "version": "26.01.0",
+    "largestDifference": {
+      "page": 0.004,
+      "picture": 0.009,
+      "lineSide": 0.005,
+      "lineEdge": 2.023
+    },
+    "disagreements": []
+  },
+  "tolerance": {
+    "page": 0.01,
+    "picture": 0.05,
+    "lineSide": 1,
+    "lineEdge": 4
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width": 595.28,
+      "height": 785.2,
+      "rotation": 0,
+      "mediaBox": [-8.5, -8.5, 603.78, 793.7],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 612.28, 802.21],
+        "cropBox": [8.5, 8.5, 603.78, 793.7]
+      },
+      "storedText": true
+    },
+    {
+      "page": 2,
+      "width": 595.28,
+      "height": 785.2,
+      "rotation": 0,
+      "mediaBox": [-8.5, -8.5, 603.78, 793.7],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 612.28, 802.21],
+        "cropBox": [8.5, 8.5, 603.78, 793.7]
+      },
+      "storedText": true
+    },
+    {
+      "page": 3,
+      "width": 595.28,
+      "height": 785.2,
+      "rotation": 0,
+      "mediaBox": [-8.5, -8.5, 603.78, 793.7],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 612.28, 802.21],
+        "cropBox": [8.5, 8.5, 603.78, 793.7]
+      },
+      "storedText": true
+    },
+    {
+      "page": 4,
+      "width": 595.28,
+      "height": 785.2,
+      "rotation": 0,
+      "mediaBox": [-8.5, -8.5, 603.78, 793.7],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 612.28, 802.21],
+        "cropBox": [8.5, 8.5, 603.78, 793.7]
+      },
+      "storedText": true
+    },
+    {
+      "page": 5,
+      "width": 595.28,
+      "height": 785.2,
+      "rotation": 0,
+      "mediaBox": [-8.5, -8.5, 603.78, 793.7],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 612.28, 802.21],
+        "cropBox": [8.5, 8.5, 603.78, 793.7]
+      },
+      "storedText": true
+    },
+    {
+      "page": 6,
+      "width": 595.28,
+      "height": 785.2,
+      "rotation": 0,
+      "mediaBox": [-8.5, -8.5, 603.78, 793.7],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 612.28, 802.21],
+        "cropBox": [8.5, 8.5, 603.78, 793.7]
+      },
+      "storedText": true
+    },
+    {
+      "page": 7,
+      "width": 595.28,
+      "height": 785.2,
+      "rotation": 0,
+      "mediaBox": [-8.5, -8.5, 603.78, 793.7],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 612.28, 802.21],
+        "cropBox": [8.5, 8.5, 603.78, 793.7]
+      },
+      "storedText": true
+    }
+  ],
+  "pictures": [
+    {
+      "object": 68,
+      "width": 808,
+      "height": 581,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "placements": [
+        {
+          "page": 2,
+          "box": [49.32, 66.33, 284.6, 235.51]
+        }
+      ]
+    },
+    {
+      "object": 69,
+      "width": 200,
+      "height": 70,
+      "bits": 8,
+      "colorSpace": "Indexed",
+      "encoding": "flate",
+      "paletteColors": 256,
+      "placements": [
+        {
+          "page": 1,
+          "box": [46.49, 86.38, 89.01, 101.26]
+        }
+      ]
+    },
+    {
+      "object": 91,
+      "width": 397,
+      "height": 191,
+      "bits": 8,
+      "colorSpace": "DeviceCMYK",
+      "encoding": "jpeg",
+      "placements": [
+        {
+          "page": 1,
+          "box": [378.01, 37.65, 473.26, 83.26],
+          "visible": [378.01, 38.53, 473.16, 82.41]
+        },
+        {
+          "page": 1,
+          "box": [378.01, 37.65, 473.26, 83.26],
+          "visible": [378.01, 38.53, 473.16, 82.41]
+        }
+      ]
+    },
+    {
+      "object": 95,
+      "width": 1127,
+      "height": 268,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "placements": [
+        {
+          "page": 3,
+          "box": [49.32, 66.33, 545.39, 184.3]
+        }
+      ]
+    },
+    {
+      "object": 96,
+      "width": 1004,
+      "height": 409,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "placements": [
+        {
+          "page": 3,
+          "box": [46.49, 229.76, 287.43, 327.92]
+        }
+      ]
+    },
+    {
+      "object": 97,
+      "width": 872,
+      "height": 276,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "placements": [
+        {
+          "page": 3,
+          "box": [46.49, 388.13, 287.43, 464.4]
+        }
+      ]
+    },
+    {
+      "object": 98,
+      "width": 730,
+      "height": 667,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "placements": [
+        {
+          "page": 3,
+          "box": [307.28, 229.76, 548.22, 449.92]
+        }
+      ]
+    },
+    {
+      "object": 99,
+      "width": 770,
+      "height": 588,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "placements": [
+        {
+          "page": 4,
+          "box": [46.49, 66.33, 287.43, 250.32]
+        }
+      ]
+    },
+    {
+      "object": 100,
+      "width": 981,
+      "height": 636,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "placements": [
+        {
+          "page": 4,
+          "box": [46.49, 308.44, 287.43, 464.65]
+        }
+      ]
+    },
+    {
+      "object": 108,
+      "width": 913,
+      "height": 666,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "placements": [
+        {
+          "page": 4,
+          "box": [328.54, 66.33, 526.96, 211.07]
+        }
+      ]
+    },
+    {
+      "object": 117,
+      "width": 1084,
+      "height": 503,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "placements": [
+        {
+          "page": 4,
+          "box": [307.28, 270.82, 548.23, 382.63]
+        }
+      ]
+    },
+    {
+      "object": 118,
+      "width": 1112,
+      "height": 276,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "placements": [
+        {
+          "page": 5,
+          "box": [84.76, 66.33, 509.98, 171.87]
+        }
+      ]
+    },
+    {
+      "object": 119,
+      "width": 934,
+      "height": 476,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "placements": [
+        {
+          "page": 5,
+          "box": [127.28, 209.37, 467.44, 382.73]
+        }
+      ]
+    },
+    {
+      "object": 120,
+      "width": 1103,
+      "height": 336,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "placements": [
+        {
+          "page": 5,
+          "box": [84.76, 420.18, 509.96, 549.71]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "page": 1,
+      "text": "the Creative Commons Attribution 4.0 License.",
+      "box": [46.49, 75.07, 241.74, 84.53]
+    },
+    {
+      "page": 2,
+      "text": "Figure 1. Functional principle of the MAFM system.",
+      "box": [46.49, 246.64, 238.65, 255.61]
+    },
+    {
+      "page": 4,
+      "text": "Figure 9. Step height measured forwards and backwards.",
+      "box": [307.28, 393.76, 514.16, 402.73]
+    },
+    {
+      "page": 4,
+      "text": "5436-1, 2000). The measured step height is 20.7 nm, with an",
+      "box": [307.28, 592.81, 548.22, 602.77]
+    },
+    {
+      "page": 5,
+      "text": "expanded uncertainty of 122 pm (k = 2).",
+      "box": [307.28, 652.46, 469.05, 663.64]
+    },
+    {
+      "page": 6,
+      "text": "are 3.003273 µm, with an expanded uncertainty of 228 pm",
+      "box": [46.49, 124.84, 287.43, 134.8]
+    }
+  ]
+}

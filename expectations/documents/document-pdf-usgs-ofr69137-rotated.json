@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "caseId": "document/pdf/usgs-ofr69137-rotated",
+  "input": {
+    "path": "usgs-ofr69137-rotated.pdf",
+    "bytes": 393055,
+    "sha256": "34bd7046e314b2d808a0842ab2451f774310690ed4e1d41c13d08807431c92ac"
+  },
+  "coordinates": {
+    "unit": "pt",
+    "origin": "top-left",
+    "y": "down",
+    "page": "displayed",
+    "order": ["left", "top", "right", "bottom"]
+  },
+  "reader": {
+    "name": "MuPDF",
+    "version": "1.28.7"
+  },
+  "check": {
+    "name": "Poppler",
+    "version": "26.01.0",
+    "largestDifference": {
+      "page": 0.0,
+      "picture": 0.0,
+      "lineSide": 0.004,
+      "lineEdge": 3.632
+    },
+    "disagreements": []
+  },
+  "tolerance": {
+    "page": 0.01,
+    "picture": 0.05,
+    "lineSide": 1,
+    "lineEdge": 4
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width": 616.32,
+      "height": 1008.0,
+      "rotation": 270,
+      "mediaBox": [0.0, 0.0, 616.32, 1008.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 1008.0, 616.32],
+        "cropBox": [0.0, 0.0, 1008.0, 616.32]
+      },
+      "storedText": true
+    },
+    {
+      "page": 2,
+      "width": 616.32,
+      "height": 1008.0,
+      "rotation": 270,
+      "mediaBox": [0.0, 0.0, 616.32, 1008.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 1008.0, 616.32],
+        "cropBox": [0.0, 0.0, 1008.0, 616.32]
+      },
+      "storedText": true
+    },
+    {
+      "page": 3,
+      "width": 616.32,
+      "height": 1008.0,
+      "rotation": 270,
+      "mediaBox": [0.0, 0.0, 616.32, 1008.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 1008.0, 616.32],
+        "cropBox": [0.0, 0.0, 1008.0, 616.32]
+      },
+      "storedText": true
+    },
+    {
+      "page": 4,
+      "width": 616.32,
+      "height": 1008.0,
+      "rotation": 180,
+      "mediaBox": [0.0, 0.0, 616.32, 1008.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 616.32, 1008.0],
+        "cropBox": [0.0, 0.0, 616.32, 1008.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 5,
+      "width": 616.32,
+      "height": 1008.0,
+      "rotation": 90,
+      "mediaBox": [0.0, 0.0, 616.32, 1008.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 1008.0, 616.32],
+        "cropBox": [0.0, 0.0, 1008.0, 616.32]
+      },
+      "storedText": true
+    },
+    {
+      "page": 6,
+      "width": 616.32,
+      "height": 1008.0,
+      "rotation": 270,
+      "mediaBox": [0.0, 0.0, 616.32, 1008.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 1008.0, 616.32],
+        "cropBox": [0.0, 0.0, 1008.0, 616.32]
+      },
+      "storedText": true
+    },
+    {
+      "page": 7,
+      "width": 616.32,
+      "height": 1008.0,
+      "rotation": 270,
+      "mediaBox": [0.0, 0.0, 616.32, 1008.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 1008.0, 616.32],
+        "cropBox": [0.0, 0.0, 1008.0, 616.32]
+      },
+      "storedText": true
+    },
+    {
+      "page": 8,
+      "width": 616.32,
+      "height": 1008.0,
+      "rotation": 270,
+      "mediaBox": [0.0, 0.0, 616.32, 1008.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 1008.0, 616.32],
+        "cropBox": [0.0, 0.0, 1008.0, 616.32]
+      },
+      "storedText": true
+    }
+  ],
+  "pictures": [
+    {
+      "object": 6,
+      "width": 5600,
+      "height": 3424,
+      "bits": 1,
+      "colorSpace": "CalGray",
+      "encoding": "jbig2",
+      "placements": [
+        {
+          "page": 2,
+          "box": [0.0, 0.0, 616.32, 1008.0]
+        }
+      ]
+    },
+    {
+      "object": 12,
+      "width": 5600,
+      "height": 3424,
+      "bits": 1,
+      "colorSpace": "CalGray",
+      "encoding": "jbig2",
+      "placements": [
+        {
+          "page": 3,
+          "box": [0.0, 0.0, 616.32, 1008.0]
+        }
+      ]
+    },
+    {
+      "object": 21,
+      "width": 3424,
+      "height": 5600,
+      "bits": 1,
+      "colorSpace": "CalGray",
+      "encoding": "jbig2",
+      "placements": [
+        {
+          "page": 4,
+          "box": [0.0, 0.0, 616.32, 1008.0]
+        }
+      ]
+    },
+    {
+      "object": 27,
+      "width": 5600,
+      "height": 3424,
+      "bits": 1,
+      "colorSpace": "CalGray",
+      "encoding": "jbig2",
+      "placements": [
+        {
+          "page": 5,
+          "box": [0.0, 0.0, 616.32, 1008.0]
+        }
+      ]
+    },
+    {
+      "object": 33,
+      "width": 5600,
+      "height": 3424,
+      "bits": 1,
+      "colorSpace": "CalGray",
+      "encoding": "jbig2",
+      "placements": [
+        {
+          "page": 6,
+          "box": [0.0, 0.0, 616.32, 1008.0]
+        }
+      ]
+    },
+    {
+      "object": 39,
+      "width": 5600,
+      "height": 3424,
+      "bits": 1,
+      "colorSpace": "CalGray",
+      "encoding": "jbig2",
+      "placements": [
+        {
+          "page": 7,
+          "box": [0.0, 0.0, 616.32, 1008.0]
+        }
+      ]
+    },
+    {
+      "object": 45,
+      "width": 5600,
+      "height": 3424,
+      "bits": 1,
+      "colorSpace": "CalGray",
+      "encoding": "jbig2",
+      "placements": [
+        {
+          "page": 8,
+          "box": [0.0, 0.0, 616.32, 1008.0]
+        }
+      ]
+    },
+    {
+      "object": 72,
+      "width": 5600,
+      "height": 3424,
+      "bits": 1,
+      "colorSpace": "CalGray",
+      "encoding": "jbig2",
+      "placements": [
+        {
+          "page": 1,
+          "box": [0.0, 0.0, 616.32, 1008.0]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "page": 1,
+      "text": "OBSERVED GRAVITY DATUM AT AIRPORT BASE",
+      "box": [208.44, 194.76, 219.05, 363.96]
+    },
+    {
+      "page": 1,
+      "text": "GRAVITY BASE VALUE IN MILLIGALS FOR THE",
+      "box": [262.44, 190.44, 273.05, 364.68]
+    },
+    {
+      "page": 2,
+      "text": "FREE AIR ANOMALY IN MILLIGALS",
+      "box": [111.76, 112.15, 126.74, 289.26]
+    },
+    {
+      "page": 2,
+      "text": "CURVATURE CORRECTION IN MILLIGALS",
+      "box": [260.08, 88.03, 275.06, 289.8]
+    }
+  ]
+}
