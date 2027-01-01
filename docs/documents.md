@@ -150,7 +150,7 @@ Read the `notes` of the case before you make a preview picture. Three rules come
 - Name both papers beside a cut of Figure 1 in `copernicus-jsss-10-171-2021`.
 
 A contact line that a publisher or agency printed in its own publication may stay, whatever the mail
-provider. Private addresses, account names of people who are not authors of the record, and patient data
+provider. Private addresses, account names of people whom the record does not name, and patient data
 keep a file out.
 
 ## Add a paper

@@ -126,6 +126,6 @@
     "Edition: DOI 10.21105/joss.09267, volume 10, issue 116, published 2025-12-23.",
     "Producer reported by pdfinfo: LuaHBTeX, Version 1.18.0 (TeX Live 2024).",
     "Every page header shows the JOSS logo, which is CC BY 4.0. Page 1 shows ORCID iD icons, a trademark of ORCID. Do not edit them.",
-    "The pictures in Figure 1 come from a cutout at https://zenodo.org/records/17803978 (CC BY 4.0) of https://zenodo.org/records/15061566 (CC BY-SA 4.0). Name both records beside a cut figure."
+    "The pictures in Figure 1 come from a cutout at https://zenodo.org/records/17803978 (CC BY 4.0) of https://zenodo.org/records/15061566 (CC BY-SA 4.0). Name both records beside a cut figure. The second record has more authors, and nothing shows that they agreed to CC BY 4.0, so follow the terms of CC BY-SA 4.0 for a cut."
   ]
 }

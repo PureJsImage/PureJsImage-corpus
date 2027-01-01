@@ -58,7 +58,9 @@
     "gps": "none",
     "faces": "none",
     "deidentified": "not-applicable",
-    "notes": ["Roughness measurement. The fields for inspector, object and comment are empty."]
+    "notes": [
+      "Roughness measurement. The fields for inspector, object and comment are empty. The file names the number of the instrument and no person."
+    ]
   },
   "certification": {
     "status": "single-oracle",
