@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/bcf/intercalation-film-tem-eds",
+  "caseRevision": 1,
+  "title": "X-ray map of a layered film in an electron microscope",
+  "description": "564 by 416 pixels with an electron picture, a spectrum of 4,096 channels and a compressed map at 80 kV.",
+  "domain": "scientific",
+  "format": {
+    "family": "bcf",
+    "extensions": ["bcf"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "calibration.linear",
+      "discipline.spectroscopy",
+      "format.bcf",
+      "image.bit-depth.16",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.bcf"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "figure-4b.bcf",
+    "requiredPaths": ["figure-4b.bcf"]
+  },
+  "assets": [
+    {
+      "path": "figure-4b.bcf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "zenodo-13821437",
+      "sourcePath": "Figure_4b.bcf",
+      "resolvedUrl": "https://zenodo.org/api/records/13821437/files/Figure_4b.bcf/content",
+      "bytes": 10522904,
+      "sha256": "034add18c5f0862e0cce11fbd463e7b5cf1323e5b2455b8a6bc03ab64ea74c75"
+    }
+  ],
+  "provenance": {
+    "sourceId": "zenodo-13821437",
+    "originalUrl": "https://zenodo.org/api/records/13821437/files/Figure_4b.bcf/content",
+    "resolvedAt": "2027-01-01T03:46:15Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://zenodo.org/records/13821437",
+    "attribution": "Samra Husremovic (2024). Tailored topotactic chemistry unlocks heterostructures of magnetic intercalation compounds, Figure_4b.bcf. Zenodo. https://doi.org/10.5281/zenodo.13821437. CC BY 4.0. Unchanged file.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Film sample. The unpacked header holds a sample name and a date, and no person."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "rosettasciio",
+        "version": "0.16.0",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "e58a0f713603e8b184167661f2d0b47768d677fdec85af9694c25eba766fd5ee"
+      },
+      {
+        "implementation": "rosettasciio",
+        "version": "0.16.0",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "14639dde0ef23cc1dde35009529a4d1182bbe47d9bf279f7f10fbd10b1008db0"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "image/0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 564,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 416,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint16",
+          "values": [42821],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "image/0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 564,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 416,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint16",
+          "values": [48861],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "image/0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 564,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 416,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint16",
+          "values": [
+            39901, 39801, 40061, 40301, 39921, 38181, 39061, 38521, 39221, 39281, 37381, 38201,
+            38641, 38821, 39461
+          ],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 300,
+            "y": 10,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "image/0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 564,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 416,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 564,
+            "height": 416,
+            "fixedIndices": []
+          },
+          "sha256": "e58a0f713603e8b184167661f2d0b47768d677fdec85af9694c25eba766fd5ee"
+        },
+        {
+          "dataset": "SpectrumData0",
+          "axes": [
+            {
+              "id": "energy",
+              "length": 4096,
+              "coordinateType": "linear",
+              "origin": -0.9512211557,
+              "step": 0.00998678875,
+              "unit": "keV"
+            }
+          ],
+          "sampleType": "uint32",
+          "selection": {
+            "displayAxes": ["energy"],
+            "x": 0,
+            "y": 0,
+            "width": 4096,
+            "height": 1,
+            "fixedIndices": []
+          },
+          "sha256": "14639dde0ef23cc1dde35009529a4d1182bbe47d9bf279f7f10fbd10b1008db0"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 10588440,
+      "maxFrames": 5,
+      "maxDecodedPixels": 238737,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "calibration.linear",
+      "discipline.spectroscopy",
+      "format.bcf",
+      "image.bit-depth.16",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.bcf"
+    ],
+    "selectionReason": "A real research spectrum image with an energy calibration, 10.5 MB in size.",
+    "priority": "high"
+  },
+  "notes": [
+    "The regions check the electron picture and the stored sum spectrum with 2,167,794 counts. RosettaSciIO finds the same total when it adds all spectra of the map.",
+    "The regions do not check the map itself."
+  ]
+}

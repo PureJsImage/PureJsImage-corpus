@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/sdf/hecn-indent-gwyddion",
+  "caseRevision": 1,
+  "title": "Nanoindent in a ceramic, text SDF from Gwyddion",
+  "description": "512 by 512 heights as decimal text over a field of 600 by 600 nm, with the header aBCR-0.0.",
+  "domain": "scientific",
+  "format": {
+    "family": "sdf",
+    "extensions": ["sdf"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "compression.none",
+      "discipline.surfaces",
+      "format.sdf",
+      "image.bit-depth.text",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "indent.sdf",
+    "requiredPaths": ["indent.sdf"]
+  },
+  "assets": [
+    {
+      "path": "indent.sdf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "ryan-hecn-indent-23291107",
+      "sourcePath": "5-c_3mN_QS-SPM_5um_5x5__018 TF_POST.sdf",
+      "resolvedUrl": "https://zenodo.org/records/23291107/files/5-c_3mN_QS-SPM_5um_5x5__018%20TF_POST.sdf?download=1",
+      "bytes": 3378856,
+      "sha256": "b67d4b7b20bd39dae58650c5ed49a313a9fb90710f318bc1fa669435aee4ddf1"
+    }
+  ],
+  "provenance": {
+    "sourceId": "ryan-hecn-indent-23291107",
+    "originalUrl": "https://zenodo.org/records/23291107/files/5-c_3mN_QS-SPM_5um_5x5__018%20TF_POST.sdf?download=1",
+    "resolvedAt": "2027-01-01T03:46:15Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC0 1.0 Universal",
+    "spdx": "CC0-1.0",
+    "evidenceUrl": "https://zenodo.org/records/23291107",
+    "attribution": "Caillin Ryan (2025). Scanning Probe Microscope and Force-Displacement Behavior of HfTiZrNbTaCN Nanoindent, 5-c_3mN_QS-SPM_5um_5x5__018 TF_POST.sdf. Zenodo. https://doi.org/10.5281/zenodo.23291107. CC0 1.0. Unchanged file.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Polished ceramic sample. The header holds the program name, sizes and dates."]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "19ed9508f95452d459e9b8e2c415317ed5394045a4efeea07f3a995cfa2e550d"
+      },
+      {
+        "implementation": "SurfaceTopography",
+        "version": "1.31.0",
+        "operation": "second_sources.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.171875e-9,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.171875e-9,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [1.67753e-7],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.171875e-9,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.171875e-9,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [1.67506e-7],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.171875e-9,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.171875e-9,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [
+            1.34699e-7, 1.34718e-7, 1.34778e-7, 1.34868e-7, 1.3493e-7, 1.34543e-7, 1.34504e-7,
+            1.34556e-7, 1.34627e-7, 1.34713e-7, 1.34917e-7, 1.34902e-7, 1.34899e-7, 1.34947e-7,
+            1.35076e-7
+          ],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 250,
+            "y": 250,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": []
+          }
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.171875e-9,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.171875e-9,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float64",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 512,
+            "height": 512,
+            "fixedIndices": []
+          },
+          "sha256": "19ed9508f95452d459e9b8e2c415317ed5394045a4efeea07f3a995cfa2e550d"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 3444392,
+      "maxFrames": 4,
+      "maxDecodedPixels": 262161,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "compression.none",
+      "discipline.surfaces",
+      "format.sdf",
+      "image.bit-depth.text",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay"
+    ],
+    "selectionReason": "The text variant of SDF, with a second export of the same scan as a check.",
+    "priority": "high"
+  },
+  "relationships": [
+    {
+      "type": "equivalent-encoding",
+      "caseId": "scientific/bcrf/hecn-indent-triboscan"
+    }
+  ],
+  "notes": ["The format defines metres for X, Y and Z. The file writes no unit."]
+}

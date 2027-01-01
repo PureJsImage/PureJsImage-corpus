@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "rodare-south-mountain-2630",
+  "project": "Data publication: The spatial association of accessory minerals with biotite in granitic rocks from the South Mountain Batholith, Nova Scotia, Canada",
+  "homepage": "https://rodare.hzdr.de/record/2630",
+  "sourceType": "archive",
+  "trackingRef": "https://rodare.hzdr.de/record/2630",
+  "pinnedRevision": "10.14278/rodare.2630",
+  "evidence": {
+    "sourceUrls": ["https://rodare.hzdr.de/record/2630", "https://doi.org/10.14278/rodare.2630"],
+    "licenseUrls": [
+      "https://rodare.hzdr.de/record/2630",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Check the record, the license, the file checksums and the sample values before adding another version.",
+  "notes": [
+    "Creators: D. Barrie Clarke, Axel D. Renno, David C. Hamilton, Sabine Gilbricht and Kai Bachmann. The record states CC BY 4.0. Only one file of the ZIP was reviewed."
+  ]
+}

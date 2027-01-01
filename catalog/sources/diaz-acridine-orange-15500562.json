@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "diaz-acridine-orange-15500562",
+  "project": "Spectral Phasor Analysis for Hyperspectral Imaging of Acridine Orange Photophysics in Cells",
+  "homepage": "https://zenodo.org/records/15500562",
+  "sourceType": "http-file",
+  "trackingRef": "https://zenodo.org/records/15500562",
+  "pinnedRevision": "10.5281/zenodo.15500562",
+  "evidence": {
+    "sourceUrls": [
+      "https://zenodo.org/records/15500562",
+      "https://doi.org/10.5281/zenodo.15500562"
+    ],
+    "licenseUrls": [
+      "https://zenodo.org/records/15500562",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Check the record, the license, the file checksums and the sample values before adding another version.",
+  "notes": ["The record page states the license for the whole upload."]
+}

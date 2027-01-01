@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "zenodo-24775477",
+  "project": "ODEMAR shipboard Pourquoi Pas? multibeam bathymetry",
+  "homepage": "https://zenodo.org/records/24775477",
+  "sourceType": "archive",
+  "pinnedRevision": "10.5281/zenodo.24775477",
+  "evidence": {
+    "sourceUrls": [
+      "https://zenodo.org/records/24775477",
+      "https://zenodo.org/api/records/24775477",
+      "https://www.seanoe.org/data/00372/48324/"
+    ],
+    "licenseUrls": [
+      "https://www.seanoe.org/data/00372/48324/",
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://zenodo.org/records/24775477"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Check the record, the license, the file checksums and the sample values before adding another version.",
+  "notes": [
+    "Javier Escartin released the grid at SEANOE in 2017 under CC0 1.0. The copy at Zenodo lists CC BY 4.0. The catalog records CC0 1.0 and gives the full credit."
+  ]
+}

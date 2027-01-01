@@ -1,0 +1,541 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/tiff/tubulin-zstack",
+  "caseRevision": 1,
+  "title": "Confocal Z stack of tubulin in HeLa cells",
+  "description": "26 planes of 256 by 256 uint8 samples, 0.0342 µm per pixel and 0.1445 µm between planes. ImageJ TIFF.",
+  "domain": "scientific",
+  "format": {
+    "family": "tiff",
+    "extensions": ["tif"],
+    "mediaTypes": ["image/tiff"],
+    "features": [
+      "axes.xyz",
+      "calibration.linear",
+      "compression.none",
+      "discipline.microscopy",
+      "endian.big",
+      "format.tiff",
+      "frames.multiple",
+      "image.bit-depth.8",
+      "image.color.gray",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.tiff"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "tubulin.tif",
+    "requiredPaths": ["tubulin.tif"]
+  },
+  "assets": [
+    {
+      "path": "tubulin.tif",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "morone-deconvolution-17736039",
+      "sourcePath": "small.tif",
+      "resolvedUrl": "https://zenodo.org/records/17736039/files/small.tif?download=1",
+      "bytes": 2151716,
+      "sha256": "8c047712feb1474a972e19d1d2ef0d0c28d605d8a79e0c77131bc11c89491fca",
+      "mediaType": "image/tiff"
+    }
+  ],
+  "provenance": {
+    "sourceId": "morone-deconvolution-17736039",
+    "originalUrl": "https://zenodo.org/records/17736039/files/small.tif?download=1",
+    "resolvedAt": "2027-01-01T03:02:33Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://zenodo.org/records/17736039",
+    "attribution": "Diego Morone (2025). Test sample for deconvolution benchmarking, small.tif. Zenodo. https://doi.org/10.5281/zenodo.17736039. CC BY 4.0. Unchanged file.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": true,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "HeLa cells, an established human cell line. The ImageJ text names a shared folder of the microscopy facility and no person. The planes show no text."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "e873a363e8e598220d27c188ddb8c5fd5b1d4387af1bc73b15279e692ceb6540"
+      },
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "c0df17b4517522dc98fca2f37abce9232fa52d0b3240d39835c7d3601103c69d"
+      },
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "a213b2bb76fcaa7a9de0e4c4046216ba74b0e5fce5f2900dfd7d285811d07ec8"
+      },
+      {
+        "implementation": "pillow",
+        "version": "13.0.0",
+        "operation": "second_sources.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "series-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.03422835811939953,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.03422835811939953,
+              "unit": "µm"
+            },
+            {
+              "id": "z",
+              "length": 26,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.1444818,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [7],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 0
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "series-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.03422835811939953,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.03422835811939953,
+              "unit": "µm"
+            },
+            {
+              "id": "z",
+              "length": 26,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.1444818,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [23],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 0
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "series-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.03422835811939953,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.03422835811939953,
+              "unit": "µm"
+            },
+            {
+              "id": "z",
+              "length": 26,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.1444818,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "uint8",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 256,
+            "height": 256,
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 0
+              }
+            ]
+          },
+          "sha256": "e873a363e8e598220d27c188ddb8c5fd5b1d4387af1bc73b15279e692ceb6540"
+        },
+        {
+          "dataset": "series-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.03422835811939953,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.03422835811939953,
+              "unit": "µm"
+            },
+            {
+              "id": "z",
+              "length": 26,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.1444818,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [4],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 7
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "series-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.03422835811939953,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.03422835811939953,
+              "unit": "µm"
+            },
+            {
+              "id": "z",
+              "length": 26,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.1444818,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [4],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 7
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "series-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.03422835811939953,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.03422835811939953,
+              "unit": "µm"
+            },
+            {
+              "id": "z",
+              "length": 26,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.1444818,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "uint8",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 256,
+            "height": 256,
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 7
+              }
+            ]
+          },
+          "sha256": "c0df17b4517522dc98fca2f37abce9232fa52d0b3240d39835c7d3601103c69d"
+        },
+        {
+          "dataset": "series-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.03422835811939953,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.03422835811939953,
+              "unit": "µm"
+            },
+            {
+              "id": "z",
+              "length": 26,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.1444818,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [7],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 13
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "series-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.03422835811939953,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.03422835811939953,
+              "unit": "µm"
+            },
+            {
+              "id": "z",
+              "length": 26,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.1444818,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [8],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 13
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "series-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.03422835811939953,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 256,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.03422835811939953,
+              "unit": "µm"
+            },
+            {
+              "id": "z",
+              "length": 26,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.1444818,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "uint8",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 256,
+            "height": 256,
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 13
+              }
+            ]
+          },
+          "sha256": "a213b2bb76fcaa7a9de0e4c4046216ba74b0e5fce5f2900dfd7d285811d07ec8"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 2217252,
+      "maxFrames": 9,
+      "maxDecodedPixels": 196614,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xyz",
+      "calibration.linear",
+      "compression.none",
+      "discipline.microscopy",
+      "endian.big",
+      "format.tiff",
+      "frames.multiple",
+      "image.bit-depth.8",
+      "image.color.gray",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.tiff"
+    ],
+    "selectionReason": "A small stack with a length scale on all three axes, made as a test sample for deconvolution.",
+    "priority": "high"
+  },
+  "notes": [
+    "The pixel size comes from the TIFF resolution tags and the plane distance from the ImageJ text. Both are in µm."
+  ]
+}

@@ -1,0 +1,782 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/ome-tiff/visiview-companion-sg1-s1",
+  "caseRevision": 1,
+  "title": "OME-TIFF files with one companion metadata file",
+  "description": "One position with 4 confocal channels and 3 planes of 512 by 512 uint16 samples in 4 TIFF files. The metadata file also lists 8 positions that are not here.",
+  "domain": "scientific",
+  "format": {
+    "family": "ome-tiff",
+    "extensions": ["ome", "tif"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "calibration.linear",
+      "companion-files",
+      "compression.none",
+      "discipline.microscopy",
+      "endian.little",
+      "format.ome-tiff",
+      "image.bit-depth.16",
+      "image.sample.unsigned",
+      "layout.companion-set",
+      "metadata.ome-xml",
+      "oracle.region",
+      "oracle.replay"
+    ]
+  },
+  "layout": {
+    "kind": "companion-set",
+    "entrypoint": "20250910_test4ch_2roi_3z_1_sg1.companion.ome",
+    "requiredPaths": [
+      "20250910_test4ch_2roi_3z_1_sg1.companion.ome",
+      "20250910_Test4ch_2ROI_3Z_1_w1confCy5_sg1_s1.ome.tif",
+      "20250910_Test4ch_2ROI_3Z_1_w2confmCherry_sg1_s1.ome.tif",
+      "20250910_Test4ch_2ROI_3Z_1_w3confGFP_sg1_s1.ome.tif",
+      "20250910_Test4ch_2ROI_3Z_1_w4confDAPI_sg1_s1.ome.tif"
+    ]
+  },
+  "assets": [
+    {
+      "path": "20250910_test4ch_2roi_3z_1_sg1.companion.ome",
+      "role": "header",
+      "storage": "external",
+      "sourceId": "eglinger-visiview-17895760",
+      "sourcePath": "20250910_VV7-0-0-6-ScanSlide/20250910_test4ch_2roi_3z_1_sg1.companion.ome",
+      "resolvedUrl": "https://zenodo.org/records/17895760/files/20250910_VV7-0-0-6-ScanSlide.zip?download=1",
+      "bytes": 236758,
+      "sha256": "497f9d20f08e1f13fa81923e75ac7aea362d1effe119775089f0a8b9bf87267e",
+      "archive": {
+        "kind": "zip",
+        "member": "20250910_VV7-0-0-6-ScanSlide/20250910_test4ch_2roi_3z_1_sg1.companion.ome",
+        "bytes": 48442,
+        "sha256": "f29dfb4d484a896edbf2be9270fa994155d912e11d2d1e8854ba1047d7201e16",
+        "range": {
+          "offset": 72054005,
+          "objectBytes": 72159801
+        }
+      }
+    },
+    {
+      "path": "20250910_Test4ch_2ROI_3Z_1_w1confCy5_sg1_s1.ome.tif",
+      "role": "payload",
+      "storage": "external",
+      "sourceId": "eglinger-visiview-17895760",
+      "sourcePath": "20250910_VV7-0-0-6-ScanSlide/20250910_Test4ch_2ROI_3Z_1_w1confCy5_sg1_s1.ome.tif",
+      "resolvedUrl": "https://zenodo.org/records/17895760/files/20250910_VV7-0-0-6-ScanSlide.zip?download=1",
+      "bytes": 1574807,
+      "sha256": "44f581d1f411465b47bfe75615899ba7682a385f8a77edc8409114d98700caf7",
+      "archive": {
+        "kind": "zip",
+        "member": "20250910_VV7-0-0-6-ScanSlide/20250910_Test4ch_2ROI_3Z_1_w1confCy5_sg1_s1.ome.tif",
+        "bytes": 1008115,
+        "sha256": "e83a9454e98f8948b828a89c4c8f9981c514592ee96ff59c6940bdfcb1b75b90",
+        "range": {
+          "offset": 91,
+          "objectBytes": 72159801
+        }
+      },
+      "mediaType": "image/tiff"
+    },
+    {
+      "path": "20250910_Test4ch_2ROI_3Z_1_w2confmCherry_sg1_s1.ome.tif",
+      "role": "payload",
+      "storage": "external",
+      "sourceId": "eglinger-visiview-17895760",
+      "sourcePath": "20250910_VV7-0-0-6-ScanSlide/20250910_Test4ch_2ROI_3Z_1_w2confmCherry_sg1_s1.ome.tif",
+      "resolvedUrl": "https://zenodo.org/records/17895760/files/20250910_VV7-0-0-6-ScanSlide.zip?download=1",
+      "bytes": 1574807,
+      "sha256": "216be601226f9e311c07e3f95d07080879e3aa9f004728ea0f374555361515fd",
+      "archive": {
+        "kind": "zip",
+        "member": "20250910_VV7-0-0-6-ScanSlide/20250910_Test4ch_2ROI_3Z_1_w2confmCherry_sg1_s1.ome.tif",
+        "bytes": 1375258,
+        "sha256": "6ac5c14ead34d2510cda8faf0acbbf6095ebf3a7d69d27bcc3e458461ad02d74",
+        "range": {
+          "offset": 15111467,
+          "objectBytes": 72159801
+        }
+      },
+      "mediaType": "image/tiff"
+    },
+    {
+      "path": "20250910_Test4ch_2ROI_3Z_1_w3confGFP_sg1_s1.ome.tif",
+      "role": "payload",
+      "storage": "external",
+      "sourceId": "eglinger-visiview-17895760",
+      "sourcePath": "20250910_VV7-0-0-6-ScanSlide/20250910_Test4ch_2ROI_3Z_1_w3confGFP_sg1_s1.ome.tif",
+      "resolvedUrl": "https://zenodo.org/records/17895760/files/20250910_VV7-0-0-6-ScanSlide.zip?download=1",
+      "bytes": 1574807,
+      "sha256": "321f300231c424f4f882dca140a53aead878478225428f7900200c852973fb48",
+      "archive": {
+        "kind": "zip",
+        "member": "20250910_VV7-0-0-6-ScanSlide/20250910_Test4ch_2ROI_3Z_1_w3confGFP_sg1_s1.ome.tif",
+        "bytes": 1290096,
+        "sha256": "89ba8d969a387fa7cf3f99f1399140729db6013ca9432c2e465c2998f36e8470",
+        "range": {
+          "offset": 35491937,
+          "objectBytes": 72159801
+        }
+      },
+      "mediaType": "image/tiff"
+    },
+    {
+      "path": "20250910_Test4ch_2ROI_3Z_1_w4confDAPI_sg1_s1.ome.tif",
+      "role": "payload",
+      "storage": "external",
+      "sourceId": "eglinger-visiview-17895760",
+      "sourcePath": "20250910_VV7-0-0-6-ScanSlide/20250910_Test4ch_2ROI_3Z_1_w4confDAPI_sg1_s1.ome.tif",
+      "resolvedUrl": "https://zenodo.org/records/17895760/files/20250910_VV7-0-0-6-ScanSlide.zip?download=1",
+      "bytes": 1574807,
+      "sha256": "2118ee825dd691beeada3e74b5d4d7a44e1d45d7ff0cf539ee9708aab0b98a03",
+      "archive": {
+        "kind": "zip",
+        "member": "20250910_VV7-0-0-6-ScanSlide/20250910_Test4ch_2ROI_3Z_1_w4confDAPI_sg1_s1.ome.tif",
+        "bytes": 1154441,
+        "sha256": "9d03e4483e3992ba0370d40437072baa2950c20c056bbdc0027bcc8f4fa6a9d7",
+        "range": {
+          "offset": 54805099,
+          "objectBytes": 72159801
+        }
+      },
+      "mediaType": "image/tiff"
+    }
+  ],
+  "provenance": {
+    "sourceId": "eglinger-visiview-17895760",
+    "originalUrl": "https://zenodo.org/records/17895760/files/20250910_VV7-0-0-6-ScanSlide.zip?download=1",
+    "resolvedAt": "2027-01-01T03:46:23Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://zenodo.org/records/17895760",
+    "attribution": "Jan Eglinger and Laure Plantard (2025). Example OME-TIFF dataset acquired with VisiView version 7. Zenodo. https://doi.org/10.5281/zenodo.17895760. CC BY 4.0. Five files of position s1 and their companion file, unpacked from the ZIP.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Plant tissue. The settings in the companion file hold a folder name with the account of an author of the record."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "62061632a49ecb7b61e1b20648e0e71818352c9d0aab447724b8d312967b2a53"
+      },
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "32b0e51df33ef82320f2f337b84ee950785fdd78c625b45d721295df131b9b5c"
+      },
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "c4d7e3e5038f0a99636a2bf1de83e9770d8d6d61c23c8120c7bd96690a44e9f3"
+      },
+      {
+        "implementation": "pillow",
+        "version": "13.0.0",
+        "operation": "second_sources.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "image-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.29721379,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.29721379,
+              "unit": "µm"
+            },
+            {
+              "id": "channel",
+              "length": 4
+            },
+            {
+              "id": "z",
+              "length": 3,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 2.0,
+              "unit": "µm"
+            },
+            {
+              "id": "time",
+              "length": 1
+            }
+          ],
+          "sampleType": "uint16",
+          "values": [1590],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "channel",
+                "index": 0
+              },
+              {
+                "axisId": "z",
+                "index": 0
+              },
+              {
+                "axisId": "time",
+                "index": 0
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "image-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.29721379,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.29721379,
+              "unit": "µm"
+            },
+            {
+              "id": "channel",
+              "length": 4
+            },
+            {
+              "id": "z",
+              "length": 3,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 2.0,
+              "unit": "µm"
+            },
+            {
+              "id": "time",
+              "length": 1
+            }
+          ],
+          "sampleType": "uint16",
+          "values": [1583],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "channel",
+                "index": 0
+              },
+              {
+                "axisId": "z",
+                "index": 0
+              },
+              {
+                "axisId": "time",
+                "index": 0
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "image-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.29721379,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.29721379,
+              "unit": "µm"
+            },
+            {
+              "id": "channel",
+              "length": 4
+            },
+            {
+              "id": "z",
+              "length": 3,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 2.0,
+              "unit": "µm"
+            },
+            {
+              "id": "time",
+              "length": 1
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 512,
+            "height": 512,
+            "fixedIndices": [
+              {
+                "axisId": "channel",
+                "index": 0
+              },
+              {
+                "axisId": "z",
+                "index": 0
+              },
+              {
+                "axisId": "time",
+                "index": 0
+              }
+            ]
+          },
+          "sha256": "62061632a49ecb7b61e1b20648e0e71818352c9d0aab447724b8d312967b2a53"
+        },
+        {
+          "dataset": "image-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.29721379,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.29721379,
+              "unit": "µm"
+            },
+            {
+              "id": "channel",
+              "length": 4
+            },
+            {
+              "id": "z",
+              "length": 3,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 2.0,
+              "unit": "µm"
+            },
+            {
+              "id": "time",
+              "length": 1
+            }
+          ],
+          "sampleType": "uint16",
+          "values": [1895],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "channel",
+                "index": 1
+              },
+              {
+                "axisId": "z",
+                "index": 2
+              },
+              {
+                "axisId": "time",
+                "index": 0
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "image-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.29721379,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.29721379,
+              "unit": "µm"
+            },
+            {
+              "id": "channel",
+              "length": 4
+            },
+            {
+              "id": "z",
+              "length": 3,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 2.0,
+              "unit": "µm"
+            },
+            {
+              "id": "time",
+              "length": 1
+            }
+          ],
+          "sampleType": "uint16",
+          "values": [1766],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "channel",
+                "index": 1
+              },
+              {
+                "axisId": "z",
+                "index": 2
+              },
+              {
+                "axisId": "time",
+                "index": 0
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "image-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.29721379,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.29721379,
+              "unit": "µm"
+            },
+            {
+              "id": "channel",
+              "length": 4
+            },
+            {
+              "id": "z",
+              "length": 3,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 2.0,
+              "unit": "µm"
+            },
+            {
+              "id": "time",
+              "length": 1
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 512,
+            "height": 512,
+            "fixedIndices": [
+              {
+                "axisId": "channel",
+                "index": 1
+              },
+              {
+                "axisId": "z",
+                "index": 2
+              },
+              {
+                "axisId": "time",
+                "index": 0
+              }
+            ]
+          },
+          "sha256": "32b0e51df33ef82320f2f337b84ee950785fdd78c625b45d721295df131b9b5c"
+        },
+        {
+          "dataset": "image-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.29721379,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.29721379,
+              "unit": "µm"
+            },
+            {
+              "id": "channel",
+              "length": 4
+            },
+            {
+              "id": "z",
+              "length": 3,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 2.0,
+              "unit": "µm"
+            },
+            {
+              "id": "time",
+              "length": 1
+            }
+          ],
+          "sampleType": "uint16",
+          "values": [2918],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "channel",
+                "index": 3
+              },
+              {
+                "axisId": "z",
+                "index": 1
+              },
+              {
+                "axisId": "time",
+                "index": 0
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "image-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.29721379,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.29721379,
+              "unit": "µm"
+            },
+            {
+              "id": "channel",
+              "length": 4
+            },
+            {
+              "id": "z",
+              "length": 3,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 2.0,
+              "unit": "µm"
+            },
+            {
+              "id": "time",
+              "length": 1
+            }
+          ],
+          "sampleType": "uint16",
+          "values": [2970],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "channel",
+                "index": 3
+              },
+              {
+                "axisId": "z",
+                "index": 1
+              },
+              {
+                "axisId": "time",
+                "index": 0
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "image-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.29721379,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.29721379,
+              "unit": "µm"
+            },
+            {
+              "id": "channel",
+              "length": 4
+            },
+            {
+              "id": "z",
+              "length": 3,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 2.0,
+              "unit": "µm"
+            },
+            {
+              "id": "time",
+              "length": 1
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 512,
+            "height": 512,
+            "fixedIndices": [
+              {
+                "axisId": "channel",
+                "index": 3
+              },
+              {
+                "axisId": "z",
+                "index": 1
+              },
+              {
+                "axisId": "time",
+                "index": 0
+              }
+            ]
+          },
+          "sha256": "c4d7e3e5038f0a99636a2bf1de83e9770d8d6d61c23c8120c7bd96690a44e9f3"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 6601522,
+      "maxFrames": 9,
+      "maxDecodedPixels": 786438,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "calibration.linear",
+      "companion-files",
+      "compression.none",
+      "discipline.microscopy",
+      "endian.little",
+      "format.ome-tiff",
+      "image.bit-depth.16",
+      "image.sample.unsigned",
+      "layout.companion-set",
+      "metadata.ome-xml",
+      "oracle.region",
+      "oracle.replay"
+    ],
+    "selectionReason": "TIFF files that only point to a companion OME-XML file, a layout that the catalog did not have.",
+    "priority": "high"
+  },
+  "notes": [
+    "The first image of the companion file lists the 12 planes of this position. The other 8 images need files that are not part of the case.",
+    "The OME-XML has no unit for the sizes, so the default of the schema applies: µm.",
+    "Keep the file names. The companion file refers to them."
+  ]
+}

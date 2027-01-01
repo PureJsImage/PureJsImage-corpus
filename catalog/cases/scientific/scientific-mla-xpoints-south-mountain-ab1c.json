@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/mla-xpoints/south-mountain-ab1c",
+  "caseRevision": 1,
+  "title": "866 X-ray spectra from a granite sample",
+  "description": "Selected points of a mineral liberation analysis, each with 2,000 uint16 channels and its position. No index file belongs to it.",
+  "domain": "scientific",
+  "format": {
+    "family": "mla-xpoints",
+    "extensions": ["xpoints"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "discipline.microscopy",
+      "endian.little",
+      "format.mla-xpoints",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.mla-xpoints"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "ab-1c-sel.xpoints",
+    "requiredPaths": ["ab-1c-sel.xpoints"]
+  },
+  "assets": [
+    {
+      "path": "ab-1c-sel.xpoints",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "rodare-south-mountain-2630",
+      "sourcePath": "Data_The spatial association of accessory minerals with biotite in granitic rocks/Raw_Data/Samples/AB-1C/Measurements/XBSE/Processing Stages/X-Ray/AB-1C_XBSE_spx_sel.xpoints",
+      "resolvedUrl": "https://rodare.hzdr.de/record/2630/files/Data_The%20spatial%20association%20of%20accessory%20minerals%20with%20biotite%20in%20granitic%20rocks.zip?download=1",
+      "bytes": 1801280,
+      "sha256": "14b2356325b6250b6cb0aed2899893347888f0e92fbbcb4939da9303fc3e7cc1",
+      "archive": {
+        "kind": "zip",
+        "member": "Data_The spatial association of accessory minerals with biotite in granitic rocks/Raw_Data/Samples/AB-1C/Measurements/XBSE/Processing Stages/X-Ray/AB-1C_XBSE_spx_sel.xpoints",
+        "bytes": 598924,
+        "sha256": "00dde44d8dbf9efb9a2fc6e346bef47630d25f2d86f8b7863210187796b578d3",
+        "range": {
+          "offset": 889725898,
+          "objectBytes": 3053843268
+        }
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "rodare-south-mountain-2630",
+    "originalUrl": "https://rodare.hzdr.de/record/2630/files/Data_The%20spatial%20association%20of%20accessory%20minerals%20with%20biotite%20in%20granitic%20rocks.zip?download=1",
+    "resolvedAt": "2027-01-01T03:46:47Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://rodare.hzdr.de/record/2630",
+    "attribution": "D. Barrie Clarke, Axel D. Renno, David C. Hamilton, Sabine Gilbricht and Kai Bachmann (2024). Data publication: The spatial association of accessory minerals with biotite in granitic rocks from the South Mountain Batholith, Nova Scotia, Canada. RODARE. https://doi.org/10.14278/rodare.2630. CC BY 4.0. One file, AB-1C_XBSE_spx_sel.xpoints, unpacked from the ZIP.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Rock sample. The file holds positions and counts."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "rosettasciio",
+        "version": "0.16.0",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "931ed891a116718f3d1768000214090adc7fc6d00f272c5d0247862383674ac0"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "points",
+          "axes": [
+            {
+              "id": "field",
+              "length": 9
+            },
+            {
+              "id": "record",
+              "length": 866
+            }
+          ],
+          "sampleType": "float64",
+          "values": [
+            957.0, 125.0, 0.0, 0.0, 165.0, 0.04399999976158142, 64.0, 129.0, 0.0, 0.0, 163.0,
+            0.04399999976158142
+          ],
+          "selection": {
+            "displayAxes": ["field", "record"],
+            "x": 0,
+            "y": 0,
+            "width": 6,
+            "height": 2,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "spectra",
+          "axes": [
+            {
+              "id": "energy",
+              "length": 2000,
+              "coordinateType": "index"
+            },
+            {
+              "id": "record",
+              "length": 866,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint16",
+          "values": [
+            48, 46, 56, 64, 58, 58, 55, 61, 50, 50, 51, 27, 30, 25, 15, 15, 39, 46, 47, 51, 51, 54,
+            49, 45, 48, 39, 29, 34, 22, 29, 23, 21
+          ],
+          "selection": {
+            "displayAxes": ["energy", "record"],
+            "x": 170,
+            "y": 0,
+            "width": 16,
+            "height": 2,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "points",
+          "axes": [
+            {
+              "id": "field",
+              "length": 9
+            },
+            {
+              "id": "record",
+              "length": 866
+            }
+          ],
+          "sampleType": "float64",
+          "values": [
+            200.0, 434.0, 0.0, 0.0, 207.0, 0.4000000059604645, 146.0, 455.0, 0.0, 0.0, 247.0,
+            0.2849999964237213
+          ],
+          "selection": {
+            "displayAxes": ["field", "record"],
+            "x": 0,
+            "y": 7,
+            "width": 6,
+            "height": 2,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "spectra",
+          "axes": [
+            {
+              "id": "energy",
+              "length": 2000,
+              "coordinateType": "index"
+            },
+            {
+              "id": "record",
+              "length": 866,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint16",
+          "values": [
+            33, 50, 56, 68, 71, 73, 66, 54, 67, 65, 46, 34, 33, 26, 23, 17, 6, 8, 8, 14, 5, 5, 11,
+            12, 15, 6, 9, 12, 8, 4, 6, 7
+          ],
+          "selection": {
+            "displayAxes": ["energy", "record"],
+            "x": 170,
+            "y": 7,
+            "width": 16,
+            "height": 2,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "points",
+          "axes": [
+            {
+              "id": "field",
+              "length": 9
+            },
+            {
+              "id": "record",
+              "length": 866
+            }
+          ],
+          "sampleType": "float64",
+          "values": [
+            291.0, 946.0, 0.0, 0.0, 201.0, 0.15299999713897705, 54.0, 989.0, 0.0, 0.0, 169.0,
+            0.03999999910593033
+          ],
+          "selection": {
+            "displayAxes": ["field", "record"],
+            "x": 0,
+            "y": 864,
+            "width": 6,
+            "height": 2,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "spectra",
+          "axes": [
+            {
+              "id": "energy",
+              "length": 2000,
+              "coordinateType": "index"
+            },
+            {
+              "id": "record",
+              "length": 866,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint16",
+          "values": [
+            13, 16, 8, 13, 22, 12, 18, 14, 19, 17, 17, 15, 9, 11, 6, 14, 28, 26, 42, 65, 59, 64, 56,
+            48, 46, 35, 40, 32, 23, 21, 22, 13
+          ],
+          "selection": {
+            "displayAxes": ["energy", "record"],
+            "x": 170,
+            "y": 864,
+            "width": 16,
+            "height": 2,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "spectra",
+          "axes": [
+            {
+              "id": "energy",
+              "length": 2000,
+              "coordinateType": "index"
+            },
+            {
+              "id": "record",
+              "length": 866,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint16",
+          "selection": {
+            "displayAxes": ["energy", "record"],
+            "x": 0,
+            "y": 0,
+            "width": 2000,
+            "height": 866,
+            "fixedIndices": []
+          },
+          "sha256": "931ed891a116718f3d1768000214090adc7fc6d00f272c5d0247862383674ac0"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 1866816,
+      "maxFrames": 7,
+      "maxDecodedPixels": 1732132,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "discipline.microscopy",
+      "endian.little",
+      "format.mla-xpoints",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.mla-xpoints"
+    ],
+    "selectionReason": "A second project with this format, without the .jkf index that the other case has.",
+    "priority": "high"
+  },
+  "notes": [
+    "The file has no energy calibration, so the energy axis is an index.",
+    "The file is one record of a ZIP of 3.05 GB. Its size and CRC-32 equal the entry in the ZIP."
+  ]
+}

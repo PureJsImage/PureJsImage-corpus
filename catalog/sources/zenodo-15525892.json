@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "zenodo-15525892",
+  "project": "Data for Determination of the atmospheric volatility of pesticides using FIGAERO-chemical ionisation mass spectrometry",
+  "homepage": "https://zenodo.org/records/15525892",
+  "sourceType": "http-file",
+  "pinnedRevision": "10.5281/zenodo.15525892",
+  "evidence": {
+    "sourceUrls": [
+      "https://zenodo.org/records/15525892",
+      "https://zenodo.org/api/records/15525892"
+    ],
+    "licenseUrls": [
+      "https://zenodo.org/records/15525892",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Check the record, the license, the file checksums and the sample values before adding another version.",
+  "notes": ["The record page states the license for the whole upload."]
+}

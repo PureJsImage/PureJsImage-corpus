@@ -146,7 +146,8 @@ def damage(path):
     if topography.unit != "µm":
         raise ValueError("Unexpected height unit")
     axes = [linear("x", 1200, 0, pixel, "µm"), linear("y", 1000, 0, pixel, "µm")]
-    return ["SurfaceTopography"], windows("height", image, axes, [(0, 0, 5, 3)], whole=False)
+    # The second box lies across a hole: 7 of its 15 samples are missing.
+    return ["SurfaceTopography"], windows("height", image, axes, [(0, 0, 5, 3), (599, 497, 5, 3)], whole=False)
 
 
 def lambda_stack(path):
@@ -311,7 +312,7 @@ def granite(path):
     spectra, head = signal["data"], signal["original_metadata"]["spectrum_headers"]
     expect(spectra, (866, 2000), "uint16", 0, 168)
     fields = np.column_stack([head[k] for k in ("x", "y", "width", "height", "bse_mode", "bse_mode_fraction")])
-    points, energy = index(field=9, record=866), index(energy=2000, record=866)
+    points, energy = [dict(id="field", length=9), dict(id="record", length=866)], index(energy=2000, record=866)
     found = []
     for first in (0, 7, 864):
         found += [region("points", points, ["field", "record"], 0, first, fields[first:first+2].astype(np.float64)),
@@ -394,15 +395,19 @@ def ridge(path):
         np.testing.assert_array_equal(file["z"][:], z)
     z = z.astype(np.float32)
     expect(z, (1178, 1032), "float32", -4498.29248046875, -1935.3311767578125, 259012)
-    axes = []
-    for name, values in (("x", x), ("y", y)):
-        step = (values[-1] - values[0]) / (len(values) - 1)
-        np.testing.assert_allclose(values, values[0] + step*np.arange(len(values)), rtol=0, atol=1e-11)
-        axes.append(dict(id=name, length=len(values), coordinateType="linear", origin=float(values[0]), step=float(step)))
+    steps = []
+    for values in (x, y):
+        steps.append(float((values[-1] - values[0]) / (len(values) - 1)))
+        np.testing.assert_allclose(values, values[0] + steps[-1]*np.arange(len(values)), rtol=0, atol=1e-11)
+    axes = [dict(id="x", length=1032), dict(id="y", length=1178)]
     edge = int(np.flatnonzero(np.isfinite(z[589]))[0])
-    return ["scipy", "netCDF4"], [
-        region("z", axes, ["x", "y"], x0, y0, z[y0:y0+h, x0:x0+w])
-        for x0, y0, w, h in [(516, 589, 1, 1), (589, 516, 1, 1), (516, 589, 5, 3), (edge - 2, 589, 5, 1)]]
+    found = []
+    for left, top, w, h in [(516, 589, 1, 1), (589, 516, 1, 1), (516, 589, 5, 3), (edge - 2, 589, 5, 1)]:
+        part = z[top:top+h, left:left+w]
+        found.append(dict(region("z", axes, ["x", "y"], left, top, part),
+                          pixelToWorld=[steps[0], 0, float(x[0]), 0, steps[1], float(y[0])],
+                          pixelRegistration="pixel-is-point", noData=None, validMask=np.isfinite(part).ravel().tolist()))
+    return ["scipy", "netCDF4"], found
 
 
 METHODS = {
