@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/joss-08457",
+  "caseRevision": 1,
+  "title": "JOSS 08457, Miop",
+  "description": "4 page paper. One picture object shows an SEM photograph beside a surface computed from it.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": ["document.published", "format.pdf", "layout.single-file", "pdf.soft-mask"]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "joss-08457.pdf",
+    "requiredPaths": ["joss-08457.pdf"]
+  },
+  "assets": [
+    {
+      "path": "joss-08457.pdf",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "joss",
+      "sourcePath": "papers/10.21105/joss.08457.pdf",
+      "bytes": 1251778,
+      "sha256": "dbdf85883eb3a456f3f40e82efa84c6cdb3008773f2ca9ab92f3a1d504f16e49",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://joss.theoj.org/papers/10.21105/joss.08457.pdf",
+      "mirrors": [
+        "https://raw.githubusercontent.com/openjournals/joss-papers/4a05c81f57c8b4e7b28c0ed90676119bac9173d7/joss.08457/10.21105.joss.08457.pdf"
+      ]
+    }
+  ],
+  "provenance": {
+    "sourceId": "joss",
+    "originalUrl": "https://joss.theoj.org/papers/10.21105/joss.08457",
+    "resolvedAt": "2027-01-01T03:02:51Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://joss.theoj.org/papers/10.21105/joss.08457",
+    "attribution": "Paschoud, M., Michel, L., & Kammer, D. S. (2025). Miop: a modular pipeline for 3D reconstruction from scanning electron microscope images. Journal of Open Source Software, 10(113), 8457. https://doi.org/10.21105/joss.08457. CC BY 4.0.",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Names, affiliations and ORCID links of the authors, editor and reviewers."]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "page boxes, rotations, picture rows, picture places and text lines",
+        "result": "success"
+      },
+      {
+        "implementation": "MuPDF",
+        "version": "1.28.7",
+        "operation": "page boxes, rotations, picture objects, picture places and text lines",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 4,
+      "images": 10,
+      "encrypted": "no",
+      "softMaskRows": 5,
+      "distinctImageObjects": 2,
+      "otherImages": 10,
+      "rotation0Pages": 4,
+      "firstImageWidth": 650,
+      "firstImageHeight": 249,
+      "firstImageColor": "rgb",
+      "firstImageBits": 8,
+      "firstImageEncoding": "image"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 1251778,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 10,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": ["document.published", "format.pdf", "layout.single-file", "pdf.soft-mask"],
+    "selectionReason": "One RGB picture holds a photograph and a rendering. Its soft mask is almost opaque, from 225 to 255.",
+    "priority": "medium"
+  },
+  "notes": [
+    "Edition: DOI 10.21105/joss.08457, volume 10, issue 113, published 2025-09-24.",
+    "Producer reported by pdfinfo: LuaHBTeX, Version 1.18.0 (TeX Live 2024).",
+    "Every page header shows the JOSS logo, which is CC BY 4.0. Page 1 shows ORCID iD icons, a trademark of ORCID. Do not edit them.",
+    "Pages 2 and 3 have matrix equations, which are not tables."
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/usgs-mcs2025-germanium-v1-0",
+  "caseRevision": 1,
+  "title": "USGS Mineral Commodity Summaries 2025, germanium, version 1.0 (replaced)",
+  "description": "2 page data sheet, first edition of January 2025. This edition was replaced by version 1.1.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": ["document.published", "format.pdf", "layout.single-file"]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "usgs-mcs2025-germanium-v1-0.pdf",
+    "requiredPaths": ["usgs-mcs2025-germanium-v1-0.pdf"]
+  },
+  "assets": [
+    {
+      "path": "usgs-mcs2025-germanium-v1-0.pdf",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "usgs-publications",
+      "sourcePath": "periodicals/mcs2025/mcs2025-germanium_ver.1.0.pdf",
+      "bytes": 763463,
+      "sha256": "ce4c4476fafee34b742652e814563edaa6ac2186cc9132a1760c179510a04da1",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-germanium_ver.1.0.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "usgs-publications",
+    "originalUrl": "https://pubs.usgs.gov/publication/mcs2025",
+    "resolvedAt": "2027-01-01T02:52:27Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "evidenceUrl": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf",
+    "attribution": "U.S. Geological Survey, 2025, Germanium, in Mineral commodity summaries 2025 (ver. 1.0, January 2025): U.S. Geological Survey, p. 80–81, https://doi.org/10.3133/mcs2025. Public domain. Credit: U.S. Geological Survey.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Page 1 names the USGS specialist with office phone and work mail, the contact line of the series."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "page boxes, rotations, picture rows, picture places and text lines",
+        "result": "success"
+      },
+      {
+        "implementation": "MuPDF",
+        "version": "1.28.7",
+        "operation": "page boxes, rotations, picture objects, picture places and text lines",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 2,
+      "images": 0,
+      "encrypted": "no",
+      "rotation0Pages": 2
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 763463,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 2,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": ["document.published", "format.pdf", "layout.single-file"],
+    "selectionReason": "Page 2 says that imports increased by about 13%. The corrected edition says something else.",
+    "priority": "high"
+  },
+  "relationships": [
+    {
+      "type": "similar-work",
+      "caseId": "document/pdf/usgs-mcs2025-gallium"
+    }
+  ],
+  "notes": [
+    "Edition: Version 1.0, 31 January 2025. Replaced by USGS.",
+    "Producer reported by pdfinfo: Adobe Acrobat Pro (64-bit) 24.5.20392.",
+    "Replaced edition. Do not quote it as current.",
+    "The price rows credit Argus Media Group in footnote 4. Keep the footnote and do not offer the prices as a data set of their own."
+  ]
+}

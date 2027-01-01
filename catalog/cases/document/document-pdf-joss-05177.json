@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/joss-05177",
+  "caseRevision": 1,
+  "title": "JOSS 05177, dark-field X-ray microscopy",
+  "description": "5 page paper. Page 2 has a table of reflections that exists only as a picture.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": ["document.published", "format.pdf", "layout.single-file", "pdf.soft-mask"]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "joss-05177.pdf",
+    "requiredPaths": ["joss-05177.pdf"]
+  },
+  "assets": [
+    {
+      "path": "joss-05177.pdf",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "joss",
+      "sourcePath": "papers/10.21105/joss.05177.pdf",
+      "bytes": 500009,
+      "sha256": "575ddfe19fb28aae253c827c7db25a65fe6f7415a08178821b91b50ecfc45c1e",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://joss.theoj.org/papers/10.21105/joss.05177.pdf",
+      "mirrors": [
+        "https://raw.githubusercontent.com/openjournals/joss-papers/c087bd24ef36ede2450cb6db80c5f10409969151/joss.05177/10.21105.joss.05177.pdf"
+      ]
+    }
+  ],
+  "provenance": {
+    "sourceId": "joss",
+    "originalUrl": "https://joss.theoj.org/papers/10.21105/joss.05177",
+    "resolvedAt": "2027-01-01T03:02:51Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://joss.theoj.org/papers/10.21105/joss.05177",
+    "attribution": "Ræder, T. M. (2023). Dark-field X-ray microscopy visualization. Journal of Open Source Software, 8(84), 5177. https://doi.org/10.21105/joss.05177. CC BY 4.0.",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Names, affiliations and ORCID links of the authors, editor and reviewers."]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "page boxes, rotations, picture rows, picture places and text lines",
+        "result": "success"
+      },
+      {
+        "implementation": "MuPDF",
+        "version": "1.28.7",
+        "operation": "page boxes, rotations, picture objects, picture places and text lines",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 5,
+      "images": 18,
+      "encrypted": "no",
+      "softMaskRows": 9,
+      "distinctImageObjects": 5,
+      "otherImages": 18,
+      "rotation0Pages": 5,
+      "firstImageWidth": 650,
+      "firstImageHeight": 249,
+      "firstImageColor": "rgb",
+      "firstImageBits": 8,
+      "firstImageEncoding": "image"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 500009,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 18,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": ["document.published", "format.pdf", "layout.single-file", "pdf.soft-mask"],
+    "selectionReason": "Negative Miller indices, angles and spacings have to be read from pixels. Text extraction finds none of them.",
+    "priority": "high"
+  },
+  "notes": [
+    "Edition: DOI 10.21105/joss.05177, volume 8, issue 84, published 2023-04-15.",
+    "Producer reported by pdfinfo: LuaHBTeX, Version 1.15.0 (TeX Live 2022).",
+    "Every page header shows the JOSS logo, which is CC BY 4.0. Page 1 shows ORCID iD icons, a trademark of ORCID. Do not edit them.",
+    "About half of the table picture is clear, so its box is about twice as wide as the table that a reader sees."
+  ]
+}

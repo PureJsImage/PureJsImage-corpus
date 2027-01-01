@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/copernicus-jsss-10-171-2021",
+  "caseRevision": 1,
+  "title": "J. Sens. Sens. Syst. 10, 171, metrological AFM",
+  "description": "7 page paper about an atomic force microscope. The crop box is 8.5 points smaller on every side.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": [
+      "compression.jpeg",
+      "document.published",
+      "format.pdf",
+      "image.color.indexed",
+      "layout.single-file",
+      "pdf.crop-box"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "copernicus-jsss-10-171-2021.pdf",
+    "requiredPaths": ["copernicus-jsss-10-171-2021.pdf"]
+  },
+  "assets": [
+    {
+      "path": "copernicus-jsss-10-171-2021.pdf",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "copernicus",
+      "sourcePath": "articles/10/171/2021/jsss-10-171-2021.pdf",
+      "bytes": 1987519,
+      "sha256": "3a308031fdf36359555cd5414a91c89c6f34d44207db6b378900ce083619eb8f",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://jsss.copernicus.org/articles/10/171/2021/jsss-10-171-2021.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "copernicus",
+    "originalUrl": "https://doi.org/10.5194/jsss-10-171-2021",
+    "resolvedAt": "2027-01-01T03:04:53Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://jsss.copernicus.org/articles/10/171/2021/",
+    "attribution": "Wu, Y., Wirthmann, E., Klöpzig, U., and Hausotte, T.: Investigation of a metrological atomic force microscope system with a combined cantilever position, bending and torsion detection system, J. Sens. Sens. Syst., 10, 171–177, https://doi.org/10.5194/jsss-10-171-2021, 2021. CC BY 4.0. Figure 1 is a changed version of Figure 1 in Wu et al. (2021), Nano Express 2, 010035, https://doi.org/10.1088/2632-959X/abed5e, CC BY 4.0.",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Names of the authors and one work mail address. The photographs show instruments and no person."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "page boxes, rotations, picture rows, picture places and text lines",
+        "result": "success"
+      },
+      {
+        "implementation": "MuPDF",
+        "version": "1.28.7",
+        "operation": "page boxes, rotations, picture objects, picture places and text lines",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 7,
+      "images": 15,
+      "encrypted": "no",
+      "distinctImageObjects": 14,
+      "jpegImages": 2,
+      "otherImages": 13,
+      "rotation0Pages": 7,
+      "firstImageWidth": 200,
+      "firstImageHeight": 70,
+      "firstImageColor": "index",
+      "firstImageBits": 8,
+      "firstImageEncoding": "image"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 1987519,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 15,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "compression.jpeg",
+      "document.published",
+      "format.pdf",
+      "image.color.indexed",
+      "layout.single-file",
+      "pdf.crop-box"
+    ],
+    "selectionReason": "Step heights and pitches with uncertainties in nm and pm are easy to confuse. The journal logo is drawn twice at the same place.",
+    "priority": "high"
+  },
+  "notes": [
+    "Edition: Version of record, J. Sens. Sens. Syst., 10, 171-177, 2021-07-15. Crossref lists no later correction.",
+    "Producer reported by pdfinfo: pdfTeX-1.40.19.",
+    "Figure 1 is a changed version of Figure 1 in Wu et al., Nano Express 2, 010035 (2021), https://doi.org/10.1088/2632-959X/abed5e, CC BY 4.0. Name that paper beside a cut of it.",
+    "Figures 4, 5 and 7 hold photographs of the instrument."
+  ]
+}

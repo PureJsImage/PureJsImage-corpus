@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "plos",
+  "project": "PLOS journals",
+  "homepage": "https://journals.plos.org/",
+  "sourceType": "http-index",
+  "pinnedRevision": "Versions of record identified by DOI and PDF digest",
+  "evidence": {
+    "sourceUrls": ["https://doi.org/10.1371/journal.pone.0232992"],
+    "licenseUrls": ["https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232992"]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "release",
+  "updatePolicy": "Review the article page and PDF before accepting a new digest.",
+  "notes": [
+    "The CC BY 4.0 notice covers the article. Data files at other sites have their own license."
+  ]
+}
