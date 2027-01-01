@@ -12,6 +12,7 @@ come from PureJsImage, so that a test of document and measurement tasks runs wit
 - [x] Add the collection `real-papers` and verify it offline in `npm run check` and in CI.
 - [x] Add 20 science cases with region checks by other readers. Seven cases are in Git in `real-measurements`.
 - [x] Add a step height to `scientific/mi/keysight-grid`.
+- [x] Write 24 document questions and 5 measurement questions with [checked answers](../document-questions.md).
 - [x] Explain use, coordinates, licenses and how to add a paper in [documents.md](../documents.md).
 - [ ] Open the Figshare page of record 7477886 in a browser and read its license (see below).
 

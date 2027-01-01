@@ -78,6 +78,12 @@ python3 -m venv .cache/documents
 The third command measures all files again and compares the result with the records. It needs Poppler 26.01.0.
 The last one draws the boxes on pictures of the pages.
 
+## Questions with answers
+
+[`tasks.json`](../expectations/documents/tasks.json) has 29 questions about these papers and about five
+measurement files. Each one has an independently checked answer, its place and a wrong answer that is easy to pick.
+See [Document questions](document-questions.md).
+
 ## Licenses and credit
 
 The MIT license of this repository does not cover the PDF files. The papers are CC BY 4.0. The federal
