@@ -1,7 +1,11 @@
 import { describe, expect, it } from 'vitest';
 import { loadCatalog } from '../src/catalog/load.js';
 import { fromRoot } from '../src/catalog/paths.js';
-import { type DocumentBox, loadDocuments } from '../src/purejsimage/documents.js';
+import {
+  type DocumentRecord,
+  documentProblems,
+  loadDocuments,
+} from '../src/purejsimage/documents.js';
 
 const catalog = await loadCatalog();
 const documents = await loadDocuments(fromRoot());
@@ -10,15 +14,6 @@ const find = (name: string) => {
   if (!found) throw new Error(`No record for ${name}`);
   return found;
 };
-/** Boxes have two decimals, so one unit of the last place can be lost. */
-const inside = ([left, top, right, bottom]: DocumentBox, outer: DocumentBox) =>
-  left < right &&
-  top < bottom &&
-  left >= outer[0] - 0.02 &&
-  top >= outer[1] - 0.02 &&
-  right <= outer[2] + 0.02 &&
-  bottom <= outer[3] + 0.02;
-
 describe('document references', () => {
   it('has a valid record for the exact bytes of every PDF in Git', () => {
     const stored = catalog.cases.filter(
@@ -32,30 +27,37 @@ describe('document references', () => {
       const input = entry?.assets.find((asset) => asset.path === document.input.path);
       expect(input, document.caseId).toMatchObject(document.input);
       expect(entry?.expected.metadata.pages, document.caseId).toBe(document.pages.length);
-      expect(document.pages.map((page) => page.page)).toEqual(document.pages.map((_, i) => i + 1));
     }
   });
 
   it('keeps every box on its page and every difference within the tolerance', () => {
-    for (const { caseId, check, lines, pages, pictures, tolerance } of documents) {
-      const sheet = (number: number): DocumentBox => {
-        const page = pages[number - 1];
-        if (!page) throw new Error(`${caseId} has no page ${number}`);
-        return [0, 0, page.width, page.height];
-      };
-      for (const line of lines) {
-        expect(inside(line.box, sheet(line.page)), `${caseId} ${line.text}`).toBe(true);
-        expect(line.text.split(/\s+/).length).toBeLessThanOrEqual(15);
-      }
-      for (const { object, placements } of pictures)
-        for (const { box, page, visible } of placements)
-          if (visible) {
-            expect(inside(visible, box), `${caseId} ${object}`).toBe(true);
-            expect(inside(visible, sheet(page)), `${caseId} ${object}`).toBe(true);
-          }
-      for (const key of ['page', 'picture', 'lineSide', 'lineEdge'] as const)
-        expect(check.largestDifference[key]).toBeLessThanOrEqual(tolerance[key]);
-    }
+    for (const document of documents)
+      expect(documentProblems(document), document.caseId).toEqual([]);
+  });
+
+  it('notices a picture or a line on the wrong page or outside of its page', () => {
+    const problemsAfter = (change: (copy: DocumentRecord) => void) => {
+      const copy = structuredClone(find('plos-0232992'));
+      change(copy);
+      return documentProblems(copy);
+    };
+    const figure = (copy: DocumentRecord) => {
+      const placed = copy.pictures.find((entry) => entry.object === 30)?.placements[0];
+      if (!placed) throw new Error('No figure');
+      return placed;
+    };
+    expect(problemsAfter((copy) => Object.assign(figure(copy), { page: 99 }))).toEqual([
+      'picture 30 is on page 99, which does not exist',
+    ]);
+    expect(
+      problemsAfter((copy) => Object.assign(figure(copy), { box: [43.2, 400, 576, 825.3] })),
+    ).toEqual(['picture 30 leaves page 3']);
+    expect(
+      problemsAfter((copy) => Object.assign(figure(copy), { visible: [0, 217.13, 576, 642.39] })),
+    ).toEqual(['the visible part of picture 30 is larger than its box']);
+    expect(problemsAfter((copy) => Object.assign(copy.lines[0] ?? {}, { page: 99 }))).toEqual([
+      "line 'RESEARCH ARTICLE' is on page 99, which does not exist",
+    ]);
   });
 
   it('applies the crop box and the page rotation to the displayed page', () => {

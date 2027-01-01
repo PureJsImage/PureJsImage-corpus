@@ -94,6 +94,7 @@
           "minLength": 1
         },
         "largestDifference": {
+          "description": "Largest difference in points between the two readers that is within the tolerance. Every larger one is in disagreements.",
           "type": "object",
           "additionalProperties": false,
           "required": ["page", "picture", "lineSide", "lineEdge"],
@@ -143,6 +144,7 @@
       }
     },
     "tolerance": {
+      "description": "Largest accepted difference in points. lineSide is for the start and end of a line of text, lineEdge for its top and bottom.",
       "type": "object",
       "additionalProperties": false,
       "required": ["page", "picture", "lineSide", "lineEdge"],

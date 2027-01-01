@@ -154,7 +154,12 @@
             "value": { "type": "number" },
             "unit": { "$ref": "#/$defs/text" },
             "printed": { "$ref": "#/$defs/text" },
-            "decimals": { "type": "integer", "minimum": 0 }
+            "decimals": { "type": "integer", "minimum": 0 },
+            "printedFactor": {
+              "description": "A factor that the page prints somewhere else. The value is the printed number times this factor.",
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
           }
         },
         {
