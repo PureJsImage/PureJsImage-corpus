@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/gsf/mancini-snom-633nm",
+  "caseRevision": 1,
+  "title": "s-SNOM optical field at 633 nm",
+  "description": "200 by 200 float32 samples of a near-field optical signal. The header gives metres for X and Y and leaves the value unit empty.",
+  "domain": "scientific",
+  "format": {
+    "family": "gsf",
+    "extensions": ["gsf"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "compression.none",
+      "discipline.surfaces",
+      "endian.little",
+      "format.gsf",
+      "frames.single",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.gsf"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "snom-633nm.gsf",
+    "requiredPaths": ["snom-633nm.gsf"]
+  },
+  "assets": [
+    {
+      "path": "snom-633nm.gsf",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "mancini-hyperbolic-13993339",
+      "sourcePath": "sSNOM 633nm O3A raw.gsf",
+      "resolvedUrl": "https://zenodo.org/records/13993339/files/sSNOM%20633nm%20O3A%20raw.gsf?download=1",
+      "bytes": 160340,
+      "sha256": "71001ddb96a9f2368127857e2bc643633dab4908149180c05b93af9a3a1b90bf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "mancini-hyperbolic-13993339",
+    "originalUrl": "https://zenodo.org/records/13993339/files/sSNOM%20633nm%20O3A%20raw.gsf?download=1",
+    "resolvedAt": "2027-01-01T03:45:45Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://zenodo.org/records/13993339",
+    "attribution": "Andrea Mancini (2024). Data for \"Visible-frequency hyperbolic plasmon polaritons in a natural van der Waals crystal\", sSNOM 633nm O3A raw.gsf. Zenodo. https://doi.org/10.5281/zenodo.13993339. CC BY 4.0. Unchanged file.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Crystal flake measurement. The header holds sizes, stage position and instrument values."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "f7b6f27f8daf5ebe4d3c9a5e81f54a1ca6467dfc32d12b62ab14d313cdb87f71"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "surface",
+          "axes": [
+            {
+              "id": "x",
+              "length": 200,
+              "coordinateType": "linear",
+              "origin": 4.86095919918068e-5,
+              "step": 1.75e-8,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 200,
+              "coordinateType": "linear",
+              "origin": 4.04263047172946e-5,
+              "step": 1.75e-8,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [26.339738845825195],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "surface",
+          "axes": [
+            {
+              "id": "x",
+              "length": 200,
+              "coordinateType": "linear",
+              "origin": 4.86095919918068e-5,
+              "step": 1.75e-8,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 200,
+              "coordinateType": "linear",
+              "origin": 4.04263047172946e-5,
+              "step": 1.75e-8,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [26.169633865356445],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "surface",
+          "axes": [
+            {
+              "id": "x",
+              "length": 200,
+              "coordinateType": "linear",
+              "origin": 4.86095919918068e-5,
+              "step": 1.75e-8,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 200,
+              "coordinateType": "linear",
+              "origin": 4.04263047172946e-5,
+              "step": 1.75e-8,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float32",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 200,
+            "height": 200,
+            "fixedIndices": []
+          },
+          "sha256": "f7b6f27f8daf5ebe4d3c9a5e81f54a1ca6467dfc32d12b62ab14d313cdb87f71"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 225876,
+      "maxFrames": 3,
+      "maxDecodedPixels": 40002,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "compression.none",
+      "discipline.surfaces",
+      "endian.little",
+      "format.gsf",
+      "frames.single",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.gsf"
+    ],
+    "selectionReason": "An empty value unit, extra Neaspec header keys and nonzero field offsets in a real GSF file.",
+    "priority": "high"
+  },
+  "notes": [
+    "The header has a scan angle of -31.88 degrees. The region axes follow the stored rows and columns and do not apply it.",
+    "The value unit is not written in the file. Do not show metres for the values."
+  ]
+}

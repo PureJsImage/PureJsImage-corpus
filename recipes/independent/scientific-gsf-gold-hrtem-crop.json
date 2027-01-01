@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "generated/scientific-gsf-gold-hrtem-crop",
+  "kind": "generated",
+  "caseId": "scientific/gsf/gold-hrtem-crop",
+  "description": "Cut 768 by 768 samples and the same part of the label from the DM3 case. Change the format from DM3 to GSF and keep every sample value.",
+  "generator": "python -B oracles/gold_crop.py .cache/materialized/scientific/dm3/gold-hrtem-330kx-03 OUTPUT_FOLDER",
+  "parameters": {
+    "rosettasciio": "0.16.0",
+    "pillow": "13.0.0",
+    "numpy": "2.5.5",
+    "x": 2080,
+    "y": 3328,
+    "width": 768,
+    "height": 768,
+    "parentSha256": "a7b29f9bd501cd8167a246cef284cbf0035fe199971019284e3759fe1572a0de",
+    "labelParentSha256": "3e0fe12d18ce79af4daefd0679ccaa504ba1acdbe01fa4444c812b27d6427cdb",
+    "outputSha256": "010d70fb17074c401fe8e5b6e9ffb39d564c9564d3317bded5057c9ff1534b19",
+    "labelOutputSha256": "9b338a2fd133fb12d62d8860807bb48fb8f2b881bd7f1524454922078d742700"
+  }
+}

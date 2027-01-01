@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/gsf/mancini-snom-730nm-detail",
+  "caseRevision": 1,
+  "title": "s-SNOM optical field at 730 nm, detail of 76 by 199 samples",
+  "description": "A narrow float32 detail with unequal X and Y sizes, no offsets and no value unit.",
+  "domain": "scientific",
+  "format": {
+    "family": "gsf",
+    "extensions": ["gsf"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "compression.none",
+      "discipline.surfaces",
+      "endian.little",
+      "format.gsf",
+      "frames.single",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.gsf"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "snom-730nm.gsf",
+    "requiredPaths": ["snom-730nm.gsf"]
+  },
+  "assets": [
+    {
+      "path": "snom-730nm.gsf",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "mancini-hyperbolic-13993339",
+      "sourcePath": "sSNOM 730nm O3A raw.gsf",
+      "resolvedUrl": "https://zenodo.org/records/13993339/files/sSNOM%20730nm%20O3A%20raw.gsf?download=1",
+      "bytes": 60612,
+      "sha256": "f8fc62dfa697bd4b567f71c6a946b1e83b5f224c81646750e25f6f59eb2bbb33"
+    }
+  ],
+  "provenance": {
+    "sourceId": "mancini-hyperbolic-13993339",
+    "originalUrl": "https://zenodo.org/records/13993339/files/sSNOM%20730nm%20O3A%20raw.gsf?download=1",
+    "resolvedAt": "2027-01-01T03:45:48Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://zenodo.org/records/13993339",
+    "attribution": "Andrea Mancini (2024). Data for \"Visible-frequency hyperbolic plasmon polaritons in a natural van der Waals crystal\", sSNOM 730nm O3A raw.gsf. Zenodo. https://doi.org/10.5281/zenodo.13993339. CC BY 4.0. Unchanged file.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Crystal flake measurement. The header holds sizes and the title \"Detail 3\"."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "75ac52cda99bb68bf0192b25ca4a22ac919cb7799ace21afc95a3d1e84eb79f9"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "surface",
+          "axes": [
+            {
+              "id": "x",
+              "length": 76,
+              "coordinateType": "linear",
+              "origin": 8.75e-9,
+              "step": 1.75e-8,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 199,
+              "coordinateType": "linear",
+              "origin": 8.75e-9,
+              "step": 1.75e-8,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [-0.17843320965766907],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "surface",
+          "axes": [
+            {
+              "id": "x",
+              "length": 76,
+              "coordinateType": "linear",
+              "origin": 8.75e-9,
+              "step": 1.75e-8,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 199,
+              "coordinateType": "linear",
+              "origin": 8.75e-9,
+              "step": 1.75e-8,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [0.6043961048126221],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "surface",
+          "axes": [
+            {
+              "id": "x",
+              "length": 76,
+              "coordinateType": "linear",
+              "origin": 8.75e-9,
+              "step": 1.75e-8,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 199,
+              "coordinateType": "linear",
+              "origin": 8.75e-9,
+              "step": 1.75e-8,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float32",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 76,
+            "height": 199,
+            "fixedIndices": []
+          },
+          "sha256": "75ac52cda99bb68bf0192b25ca4a22ac919cb7799ace21afc95a3d1e84eb79f9"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 126148,
+      "maxFrames": 3,
+      "maxDecodedPixels": 15126,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "compression.none",
+      "discipline.surfaces",
+      "endian.little",
+      "format.gsf",
+      "frames.single",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.gsf"
+    ],
+    "selectionReason": "Unequal sample counts show exchanged axes. The header has no offset and no value unit.",
+    "priority": "medium"
+  },
+  "notes": ["The value unit is not written in the file."]
+}

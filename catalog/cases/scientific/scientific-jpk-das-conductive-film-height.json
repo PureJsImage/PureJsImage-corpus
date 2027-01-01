@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/jpk/das-conductive-film-height",
+  "caseRevision": 1,
+  "title": "JPK NanoWizard scan of a gold and polymer film, 12 channels",
+  "description": "256 by 128 samples in 12 channel pages of big-endian int32 with calibration slots. The regions check the measured height of the retrace in metres and its stored counts.",
+  "domain": "scientific",
+  "format": {
+    "family": "jpk",
+    "extensions": ["jpk"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "compression.none",
+      "discipline.surfaces",
+      "endian.big",
+      "format.jpk",
+      "frames.multiple",
+      "image.bit-depth.32",
+      "image.sample.signed",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.jpk"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "film-scan.jpk",
+    "requiredPaths": ["film-scan.jpk"]
+  },
+  "assets": [
+    {
+      "path": "film-scan.jpk",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "das-conductance-17350453",
+      "sourcePath": "scan area2_second_save-2024.03.05-16.36.20.646.jpk",
+      "resolvedUrl": "https://zenodo.org/records/17350453/files/scan%20area2_second_save-2024.03.05-16.36.20.646.jpk?download=1",
+      "bytes": 1593724,
+      "sha256": "74e9f748a268ac7a6f36036d24f9c7cb048b8ba18dddd35dcc352c2a07045c31"
+    }
+  ],
+  "provenance": {
+    "sourceId": "das-conductance-17350453",
+    "originalUrl": "https://zenodo.org/records/17350453/files/scan%20area2_second_save-2024.03.05-16.36.20.646.jpk?download=1",
+    "resolvedAt": "2027-01-01T03:45:42Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://zenodo.org/records/17350453",
+    "attribution": "Sukanya Das, Roland Bennewitz, Tobias Kraus and Michael Alexander Horst Klos (2025). Data set for the manuscript \"Local Networks of Electrical Conductance in Hybrid Gold Nanoparticle-Polymer Films\", \"scan area2_second_save-2024.03.05-16.36.20.646.jpk\". Zenodo. https://doi.org/10.5281/zenodo.17350453. CC BY 4.0. Unchanged file.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Polymer film sample. The header holds the standard account name of the instrument and an instrument number."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "d12b25e6d18a437d75a6db8af20b44a1af94614143faaae0d72839b59bd6dfd5"
+      },
+      {
+        "implementation": "SurfaceTopography",
+        "version": "1.31.0",
+        "operation": "second_sources.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "channel/1",
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "linear",
+              "step": 3.90625e-9,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 128,
+              "coordinateType": "linear",
+              "step": -3.90625e-9,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [1.4109647250806803e-6],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          },
+          "tolerance": 4.235164736271502e-22
+        },
+        {
+          "dataset": "channel/1",
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "linear",
+              "step": 3.90625e-9,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 128,
+              "coordinateType": "linear",
+              "step": -3.90625e-9,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [1.4053285108178804e-6],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          },
+          "tolerance": 4.235164736271502e-22
+        },
+        {
+          "dataset": "channel/1",
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "linear",
+              "step": 3.90625e-9,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 128,
+              "coordinateType": "linear",
+              "step": -3.90625e-9,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [
+            1.4920322332418802e-6, 1.4952248150705803e-6, 1.4977211325782203e-6,
+            1.4995802930376404e-6, 1.5006236729110004e-6, 1.4966117278882005e-6,
+            1.4996203237866405e-6, 1.5021178105377401e-6, 1.5038152410113803e-6,
+            1.5046186898228204e-6, 1.4991012718475202e-6, 1.5020625450648403e-6,
+            1.5048655557080203e-6, 1.5065500093072001e-6, 1.5072458992399605e-6
+          ],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 120,
+            "y": 60,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": []
+          },
+          "tolerance": 4.235164736271502e-22
+        },
+        {
+          "dataset": "raw/1",
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "linear",
+              "step": 3.90625e-9,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 128,
+              "coordinateType": "linear",
+              "step": -3.90625e-9,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "int32",
+          "values": [-448013502],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "raw/1",
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "linear",
+              "step": 3.90625e-9,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 128,
+              "coordinateType": "linear",
+              "step": -3.90625e-9,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "int32",
+          "values": [-447034962],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "raw/1",
+          "axes": [
+            {
+              "id": "x",
+              "length": 256,
+              "coordinateType": "linear",
+              "step": 3.90625e-9,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 128,
+              "coordinateType": "linear",
+              "step": -3.90625e-9,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "int32",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 256,
+            "height": 128,
+            "fixedIndices": []
+          },
+          "sha256": "d12b25e6d18a437d75a6db8af20b44a1af94614143faaae0d72839b59bd6dfd5"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 1659260,
+      "maxFrames": 6,
+      "maxDecodedPixels": 32787,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "compression.none",
+      "discipline.surfaces",
+      "endian.big",
+      "format.jpk",
+      "frames.multiple",
+      "image.bit-depth.32",
+      "image.sample.signed",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.jpk"
+    ],
+    "selectionReason": "A 2:1 scan with an openly licensed JPK file. The two other JPK cases have unknown rights.",
+    "priority": "high"
+  },
+  "notes": [
+    "The grid is not reflected and the scan is marked bottomUp. The regions start at the top of the picture, which is the last stored row. SurfaceTopography uses the same order.",
+    "Y grows upward, so its step is negative. The file also holds stage offsets of -5e-7 m and -2.5e-7 m. The regions do not check an origin.",
+    "Two float64 units in the last place are allowed, because a reader may apply the offset before or after the scale."
+  ]
+}

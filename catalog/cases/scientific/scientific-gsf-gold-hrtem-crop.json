@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/gsf/gold-hrtem-crop",
+  "caseRevision": 1,
+  "title": "Gold particles in a high resolution electron micrograph, crop with its label",
+  "description": "768 by 768 float32 samples at 0.0202455 nm per pixel, cut from a 4096 by 4096 DM3 image. The label picture marks 4 particles, 3 of them complete.",
+  "domain": "scientific",
+  "format": {
+    "family": "gsf",
+    "extensions": ["gsf"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "companion-files",
+      "compression.none",
+      "discipline.microscopy",
+      "endian.little",
+      "format.gsf",
+      "frames.single",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.companion-set",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.gsf"
+    ]
+  },
+  "layout": {
+    "kind": "companion-set",
+    "entrypoint": "gold-hrtem-crop.gsf",
+    "requiredPaths": ["gold-hrtem-crop.gsf", "gold-hrtem-crop-label.png"]
+  },
+  "assets": [
+    {
+      "path": "gold-hrtem-crop.gsf",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "sytwu-hrtem-8201849",
+      "sourcePath": "recipes/independent/scientific-gsf-gold-hrtem-crop.json",
+      "bytes": 2359492,
+      "sha256": "010d70fb17074c401fe8e5b6e9ffb39d564c9564d3317bded5057c9ff1534b19",
+      "derivedFrom": "a7b29f9bd501cd8167a246cef284cbf0035fe199971019284e3759fe1572a0de"
+    },
+    {
+      "path": "gold-hrtem-crop-label.png",
+      "role": "label",
+      "storage": "vendored",
+      "sourceId": "sytwu-hrtem-8201849",
+      "sourcePath": "recipes/independent/scientific-gsf-gold-hrtem-crop.json",
+      "bytes": 3561,
+      "sha256": "9b338a2fd133fb12d62d8860807bb48fb8f2b881bd7f1524454922078d742700",
+      "derivedFrom": "3e0fe12d18ce79af4daefd0679ccaa504ba1acdbe01fa4444c812b27d6427cdb",
+      "mediaType": "image/png"
+    }
+  ],
+  "provenance": {
+    "sourceId": "sytwu-hrtem-8201849",
+    "originalUrl": "https://zenodo.org/api/records/8201849/files/2021_08_26_5nm_Au_nanoparticles_on_C.zip/content",
+    "resolvedAt": "2027-01-01T03:02:20Z",
+    "method": "generated",
+    "parentSha256": "a7b29f9bd501cd8167a246cef284cbf0035fe199971019284e3759fe1572a0de"
+  },
+  "rights": {
+    "licenseName": "CC0 1.0 Universal",
+    "spdx": "CC0-1.0",
+    "evidenceUrl": "https://zenodo.org/records/8201849",
+    "attribution": "Crop of Au_UTC_330kX_2650e_0p1596s_03.dm3 and its label from: Sytwu, K., Rangel DaCosta, L., Scott, M. (2023). Segmented high-resolution transmission electron microscopy images of nanoparticles. https://doi.org/10.7941/D1SP93. CC0 1.0.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Gold particles on a carbon film. The GSF header holds sizes, a unit and a title with the source file name."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "d45b6bf668644dff65d0cbfdc1c520b0678122e53fe4f0be97beb58c701ac981"
+      },
+      {
+        "implementation": "pillow",
+        "version": "13.0.0",
+        "operation": "second_sources.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "surface",
+          "axes": [
+            {
+              "id": "x",
+              "length": 768,
+              "coordinateType": "linear",
+              "origin": 1.0122757405045572e-11,
+              "step": 2.0245514810091145e-11,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 768,
+              "coordinateType": "linear",
+              "origin": 1.0122757405045572e-11,
+              "step": 2.0245514810091145e-11,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [524.7595825195312],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "surface",
+          "axes": [
+            {
+              "id": "x",
+              "length": 768,
+              "coordinateType": "linear",
+              "origin": 1.0122757405045572e-11,
+              "step": 2.0245514810091145e-11,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 768,
+              "coordinateType": "linear",
+              "origin": 1.0122757405045572e-11,
+              "step": 2.0245514810091145e-11,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [856.9639892578125],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "surface",
+          "axes": [
+            {
+              "id": "x",
+              "length": 768,
+              "coordinateType": "linear",
+              "origin": 1.0122757405045572e-11,
+              "step": 2.0245514810091145e-11,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 768,
+              "coordinateType": "linear",
+              "origin": 1.0122757405045572e-11,
+              "step": 2.0245514810091145e-11,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [
+            613.4686889648438, 666.4758911132812, 727.74853515625, 773.9761962890625,
+            765.4331665039062, 591.0204467773438, 557.050537109375, 595.4939575195312,
+            626.1939086914062, 634.4892578125, 603.4786376953125, 566.50537109375,
+            629.6710205078125, 610.225341796875, 617.1456298828125
+          ],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 340,
+            "y": 560,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "surface",
+          "axes": [
+            {
+              "id": "x",
+              "length": 768,
+              "coordinateType": "linear",
+              "origin": 1.0122757405045572e-11,
+              "step": 2.0245514810091145e-11,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 768,
+              "coordinateType": "linear",
+              "origin": 1.0122757405045572e-11,
+              "step": 2.0245514810091145e-11,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "float32",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 768,
+            "height": 768,
+            "fixedIndices": []
+          },
+          "sha256": "d45b6bf668644dff65d0cbfdc1c520b0678122e53fe4f0be97beb58c701ac981"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 2428589,
+      "maxFrames": 4,
+      "maxDecodedPixels": 589841,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "companion-files",
+      "compression.none",
+      "discipline.microscopy",
+      "endian.little",
+      "format.gsf",
+      "frames.single",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.companion-set",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.gsf"
+    ],
+    "selectionReason": "A small offline micrograph with a length scale, atomic rows and a label drawn by a person. It supports particle size and spacing measurements without a download.",
+    "priority": "high"
+  },
+  "relationships": [
+    {
+      "type": "derivative-of",
+      "caseId": "scientific/dm3/gold-hrtem-330kx-03"
+    }
+  ],
+  "notes": [
+    "The crop starts at column 2080 and row 3328 of the DM3 image. The digest of all samples is the digest of that region in scientific/dm3/gold-hrtem-330kx-03.",
+    "The label has the value 255 on 192,219 pixels and 0 elsewhere. A single person drew the labels of the data set.",
+    "The recipe writes the field size with 12 decimals, so the pixel pitch differs from the DM3 value by less than one part in 1e12.",
+    "The DM3 file has no intensity unit, and the GSF file has none."
+  ]
+}

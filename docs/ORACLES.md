@@ -1177,11 +1177,12 @@ python3.12 -m venv .cache/oracles
 npm run corpus -- sync --collection numeric-smoke --offline
 npm run corpus -- sync --collection verified-measurements-smoke --offline
 npm run corpus -- sync --collection registered-measurements-smoke --offline
+npm run corpus -- sync --collection real-measurements --offline
 .cache/oracles/bin/python oracles/regions.py --local
 .cache/oracles/bin/python oracles/test_regions.py
 ```
 
-The three offline collections cover 68 distinct cases. The larger run
+The four offline collections cover 75 distinct cases. The larger run
 downloads several gigabytes including medical data under
 pending privacy review. Use an isolated, approved environment. After sync
 there is no network requirement. Use `--case <id>` to check one measurement.

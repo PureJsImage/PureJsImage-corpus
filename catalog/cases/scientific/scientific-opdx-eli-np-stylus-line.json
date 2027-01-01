@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/opdx/eli-np-stylus-line",
+  "caseRevision": 1,
+  "title": "Dektak stylus line profile of 30,001 points",
+  "description": "Float64 heights in µm over a 10 mm line on a debris catcher of a laser experiment.",
+  "domain": "scientific",
+  "format": {
+    "family": "opdx",
+    "extensions": ["opdx"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "calibration.linear",
+      "discipline.surfaces",
+      "endian.little",
+      "format.opdx",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "stylus-line.opdx",
+    "requiredPaths": ["stylus-line.opdx"]
+  },
+  "assets": [
+    {
+      "path": "stylus-line.opdx",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "eli-np-debris-14094980",
+      "sourcePath": "Physical probe Profilometer Scan 300s 10mm 10mg.OPDx",
+      "resolvedUrl": "https://zenodo.org/records/14094980/files/Physical%20probe%20Profilometer%20Scan%20300s%2010mm%2010mg.OPDx?download=1",
+      "bytes": 482348,
+      "sha256": "c8e4647a15bf9bc87d12ff431d8f50ba7782767be2f24410df514d7d6db3fb97"
+    }
+  ],
+  "provenance": {
+    "sourceId": "eli-np-debris-14094980",
+    "originalUrl": "https://zenodo.org/records/14094980/files/Physical%20probe%20Profilometer%20Scan%20300s%2010mm%2010mg.OPDx?download=1",
+    "resolvedAt": "2027-01-01T03:45:56Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://zenodo.org/records/14094980",
+    "attribution": "Central Laser Facility, Centro de Láseres Pulsados, David Haddock, Sam Astbury, Iuliana-Mariana Vladisavlevici, Michael Ehret and Philip Bradford (2024). Optical profilometry of the surface of debris catchers used in laser-plasma experiments at ELI-NP, \"Physical probe Profilometer Scan 300s 10mm 10mg.OPDx\". Zenodo. https://doi.org/10.5281/zenodo.14094980. CC BY 4.0. Unchanged file.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Surface line profile. The metadata hold no operator, path or comment."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "SurfaceTopography",
+        "version": "1.31.0",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "e276e46f66adef5a80bd18df2660e15bb2f41dee33baab7b254a5224eeafe037"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "image",
+          "axes": [
+            {
+              "id": "x",
+              "length": 30001,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.3333111125856012,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [
+            0.009917897069254484, 0.020382122614921012, 0.03460919338022871, 0.0587032849942504,
+            0.07547914378255038
+          ],
+          "selection": {
+            "displayAxes": ["x"],
+            "x": 0,
+            "y": 0,
+            "width": 5,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "image",
+          "axes": [
+            {
+              "id": "x",
+              "length": 30001,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.3333111125856012,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [
+            0.032574785491723025, 0.006164558675523985, 0.011052688354331926, 0.054676132213224454,
+            0.09469624470699146
+          ],
+          "selection": {
+            "displayAxes": ["x"],
+            "x": 13,
+            "y": 0,
+            "width": 5,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "image",
+          "axes": [
+            {
+              "id": "x",
+              "length": 30001,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.3333111125856012,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [
+            -1.1476861736758486, -1.190167699177945, -1.2406467428197556, -1.2976850209147874,
+            -1.3533445030313598, -1.4033861791792128, -1.441728601098369, -1.4577783482961844,
+            -1.4460908299745663, -1.4152305257291082, -1.368764590270525, -1.305792833313061,
+            -1.221007339540987, -1.1102743119262184, -0.9723718054568107, -0.835803141511678,
+            -0.70978375131968, -0.5931864804271125, -0.4909711365783273, -0.400943908321447,
+            -0.3176556992220665, -0.23699421243481567, -0.1549584721059131, -0.07438862848953091,
+            -0.011474866236964696, 0.0299156315226672, 0.052255199590144685, 0.05647576956958683,
+            0.04484852051720854, 0.017918784798943866, -0.02953439334826426, -0.09802057511833852,
+            -0.18458942281751625, -0.2803113529703478, -0.37619775809896144, -0.47068727552459977,
+            -0.5570328835651278, -0.6196855223792117, -0.6495836860810352, -0.6294660358421986,
+            -0.5967608183433518, -0.564084195339742, -0.5295391988927496, -0.49283458550328124,
+            -0.4531793281500904, -0.40826135713782413, -0.3625906324799091, -0.3085969307409713,
+            -0.248042297153895, -0.18671684805013192, -0.13250828519219257, -0.09016486689277499,
+            -0.061121106897429715, -0.048741427557731365, -0.05562823504464519,
+            -0.08665224860769166, -0.15355259582685607, -0.2634902273674777, -0.42500971248062663,
+            -0.6370071821750468, -0.8863311627963513, -1.1500766938328812, -1.3355538185954197,
+            -1.4339238716646805
+          ],
+          "selection": {
+            "displayAxes": ["x"],
+            "x": 12345,
+            "y": 0,
+            "width": 64,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "image",
+          "axes": [
+            {
+              "id": "x",
+              "length": 30001,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.3333111125856012,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [
+            -5.810773925341468, -5.811425252352049, -5.812161506618108, -5.812595243262368,
+            -5.812087731116102
+          ],
+          "selection": {
+            "displayAxes": ["x"],
+            "x": 29996,
+            "y": 0,
+            "width": 5,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "image",
+          "axes": [
+            {
+              "id": "x",
+              "length": 30001,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.3333111125856012,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "float64",
+          "selection": {
+            "displayAxes": ["x"],
+            "x": 0,
+            "y": 0,
+            "width": 30001,
+            "height": 1,
+            "fixedIndices": []
+          },
+          "sha256": "e276e46f66adef5a80bd18df2660e15bb2f41dee33baab7b254a5224eeafe037"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 547884,
+      "maxFrames": 5,
+      "maxDecodedPixels": 30080,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "calibration.linear",
+      "discipline.surfaces",
+      "endian.little",
+      "format.opdx",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay"
+    ],
+    "selectionReason": "A long line profile instead of an area map, from an openly licensed OPDx file.",
+    "priority": "high"
+  },
+  "notes": [
+    "The stored extent of 9999.3334 µm is the distance between the first and the last point. Divided by 30,000 it equals the stored scan resolution of 0.33331 µm, so that is the step."
+  ]
+}

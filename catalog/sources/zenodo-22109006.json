@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "zenodo-22109006",
+  "project": "Surface Roughness Data and MATLAB Scripts",
+  "homepage": "https://zenodo.org/records/22109006",
+  "sourceType": "http-file",
+  "pinnedRevision": "10.5281/zenodo.22109006",
+  "evidence": {
+    "sourceUrls": [
+      "https://zenodo.org/records/22109006",
+      "https://zenodo.org/api/records/22109006"
+    ],
+    "licenseUrls": [
+      "https://zenodo.org/records/22109006",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Check the record, the license, the file checksums and the sample values before adding another version.",
+  "notes": [
+    "The record states CC BY 4.0 for the measurements. It also holds a MATLAB toolbox by another author without a license. Do not add the toolbox or its README."
+  ]
+}
