@@ -1182,7 +1182,7 @@ npm run corpus -- sync --collection real-measurements --offline
 .cache/oracles/bin/python oracles/test_regions.py
 ```
 
-The four offline collections cover 75 distinct cases. The larger run
+The four offline collections cover 77 distinct cases. The larger run
 downloads several gigabytes including medical data under
 pending privacy review. Use an isolated, approved environment. After sync
 there is no network requirement. Use `--case <id>` to check one measurement.
@@ -1271,8 +1271,8 @@ the numeric arrays. Keep the logs local.
 
 ## Files from open research records
 
-[second_sources.py](../oracles/second_sources.py) has one function for each of 20 files that researchers
-published with an open license. Seven of them are in the offline collection `real-measurements`:
+[second_sources.py](../oracles/second_sources.py) has one function for each of 22 files that researchers
+published with an open license. Nine of them are in the offline collection `real-measurements`:
 
 | Case | Values from | Independent check |
 | --- | --- | --- |
@@ -1282,6 +1282,7 @@ published with an open license. Seven of them are in the offline collection `rea
 | `scientific/opdx/eli-np-stylus-line` | SurfaceTopography | none |
 | `scientific/x3p/mahr-ps10-profile` | NumPy and the XML | the MD5 stored in the file |
 | `scientific/fits/alma-titan-ch3cn-2016` | Astropy and NumPy | fitsio 1.4.2 |
+| `scientific/tiff/lavender-petal-3`, `scientific/tiff/lavender-petal-13` | tifffile | Pillow |
 
 ```sh
 npm run corpus -- sync --collection real-measurements --offline
@@ -1306,6 +1307,9 @@ Some points need care when you compare a reader with these cases:
   a missing sample.
 - `scientific/bcrf/hecn-indent-triboscan` and `scientific/sdf/hecn-indent-gwyddion` are the same scan.
   The SDF file has six digits, so the heights differ by up to 0.0005 nm.
+- The lavender files state 271 dots per inch. This is a print value and not a pixel size, so the regions have
+  plain indices. The only length scale is the bar drawn in the strip at the bottom: 107 pixels for 10 µm.
+  [panels.py](../oracles/panels.py) compares both files with [a figure of the paper](documents.md#panels-with-their-original-files).
 - The map of `scientific/bcf/intercalation-film-tem-eds` is not checked, only its electron picture and the
   stored sum spectrum.
 

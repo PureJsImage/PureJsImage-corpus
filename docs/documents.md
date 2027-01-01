@@ -108,9 +108,32 @@ console.log(apart <= record.tolerance.picture ? 'same place' : `${apart.toFixed(
 
 It prints `same place`.
 
+## Panels with their original files
+
+`panels` in the record of `plos-0232992` links two panels of Figure 2 to the TIFF files that the authors
+published. Panel B is `j_petal_13.tif` and panel C is `j_petal_3.tif`, both in `real-measurements`.
+
+| | Panel B | Panel C |
+| --- | ---: | ---: |
+| Pixels in the stored figure | 520 x 720 | 523 x 719 |
+| Scale across and down | 0.7291, 0.7535 | 0.7521, 0.7535 |
+| Correlation with the original | 0.9843 | 0.9941 |
+| The same after the gray curve | 0.9948 | 0.9955 |
+| Best correlation with the other file | 0.25 | 0.25 |
+
+The paper shows the middle part of each file. It cut off the strip with the instrument values, raised the
+contrast, and added a letter and a new scale bar. Some things do not match:
+
+- Panel B is 3.2 percent too narrow for its height, and panel C 0.2 percent.
+- The gray curve is not a straight line. In panel B the bright parts are close to white and have lost detail.
+- Both new bars are about 77.5 pixels long. At the scale of panel C, 10 µm are 80.5 pixels, so this bar is
+  3.6 percent too short. It is the bar of panel B that fits, within 0.6 percent.
+
+`.cache/oracles/bin/python -B oracles/panels.py` measures this again with tifffile, SciPy and Poppler.
+
 ## Questions with answers
 
-[`tasks.json`](../expectations/documents/tasks.json) has 29 questions about these papers and about four
+[`tasks.json`](../expectations/documents/tasks.json) has 30 questions about these papers and about six
 measurement files. Each one has an independently checked answer, its place and a wrong answer that is easy to pick.
 See [Document questions](document-questions.md).
 
@@ -150,5 +173,5 @@ Candidates that were left out, with the reasons, are in the
 
 ## Measurement files beside the papers
 
-The collection `real-measurements` holds seven small acquisitions from open research records, also in
+The collection `real-measurements` holds nine small acquisitions from open research records, also in
 Git. [ORACLES.md](ORACLES.md#files-from-open-research-records) describes how their values were measured.

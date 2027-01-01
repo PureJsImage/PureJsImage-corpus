@@ -10,11 +10,13 @@ come from PureJsImage, so that a test of document and measurement tasks runs wit
 - [x] Add 13 PDF files to Git after a separate review of rights and privacy.
 - [x] Write a [reference record](../documents.md#reference-records) for each of them, with a schema, a loader and a test.
 - [x] Add the collection `real-papers` and verify it offline in `npm run check` and in CI.
-- [x] Add 20 science cases with region checks by other readers. Seven cases are in Git in `real-measurements`.
+- [x] Add 22 science cases with region checks by other readers. Nine cases are in Git in `real-measurements`.
 - [x] Add a step height to `scientific/mi/keysight-grid`.
-- [x] Write 24 document questions and 5 measurement questions with [checked answers](../document-questions.md).
+- [x] Write 24 document questions and 6 measurement questions with [checked answers](../document-questions.md).
 - [x] Explain use, coordinates, licenses and how to add a paper in [documents.md](../documents.md).
-- [ ] Open the Figshare page of record 7477886 in a browser and read its license (see below).
+- [x] Open the Figshare page of record 7477886 in a browser and read its license. On 2027-01-01 the page says
+      CC BY 4.0.
+- [x] Link two panels of a published figure to their [original files](../documents.md#panels-with-their-original-files).
 
 ## Decisions
 
@@ -36,26 +38,28 @@ come from PureJsImage, so that a test of document and measurement tasks runs wit
 
 | | Before | After |
 | --- | ---: | ---: |
-| Cases | 1,125 | 1,158 |
+| Cases | 1,125 | 1,160 |
 | Format families | 196 | 196 |
-| Sources | 155 | 174 |
+| Sources | 155 | 175 |
 | Collections | 49 | 51 |
-| Objects in Git | 261 | 282 |
-| Bytes in Git | 4,722,067 | 23,899,044 |
+| Objects in Git | 261 | 284 |
+| Bytes in Git | 4,722,067 | 26,577,604 |
 | External objects | 1,447 | 1,465 |
 | External bytes | 15,928,778,558 | 16,058,382,819 |
-| Cases with numerical regions | 668 | 688 |
+| Cases with numerical regions | 668 | 690 |
 | Families with numerical regions | 172 | 172 |
-| Regions | 1,054 | 1,165 |
+| Regions | 1,054 | 1,175 |
 | Regions with one axis | 73 | 83 |
 | PDF cases | 26 | 39 |
 | PDF files in Git | 0 | 13 |
 
-Git grew by 19,176,977 bytes: 13,085,861 for the PDF files and 6,091,116 for the measurement files.
+Git grew by 21,855,537 bytes: 13,085,861 for the PDF files and 8,769,676 for the measurement files. The limit of
+`real-measurements` went from 6.5 MB to 9 MB for the two petal pictures, because a test of a figure and its
+original needs both files offline.
 
 ## What PureJsImage 0.34.0 does with these files
 
-The published package passes 13 of the 20 new science cases. The sizes, rotations and pictures of all 68
+The published package passes 13 of the 22 new science cases. The sizes, rotations and pictures of all 68
 pages match the records. The results and the reason for each difference are in the
 [PureJsImage expectations](../../expectations/purejsimage/README.md#real-papers-and-measurements).
 
@@ -72,7 +76,6 @@ These candidates may come up again. Each row has one reason.
 
 | Reason | Measurement files |
 | --- | --- |
-| A person has to read the license page once | Two petal micrographs, Figshare 7477886 |
 | The license does not fit, or the owner is not clear | Cobalt oxide paper, Fordatis 118. Titanium dioxide particles. Weather radar of Brisbane, ODIM HDF5. Elevation map of Buenos Aires, PCRaster. |
 | The file has scripts of another owner and the name of a person outside the record | Raman map of an otolith, Renishaw WDF |
 | No usable pixel size in the file | Cobalt oxide particles in TEM. Indentation mark, Zenodo 7639190. Electron diffraction of Al-Co-Cu, Zenodo 13370975. |

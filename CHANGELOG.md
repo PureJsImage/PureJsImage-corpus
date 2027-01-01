@@ -4,7 +4,7 @@
 
 - Add [13 published papers and federal reports](docs/documents.md) as PDF files in Git, with reference
   boxes for pages, pictures and lines of text. The offline collection is `real-papers`.
-- Add 20 measurement files from open research records. Seven are in Git, in the offline collection
+- Add 22 measurement files from open research records. Nine are in Git, in the offline collection
   [`real-measurements`](docs/ORACLES.md#files-from-open-research-records).
 - Separate published documents from conformance files among the PDF cases. Correct their credit lines
   and license evidence. The rights of `document/pdf/qpdf-rc4-jpeg-images` are now unknown.
