@@ -1,0 +1,63 @@
+catalog/cases/geo/geo-netcdf-classic-odemar-bathymetry.json
+  s_8ccd3553d86d61::t_c5f0372add4caf 1-262
+catalog/cases/scientific/scientific-bcf-intercalation-film-tem-eds.json
+  s_8ccd3553d86d61::t_5463b6e1da99ca 1-246
+catalog/cases/scientific/scientific-bcrf-hecn-indent-triboscan.json
+  s_8ccd3553d86d61::t_157b5660aa86f7 1-252
+catalog/cases/scientific/scientific-lsm-acridine-orange-nih-lambda.json
+  s_8ccd3553d86d61::t_39f982389f2daa 1-640
+catalog/cases/scientific/scientific-mla-xpoints-south-mountain-ab1c.json
+  s_8ccd3553d86d61::t_2eb1fbd8c5a32d 1-308
+catalog/cases/scientific/scientific-nid-zno-phema-down-scan.json
+  s_8ccd3553d86d61::t_2b644310aa22f4 1-369
+catalog/cases/scientific/scientific-ome-tiff-visiview-companion-sg1-s1.json
+  s_8ccd3553d86d61::t_f2880951a7056c 1-782
+catalog/cases/scientific/scientific-opdx-eli-np-vsi-damage.json
+  s_8ccd3553d86d61::t_a32a778f1e8413 1-266
+catalog/cases/scientific/scientific-plux-sensofar-csi-1.json
+  s_8ccd3553d86d61::t_d9809348ca9ab9 1-255
+catalog/cases/scientific/scientific-sdf-hecn-indent-gwyddion.json
+  s_8ccd3553d86d61::t_838b04c7895920 1-248
+catalog/cases/scientific/scientific-tiff-tubulin-zstack.json
+  s_8ccd3553d86d61::t_0d4391787e418e 1-541
+catalog/cases/scientific/scientific-tofwerk-figaero-peg-1.json
+  s_8ccd3553d86d61::t_ca34aeeaf6c231 1-309
+catalog/sources/diaz-acridine-orange-15500562.json
+  s_8ccd3553d86d61::t_e7584768da75ca 1-23
+catalog/sources/eglinger-visiview-17895760.json
+  s_8ccd3553d86d61::t_3570e88b26fb41 1-23
+catalog/sources/morone-deconvolution-17736039.json
+  s_8ccd3553d86d61::t_283f2015d90019 1-23
+catalog/sources/rodare-south-mountain-2630.json
+  s_8ccd3553d86d61::t_14ef4ca0760daf 1-22
+catalog/sources/ryan-hecn-indent-23291107.json
+  s_8ccd3553d86d61::t_f90fe481c09d6e 1-23
+catalog/sources/zenodo-10365872.json
+  s_8ccd3553d86d61::t_938954a857936b 1-22
+catalog/sources/zenodo-13821437.json
+  s_8ccd3553d86d61::t_251ad93540c7ae 1-22
+catalog/sources/zenodo-15525892.json
+  s_8ccd3553d86d61::t_8df8361cd3b51d 1-22
+catalog/sources/zenodo-24775477.json
+  s_8ccd3553d86d61::t_d4871116b140fd 1-26
+catalog/sources/zenodo-7053322.json
+  s_8ccd3553d86d61::t_78493cbf553674 1-19
+oracles/second_sources.py
+  s_8ccd3553d86d61::t_94dc28acbfc01a 149-150,315,398-402,404-410
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b3806081deeb84f4415edca0e1923a5dbc32b02c",
+  "prompts": {},
+  "sessions": {
+    "s_8ccd3553d86d61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "957b7cf0-828a-4515-8e05-f72b90f2f850",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
