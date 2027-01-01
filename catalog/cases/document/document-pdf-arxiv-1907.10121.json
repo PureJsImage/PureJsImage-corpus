@@ -9,7 +9,7 @@
     "family": "pdf",
     "extensions": ["pdf"],
     "mediaTypes": ["application/pdf"],
-    "features": ["format.pdf", "layout.single-file", "pdf.soft-mask"]
+    "features": ["document.published", "format.pdf", "layout.single-file", "pdf.soft-mask"]
   },
   "layout": {
     "kind": "single-file",
@@ -92,7 +92,7 @@
     }
   },
   "coverage": {
-    "features": ["format.pdf", "layout.single-file", "pdf.soft-mask"],
+    "features": ["document.published", "format.pdf", "layout.single-file", "pdf.soft-mask"],
     "selectionReason": "A 22 page paper from pdfTeX with images, soft masks and vector drawings.",
     "priority": "medium"
   },

@@ -9,7 +9,13 @@
     "family": "pdf",
     "extensions": ["pdf"],
     "mediaTypes": ["application/pdf"],
-    "features": ["compression.jpeg", "format.pdf", "layout.single-file", "pdf.encrypted"]
+    "features": [
+      "compression.jpeg",
+      "document.published",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.encrypted"
+    ]
   },
   "layout": {
     "kind": "single-file",
@@ -91,7 +97,13 @@
     }
   },
   "coverage": {
-    "features": ["compression.jpeg", "format.pdf", "layout.single-file", "pdf.encrypted"],
+    "features": [
+      "compression.jpeg",
+      "document.published",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.encrypted"
+    ],
     "selectionReason": "A publisher protected document that opens without a password.",
     "priority": "medium"
   },

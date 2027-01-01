@@ -9,7 +9,7 @@
     "family": "pdf",
     "extensions": ["pdf"],
     "mediaTypes": ["application/pdf"],
-    "features": ["format.pdf", "layout.single-file", "pdf.soft-mask"]
+    "features": ["document.published", "format.pdf", "layout.single-file", "pdf.soft-mask"]
   },
   "layout": {
     "kind": "single-file",
@@ -38,7 +38,7 @@
   "rights": {
     "licenseName": "CC BY 4.0",
     "evidenceUrl": "https://joss.theoj.org/papers/10.21105/joss.09534",
-    "attribution": "Christopher Añorve",
+    "attribution": "Añorve, C. (2025). GALFITools: A Python library to enhance GALFIT usage in galaxy image modeling. Journal of Open Source Software, 10(116), 9534. https://doi.org/10.21105/joss.09534. CC BY 4.0.",
     "redistribution": "allowed",
     "spdx": "CC-BY-4.0"
   },
@@ -93,7 +93,7 @@
     }
   },
   "coverage": {
-    "features": ["format.pdf", "layout.single-file", "pdf.soft-mask"],
+    "features": ["document.published", "format.pdf", "layout.single-file", "pdf.soft-mask"],
     "selectionReason": "Count two uses of a single image object and its soft mask across two pages.",
     "priority": "medium"
   },

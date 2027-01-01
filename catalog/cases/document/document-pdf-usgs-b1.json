@@ -9,7 +9,13 @@
     "family": "pdf",
     "extensions": ["pdf"],
     "mediaTypes": ["application/pdf"],
-    "features": ["compression.jpeg", "format.pdf", "layout.single-file", "pdf.invisible-text"]
+    "features": [
+      "compression.jpeg",
+      "document.published",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.invisible-text"
+    ]
   },
   "layout": {
     "kind": "single-file",
@@ -92,7 +98,13 @@
     }
   },
   "coverage": {
-    "features": ["compression.jpeg", "format.pdf", "layout.single-file", "pdf.invisible-text"],
+    "features": [
+      "compression.jpeg",
+      "document.published",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.invisible-text"
+    ],
     "selectionReason": "Check 50 pages, 50 jpeg, 25 other images, On hypersthene andesite and on triclinic pyroxene in augitic rocks, 44 streams with invisible text.",
     "priority": "medium"
   },

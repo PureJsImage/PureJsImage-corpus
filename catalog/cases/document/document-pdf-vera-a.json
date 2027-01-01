@@ -9,7 +9,7 @@
     "family": "pdf",
     "extensions": ["pdf"],
     "mediaTypes": ["application/pdf"],
-    "features": ["compression.jpeg2000", "format.pdf", "layout.single-file"]
+    "features": ["compression.jpeg2000", "document.conformance", "format.pdf", "layout.single-file"]
   },
   "layout": {
     "kind": "single-file",
@@ -92,7 +92,12 @@
     }
   },
   "coverage": {
-    "features": ["compression.jpeg2000", "format.pdf", "layout.single-file"],
+    "features": [
+      "compression.jpeg2000",
+      "document.conformance",
+      "format.pdf",
+      "layout.single-file"
+    ],
     "selectionReason": "Check PDF/A-2b JPEG 2000 pass-a.pdf, explicit DeviceRGB.",
     "priority": "medium"
   },
