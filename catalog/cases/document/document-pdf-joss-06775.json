@@ -9,7 +9,13 @@
     "family": "pdf",
     "extensions": ["pdf"],
     "mediaTypes": ["application/pdf"],
-    "features": ["compression.jpeg", "format.pdf", "layout.single-file", "pdf.soft-mask"]
+    "features": [
+      "compression.jpeg",
+      "document.published",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.soft-mask"
+    ]
   },
   "layout": {
     "kind": "single-file",
@@ -38,7 +44,7 @@
   "rights": {
     "licenseName": "CC BY 4.0",
     "evidenceUrl": "https://joss.theoj.org/papers/10.21105/joss.06775",
-    "attribution": "Frédéric Dux",
+    "attribution": "Dux, F. (2024). lightcurver: A Python Pipeline for Precise Photometry of Multiple-Epoch Wide-Field Images. Journal of Open Source Software, 9(102), 6775. https://doi.org/10.21105/joss.06775. CC BY 4.0. Inset in Figure 1: \"HST image: PI Tommaso Treu, proposal GO 15652\".",
     "redistribution": "allowed",
     "spdx": "CC-BY-4.0"
   },
@@ -94,7 +100,13 @@
     }
   },
   "coverage": {
-    "features": ["compression.jpeg", "format.pdf", "layout.single-file", "pdf.soft-mask"],
+    "features": [
+      "compression.jpeg",
+      "document.published",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.soft-mask"
+    ],
     "selectionReason": "Find the JPEG figure among repeated uses of the journal logo and its soft mask.",
     "priority": "medium"
   },

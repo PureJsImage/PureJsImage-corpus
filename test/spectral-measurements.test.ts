@@ -6,7 +6,7 @@ import { checkUnavailableWindow, readPeakRatio } from '../src/purejsimage/spectr
 import { createSchemaValidators } from '../src/validation/schema.js';
 import { validateSemantics } from '../src/validation/semantic.js';
 
-it('keeps the offline measurements reproducible from the three documented sync commands', async () => {
+it('keeps the offline measurements reproducible from the documented sync commands', async () => {
   const catalog = await loadCatalog();
   const focus = selectCollection(catalog, 'verified-measurements');
   const offline = selectCollection(catalog, 'verified-measurements-smoke');
@@ -16,7 +16,12 @@ it('keeps the offline measurements reproducible from the three documented sync c
   const all = selectCollection(catalog, 'registered-measurements');
   expect(controls.map((c) => c.id)).toEqual(all.filter(local).map((c) => c.id));
   const ids = new Set(
-    [...selectCollection(catalog, 'numeric-smoke'), ...offline, ...controls].map((c) => c.id),
+    [
+      ...selectCollection(catalog, 'numeric-smoke'),
+      ...selectCollection(catalog, 'real-measurements'),
+      ...offline,
+      ...controls,
+    ].map((c) => c.id),
   );
   const replay = selectCollection(catalog, 'oracle-replay').filter(local);
   expect(replay.filter((c) => !ids.has(c.id)).map((c) => c.id)).toEqual([]);

@@ -18,7 +18,7 @@
 
 <p>
   <a href="https://github.com/PureJsImage/PureJsImage-corpus/actions/workflows/ci.yml"><img alt="CI status" src="https://img.shields.io/github/actions/workflow/status/PureJsImage/PureJsImage-corpus/ci.yml?branch=main&amp;logo=githubactions&amp;logoColor=white&amp;label=CI&amp;labelColor=262a3e"></a>
-  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-1125-d52677?labelColor=262a3e"></a>
+  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-1160-d52677?labelColor=262a3e"></a>
   <a href="generated/coverage.md"><img alt="Format families" src="https://img.shields.io/badge/format_families-196-0866cd?labelColor=262a3e"></a>
   <a href="LICENSE"><img alt="Code license MIT" src="https://img.shields.io/badge/code_license-MIT-6b57e8?labelColor=262a3e"></a>
 </p>
@@ -103,6 +103,8 @@ follow [Test PureJsImage](#test-purejsimage).
 | [`inspection-photo`](docs/inspection.md#optional-photo) | Compare an oriented JPEG with Pillow after resizing. |
 | [`inspection-acquisitions`](docs/inspection.md#independent-measurements) | Verify two atomic force microscope scans, a thermal image, a microscopy pyramid, photon events, radar and two grids. |
 | [`picture-references`](docs/ORACLES.md#ordinary-pictures) | Compare ordinary photos and pictures with values measured by another decoder. |
+| [`real-papers`](docs/documents.md) | Read 13 published papers and federal reports offline, with reference boxes for pages, pictures and text. |
+| [`real-measurements`](docs/ORACLES.md#files-from-open-research-records) | Check nine small acquisitions from open research records offline. |
 | [`reader-originals`](docs/reader-originals.md) | Check layered documents, PDF masks, HTJ2K, OpenEXR and DNG. |
 | [`painting-matches`](docs/reader-originals.md#painting-matches) | Match reproductions of one painting and distinguish other versions. |
 | [`look-alikes`](docs/reader-originals.md#look-alike-pairs) | Keep two different pictures that look alike apart. |
@@ -198,8 +200,8 @@ generated; external files are checksum-checked downloads.
 | **`astro-zarr`** | Astronomy Zarr. | 2 | 44 | 0 | 44 | scientific | directory-tree |
 | **`avif`** | AV1 Image File Format still images and metadata. | 2 | 2 | 0 | 2 | ordinary | single-file |
 | **`bag`** | Bathymetric Attributed Grid depths and uncertainty. | 4 | 4 | 0 | 4 | geo | single-file |
-| **`bcf`** | Bruker BCF. | 9 | 9 | 0 | 9 | scientific | single-file |
-| **`bcrf`** | Floating-point BCR surface maps. | 1 | 1 | 0 | 1 | scientific | single-file |
+| **`bcf`** | Bruker BCF. | 10 | 10 | 0 | 10 | scientific | single-file |
+| **`bcrf`** | Floating-point BCR surface maps. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`bdv`** | BigDataViewer HDF5. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`blockfile`** | NanoMegas ASTAR microscopy block data. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`bmp`** | Windows and OS/2 bitmap variants, palettes, masks, and RLE. | 15 | 15 | 0 | 15 | ordinary | single-file |
@@ -212,7 +214,7 @@ generated; external files are checksum-checked downloads.
 | **`delmic`** | Delmic SPARC cathodoluminescence acquisitions. | 14 | 14 | 0 | 14 | scientific | single-file |
 | **`dicom`** | Medical images and metadata in DICOM datasets. | 6 | 12 | 0 | 12 | scientific | companion-set, single-file |
 | **`digital-surf`** | Digital Surf surface-metrology measurements. | 12 | 12 | 0 | 12 | scientific | single-file |
-| **`dm3`** | Gatan DigitalMicrograph 3 microscopy data. | 27 | 27 | 0 | 27 | scientific | single-file |
+| **`dm3`** | Gatan DigitalMicrograph 3 microscopy data. | 28 | 29 | 0 | 29 | scientific | companion-set, single-file |
 | **`dm4`** | Gatan DigitalMicrograph 4 microscopy data. | 30 | 30 | 0 | 30 | scientific | single-file |
 | **`dng`** | Digital Negative camera mosaics and burst results. | 29 | 29 | 0 | 29 | scientific | single-file |
 | **`dsn6`** | DSN6 / BRIX. | 2 | 2 | 0 | 2 | scientific | single-file |
@@ -234,7 +236,7 @@ generated; external files are checksum-checked downloads.
 | **`evt3`** | Prophesee EVT3. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`fit2d`** | Fit2D diffraction arrays. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`fit2d-mask`** | Fit2D detector mask bits. | 2 | 2 | 0 | 2 | scientific | single-file |
-| **`fits`** | Astronomy images and arrays in FITS containers. | 22 | 22 | 1 | 21 | scientific | single-file |
+| **`fits`** | Astronomy images and arrays in FITS containers. | 23 | 23 | 2 | 21 | scientific | single-file |
 | **`flir`** | FLIR radiometric JPEG. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`frt`** | FRT surface topography. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`gaussian-cube`** | Gaussian Cube. | 2 | 2 | 0 | 2 | scientific | single-file |
@@ -247,7 +249,7 @@ generated; external files are checksum-checked downloads.
 | **`grib1`** | GRIB edition 1 meteorological grids. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`grib2`** | GRIB2. | 16 | 16 | 0 | 16 | scientific | single-file |
 | **`gsc`** | GSC binary grids. | 1 | 1 | 0 | 1 | geo | single-file |
-| **`gsf`** | Gwyddion Simple Field surface data. | 2 | 2 | 1 | 1 | scientific | single-file |
+| **`gsf`** | Gwyddion Simple Field surface data. | 5 | 6 | 5 | 1 | scientific | companion-set, single-file |
 | **`gtx`** | NOAA vertical datum shift grids. | 2 | 2 | 0 | 2 | geo | single-file |
 | **`gwy`** | Gwyddion GWY. | 3 | 3 | 0 | 3 | scientific | single-file |
 | **`gxf`** | Geosoft Grid Exchange Format. | 2 | 2 | 0 | 2 | geo | single-file |
@@ -272,7 +274,7 @@ generated; external files are checksum-checked downloads.
 | **`jp2`** | JPEG 2000 images in JP2 containers. | 1 | 1 | 0 | 1 | ordinary | single-file |
 | **`jpeg`** | Baseline, progressive, metadata-rich, and color JPEG images. | 116 | 116 | 0 | 116 | ordinary | single-file |
 | **`jpeg-xl`** | JPEG XL images and JPEG reconstruction streams. | 26 | 77 | 0 | 77 | ordinary | companion-set, single-file |
-| **`jpk`** | JPK image TIFF. | 2 | 2 | 0 | 2 | scientific | single-file |
+| **`jpk`** | JPK image TIFF. | 3 | 3 | 1 | 2 | scientific | single-file |
 | **`kcd`** | KappaCCD detector frames. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`lan`** | Erdas LAN packed and byte imagery. | 2 | 2 | 0 | 2 | geo | single-file |
 | **`landsat`** | Landsat Collection 2 Level-2 reflectance, temperature and quality bands. | 4 | 47 | 0 | 47 | geo | companion-set |
@@ -280,7 +282,7 @@ generated; external files are checksum-checked downloads.
 | **`leveller`** | Leveller terrain surfaces. | 1 | 1 | 0 | 1 | geo | single-file |
 | **`lext`** | Olympus LEXT microscopy. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`lif`** | Leica LIF. | 3 | 3 | 0 | 3 | scientific | single-file |
-| **`lsm`** | Zeiss LSM. | 2 | 2 | 0 | 2 | scientific | single-file |
+| **`lsm`** | Zeiss LSM. | 3 | 3 | 0 | 3 | scientific | single-file |
 | **`mar345`** | MAR345. | 3 | 3 | 0 | 3 | scientific | single-file |
 | **`marccd`** | MAR CCD detector frames. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`mat`** | MATLAB v7.3. | 1 | 1 | 0 | 1 | scientific | single-file |
@@ -295,7 +297,7 @@ generated; external files are checksum-checked downloads.
 | **`minc1`** | NetCDF-backed MINC volumes. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`minc2`** | MINC2. | 3 | 3 | 0 | 3 | scientific | single-file |
 | **`mirax`** | MIRAX MRXS. | 2 | 26 | 0 | 26 | scientific | directory-tree |
-| **`mla-xpoints`** | FEI and Thermo MLA xpoints observation spectra and JKF grain assignments. | 1 | 2 | 0 | 2 | scientific | companion-set |
+| **`mla-xpoints`** | FEI and Thermo MLA xpoints observation spectra and JKF grain assignments. | 2 | 3 | 0 | 3 | scientific | companion-set, single-file |
 | **`mpa`** | Multi-parameter acquisition histogram. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`mrc`** | MRC/CCP4 microscopy volumes and maps. | 5 | 5 | 1 | 4 | scientific | single-file |
 | **`n5`** | N5. | 2 | 10 | 0 | 10 | scientific | directory-tree |
@@ -307,11 +309,11 @@ generated; external files are checksum-checked downloads.
 | **`ndpi`** | Hamamatsu NDPI. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`netcdf-4`** | Grouped HDF5-backed NetCDF-4 datasets. | 12 | 12 | 0 | 12 | geo, scientific | single-file |
 | **`netcdf-cf`** | NetCDF datasets using Climate and Forecast metadata. | 1 | 1 | 1 | 0 | geo | single-file |
-| **`netcdf-classic`** | Classic NetCDF multidimensional arrays. | 10 | 10 | 1 | 9 | geo | single-file |
+| **`netcdf-classic`** | Classic NetCDF multidimensional arrays. | 11 | 11 | 1 | 10 | geo | single-file |
 | **`neuroglancer`** | Neuroglancer precomputed. | 1 | 7 | 0 | 7 | scientific | directory-tree |
 | **`nexrad-level2`** | NEXRAD Level II. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`nexus`** | NeXus NXdata. | 6 | 6 | 0 | 6 | scientific | single-file |
-| **`nid`** | Nanosurf NID. | 1 | 1 | 0 | 1 | scientific | single-file |
+| **`nid`** | Nanosurf NID. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`nifti`** | NIfTI-1 and NIfTI-2 neuroimaging volumes. | 7 | 7 | 2 | 5 | scientific | single-file |
 | **`nitf`** | National Imagery Transmission Format images. | 5 | 5 | 0 | 5 | geo | single-file |
 | **`npy`** | NumPy array files with explicit shape and dtype. | 19 | 19 | 17 | 2 | scientific | single-file |
@@ -322,10 +324,10 @@ generated; external files are checksum-checked downloads.
 | **`nwt-grd`** | Northwood numeric grids. | 1 | 2 | 0 | 2 | geo | companion-set |
 | **`odim-h5`** | ODIM_H5 radar. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`oir`** | Olympus OIR. | 2 | 2 | 0 | 2 | scientific | single-file |
-| **`ome-tiff`** | OME-XML microscopy metadata embedded in TIFF. | 2 | 3 | 1 | 2 | scientific | companion-set, single-file |
+| **`ome-tiff`** | OME-XML microscopy metadata embedded in TIFF. | 3 | 8 | 1 | 7 | scientific | companion-set, single-file |
 | **`ome-zarr`** | OME-NGFF multiscale microscopy stored as Zarr trees. | 3 | 44 | 43 | 1 | scientific | directory-tree, single-file |
 | **`opd`** | Wyko optical profiler maps. | 2 | 2 | 0 | 2 | scientific | single-file |
-| **`opdx`** | Dektak OPDx profilometry. | 2 | 2 | 0 | 2 | scientific | single-file |
+| **`opdx`** | Dektak OPDx profilometry. | 4 | 4 | 1 | 3 | scientific | single-file |
 | **`opendx`** | OpenDX. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`openexr`** | OpenEXR scanlines, tiles, views and deep samples. | 16 | 16 | 0 | 16 | scientific | single-file |
 | **`pam`** | Netpbm arbitrary maps, including alpha channels. | 1 | 1 | 1 | 0 | ordinary | single-file |
@@ -334,14 +336,14 @@ generated; external files are checksum-checked downloads.
 | **`pbm`** | Netpbm monochrome bitmap images. | 2 | 2 | 1 | 1 | ordinary | single-file |
 | **`pcidsk`** | PCI Geomatics raster segments and tiles. | 3 | 3 | 0 | 3 | geo | single-file |
 | **`pcraster`** | PCRaster drainage maps. | 1 | 1 | 0 | 1 | geo | single-file |
-| **`pdf`** | PDF scans, figures and masks. | 26 | 26 | 0 | 26 | document | single-file |
+| **`pdf`** | PDF scans, figures and masks. | 39 | 39 | 13 | 26 | document | single-file |
 | **`pds3`** | NASA PDS3. | 2 | 4 | 0 | 4 | scientific | companion-set |
 | **`pds4`** | NASA PDS4. | 1 | 2 | 0 | 2 | scientific | companion-set |
 | **`pfm`** | Portable floating-point maps in either byte order. | 2 | 2 | 2 | 0 | ordinary | single-file |
 | **`pgm`** | Netpbm grayscale images. | 1 | 1 | 1 | 0 | ordinary | single-file |
 | **`philips-tiff`** | Philips TIFF. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`plu`** | Sensofar PLU optical surface measurements. | 1 | 1 | 0 | 1 | scientific | single-file |
-| **`plux`** | Sensofar PLUX surface archives. | 1 | 1 | 0 | 1 | scientific | single-file |
+| **`plux`** | Sensofar PLUX surface archives. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`png`** | Lossless portable images, palettes, alpha, and animation. | 10 | 68 | 32 | 36 | ordinary, scientific | directory-tree, single-file |
 | **`ppm`** | Netpbm RGB images. | 1 | 1 | 1 | 0 | ordinary | single-file |
 | **`psd`** | Photoshop PSD and PSB documents. | 25 | 25 | 2 | 23 | document | single-file |
@@ -352,7 +354,7 @@ generated; external files are checksum-checked downloads.
 | **`rpl`** | Raw Parameter List headers paired with scientific arrays. | 2 | 4 | 2 | 2 | scientific | companion-set |
 | **`scanimage`** | ScanImage TIFF. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`scn`** | Leica SCN. | 2 | 2 | 0 | 2 | scientific | single-file |
-| **`sdf`** | Surface Data File height fields. | 2 | 2 | 0 | 2 | scientific | single-file |
+| **`sdf`** | Surface Data File height fields. | 3 | 3 | 0 | 3 | scientific | single-file |
 | **`sdt`** | Becker & Hickl SDT. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`segy`** | SEG-Y. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`semper`** | SEMPER UNF microscopy images and spectra. | 9 | 9 | 0 | 9 | scientific | single-file |
@@ -369,8 +371,8 @@ generated; external files are checksum-checked downloads.
 | **`tga`** | Truevision TGA raster images. | 1 | 1 | 1 | 0 | ordinary | single-file |
 | **`tia-emi`** | FEI/TIA metadata paired with SER microscopy data. | 2 | 4 | 0 | 4 | scientific | companion-set |
 | **`tia-ser`** | FEI/TIA SER microscopy images and spectra. | 2 | 2 | 0 | 2 | scientific | single-file |
-| **`tiff`** | Tagged Image File Format strips, compression, and sample layouts. | 17 | 135 | 63 | 72 | negative, ordinary, scientific | directory-tree, single-file |
-| **`tofwerk`** | Tofwerk fibTOF nominal peak intensities by sputter slice, position and mass. | 1 | 1 | 0 | 1 | scientific | single-file |
+| **`tiff`** | Tagged Image File Format strips, compression, and sample layouts. | 20 | 138 | 65 | 73 | negative, ordinary, scientific | directory-tree, single-file |
+| **`tofwerk`** | Tofwerk fibTOF nominal peak intensities by sputter slice, position and mass. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`trivista`** | TriVista spectroscopy and line scans. | 9 | 9 | 0 | 9 | scientific | single-file |
 | **`tvips`** | TVIPS electron microscopy frame sequences. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`usgsdem`** | USGS DEM elevation profiles. | 1 | 1 | 0 | 1 | geo | single-file |
@@ -381,12 +383,12 @@ generated; external files are checksum-checked downloads.
 | **`vti`** | VTK XML ImageData. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`wdf`** | Renishaw WiRE WDF. | 13 | 13 | 0 | 13 | scientific | single-file |
 | **`webp`** | Lossy, lossless, alpha, and animated WebP images. | 7 | 7 | 0 | 7 | ordinary | single-file |
-| **`x3p`** | OpenGPS XML plus binary surface-metrology archives. | 6 | 6 | 1 | 5 | scientific | archive, single-file |
+| **`x3p`** | OpenGPS XML plus binary surface-metrology archives. | 7 | 7 | 2 | 5 | scientific | archive, single-file |
 | **`xisf`** | XISF. | 4 | 4 | 0 | 4 | scientific | single-file |
 | **`xsf`** | XCrySDen XSF. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`zarr`** | Zarr. | 2 | 7 | 0 | 7 | scientific | directory-tree |
 | **`zspy`** | HyperSpy ZSpy. | 4 | 4 | 0 | 4 | scientific | single-file |
-| **Total: 196 formats** | Logical files, including shared references | **1125** | **1727** | **269** | **1458** | — | — |
+| **Total: 196 formats** | Logical files, including shared references | **1160** | **1768** | **292** | **1476** | — | — |
 
 ## Use the catalog in another tool
 

@@ -33,6 +33,16 @@ figure at the edge. It stays external until someone reviews it for storage in Gi
 The [M16 mosaic](catalog/sources/stsci-heritage-m16.json) is CC BY 4.0 under the
 [MAST data use page](https://archive.stsci.edu/publishing/data-use). It stays external because of its size.
 
+## Papers and measurement files
+
+- The 13 files of [`real-papers`](docs/documents.md#licenses-and-credit) are in Git. Seven papers are
+  CC BY 4.0. Six reports are works of the United States government in the public domain.
+- The files of [`real-measurements`](catalog/collections/real-measurements.json) are CC BY 4.0, except the gold
+  crop and its label, which are CC0. The [ALMA cube](catalog/cases/scientific/scientific-fits-alma-titan-ch3cn-2016.json)
+  needs the full ALMA sentence in its credit line.
+- The rights and the privacy of each file were reviewed separately before it entered Git.
+  The [milestone](docs/milestones/real-papers.md#left-out) lists the files that were left out.
+
 ## Reader originals
 
 - The [psd-tools fixture policy](https://github.com/psd-tools/psd-tools/blob/9ca55aa09f35504ff93eed0057ae882accedd8bb/docs/contributing.rst)

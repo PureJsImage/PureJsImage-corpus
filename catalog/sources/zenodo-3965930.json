@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "zenodo-3965930",
+  "project": "ALMA Titan image cubes for CH3CN, HC3N and HNC observed August 2016 and May 2017",
+  "homepage": "https://zenodo.org/records/3965930",
+  "sourceType": "http-file",
+  "pinnedRevision": "10.5281/zenodo.3965930",
+  "evidence": {
+    "sourceUrls": ["https://zenodo.org/records/3965930", "https://zenodo.org/api/records/3965930"],
+    "licenseUrls": [
+      "https://zenodo.org/records/3965930",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Check the record, the license, the file checksums and the sample values before adding another version.",
+  "notes": [
+    "The record states CC BY 4.0. Every use needs the full ALMA credit sentence, which each case repeats."
+  ]
+}

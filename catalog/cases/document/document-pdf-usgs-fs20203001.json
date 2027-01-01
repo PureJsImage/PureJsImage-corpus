@@ -9,7 +9,13 @@
     "family": "pdf",
     "extensions": ["pdf"],
     "mediaTypes": ["application/pdf"],
-    "features": ["compression.jpeg2000", "format.pdf", "layout.single-file", "pdf.soft-mask"]
+    "features": [
+      "compression.jpeg2000",
+      "document.published",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.soft-mask"
+    ]
   },
   "layout": {
     "kind": "single-file",
@@ -93,7 +99,13 @@
     }
   },
   "coverage": {
-    "features": ["compression.jpeg2000", "format.pdf", "layout.single-file", "pdf.soft-mask"],
+    "features": [
+      "compression.jpeg2000",
+      "document.published",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.soft-mask"
+    ],
     "selectionReason": "Check 4 pages, 5 jpx images, Assessment of undiscovered oil and gas resources in the Central North Slope of Alaska, 2020, soft mask.",
     "priority": "medium"
   },

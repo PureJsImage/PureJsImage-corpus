@@ -9,7 +9,13 @@
     "family": "pdf",
     "extensions": ["pdf"],
     "mediaTypes": ["application/pdf"],
-    "features": ["compression.jpeg2000", "format.pdf", "layout.single-file", "pdf.soft-mask"]
+    "features": [
+      "compression.jpeg2000",
+      "document.conformance",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.soft-mask"
+    ]
   },
   "layout": {
     "kind": "single-file",
@@ -37,8 +43,8 @@
   },
   "rights": {
     "licenseName": "Apache-2.0",
-    "evidenceUrl": "https://github.com/apache/pdfbox/blob/58d977c5f95574d4cfc560fe3a82a9b3813b5428/LICENSE.txt",
-    "attribution": "Apache PDFBox contributors",
+    "evidenceUrl": "https://issues.apache.org/jira/browse/PDFBOX-1975",
+    "attribution": "JPXTestCMYK.pdf, Apache PDFBox, copyright The Apache Software Foundation, https://github.com/apache/pdfbox (commit 58d977c5f955). Apache License 2.0. Unchanged file.",
     "redistribution": "allowed",
     "spdx": "Apache-2.0"
   },
@@ -93,7 +99,13 @@
     }
   },
   "coverage": {
-    "features": ["compression.jpeg2000", "format.pdf", "layout.single-file", "pdf.soft-mask"],
+    "features": [
+      "compression.jpeg2000",
+      "document.conformance",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.soft-mask"
+    ],
     "selectionReason": "A CMYK JPEG 2000 image with a soft mask.",
     "priority": "medium"
   },

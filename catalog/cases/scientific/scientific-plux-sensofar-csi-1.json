@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/plux/sensofar-csi-1",
+  "caseRevision": 1,
+  "title": "Interferometer height map from a Sensofar S neox",
+  "description": "1224 by 1024 float32 heights in µm with a pixel of 0.276 µm. The file also holds a stack of camera pictures.",
+  "domain": "scientific",
+  "format": {
+    "family": "plux",
+    "extensions": ["plux"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "compression.deflate",
+      "discipline.surfaces",
+      "endian.little",
+      "format.plux",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "sensofar-csi-1.plux",
+    "requiredPaths": ["sensofar-csi-1.plux"]
+  },
+  "assets": [
+    {
+      "path": "sensofar-csi-1.plux",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "zenodo-10365872",
+      "sourcePath": "Fig1_CSI1.plux",
+      "resolvedUrl": "https://zenodo.org/api/records/10365872/files/Fig1_CSI1.plux/content",
+      "bytes": 9719895,
+      "sha256": "dadee341b5855a4ec19565d8ea7b9534f267a9d0ba7d17eeb1b85d6f5d22c6d9"
+    }
+  ],
+  "provenance": {
+    "sourceId": "zenodo-10365872",
+    "originalUrl": "https://zenodo.org/api/records/10365872/files/Fig1_CSI1.plux/content",
+    "resolvedAt": "2027-01-01T03:45:54Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://zenodo.org/records/10365872",
+    "attribution": "Helia Hooshmand-Ziafi, Mingyu Liu, Athanasios Pappas, Adam Thompson, Richard Leach and Samanta Piano (2023). Dataset for 'Comparison of coherence scanning interferometry, focus variation and confocal microscopy for surface topography measurement', Fig1_CSI1.plux. Zenodo. https://doi.org/10.5281/zenodo.10365872. CC BY 4.0. Unchanged file.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Test surface. The author field holds the standard account of the computer, and the comment is empty."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "e86c2054d2e169bae72ae389a9b7e52b068212b0114e00699378272361435b33"
+      },
+      {
+        "implementation": "SurfaceTopography",
+        "version": "1.31.0",
+        "operation": "second_sources.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "height",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1224,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.2759999930858612,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 1024,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.2759999930858612,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [-0.016621869057416916],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "height",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1224,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.2759999930858612,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 1024,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.2759999930858612,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [-0.01570061966776848],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "height",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1224,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.2759999930858612,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 1024,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.2759999930858612,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [
+            -0.057194989174604416, -0.0571310929954052, -0.0571320466697216, -0.05715112015604973,
+            -0.0571320466697216, -0.05705956742167473, -0.05698231980204582, -0.05692414566874504,
+            -0.0569031648337841, -0.05686787888407707, -0.05693749710917473, -0.05688027665019035,
+            -0.05677155777812004, -0.05669335648417473, -0.05663518235087395
+          ],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 1000,
+            "y": 100,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "height",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1224,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.2759999930858612,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 1024,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 0.2759999930858612,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "float64",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 1224,
+            "height": 1024,
+            "fixedIndices": []
+          },
+          "sha256": "e86c2054d2e169bae72ae389a9b7e52b068212b0114e00699378272361435b33"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 9785431,
+      "maxFrames": 4,
+      "maxDecodedPixels": 1253393,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "compression.deflate",
+      "discipline.surfaces",
+      "endian.little",
+      "format.plux",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay"
+    ],
+    "selectionReason": "A second PLUx source with an open license and another measuring mode.",
+    "priority": "medium"
+  },
+  "notes": [
+    "index.xml names no height unit. SurfaceTopography and surfalize read the heights as µm."
+  ]
+}

@@ -103,6 +103,8 @@ follow [Test PureJsImage](#test-purejsimage).
 | [`inspection-photo`](docs/inspection.md#optional-photo) | Compare an oriented JPEG with Pillow after resizing. |
 | [`inspection-acquisitions`](docs/inspection.md#independent-measurements) | Verify two atomic force microscope scans, a thermal image, a microscopy pyramid, photon events, radar and two grids. |
 | [`picture-references`](docs/ORACLES.md#ordinary-pictures) | Compare ordinary photos and pictures with values measured by another decoder. |
+| [`real-papers`](docs/documents.md) | Read 13 published papers and federal reports offline, with reference boxes for pages, pictures and text. |
+| [`real-measurements`](docs/ORACLES.md#files-from-open-research-records) | Check nine small acquisitions from open research records offline. |
 | [`reader-originals`](docs/reader-originals.md) | Check layered documents, PDF masks, HTJ2K, OpenEXR and DNG. |
 | [`painting-matches`](docs/reader-originals.md#painting-matches) | Match reproductions of one painting and distinguish other versions. |
 | [`look-alikes`](docs/reader-originals.md#look-alike-pairs) | Keep two different pictures that look alike apart. |

@@ -12,6 +12,7 @@
     "features": [
       "compression.jbig2",
       "compression.jpeg2000",
+      "document.published",
       "format.pdf",
       "layout.single-file",
       "pdf.mask"
@@ -100,6 +101,7 @@
     "features": [
       "compression.jbig2",
       "compression.jpeg2000",
+      "document.published",
       "format.pdf",
       "layout.single-file",
       "pdf.mask"

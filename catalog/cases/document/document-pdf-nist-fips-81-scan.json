@@ -12,6 +12,7 @@
     "features": [
       "compression.jbig2",
       "compression.jpeg2000",
+      "document.published",
       "format.pdf",
       "layout.single-file",
       "pdf.invisible-text",
@@ -45,7 +46,7 @@
   "rights": {
     "licenseName": "Public domain (US government work)",
     "evidenceUrl": "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications",
-    "attribution": "National Bureau of Standards",
+    "attribution": "National Bureau of Standards (1980), DES Modes of Operation, Federal Information Processing Standards Publication 81, https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub81.pdf. Republished courtesy of the National Institute of Standards and Technology.",
     "redistribution": "allowed"
   },
   "privacy": {
@@ -103,6 +104,7 @@
     "features": [
       "compression.jbig2",
       "compression.jpeg2000",
+      "document.published",
       "format.pdf",
       "layout.single-file",
       "pdf.invisible-text",

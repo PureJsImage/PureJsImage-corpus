@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "caseId": "document/pdf/joss-11170",
+  "input": {
+    "path": "joss-11170.pdf",
+    "bytes": 272689,
+    "sha256": "5102217b86e1b6db82ddddf6de72c82d0db1116a67d712ee6c92e27b2a2ae8f7"
+  },
+  "coordinates": {
+    "unit": "pt",
+    "origin": "top-left",
+    "y": "down",
+    "page": "displayed",
+    "order": ["left", "top", "right", "bottom"]
+  },
+  "reader": {
+    "name": "MuPDF",
+    "version": "1.28.7"
+  },
+  "check": {
+    "name": "Poppler",
+    "version": "26.01.0",
+    "largestDifference": {
+      "page": 0.004,
+      "picture": 0.004,
+      "lineSide": 0.004,
+      "lineEdge": 0.005
+    },
+    "disagreements": []
+  },
+  "tolerance": {
+    "page": 0.01,
+    "picture": 0.05,
+    "lineSide": 1,
+    "lineEdge": 4
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.28, 841.89],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.28, 841.89],
+        "cropBox": [0.0, 0.0, 595.28, 841.89]
+      },
+      "storedText": true
+    },
+    {
+      "page": 2,
+      "width": 595.28,
+      "height": 841.89,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.28, 841.89],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.28, 841.89],
+        "cropBox": [0.0, 0.0, 595.28, 841.89]
+      },
+      "storedText": true
+    },
+    {
+      "page": 3,
+      "width": 595.28,
+      "height": 841.89,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.28, 841.89],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.28, 841.89],
+        "cropBox": [0.0, 0.0, 595.28, 841.89]
+      },
+      "storedText": true
+    },
+    {
+      "page": 4,
+      "width": 595.28,
+      "height": 841.89,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.28, 841.89],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.28, 841.89],
+        "cropBox": [0.0, 0.0, 595.28, 841.89]
+      },
+      "storedText": true
+    },
+    {
+      "page": 5,
+      "width": 595.28,
+      "height": 841.89,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.28, 841.89],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.28, 841.89],
+        "cropBox": [0.0, 0.0, 595.28, 841.89]
+      },
+      "storedText": true
+    },
+    {
+      "page": 6,
+      "width": 595.28,
+      "height": 841.89,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 595.28, 841.89],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 595.28, 841.89],
+        "cropBox": [0.0, 0.0, 595.28, 841.89]
+      },
+      "storedText": true
+    }
+  ],
+  "pictures": [
+    {
+      "object": 73,
+      "width": 650,
+      "height": 249,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "flate",
+      "softMask": {
+        "object": 86,
+        "width": 650,
+        "height": 249,
+        "bits": 8
+      },
+      "placements": [
+        {
+          "page": 1,
+          "box": [18.05, 11.94, 173.96, 71.67]
+        },
+        {
+          "page": 2,
+          "box": [18.05, 11.94, 173.96, 71.67]
+        },
+        {
+          "page": 3,
+          "box": [18.05, 11.94, 173.96, 71.67]
+        },
+        {
+          "page": 4,
+          "box": [18.05, 11.94, 173.96, 71.67]
+        },
+        {
+          "page": 5,
+          "box": [18.05, 11.94, 173.96, 71.67]
+        },
+        {
+          "page": 6,
+          "box": [18.05, 11.94, 173.96, 71.67]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "page": 1,
+      "text": "interactive design and analysis.",
+      "box": [166.86, 487.79, 295.47, 502.37]
+    },
+    {
+      "page": 3,
+      "text": "RMSE vs NumPy",
+      "box": [266.33, 280.16, 339.08, 294.74]
+    },
+    {
+      "page": 3,
+      "text": "1.6 × 10−18",
+      "box": [266.33, 335.22, 316.02, 346.73]
+    },
+    {
+      "page": 3,
+      "text": "2.3 × 108",
+      "box": [365.79, 383.38, 405.8, 394.89]
+    },
+    {
+      "page": 4,
+      "text": "Figure 2: A model of a folded Czerny–Turner spectrometer. Differently colored rays represent different",
+      "box": [166.86, 487.34, 552.75, 500.46]
+    }
+  ]
+}

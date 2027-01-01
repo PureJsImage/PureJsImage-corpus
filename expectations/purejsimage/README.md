@@ -32,6 +32,31 @@ The [picture run](d28c987-pictures.json) compares a build of revision `d28c987` 
 [reference values](../../docs/ORACLES.md#ordinary-pictures). It keeps every difference, with
 its sign. It is an observation and not an accepted baseline.
 
+## Real papers and measurements
+
+The [0.34.0 run](0.34.0-real-papers.json) uses the package from npm with the 22 new science cases and the
+13 PDF files of `real-papers`. It is an observation and not an accepted baseline. No reference value was
+changed because of it. 13 science cases pass. These nine do not:
+
+| Case | Result |
+| --- | --- |
+| `scientific/opdx/eli-np-stylus-line` | The heights match. The profile has no coordinates, although the file holds a step of 0.33331 µm. |
+| `scientific/opdx/eli-np-vsi-damage` | The heights match. The pixel size is 0.1 percent too small, because the extent is divided by the number of samples. |
+| `scientific/x3p/mahr-ps10-profile` | Refused. Only surfaces are supported, not profiles. |
+| `scientific/bcrf/hecn-indent-triboscan` | Refused. The heights are in nm, and only µm is supported. |
+| `scientific/sdf/hecn-indent-gwyddion` | Not recognized. The header is `aBCR-0.0`. |
+| `scientific/nid/zno-phema-down-scan` | Refused. Only scans with the direction Up are supported. |
+| `scientific/ome-tiff/visiview-companion-sg1-s1` | Not recognized from its companion file. |
+| `scientific/tiff/lavender-petal-3`, `scientific/tiff/lavender-petal-13` | The samples match. The axes get a pixel size of 93.7 µm, which comes from the 271 dots per inch for printing. The bar in the picture says about 0.093 µm. |
+
+`scientific/bcf/intercalation-film-tem-eds` passes, but only its picture and sum spectrum open. The library
+skips the map of spectra, because this file uses more than one chunk index.
+
+The case runner does not open PDF files. A separate script compared the public PDF functions with the
+[document records](../../docs/documents.md#reference-records). Pages, rotations and all 72 places of pictures
+match. In seven sample lines a raised or lowered character becomes a word of its own, and the box of one
+title is too small.
+
 ## Pinned package smoke test
 
 The [0.17.0 baseline](0.17-smoke.json) covers all 45 cases in the original

@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "caseId": "document/pdf/usgs-ofr79580-scan",
+  "input": {
+    "path": "usgs-ofr79580-scan.pdf",
+    "bytes": 475182,
+    "sha256": "47ce0a13a22749b353751dd21018881fdb125c0bd3239afcd2d056748963f251"
+  },
+  "coordinates": {
+    "unit": "pt",
+    "origin": "top-left",
+    "y": "down",
+    "page": "displayed",
+    "order": ["left", "top", "right", "bottom"]
+  },
+  "reader": {
+    "name": "MuPDF",
+    "version": "1.28.7"
+  },
+  "check": {
+    "name": "Poppler",
+    "version": "26.01.0",
+    "largestDifference": {
+      "page": 0.0,
+      "picture": 0.0,
+      "lineSide": 0.0,
+      "lineEdge": 0.0
+    },
+    "disagreements": []
+  },
+  "tolerance": {
+    "page": 0.01,
+    "picture": 0.05,
+    "lineSide": 1,
+    "lineEdge": 4
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width": 611.28,
+      "height": 790.08,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 611.28, 790.08],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 611.28, 790.08],
+        "cropBox": [0.0, 0.0, 611.28, 790.08]
+      },
+      "storedText": false
+    },
+    {
+      "page": 2,
+      "width": 610.08,
+      "height": 790.08,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 610.08, 790.08],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 610.08, 790.08],
+        "cropBox": [0.0, 0.0, 610.08, 790.08]
+      },
+      "storedText": false
+    },
+    {
+      "page": 3,
+      "width": 607.92,
+      "height": 788.88,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 607.92, 788.88],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 607.92, 788.88],
+        "cropBox": [0.0, 0.0, 607.92, 788.88]
+      },
+      "storedText": false
+    },
+    {
+      "page": 4,
+      "width": 611.28,
+      "height": 791.28,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 611.28, 791.28],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 611.28, 791.28],
+        "cropBox": [0.0, 0.0, 611.28, 791.28]
+      },
+      "storedText": false
+    },
+    {
+      "page": 5,
+      "width": 612.48,
+      "height": 791.52,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 612.48, 791.52],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 612.48, 791.52],
+        "cropBox": [0.0, 0.0, 612.48, 791.52]
+      },
+      "storedText": false
+    }
+  ],
+  "pictures": [
+    {
+      "object": 3,
+      "width": 2542,
+      "height": 3292,
+      "bits": 1,
+      "colorSpace": "DeviceGray",
+      "encoding": "ccitt",
+      "placements": [
+        {
+          "page": 2,
+          "box": [0.0, 0.0, 610.08, 790.08]
+        }
+      ]
+    },
+    {
+      "object": 6,
+      "width": 2533,
+      "height": 3287,
+      "bits": 1,
+      "colorSpace": "DeviceGray",
+      "encoding": "ccitt",
+      "placements": [
+        {
+          "page": 3,
+          "box": [0.0, 0.0, 607.92, 788.88]
+        }
+      ]
+    },
+    {
+      "object": 9,
+      "width": 2547,
+      "height": 3297,
+      "bits": 1,
+      "colorSpace": "DeviceGray",
+      "encoding": "ccitt",
+      "placements": [
+        {
+          "page": 4,
+          "box": [0.0, 0.0, 611.28, 791.28]
+        }
+      ]
+    },
+    {
+      "object": 12,
+      "width": 2552,
+      "height": 3298,
+      "bits": 1,
+      "colorSpace": "DeviceGray",
+      "encoding": "ccitt",
+      "placements": [
+        {
+          "page": 5,
+          "box": [0.0, 0.0, 612.48, 791.52]
+        }
+      ]
+    },
+    {
+      "object": 20,
+      "width": 2547,
+      "height": 3292,
+      "bits": 1,
+      "colorSpace": "DeviceGray",
+      "encoding": "ccitt",
+      "placements": [
+        {
+          "page": 1,
+          "box": [0.0, 0.0, 611.28, 790.08]
+        }
+      ]
+    }
+  ],
+  "lines": []
+}

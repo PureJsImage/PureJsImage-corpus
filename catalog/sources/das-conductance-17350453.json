@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "das-conductance-17350453",
+  "project": "Data set for the manuscript \"Local Networks of Electrical Conductance in Hybrid Gold Nanoparticle-Polymer Films\"",
+  "homepage": "https://zenodo.org/records/17350453",
+  "sourceType": "http-file",
+  "trackingRef": "https://zenodo.org/records/17350453",
+  "pinnedRevision": "10.5281/zenodo.17350453",
+  "evidence": {
+    "sourceUrls": [
+      "https://zenodo.org/records/17350453",
+      "https://doi.org/10.5281/zenodo.17350453"
+    ],
+    "licenseUrls": [
+      "https://zenodo.org/records/17350453",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Check the record, the license, the file checksums and the sample values before adding another version.",
+  "notes": ["The record page states the license for the whole upload."]
+}

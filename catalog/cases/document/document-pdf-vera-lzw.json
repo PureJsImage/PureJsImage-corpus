@@ -9,7 +9,7 @@
     "family": "pdf",
     "extensions": ["pdf"],
     "mediaTypes": ["application/pdf"],
-    "features": ["compression.lzw", "format.pdf", "layout.single-file"]
+    "features": ["compression.lzw", "document.conformance", "format.pdf", "layout.single-file"]
   },
   "layout": {
     "kind": "single-file",
@@ -38,7 +38,7 @@
   "rights": {
     "licenseName": "CC BY 4.0",
     "evidenceUrl": "https://github.com/veraPDF/veraPDF-corpus/blob/bb75f4f0073d9350dfd058c0162a367e6fadf25e/README.md",
-    "attribution": "veraPDF Consortium",
+    "attribution": "veraPDF Consortium, veraPDF Corpus, file \"veraPDF test suite 6-1-10-t01-fail-a.pdf\", https://github.com/veraPDF/veraPDF-corpus. CC BY 4.0.",
     "redistribution": "allowed",
     "spdx": "CC-BY-4.0"
   },
@@ -85,7 +85,7 @@
     }
   },
   "coverage": {
-    "features": ["compression.lzw", "format.pdf", "layout.single-file"],
+    "features": ["compression.lzw", "document.conformance", "format.pdf", "layout.single-file"],
     "selectionReason": "A page with an LZW stream.",
     "priority": "medium"
   },

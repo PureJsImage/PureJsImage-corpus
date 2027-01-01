@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/tiff/lavender-petal-13",
+  "caseRevision": 1,
+  "title": "Lavender petal rich in surface material in an electron microscope",
+  "description": "1280 by 1024 palette indices of 8 bits. Only the tips of the cells are visible. It is the original of Figure 2, panel B, in document/pdf/plos-0232992.",
+  "domain": "scientific",
+  "format": {
+    "family": "tiff",
+    "extensions": ["tif"],
+    "mediaTypes": ["image/tiff"],
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "discipline.microscopy",
+      "endian.little",
+      "format.tiff",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.indexed",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.tiff"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "j_petal_13.tif",
+    "requiredPaths": ["j_petal_13.tif"]
+  },
+  "assets": [
+    {
+      "path": "j_petal_13.tif",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "figshare-7477886",
+      "sourcePath": "j_petal_13(rich surface material).tif",
+      "resolvedUrl": "https://ndownloader.figshare.com/files/15480599",
+      "bytes": 1340308,
+      "sha256": "81df128104ab311a081b9c6af672716b2b2429658cd165d4433f558d1f5fca45",
+      "mediaType": "image/tiff"
+    }
+  ],
+  "provenance": {
+    "sourceId": "figshare-7477886",
+    "originalUrl": "https://doi.org/10.6084/m9.figshare.7477886.v2",
+    "resolvedAt": "2027-01-01T05:31:48Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://figshare.com/articles/figure/j_Lavandula_angustifolia/7477886",
+    "attribution": "Takehara S, Takaku Y, Hariyama T (2019). j.Lavandula angustifolia. figshare. https://doi.org/10.6084/m9.figshare.7477886.v2. CC BY 4.0. Unchanged file.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "A petal. The strip at the bottom shows instrument values. The tags hold dates, a program name and print settings, and no person or path."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "fad5660f6893c08c8a51a029516a8542965ba8b8df38e1f013528349f6acce92"
+      },
+      {
+        "implementation": "pillow",
+        "version": "13.0.0",
+        "operation": "second_sources.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "series-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1280,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 1024,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [63],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "series-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1280,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 1024,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [67],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "series-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1280,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 1024,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [68, 70, 72, 70, 67, 67, 67, 66, 66, 69, 65, 68, 70, 69, 68],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 510,
+            "y": 380,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "series-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1280,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 1024,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [
+            0, 0, 0, 0, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255,
+            255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255,
+            255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255,
+            255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255,
+            255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255,
+            255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255,
+            255, 255, 255, 255, 255, 255, 255, 0, 0, 0, 0
+          ],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 846,
+            "y": 976,
+            "width": 115,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "series-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1280,
+              "coordinateType": "index"
+            },
+            {
+              "id": "y",
+              "length": 1024,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "uint8",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 1024,
+            "fixedIndices": []
+          },
+          "sha256": "fad5660f6893c08c8a51a029516a8542965ba8b8df38e1f013528349f6acce92"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 1405844,
+      "maxFrames": 5,
+      "maxDecodedPixels": 1310852,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "compression.none",
+      "discipline.microscopy",
+      "endian.little",
+      "format.tiff",
+      "frames.single",
+      "image.bit-depth.8",
+      "image.color.indexed",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.tiff"
+    ],
+    "selectionReason": "The untouched original of a panel in a published figure that is also in Git.",
+    "priority": "high"
+  },
+  "relationships": [
+    {
+      "type": "same-work",
+      "caseId": "document/pdf/plos-0232992"
+    }
+  ],
+  "notes": [
+    "The file states 271 dots per inch. This is a size on paper and not the size of a pixel on the petal. No tag gives a physical pixel size, so the axes are indices.",
+    "The only length scale is drawn in the picture. The strip below row 960 has a white bar in columns 850 to 956, and the text beside it says 10 µm. So one pixel is about 0.093 µm. The last box runs across this bar.",
+    "The strip also shows a magnification of 1,000, 1.00 kV and a working distance of 6.9 mm. The caption of Figure 2 gives the same values for panel B. The text on page 7 of the paper refers to the files j_petal_11 to 13 beside this panel.",
+    "The palette is the plain gray ramp, so an index is also the gray value."
+  ]
+}

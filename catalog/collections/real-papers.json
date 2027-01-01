@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "real-papers",
+  "title": "Published papers and reports",
+  "description": "Whole PDF files of published papers and government reports, with reference boxes for pages, pictures and text. All bytes are in Git.",
+  "intendedUse": "Test PDF pages, figures, tables and document answers without a network.",
+  "networkPolicy": "offline",
+  "maximumVendoredBytes": 13500000,
+  "caseIds": [],
+  "selectors": [{ "feature": "document.published", "storage": "vendored" }],
+  "exclusions": []
+}

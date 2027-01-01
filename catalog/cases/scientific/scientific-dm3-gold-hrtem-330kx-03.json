@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/dm3/gold-hrtem-330kx-03",
+  "caseRevision": 1,
+  "title": "High resolution electron micrograph of gold particles, 4096 by 4096",
+  "description": "Float32 samples at 0.0202455 nm per pixel, with the label picture of the same size from the record.",
+  "domain": "scientific",
+  "format": {
+    "family": "dm3",
+    "extensions": ["dm3"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "companion-files",
+      "compression.none",
+      "discipline.microscopy",
+      "format.dm3",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.companion-set",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.digital-micrograph"
+    ]
+  },
+  "layout": {
+    "kind": "companion-set",
+    "entrypoint": "gold-hrtem.dm3",
+    "requiredPaths": ["gold-hrtem.dm3", "gold-hrtem-label.png"]
+  },
+  "assets": [
+    {
+      "path": "gold-hrtem.dm3",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "sytwu-hrtem-8201849",
+      "sourcePath": "Ultrathin Carbon/Au_UTC_330kX_2650e_0p1596s_03.dm3",
+      "resolvedUrl": "https://zenodo.org/api/records/8201849/files/2021_08_26_5nm_Au_nanoparticles_on_C.zip/content",
+      "bytes": 67715092,
+      "sha256": "a7b29f9bd501cd8167a246cef284cbf0035fe199971019284e3759fe1572a0de",
+      "archive": {
+        "kind": "zip",
+        "member": "Ultrathin Carbon/Au_UTC_330kX_2650e_0p1596s_03.dm3",
+        "bytes": 56476415,
+        "sha256": "0658c33854a73c36ffc9d570f777170f0c4d1219e34a72e09b1d0376579d40dd",
+        "range": {
+          "offset": 1016380399,
+          "objectBytes": 1433452345
+        }
+      }
+    },
+    {
+      "path": "gold-hrtem-label.png",
+      "role": "label",
+      "storage": "external",
+      "sourceId": "sytwu-hrtem-8201849",
+      "sourcePath": "Ultrathin Carbon/Labels/Au_UTC_330kX_2650e_0p1596s_03_label.png",
+      "resolvedUrl": "https://zenodo.org/api/records/8201849/files/2021_08_26_5nm_Au_nanoparticles_on_C.zip/content",
+      "bytes": 59348,
+      "sha256": "3e0fe12d18ce79af4daefd0679ccaa504ba1acdbe01fa4444c812b27d6427cdb",
+      "archive": {
+        "kind": "zip",
+        "member": "Ultrathin Carbon/Labels/Au_UTC_330kX_2650e_0p1596s_03_label.png",
+        "bytes": 50658,
+        "sha256": "57cd8277d4be8a863a76a439226acf6a73660ee8ae0e8ed888b5829c0d57f50a",
+        "range": {
+          "offset": 1433271045,
+          "objectBytes": 1433452345
+        }
+      },
+      "mediaType": "image/png"
+    }
+  ],
+  "provenance": {
+    "sourceId": "sytwu-hrtem-8201849",
+    "originalUrl": "https://zenodo.org/api/records/8201849/files/2021_08_26_5nm_Au_nanoparticles_on_C.zip/content",
+    "resolvedAt": "2027-01-01T03:00:18Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC0 1.0 Universal",
+    "spdx": "CC0-1.0",
+    "evidenceUrl": "https://zenodo.org/records/8201849",
+    "attribution": "Sytwu, K., Rangel DaCosta, L., Scott, M. (2023). Segmented high-resolution transmission electron microscopy images of nanoparticles. https://doi.org/10.7941/D1SP93. CC0 1.0. Two files, Au_UTC_330kX_2650e_0p1596s_03.dm3 and its label, unpacked from the ZIP.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Gold particles on a carbon film. The operator field is empty."]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "rosettasciio",
+        "version": "0.16.0",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "d45b6bf668644dff65d0cbfdc1c520b0678122e53fe4f0be97beb58c701ac981"
+      },
+      {
+        "implementation": "pillow",
+        "version": "13.0.0",
+        "operation": "second_sources.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "image-1",
+          "axes": [
+            {
+              "id": "x",
+              "length": 4096,
+              "coordinateType": "linear",
+              "origin": -0.0,
+              "step": 0.020245514810085297,
+              "unit": "nm"
+            },
+            {
+              "id": "y",
+              "length": 4096,
+              "coordinateType": "linear",
+              "origin": -0.0,
+              "step": 0.020245514810085297,
+              "unit": "nm"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [711.2127685546875],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "image-1",
+          "axes": [
+            {
+              "id": "x",
+              "length": 4096,
+              "coordinateType": "linear",
+              "origin": -0.0,
+              "step": 0.020245514810085297,
+              "unit": "nm"
+            },
+            {
+              "id": "y",
+              "length": 4096,
+              "coordinateType": "linear",
+              "origin": -0.0,
+              "step": 0.020245514810085297,
+              "unit": "nm"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [733.9141235351562],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "image-1",
+          "axes": [
+            {
+              "id": "x",
+              "length": 4096,
+              "coordinateType": "linear",
+              "origin": -0.0,
+              "step": 0.020245514810085297,
+              "unit": "nm"
+            },
+            {
+              "id": "y",
+              "length": 4096,
+              "coordinateType": "linear",
+              "origin": -0.0,
+              "step": 0.020245514810085297,
+              "unit": "nm"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [
+            613.4686889648438, 666.4758911132812, 727.74853515625, 773.9761962890625,
+            765.4331665039062, 591.0204467773438, 557.050537109375, 595.4939575195312,
+            626.1939086914062, 634.4892578125, 603.4786376953125, 566.50537109375,
+            629.6710205078125, 610.225341796875, 617.1456298828125
+          ],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 2420,
+            "y": 3888,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "image-1",
+          "axes": [
+            {
+              "id": "x",
+              "length": 4096,
+              "coordinateType": "linear",
+              "origin": -0.0,
+              "step": 0.020245514810085297,
+              "unit": "nm"
+            },
+            {
+              "id": "y",
+              "length": 4096,
+              "coordinateType": "linear",
+              "origin": -0.0,
+              "step": 0.020245514810085297,
+              "unit": "nm"
+            }
+          ],
+          "sampleType": "float32",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 2080,
+            "y": 3328,
+            "width": 768,
+            "height": 768,
+            "fixedIndices": []
+          },
+          "sha256": "d45b6bf668644dff65d0cbfdc1c520b0678122e53fe4f0be97beb58c701ac981"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 67839976,
+      "maxFrames": 4,
+      "maxDecodedPixels": 589841,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "companion-files",
+      "compression.none",
+      "discipline.microscopy",
+      "format.dm3",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.companion-set",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.digital-micrograph"
+    ],
+    "selectionReason": "The source of the offline gold crop, with a length scale in the DM3 tags and a label drawn by a person.",
+    "priority": "medium"
+  },
+  "notes": [
+    "The last region is the crop of scientific/gsf/gold-hrtem-crop. Both have the same digest.",
+    "Each file is one record of a ZIP of 1.43 GB. CRC-32 is 0044247e for the image and fe8cee7b for the label."
+  ]
+}

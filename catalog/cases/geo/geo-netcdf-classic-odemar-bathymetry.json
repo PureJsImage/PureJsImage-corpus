@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "id": "geo/netcdf-classic/odemar-bathymetry",
+  "caseRevision": 1,
+  "title": "Seafloor depth on the Mid-Atlantic Ridge",
+  "description": "1032 by 1178 float32 depths in a GMT grid written by MATLAB. 259,012 cells are empty. Rows run from south to north.",
+  "domain": "geo",
+  "format": {
+    "family": "netcdf-classic",
+    "extensions": ["grd"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "discipline.geo",
+      "format.netcdf-classic",
+      "geo.affine",
+      "geo.nodata",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.netcdf-cf",
+      "samples.nan"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "odemar-bathymetry.grd",
+    "requiredPaths": ["odemar-bathymetry.grd"]
+  },
+  "assets": [
+    {
+      "path": "odemar-bathymetry.grd",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "zenodo-24775477",
+      "sourcePath": "4238be8e-8073-4bd7-aa54-8ece42279e84.zip",
+      "resolvedUrl": "https://zenodo.org/api/records/24775477/files/4238be8e-8073-4bd7-aa54-8ece42279e84.zip/content",
+      "bytes": 4881076,
+      "sha256": "5b175825df9acb3765b16acedb6434621a4d93fcc05bf9c7187a47f8e2088490",
+      "archive": {
+        "kind": "zip",
+        "member": "ODEMAR_gridded_bathymetry.grd",
+        "bytes": 2951357,
+        "sha256": "b8965bcdedcfd88a47c9e6e82ce36b12297293255ff90d47875df75bb447935e"
+      }
+    }
+  ],
+  "provenance": {
+    "sourceId": "zenodo-24775477",
+    "originalUrl": "https://zenodo.org/api/records/24775477/files/4238be8e-8073-4bd7-aa54-8ece42279e84.zip/content",
+    "resolvedAt": "2018-04-09T18:21:02Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC0 1.0 Universal",
+    "spdx": "CC0-1.0",
+    "evidenceUrl": "https://www.seanoe.org/data/00372/48324/",
+    "attribution": "Javier Escartin (2017). ODEMAR shipboard Pourquoi Pas? multibeam bathymetry. SEANOE. https://doi.org/10.17882/48324. CC0 1.0. Copy taken from https://doi.org/10.5281/zenodo.24775477, where it is listed as CC BY 4.0.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "present",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Depth grid of the open ocean."]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "scipy",
+        "version": "1.18.1",
+        "operation": "second_sources.py",
+        "result": "success"
+      },
+      {
+        "implementation": "netCDF4",
+        "version": "1.7.5.1.post1",
+        "operation": "second_sources.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "z",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1032
+            },
+            {
+              "id": "y",
+              "length": 1178
+            }
+          ],
+          "sampleType": "float32",
+          "values": [-3776.884521484375],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 516,
+            "y": 589,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          },
+          "pixelToWorld": [
+            0.00036000000000000317, 0, -45.142938930000014, 0, 0.00035999999999999953, 13.20017553
+          ],
+          "pixelRegistration": "pixel-is-point",
+          "noData": null,
+          "validMask": [true]
+        },
+        {
+          "dataset": "z",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1032
+            },
+            {
+              "id": "y",
+              "length": 1178
+            }
+          ],
+          "sampleType": "float32",
+          "values": [-3022.223876953125],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 589,
+            "y": 516,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          },
+          "pixelToWorld": [
+            0.00036000000000000317, 0, -45.142938930000014, 0, 0.00035999999999999953, 13.20017553
+          ],
+          "pixelRegistration": "pixel-is-point",
+          "noData": null,
+          "validMask": [true]
+        },
+        {
+          "dataset": "z",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1032
+            },
+            {
+              "id": "y",
+              "length": 1178
+            }
+          ],
+          "sampleType": "float32",
+          "values": [
+            -3776.884521484375, -3776.465087890625, -3775.123291015625, -3772.817138671875,
+            -3770.720458984375, -3776.6748046875, -3775.66845703125, -3773.446044921875,
+            -3769.8818359375, -3767.49169921875, -3775.3330078125, -3773.362060546875,
+            -3770.049560546875, -3765.6884765625, -3762.795166015625
+          ],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 516,
+            "y": 589,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": []
+          },
+          "pixelToWorld": [
+            0.00036000000000000317, 0, -45.142938930000014, 0, 0.00035999999999999953, 13.20017553
+          ],
+          "pixelRegistration": "pixel-is-point",
+          "noData": null,
+          "validMask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "dataset": "z",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1032
+            },
+            {
+              "id": "y",
+              "length": 1178
+            }
+          ],
+          "sampleType": "float32",
+          "values": [null, null, -2978.65576171875, -2978.404296875, -2978.152587890625],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 2,
+            "y": 589,
+            "width": 5,
+            "height": 1,
+            "fixedIndices": []
+          },
+          "pixelToWorld": [
+            0.00036000000000000317, 0, -45.142938930000014, 0, 0.00035999999999999953, 13.20017553
+          ],
+          "pixelRegistration": "pixel-is-point",
+          "noData": null,
+          "validMask": [false, false, true, true, true]
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 4946612,
+      "maxFrames": 4,
+      "maxDecodedPixels": 22,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "discipline.geo",
+      "format.netcdf-classic",
+      "geo.affine",
+      "geo.nodata",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.netcdf-cf",
+      "samples.nan"
+    ],
+    "selectionReason": "A classic netCDF grid from another program, without unit attributes.",
+    "priority": "medium"
+  },
+  "notes": [
+    "The coordinates are sample centers. Both axes are uniform.",
+    "The file has no units. The publisher gives x and y as longitude and latitude in degrees, and z as height in metres, negative below the sea surface.",
+    "The record also holds an XML file with postal addresses. It is not part of this case."
+  ]
+}

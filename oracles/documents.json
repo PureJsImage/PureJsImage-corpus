@@ -1,0 +1,97 @@
+{
+  "document/pdf/plos-0232992": [
+    [1, "RESEARCH ARTICLE"],
+    [
+      1,
+      "approximately 70–80% of living tissue is water. Therefore, biological specimens routinely"
+    ],
+    [3, "Preparation for standard SEM"],
+    [4, "Preparation for transmission electron microscopy"],
+    [5, "Table 1. Overview of the raw image files."],
+    [5, "embedded in an Epon-Araldite mixture. Ultra-thin sections (approximately 70 nm) were cut"]
+  ],
+  "document/pdf/joss-08457": [
+    [1, "scanning electron microscope images"],
+    [1, "Creative Commons Attribution 4.0"],
+    [2, "reconstruction using Miop."],
+    [2, "Brief software description"],
+    [3, "Usage and Documentation"]
+  ],
+  "document/pdf/joss-05177": [
+    [1, "Dark-field X-ray microscopy visualization"],
+    [2, "Figure 1: Attenuation length and transmission of a 150 µm LiNbO3 sample."],
+    [3, "Figure 3: Alignment of the (1,0,-2) reflection of a LiNbO3 sample cut"],
+    [4, "Figure 4: Various distances for positioning the lens."]
+  ],
+  "document/pdf/joss-11170": [
+    [1, "interactive design and analysis."],
+    [3, "RMSE vs NumPy"],
+    [3, "1.6 × 10−18"],
+    [3, "2.3 × 108"],
+    [
+      4,
+      "Figure 2: A model of a folded Czerny–Turner spectrometer. Differently colored rays represent different"
+    ]
+  ],
+  "document/pdf/joss-09267": [
+    [1, "multiphoton microscopy data"],
+    [
+      1,
+      "Table 1. Comparison of MotilA with commonly used alternatives for microglial motility analysis."
+    ],
+    [2, "interaction required."],
+    [
+      3,
+      "Figure 1: Example analysis with MotilA. a) z-projected microglial images at two consecutive time points"
+    ]
+  ],
+  "document/pdf/usgs-mcs2025-germanium-v1-0": [
+    [1, "(Data in kilograms, germanium content, unless otherwise specified)"],
+    [1, "Price, annual average, dollars per kilogram:4"],
+    [2, "were estimated to have increased"],
+    [2, "by about 13% in 2024"],
+    [2, "Antimony and titanium are substitutes for use as polymerization catalysts."]
+  ],
+  "document/pdf/usgs-mcs2025-germanium-v1-1": [
+    [1, "(Data in kilograms, germanium content, unless otherwise specified)"],
+    [1, "Price, annual average, dollars per kilogram:4"],
+    [2, "were estimated to have decreased"],
+    [2, "by about 8% in 2024"],
+    [2, "Antimony and titanium are substitutes for use as polymerization catalysts."]
+  ],
+  "document/pdf/usgs-mcs2025-gallium": [
+    [1, "(Data in kilograms, gallium content, unless otherwise specified)"],
+    [1, "208,000 306,000 424,000 163,000 180,000"],
+    [1, "2.8% ad valorem."]
+  ],
+  "document/pdf/usgs-ofr79580-scan": [],
+  "document/pdf/usgs-ofr69137-rotated": [
+    [1, "OBSERVED GRAVITY DATUM AT AIRPORT BASE"],
+    [1, "GRAVITY BASE VALUE IN MILLIGALS FOR THE"],
+    [2, "FREE AIR ANOMALY IN MILLIGALS"],
+    [2, "CURVATURE CORRECTION IN MILLIGALS"]
+  ],
+  "document/pdf/usgs-fs06699-crop": [
+    [1, "U.S. Department of the Interior"],
+    [1, "Improvements to the DRASTIC Ground-Water"],
+    [3, "EXPLANATION FOR BOXPLOTS"],
+    [3, "soil drainage categories, upper Snake River Basin, 1991–94."],
+    [5, "others (1991), eastern Snake River Plain, 1980–91."]
+  ],
+  "document/pdf/beilstein-bjnano-11-57": [
+    [1, "conductive ITO/Al–Ag/ITO multilayer contact"],
+    [2, "Figure 1: XRD spectra of as-deposited and annealed IAAI films."],
+    [4, "Beilstein J. Nanotechnol. 2020, 11, 695–702."],
+    [5, "1.64 × 10−4"],
+    [5, "8.9 × 1021"],
+    [6, "of 86.1% at 450 nm with a low sheet resistance of 2.93 Ω/sq"]
+  ],
+  "document/pdf/copernicus-jsss-10-171-2021": [
+    [1, "the Creative Commons Attribution 4.0 License."],
+    [2, "Figure 1. Functional principle of the MAFM system."],
+    [4, "Figure 9. Step height measured forwards and backwards."],
+    [4, "5436-1, 2000). The measured step height is 20.7 nm, with an"],
+    [5, "expanded uncertainty of 122 pm (k = 2)."],
+    [6, "are 3.003273 µm, with an expanded uncertainty of 228 pm"]
+  ]
+}

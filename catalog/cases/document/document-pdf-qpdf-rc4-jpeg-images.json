@@ -9,7 +9,13 @@
     "family": "pdf",
     "extensions": ["pdf"],
     "mediaTypes": ["application/pdf"],
-    "features": ["compression.jpeg", "format.pdf", "layout.single-file", "pdf.encrypted"]
+    "features": [
+      "compression.jpeg",
+      "document.conformance",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.encrypted"
+    ]
   },
   "layout": {
     "kind": "single-file",
@@ -36,11 +42,10 @@
     "method": "downloaded"
   },
   "rights": {
-    "licenseName": "Apache-2.0",
-    "evidenceUrl": "https://github.com/qpdf/qpdf/blob/007cd91a12f33407b403da68f8610afaf9eefca5/LICENSE.txt",
-    "attribution": "qpdf contributors",
-    "redistribution": "allowed",
-    "spdx": "Apache-2.0"
+    "licenseName": "Unknown",
+    "evidenceUrl": "https://github.com/qpdf/qpdf/blob/007cd91a12f33407b403da68f8610afaf9eefca5/NOTICE.md",
+    "attribution": "No known owner. The page picture is a monogram without a stated origin.",
+    "redistribution": "unknown"
   },
   "privacy": {
     "reviewStatus": "not-required",
@@ -91,12 +96,18 @@
     }
   },
   "coverage": {
-    "features": ["compression.jpeg", "format.pdf", "layout.single-file", "pdf.encrypted"],
+    "features": [
+      "compression.jpeg",
+      "document.conformance",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.encrypted"
+    ],
     "selectionReason": "Encrypted JPEG image streams.",
     "priority": "medium"
   },
   "notes": [
     "Writer or producer reported by pdfinfo is Apex PDFWriter.",
-    "The pictures are two monogram logos made for the test. They imply no endorsement."
+    "Both pages show the same monogram. Nobody is named as its owner, and the file was written by another program than qpdf. The license of the qpdf code does not cover it. Link to the file and do not copy it."
   ]
 }

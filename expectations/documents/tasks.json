@@ -1,0 +1,1796 @@
+{
+  "schemaVersion": 1,
+  "about": "Public example questions with answers. They are not a hidden test. See docs/document-questions.md.",
+  "coordinates": {
+    "unit": "pt",
+    "origin": "top-left",
+    "y": "down",
+    "page": "displayed",
+    "order": ["left", "top", "right", "bottom"]
+  },
+  "pages": {
+    "document/pdf/beilstein-bjnano-11-57": [
+      [595.0, 842.0],
+      [595.0, 842.0],
+      [595.0, 842.0],
+      [595.0, 842.0],
+      [595.0, 842.0],
+      [595.0, 842.0],
+      [595.0, 842.0],
+      [595.0, 842.0]
+    ],
+    "document/pdf/copernicus-jsss-10-171-2021": [
+      [595.28, 785.2],
+      [595.28, 785.2],
+      [595.28, 785.2],
+      [595.28, 785.2],
+      [595.28, 785.2],
+      [595.28, 785.2],
+      [595.28, 785.2]
+    ],
+    "document/pdf/joss-05177": [
+      [595.28, 841.89],
+      [595.28, 841.89],
+      [595.28, 841.89],
+      [595.28, 841.89],
+      [595.28, 841.89]
+    ],
+    "document/pdf/joss-08457": [
+      [595.28, 841.89],
+      [595.28, 841.89],
+      [595.28, 841.89],
+      [595.28, 841.89]
+    ],
+    "document/pdf/joss-09267": [
+      [595.28, 841.89],
+      [595.28, 841.89],
+      [595.28, 841.89],
+      [595.28, 841.89],
+      [595.28, 841.89]
+    ],
+    "document/pdf/joss-11170": [
+      [595.28, 841.89],
+      [595.28, 841.89],
+      [595.28, 841.89],
+      [595.28, 841.89],
+      [595.28, 841.89],
+      [595.28, 841.89]
+    ],
+    "document/pdf/plos-0232992": [
+      [612.0, 792.0],
+      [612.0, 792.0],
+      [612.0, 792.0],
+      [612.0, 792.0],
+      [612.0, 792.0],
+      [612.0, 792.0],
+      [612.0, 792.0],
+      [612.0, 792.0]
+    ],
+    "document/pdf/usgs-fs06699-crop": [
+      [612.0, 792.0],
+      [612.0, 792.0],
+      [612.0, 792.0],
+      [612.0, 792.0],
+      [612.0, 792.0],
+      [612.0, 792.0]
+    ],
+    "document/pdf/usgs-mcs2025-gallium": [[612.0, 792.0], [612.0, 792.0]],
+    "document/pdf/usgs-mcs2025-germanium-v1-0": [[612.0, 792.0], [612.0, 792.0]],
+    "document/pdf/usgs-mcs2025-germanium-v1-1": [[612.0, 792.0], [612.0, 792.0]],
+    "document/pdf/usgs-ofr69137-rotated": [
+      [616.32, 1008.0],
+      [616.32, 1008.0],
+      [616.32, 1008.0],
+      [616.32, 1008.0],
+      [616.32, 1008.0],
+      [616.32, 1008.0],
+      [616.32, 1008.0],
+      [616.32, 1008.0]
+    ],
+    "document/pdf/usgs-ofr79580-scan": [
+      [611.28, 790.08],
+      [610.08, 790.08],
+      [607.92, 788.88],
+      [611.28, 791.28],
+      [612.48, 791.52]
+    ]
+  },
+  "documentQuestions": [
+    {
+      "id": "germanium-edition-change",
+      "kind": "edition-change",
+      "cases": [
+        "document/pdf/usgs-mcs2025-germanium-v1-0",
+        "document/pdf/usgs-mcs2025-germanium-v1-1"
+      ],
+      "question": "The two editions of this data sheet differ in one statement about 2024. Which statement, and what does each edition say?",
+      "answer": {
+        "type": "text",
+        "text": "The change of United States imports of germanium metal and dioxide in 2024. Version 1.0 says they increased by about 13%. Version 1.1 says they decreased by about 8%."
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/usgs-mcs2025-germanium-v1-0",
+          "page": 2,
+          "box": [518.5, 133.5, 561.8, 147.3],
+          "tolerance": 3
+        },
+        {
+          "type": "page",
+          "case": "document/pdf/usgs-mcs2025-germanium-v1-0",
+          "page": 2,
+          "box": [86.7, 144.5, 106.8, 158.3],
+          "tolerance": 3
+        },
+        {
+          "type": "page",
+          "case": "document/pdf/usgs-mcs2025-germanium-v1-1",
+          "page": 2,
+          "box": [516.3, 133.4, 562.7, 147.2],
+          "tolerance": 3
+        },
+        {
+          "type": "page",
+          "case": "document/pdf/usgs-mcs2025-germanium-v1-1",
+          "page": 2,
+          "box": [86.7, 144.4, 101.2, 158.2],
+          "tolerance": 3
+        }
+      ],
+      "evidence": {
+        "type": "quote",
+        "text": "were estimated to have decreased by about 8% in 2024"
+      },
+      "alsoAccept": [
+        "Imports of germanium metal and dioxide in 2024: +13% in version 1.0, -8% in version 1.1."
+      ],
+      "notTheAnswer": [
+        {
+          "value": "No difference",
+          "why": "The files have the same title and the same tables. Only two places in the body text differ."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdftotext",
+          "version": "26.01.0",
+          "did": "compared the text of both files line by line"
+        },
+        {
+          "tool": "MuPDF",
+          "version": "1.28.7",
+          "did": "boxes of the words"
+        },
+        {
+          "tool": "read by eye",
+          "did": "page 2 of both files at 160 pixels per inch"
+        }
+      ],
+      "notes": [
+        "The table on page 1 supports version 1.1. It gives 33,000 kg for 2024 and 36,000 kg for 2023, a change of -8.3%."
+      ]
+    },
+    {
+      "id": "gallium-metal-imports-2024",
+      "kind": "similar-documents",
+      "cases": ["document/pdf/usgs-mcs2025-gallium", "document/pdf/usgs-mcs2025-germanium-v1-1"],
+      "question": "How many kilograms of gallium metal did the United States import for consumption in 2024, as estimated in the gallium sheet?",
+      "answer": {
+        "type": "printed",
+        "value": 11000,
+        "unit": "kg",
+        "printed": "11,000",
+        "decimals": 0
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/usgs-mcs2025-gallium",
+          "page": 1,
+          "box": [523.3, 276.4, 554.0, 290.1],
+          "tolerance": 3
+        }
+      ],
+      "evidence": {
+        "type": "quote",
+        "text": "Metal 4,430 8,890 11,350 11,400 11,000"
+      },
+      "alsoAccept": [],
+      "notTheAnswer": [
+        {
+          "value": "20,000 kg",
+          "why": "This is the import of germanium metal. The germanium sheet has the same layout and the same row names."
+        },
+        {
+          "value": "180,000 kg",
+          "why": "This is the gross weight of gallium arsenide wafers in the next row."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdftotext",
+          "version": "26.01.0",
+          "did": "text and box"
+        },
+        {
+          "tool": "MuPDF",
+          "version": "1.28.7",
+          "did": "text and box"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the table of both sheets at 160 pixels per inch"
+        }
+      ]
+    },
+    {
+      "id": "germanium-dioxide-price-2024",
+      "kind": "similar-values",
+      "cases": ["document/pdf/usgs-mcs2025-germanium-v1-1"],
+      "question": "What was the estimated average price of germanium dioxide in 2024?",
+      "answer": {
+        "type": "printed",
+        "value": 1400,
+        "unit": "US dollars per kilogram",
+        "printed": "1,400",
+        "decimals": 0
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/usgs-mcs2025-germanium-v1-1",
+          "page": 1,
+          "box": [533.8, 375.4, 558.8, 389.2],
+          "tolerance": 3
+        }
+      ],
+      "evidence": {
+        "type": "quote",
+        "text": "Germanium dioxide 724 770 828 883 1,400"
+      },
+      "alsoAccept": ["$1,400/kg"],
+      "notTheAnswer": [
+        {
+          "value": "2,100 dollars per kilogram",
+          "why": "This is the price of germanium metal, one row higher."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdftotext",
+          "version": "26.01.0",
+          "did": "text and box"
+        },
+        {
+          "tool": "MuPDF",
+          "version": "1.28.7",
+          "did": "text and box"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the table at 160 pixels per inch"
+        }
+      ]
+    },
+    {
+      "id": "ray-tracing-float32-error",
+      "kind": "table-value",
+      "cases": ["document/pdf/joss-11170"],
+      "question": "What error does Table 1 report for PyTorch on the GPU with float32, compared with NumPy float64?",
+      "answer": {
+        "type": "printed",
+        "value": 3.4e-9,
+        "unit": "m",
+        "printed": "3.4 × 10⁻⁹",
+        "decimals": 1
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/joss-11170",
+          "page": 3,
+          "box": [266.3, 383.4, 311.9, 394.9],
+          "tolerance": 3
+        }
+      ],
+      "evidence": {
+        "type": "quote",
+        "text": "3.4 × 10⁻⁹ 2.3 × 10⁸ 100.0×"
+      },
+      "alsoAccept": ["3.4 nm"],
+      "notTheAnswer": [
+        {
+          "value": "3.4 × 10^9 m or 3.4 × 109 m",
+          "why": "The text layer has no mark for the raised exponent. Plain text shows \"10−9\" and, in the next column, \"108\" for ten to the power of eight."
+        },
+        {
+          "value": "1.2 × 10⁻¹⁸ m",
+          "why": "This is the row for float64 on the GPU."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdftotext",
+          "version": "26.01.0",
+          "did": "text and box"
+        },
+        {
+          "tool": "MuPDF",
+          "version": "1.28.7",
+          "did": "text and box"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the table at 160 pixels per inch"
+        }
+      ],
+      "notes": [
+        "The text layer loses the raised position of the exponents. The render shows them, and the text on the same page says the errors are on the order of nanometers."
+      ]
+    },
+    {
+      "id": "annealed-film-carrier-concentration",
+      "kind": "conflicting-values",
+      "cases": ["document/pdf/beilstein-bjnano-11-57"],
+      "question": "What is the carrier concentration of the annealed IAAI film? The paper prints it twice on page 5. Which print is right?",
+      "answer": {
+        "type": "printed",
+        "value": 8.9e21,
+        "unit": "cm^-3",
+        "printed": "8.9 × 10²¹",
+        "decimals": 1
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/beilstein-bjnano-11-57",
+          "page": 5,
+          "box": [455.2, 731.0, 491.3, 740.5],
+          "tolerance": 3
+        },
+        {
+          "type": "page",
+          "case": "document/pdf/beilstein-bjnano-11-57",
+          "page": 5,
+          "box": [303.6, 376.2, 345.1, 386.9],
+          "tolerance": 3
+        }
+      ],
+      "evidence": {
+        "type": "quote",
+        "text": "carrier concentration (cm−3) 2.01 × 10²¹ 2.58 × 10²¹ 6.2 × 10²¹ 8.9 × 10²¹"
+      },
+      "alsoAccept": [],
+      "notTheAnswer": [
+        {
+          "value": "8.9 × 10⁻²¹ cm^-3",
+          "why": "The body text on the same page prints a minus sign in the exponent. That would be far less than one electron in the whole film."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdftotext",
+          "version": "26.01.0",
+          "did": "text and box of both places"
+        },
+        {
+          "tool": "MuPDF",
+          "version": "1.28.7",
+          "did": "text and box of both places"
+        },
+        {
+          "tool": "calculation",
+          "did": "1 / (electron charge × 8.9e21 per cm3 × mobility 30.2 cm2/Vs) = 2.3e-5 ohm cm, near the printed 2.64e-5 ohm cm"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the table at 160 pixels per inch"
+        }
+      ],
+      "notes": [
+        "Both readers and the render agree that the paper itself prints two different signs. Table 2 fits the printed resistivity and mobility, the body text does not."
+      ]
+    },
+    {
+      "id": "annealed-ito-figure-of-merit",
+      "kind": "conflicting-values",
+      "cases": ["document/pdf/beilstein-bjnano-11-57"],
+      "question": "The paper gives two different figures of merit for the annealed ITO film. Which one is right?",
+      "answer": {
+        "type": "printed",
+        "value": 0.07192,
+        "unit": "Ω^-1",
+        "printed": "71.92 × 10⁻³",
+        "decimals": 2
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/beilstein-bjnano-11-57",
+          "page": 5,
+          "box": [303.6, 623.2, 350.5, 633.9],
+          "tolerance": 3
+        },
+        {
+          "type": "page",
+          "case": "document/pdf/beilstein-bjnano-11-57",
+          "page": 6,
+          "box": [123.7, 558.2, 171.8, 568.9],
+          "tolerance": 3
+        },
+        {
+          "type": "page",
+          "case": "document/pdf/beilstein-bjnano-11-57",
+          "page": 1,
+          "box": [412.5, 649.2, 460.2, 659.9],
+          "tolerance": 3
+        }
+      ],
+      "evidence": {
+        "type": "quote",
+        "text": "71.92 × 10−3 Ω−1 for the annealed ITO film"
+      },
+      "alsoAccept": ["71.9 × 10⁻³ Ω^-1"],
+      "notTheAnswer": [
+        {
+          "value": "69.4 × 10⁻³ Ω^-1",
+          "why": "The abstract on page 1 prints this value. It does not agree with page 5, Figure 6 or the conclusion."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdftotext",
+          "version": "26.01.0",
+          "did": "text and box of all three places"
+        },
+        {
+          "tool": "MuPDF",
+          "version": "1.28.7",
+          "did": "text and box of all three places"
+        },
+        {
+          "tool": "calculation",
+          "did": "the transmittance point in Figure 6 lies at 96.1 percent. 0.961 to the power of 10, divided by 9.34 ohm per square, gives 0.0719 per ohm"
+        },
+        {
+          "tool": "read by eye",
+          "did": "Figure 6 in its native size, where 71.92 is printed next to the point"
+        }
+      ],
+      "notes": [
+        "The paper is not consistent. The value on page 5 is right, because it follows from the transmittance and the sheet resistance in the paper."
+      ]
+    },
+    {
+      "id": "as-deposited-figure-of-merit",
+      "kind": "picture-value",
+      "cases": ["document/pdf/beilstein-bjnano-11-57"],
+      "question": "What figure of merit does Figure 6 give for the as-deposited IAAI film?",
+      "answer": {
+        "type": "printed",
+        "value": 0.01137,
+        "unit": "Ω^-1",
+        "printed": "11.37",
+        "decimals": 2,
+        "printedFactor": 0.001
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/beilstein-bjnano-11-57",
+          "page": 6,
+          "box": [92.5, 356.0, 107.8, 361.3],
+          "tolerance": 2
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "Red number 11.37 under the lower left blue square. The blue axis on the right is labelled FOM (x10^-3 per ohm)."
+      },
+      "alsoAccept": ["11.37 × 10⁻³ Ω^-1"],
+      "notTheAnswer": [
+        {
+          "value": "11.37 Ω^-1",
+          "why": "The factor of 0.001 is printed only in the title of the blue axis."
+        },
+        {
+          "value": "about 79",
+          "why": "This is the transmittance of the same film in percent, the black circle on the left axis."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdfimages",
+          "version": "26.01.0",
+          "did": "native picture of 1566 by 1030 pixels"
+        },
+        {
+          "tool": "Poppler pdftotext",
+          "version": "26.01.0",
+          "did": "the value is not in the text of the file"
+        },
+        {
+          "tool": "calculation",
+          "did": "centre of the blue square at native row 829.5, between 0 at row 946 and 90 at row 19, gives 11.3"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the native picture"
+        }
+      ]
+    },
+    {
+      "id": "annealed-film-working-distance",
+      "kind": "picture-value",
+      "cases": ["document/pdf/beilstein-bjnano-11-57"],
+      "question": "At which working distance was the SEM picture of the annealed IAAI film taken (Figure 4, panel b)?",
+      "answer": {
+        "type": "printed",
+        "value": 4.6,
+        "unit": "mm",
+        "printed": "4.6",
+        "decimals": 1
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/beilstein-bjnano-11-57",
+          "page": 4,
+          "box": [438.7, 582.7, 458.7, 586.3],
+          "tolerance": 2
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "Line under panel b: X 100,000, 5.0kV, SEI, SEM, WD 4.6mm."
+      },
+      "alsoAccept": [],
+      "notTheAnswer": [
+        {
+          "value": "4.5 mm",
+          "why": "This is panel a, the film before annealing."
+        },
+        {
+          "value": "4.2 mm",
+          "why": "This is printed in panels c and d."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdfimages",
+          "version": "26.01.0",
+          "did": "native picture of 1557 by 1248 pixels"
+        },
+        {
+          "tool": "Poppler pdftotext",
+          "version": "26.01.0",
+          "did": "the value is not in the text of the file"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the native picture"
+        }
+      ]
+    },
+    {
+      "id": "sem-nanometers-per-pixel",
+      "kind": "picture-value",
+      "cases": ["document/pdf/beilstein-bjnano-11-57"],
+      "question": "How many nanometers does one native pixel cover in panel (a) of Figure 4? Use the scale bar in the picture.",
+      "answer": {
+        "type": "number",
+        "value": 1.56,
+        "unit": "nm/pixel",
+        "tolerance": 0.05
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/beilstein-bjnano-11-57",
+          "page": 4,
+          "box": [198.3, 578.1, 213.6, 580.3],
+          "tolerance": 2
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "White bar next to the text 100nm, 64 native pixels long, from column 365 to column 429."
+      },
+      "alsoAccept": ["100 nm / 64 pixels = 1.56 nm per pixel"],
+      "notTheAnswer": [
+        {
+          "value": "about 6.5 nm",
+          "why": "This is the size of one point on the page, not of one pixel of the picture. The picture is placed with 300 pixels per inch."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdfimages",
+          "version": "26.01.0",
+          "did": "native picture of 1557 by 1248 pixels"
+        },
+        {
+          "tool": "NumPy",
+          "version": "2.6.0",
+          "did": "length of the white bar in the native samples, equal in all four panels"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the native picture"
+        }
+      ],
+      "notes": [
+        "The bar edges are soft by about one pixel, because the picture is a JPEG. The tolerance covers that."
+      ]
+    },
+    {
+      "id": "linbo3-d-spacing",
+      "kind": "picture-value",
+      "cases": ["document/pdf/joss-05177"],
+      "question": "What d-spacing does the list of LiNbO3 reflections give for (2, -1, 0)?",
+      "answer": {
+        "type": "printed",
+        "value": 2.574,
+        "unit": "Å",
+        "printed": "2.574000",
+        "decimals": 6
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/joss-05177",
+          "page": 2,
+          "box": [419.8, 628.8, 449.7, 635.6],
+          "tolerance": 2
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "Screenshot of a table in Figure 2. Row 4: (2, -1, 0), 16.290, 53.0, 2.574000."
+      },
+      "alsoAccept": ["2.574 Å", "0.2574 nm"],
+      "notTheAnswer": [
+        {
+          "value": "2.311 Å",
+          "why": "This is the next row, (0, 0, 6)."
+        },
+        {
+          "value": "The list is not in the paper",
+          "why": "The text on the page sends the reader to Figure 1, but the list is in Figure 2. It is a picture, so a text search finds nothing."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdfimages",
+          "version": "26.01.0",
+          "did": "native picture of 685 by 325 pixels"
+        },
+        {
+          "tool": "Poppler pdftotext",
+          "version": "26.01.0",
+          "did": "the value is not in the text of the file"
+        },
+        {
+          "tool": "calculation",
+          "did": "Bragg law with 17 keV and the printed angle 16.290 degrees gives 2.574 Å"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the native picture at double size"
+        }
+      ]
+    },
+    {
+      "id": "lens-distance-along-the-beam",
+      "kind": "similar-values",
+      "cases": ["document/pdf/joss-05177"],
+      "question": "In Figure 4, what is the total distance from sample to detector along the tilted beam?",
+      "answer": {
+        "type": "printed",
+        "value": 5096.39,
+        "unit": "mm",
+        "printed": "5096.39",
+        "decimals": 2
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/joss-05177",
+          "page": 4,
+          "box": [366.5, 169.4, 427.7, 209.4],
+          "tolerance": 3
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "Tilted label d_tot = 5096.39 along the line from the sample to the detector."
+      },
+      "alsoAccept": [],
+      "notTheAnswer": [
+        {
+          "value": "5000.00 mm",
+          "why": "This is d'_tot, the horizontal distance below the drawing. The two labels differ only by a prime."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdfimages",
+          "version": "26.01.0",
+          "did": "native picture of 1039 by 640 pixels"
+        },
+        {
+          "tool": "Poppler pdftotext",
+          "version": "26.01.0",
+          "did": "the value is not in the text of the file"
+        },
+        {
+          "tool": "calculation",
+          "did": "5000.00 mm divided by the cosine of 11.16 degrees gives 5096.4 mm"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the native picture"
+        }
+      ],
+      "notes": [
+        "The label has no unit of its own. The unit mm is printed at the horizontal distance and at the lens mount point."
+      ]
+    },
+    {
+      "id": "plos-figure-1-box",
+      "kind": "picture-box",
+      "cases": ["document/pdf/plos-0232992"],
+      "question": "Where is Figure 1 on its page, and how large is the stored picture?",
+      "answer": {
+        "type": "picture",
+        "pixels": [2220, 1772],
+        "places": 1
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/plos-0232992",
+          "page": 3,
+          "box": [43.2, 217.1, 576.0, 642.4],
+          "tolerance": 1
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "One colour JPEG with panels A to L, as wide as the text and above the caption of Fig 1."
+      },
+      "alsoAccept": [],
+      "notTheAnswer": [
+        {
+          "value": "533 by 425 pixels",
+          "why": "This is the size of the box in points. The stored picture has 300 pixels per inch."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdfimages",
+          "version": "26.01.0",
+          "did": "native size and 300 pixels per inch"
+        },
+        {
+          "tool": "MuPDF",
+          "version": "1.28.7",
+          "did": "box of the picture"
+        },
+        {
+          "tool": "pikepdf",
+          "version": "10.21.0",
+          "did": "box from the drawing commands of the page"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the page at 200 pixels per inch"
+        }
+      ]
+    },
+    {
+      "id": "petal-panel-e-scale-bar",
+      "kind": "similar-values",
+      "cases": ["document/pdf/plos-0232992"],
+      "question": "What length does the scale bar in panel E of Figure 2 stand for?",
+      "answer": {
+        "type": "printed",
+        "value": 20,
+        "unit": "µm",
+        "printed": "20",
+        "decimals": 0
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/plos-0232992",
+          "page": 4,
+          "box": [423.8, 634.9, 434.2, 637.8],
+          "tolerance": 1.5
+        },
+        {
+          "type": "page",
+          "case": "document/pdf/plos-0232992",
+          "page": 4,
+          "box": [314.9, 702.0, 336.6, 710.6],
+          "tolerance": 3
+        }
+      ],
+      "evidence": {
+        "type": "quote",
+        "text": "Scale bars are (A, B, C, D, F) 10 μm, (E) 20 μm."
+      },
+      "alsoAccept": [],
+      "notTheAnswer": [
+        {
+          "value": "10 µm",
+          "why": "This holds for the other five panels. The bars in D, E and F look the same: 44, 43 and 42 native pixels."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdftotext",
+          "version": "26.01.0",
+          "did": "caption"
+        },
+        {
+          "tool": "Poppler pdfimages",
+          "version": "26.01.0",
+          "did": "native picture of 2220 by 1521 pixels"
+        },
+        {
+          "tool": "NumPy",
+          "version": "2.6.0",
+          "did": "length of the white bars in the native samples"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the native picture, which has bars without numbers"
+        }
+      ]
+    },
+    {
+      "id": "microglia-picture-drawn-twice",
+      "kind": "hidden-picture",
+      "cases": ["document/pdf/joss-09267"],
+      "question": "The page content of page 3 draws one stored picture of 2279 by 2279 pixels twice. In how many places can a reader see it, and where?",
+      "answer": {
+        "type": "picture",
+        "pixels": [2279, 2279],
+        "places": 1
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/joss-09267",
+          "page": 3,
+          "box": [381.9, 202.6, 452.4, 273.1],
+          "tolerance": 1
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "Blue, green, red and white map of one cell in panel b of Figure 1, next to the bar chart."
+      },
+      "alsoAccept": [],
+      "notTheAnswer": [
+        {
+          "value": "2 places",
+          "why": "The second drawing is turned by 90 degrees at [381.84, 200.52, 452.39, 271.06]. Its clip area does not touch it, so nothing of it is visible. Lists of stored pictures still count it."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdfimages",
+          "version": "26.01.0",
+          "did": "lists the picture twice"
+        },
+        {
+          "tool": "pikepdf",
+          "version": "10.21.0",
+          "did": "boxes and clip areas from the drawing commands"
+        },
+        {
+          "tool": "Poppler pdftoppm",
+          "version": "26.01.0",
+          "did": "page without the second drawing: no pixel changes at 400 pixels per inch"
+        },
+        {
+          "tool": "MuPDF",
+          "version": "1.28.7",
+          "did": "same test, no pixel changes"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the page at 200 pixels per inch"
+        }
+      ],
+      "notes": [
+        "A list of pictures and a render disagree here. The render is right for the question what a reader sees."
+      ]
+    },
+    {
+      "id": "microglia-turnover-rate",
+      "kind": "picture-value",
+      "cases": ["document/pdf/joss-09267"],
+      "question": "Which turnover rate (tor) is printed in panel b of Figure 1?",
+      "answer": {
+        "type": "printed",
+        "value": 0.47,
+        "unit": "1",
+        "printed": "0.47",
+        "decimals": 2
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/joss-09267",
+          "page": 3,
+          "box": [493.1, 219.3, 506.7, 225.4],
+          "tolerance": 3
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "Formula tor = (G + L) / (S + G + L) = 0.47 above the bar chart."
+      },
+      "alsoAccept": ["47%"],
+      "notTheAnswer": [
+        {
+          "value": "0.53",
+          "why": "This is the height of the blue bar, the share of stable pixels."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdftotext",
+          "version": "26.01.0",
+          "did": "text and box"
+        },
+        {
+          "tool": "MuPDF",
+          "version": "1.28.7",
+          "did": "text and box"
+        },
+        {
+          "tool": "calculation",
+          "did": "640,481 green, 762,926 red and 1,572,615 blue samples in the stored picture give (G+L)/(S+G+L) = 0.4716"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the page at 160 pixels per inch"
+        }
+      ],
+      "notes": [
+        "The text layer has the formula twice. An older copy of the text lies near [508.9, 206.5] and is clipped away like the second drawing of the picture."
+      ]
+    },
+    {
+      "id": "journal-logo-drawn-twice",
+      "kind": "repeated-picture",
+      "cases": ["document/pdf/copernicus-jsss-10-171-2021"],
+      "question": "The stored picture of 397 by 191 pixels behind the letters JSSS is drawn twice on page 1. In how many different places does it appear?",
+      "answer": {
+        "type": "picture",
+        "pixels": [397, 191],
+        "places": 1
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/copernicus-jsss-10-171-2021",
+          "page": 1,
+          "box": [378.0, 37.6, 473.3, 83.3],
+          "tolerance": 1.5
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "Fine blue and gray drawing with a gear wheel, top right of page 1. The letters JSSS lie over its right end."
+      },
+      "alsoAccept": ["One place. Both copies lie exactly on top of each other."],
+      "notTheAnswer": [
+        {
+          "value": "2 places",
+          "why": "The list of pictures has two entries with the same object number. Both have the same box and the same clip area."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdfimages",
+          "version": "26.01.0",
+          "did": "lists the picture twice on page 1"
+        },
+        {
+          "tool": "MuPDF",
+          "version": "1.28.7",
+          "did": "box of both drawings"
+        },
+        {
+          "tool": "pikepdf",
+          "version": "10.21.0",
+          "did": "box and clip area of both drawings"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the page at 200 pixels per inch"
+        }
+      ],
+      "notes": ["The clip area cuts less than one point at the top and bottom of the picture."]
+    },
+    {
+      "id": "grating-pitch-repeated-line",
+      "kind": "similar-values",
+      "cases": ["document/pdf/copernicus-jsss-10-171-2021"],
+      "question": "What is the mean pitch measured over the 10 repeated scans of one line?",
+      "answer": {
+        "type": "printed",
+        "value": 3.000011,
+        "unit": "µm",
+        "printed": "3.000011",
+        "decimals": 6
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/copernicus-jsss-10-171-2021",
+          "page": 6,
+          "box": [113.1, 208.5, 167.3, 218.5],
+          "tolerance": 3
+        }
+      ],
+      "evidence": {
+        "type": "quote",
+        "text": "are 3.000011 µm, with an expanded uncertainty of 34 pm (k = 2)"
+      },
+      "alsoAccept": ["3.000011 µm ± 34 pm (k = 2)"],
+      "notTheAnswer": [
+        {
+          "value": "3.003273 µm",
+          "why": "This is the mean of 14 different lines, two sentences earlier. Its uncertainty is 228 pm."
+        },
+        {
+          "value": "3.007254 µm",
+          "why": "This is a single long line scan on page 5."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdftotext",
+          "version": "26.01.0",
+          "did": "text and box"
+        },
+        {
+          "tool": "MuPDF",
+          "version": "1.28.7",
+          "did": "text and box"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the paragraph at 160 pixels per inch"
+        }
+      ]
+    },
+    {
+      "id": "cement-grain-size",
+      "kind": "not-stated",
+      "cases": ["document/pdf/joss-08457"],
+      "question": "How many micrometers wide is the cement grain in Figure 1?",
+      "answer": {
+        "type": "not-stated",
+        "text": "The document does not say. The picture has no scale bar, and neither the caption nor the text gives a size or a pixel size."
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/joss-08457",
+          "page": 2,
+          "box": [181.0, 99.2, 538.6, 252.3],
+          "tolerance": 1
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "SEM picture of one grain on the left and its surface model on the right. No bar, no numbers, no axes."
+      },
+      "alsoAccept": [],
+      "notTheAnswer": [
+        {
+          "value": "A number from the phrase \"typically in the micrometer range\"",
+          "why": "Page 1 says this about cement grains in general. It is not a measurement of this grain."
+        },
+        {
+          "value": "A number from the page size in points",
+          "why": "The size on paper says nothing about the size of the grain."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdftotext",
+          "version": "26.01.0",
+          "did": "searched the whole file for lengths, pixel size and scale"
+        },
+        {
+          "tool": "Poppler pdfimages",
+          "version": "26.01.0",
+          "did": "native picture of 1490 by 638 pixels"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the native picture, all four edges"
+        }
+      ]
+    },
+    {
+      "id": "optiland-figure-pixel-size",
+      "kind": "drawn-figure",
+      "cases": ["document/pdf/joss-11170"],
+      "question": "What is the native pixel size of the lens drawing in Figure 1 on page 4?",
+      "answer": {
+        "type": "not-stated",
+        "text": "It has none. The figure is drawn with lines and filled shapes, not stored as a picture."
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/joss-11170",
+          "page": 4,
+          "box": [172.3, 139.2, 547.7, 237.1],
+          "tolerance": 3
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "Plot with the axes Z [mm] and Y [mm]. Lenses are gray shapes, rays are coloured lines."
+      },
+      "alsoAccept": ["A vector drawing has no native pixel size."],
+      "notTheAnswer": [
+        {
+          "value": "650 by 249 pixels",
+          "why": "This is the journal logo at the top left, the only stored picture on the page."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdfimages",
+          "version": "26.01.0",
+          "did": "lists only the logo on page 4"
+        },
+        {
+          "tool": "MuPDF",
+          "version": "1.28.7",
+          "did": "one picture and 170 drawn paths on page 4"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the page at 110 pixels per inch"
+        }
+      ]
+    },
+    {
+      "id": "side-scan-wrong-total",
+      "kind": "wrong-total",
+      "cases": ["document/pdf/usgs-ofr79580-scan"],
+      "question": "Is the total of the Side-Scan column in Table 1 right? If not, what do the rows add up to?",
+      "answer": {
+        "type": "number",
+        "value": 771,
+        "unit": "km",
+        "tolerance": 0
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/usgs-ofr79580-scan",
+          "page": 5,
+          "box": [480.5, 249.8, 488.6, 267.1],
+          "tolerance": 3
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "Scanned table, turned by a quarter and a little skewed. The Total row prints 711 under Side-Scan."
+      },
+      "alsoAccept": ["No. Printed is 711 km, the eleven rows add up to 771 km."],
+      "notTheAnswer": [
+        {
+          "value": "711 km",
+          "why": "This is what the page prints. It is 60 km too small."
+        },
+        {
+          "value": "786 km",
+          "why": "This is the total of the survey length, one column to the left."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdftoppm",
+          "version": "26.01.0",
+          "did": "render at 300 and 400 pixels per inch"
+        },
+        {
+          "tool": "calculation",
+          "did": "100 + 104 + 21 + 82 + 43 + 92 + 53 + 116 + 28 + 98 + 34 = 771. The other three printed totals, 786, 699 and 478, are right"
+        },
+        {
+          "tool": "read by eye",
+          "did": "every row of the column, two times"
+        }
+      ],
+      "notes": [
+        "The file has no stored text, so there is no second reading by a program. The side-scan row is never longer than the survey length of the same row, and the survey lengths add up to the printed 786."
+      ]
+    },
+    {
+      "id": "uniboom-hours-without-data",
+      "kind": "scan",
+      "cases": ["document/pdf/usgs-ofr79580-scan"],
+      "question": "For how many hours was the Uniboom not operated because of rough seas?",
+      "answer": {
+        "type": "printed",
+        "value": 28,
+        "unit": "h",
+        "printed": "28",
+        "decimals": 0
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/usgs-ofr79580-scan",
+          "page": 2,
+          "box": [82.3, 438.0, 496.1, 451.9],
+          "tolerance": 3
+        }
+      ],
+      "evidence": {
+        "type": "quote",
+        "text": "The Uniboom was not operated during the 28 hour period between"
+      },
+      "alsoAccept": [],
+      "notTheAnswer": [
+        {
+          "value": "No text found",
+          "why": "The file has no stored text on any page. The answer is only in the scanned picture."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdftotext",
+          "version": "26.01.0",
+          "did": "no stored text in the file"
+        },
+        {
+          "tool": "calculation",
+          "did": "from 1300Z on June 10 to 1700Z on June 11 is 28 hours"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the page at 150 and 300 pixels per inch"
+        }
+      ]
+    },
+    {
+      "id": "gravity-station-0071",
+      "kind": "turned-page",
+      "cases": ["document/pdf/usgs-ofr69137-rotated"],
+      "question": "What is the free air anomaly (FAA) of station 0071 on page 4?",
+      "answer": {
+        "type": "printed",
+        "value": 12.67,
+        "unit": "mGal",
+        "printed": "12.67",
+        "decimals": 2
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/usgs-ofr69137-rotated",
+          "page": 4,
+          "box": [228.7, 579.8, 234.7, 604.6],
+          "tolerance": 3
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "Row 0071 of a table that reads from bottom to top. The eighth value is 12.67 without a minus sign."
+      },
+      "alsoAccept": ["+12.67 milligals"],
+      "notTheAnswer": [
+        {
+          "value": "-12.67 mGal",
+          "why": "The rows above and below are negative, -16.12 and -20.82. This one is positive."
+        },
+        {
+          "value": "-213.28 mGal",
+          "why": "This is the simple Bouguer anomaly in the next column."
+        },
+        {
+          "value": "A value from the stored text",
+          "why": "The stored text of page 4 is not readable. It does not contain this row."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdftotext",
+          "version": "26.01.0",
+          "did": "the stored text of page 4 is unusable"
+        },
+        {
+          "tool": "calculation",
+          "did": "International gravity formula of 1930 for latitude 44° 39.94' and 6,625.0 feet. The plain free air factor of 0.09406 mGal per foot gives 13.05. The second-order formula for the free air correction gives the printed 12.67"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the row at 400 pixels per inch, turned upright"
+        }
+      ],
+      "notes": [
+        "The header of the columns is printed only on page 3. The unit is given on page 2. The stored page is turned by 180 degrees and the table still lies on its side."
+      ]
+    },
+    {
+      "id": "gravity-crossed-out-station",
+      "kind": "turned-page",
+      "cases": ["document/pdf/usgs-ofr69137-rotated"],
+      "question": "One row on page 5 is crossed out. Which station is it?",
+      "answer": {
+        "type": "text",
+        "text": "0147"
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/usgs-ofr69137-rotated",
+          "page": 5,
+          "box": [476.2, 171.6, 483.8, 854.6],
+          "tolerance": 3
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "A thick line runs through the whole row that starts with 0147 and ends with 150."
+      },
+      "alsoAccept": ["147"],
+      "notTheAnswer": [
+        {
+          "value": "0146 or 0148",
+          "why": "Thin lines run under every second row. They belong to the printer paper."
+        },
+        {
+          "value": "150",
+          "why": "This is the running number at the end of the row."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdftotext",
+          "version": "26.01.0",
+          "did": "the stored text does not show the line"
+        },
+        {
+          "tool": "NumPy",
+          "version": "2.6.0",
+          "did": "box of the dark line in the render"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the page at 200 and 300 pixels per inch"
+        }
+      ]
+    },
+    {
+      "id": "fact-sheet-map-box",
+      "kind": "crop-box",
+      "cases": ["document/pdf/usgs-fs06699-crop"],
+      "question": "Where is the map of Figure 1 on the displayed first page, and how large is the stored picture?",
+      "answer": {
+        "type": "picture",
+        "pixels": [469, 370],
+        "places": 1
+      },
+      "where": [
+        {
+          "type": "page",
+          "case": "document/pdf/usgs-fs06699-crop",
+          "page": 1,
+          "box": [78.5, 358.7, 535.5, 719.3],
+          "tolerance": 1
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "Map of the eastern Snake River Plain with a legend. The caption of Figure 1 is part of the picture."
+      },
+      "alsoAccept": [],
+      "notTheAnswer": [
+        {
+          "value": "Left edge at 168.5",
+          "why": "This is the position on the full sheet of 792 by 792 points. The crop box starts 90 points further right, and a reader sees only 612 by 792 points."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "Poppler pdfinfo",
+          "version": "26.01.0",
+          "did": "crop box 90 0 702 792 in a sheet of 792 by 792"
+        },
+        {
+          "tool": "MuPDF",
+          "version": "1.28.7",
+          "did": "box on the displayed page"
+        },
+        {
+          "tool": "pikepdf",
+          "version": "10.21.0",
+          "did": "box from the drawing commands, minus the corner of the crop box"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the page at 130 pixels per inch"
+        }
+      ],
+      "notes": [
+        "The caption is not in the stored text, so a text search for Figure 1 finds no caption."
+      ]
+    }
+  ],
+  "scientificQuestions": [
+    {
+      "id": "gold-fringe-spacing",
+      "kind": "calibrated-length",
+      "cases": ["scientific/gsf/gold-hrtem-crop"],
+      "question": "How far apart are the lattice fringes in the lowest gold particle of the crop? The first stored row is the top of the picture.",
+      "answer": {
+        "type": "number",
+        "value": 0.239,
+        "unit": "nm",
+        "tolerance": 0.003
+      },
+      "where": [
+        {
+          "type": "samples",
+          "case": "scientific/gsf/gold-hrtem-crop",
+          "file": "gold-hrtem-crop.gsf",
+          "dataset": "surface",
+          "rows": "top",
+          "box": [248, 481, 518, 753],
+          "tolerance": 6
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "The lowest particle has one clear set of parallel fringes, almost horizontal."
+      },
+      "alsoAccept": ["11.8 pixels of 0.0202455 nm, which is 0.239 nm"],
+      "notTheAnswer": [
+        {
+          "value": "11.8 nm",
+          "why": "This is the spacing in pixels. The file gives 0.0202455 nm per pixel."
+        },
+        {
+          "value": "0.2355 nm",
+          "why": "This is the textbook value for gold (111) planes. The picture gives a slightly larger one with its own calibration."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "NumPy",
+          "version": "2.6.0",
+          "did": "strongest Fourier peak inside the particle, 0.2390 nm"
+        },
+        {
+          "tool": "SciPy",
+          "version": "1.18.1",
+          "did": "12 fringes counted in a profile across them, 11.77 pixels or 0.2383 nm"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the filtered crop at one and a half times its size"
+        }
+      ],
+      "notes": [
+        "Both methods agree within 0.001 nm. The crop is column 2080 to 2847 and row 3328 to 4095 of the picture in scientific/dm3/gold-hrtem-330kx-03."
+      ]
+    },
+    {
+      "id": "calibration-grid-step-height",
+      "kind": "calibrated-height",
+      "cases": ["scientific/mi/keysight-grid"],
+      "question": "In the first Topography plane, how high is the disk near column 182 and row 164, counted from the top of the picture, above the floor around it?",
+      "answer": {
+        "type": "number",
+        "value": 147.5,
+        "unit": "nm",
+        "tolerance": 3
+      },
+      "where": [
+        {
+          "type": "samples",
+          "case": "scientific/mi/keysight-grid",
+          "file": "image_7.mi",
+          "dataset": "height",
+          "rows": "top",
+          "box": [161, 143, 202, 184],
+          "tolerance": 3
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "A clean round disk in the third row of disks from the top, second from the right. It has one small piece of dirt."
+      },
+      "alsoAccept": ["0.1475 µm"],
+      "notTheAnswer": [
+        {
+          "value": "347 nm",
+          "why": "This is the full range of the plane, 0.707 to 1.053 µm. It includes the tilt of the sample and the dirt on the disks."
+        },
+        {
+          "value": "910 nm",
+          "why": "This is the height of the disk top from the zero of the instrument, not from the floor."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "NumPy",
+          "version": "2.6.0",
+          "did": "disk minus the mean of the floor to the left and right in the same rows, 147.5 nm"
+        },
+        {
+          "tool": "SciPy",
+          "version": "1.18.1",
+          "did": "disk after the tilt of the floor around it is removed, 147.6 nm"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the height picture at four times its size"
+        }
+      ],
+      "notes": [
+        "The file stores the bottom row first.",
+        "The region check of this case gives 148.94 nm for the same disk. Its boxes cover 17 rows, and the boxes of this answer cover the 9 rows in the middle. The surface is not flat within 1 nm. The tolerance holds both values."
+      ]
+    },
+    {
+      "id": "calibration-grid-disk-distance",
+      "kind": "uncalibrated-axis",
+      "cases": ["scientific/mi/keysight-grid"],
+      "question": "In the first Topography plane, how far apart are neighbouring disks from left to right? Use a unit that the header of the file supports.",
+      "answer": {
+        "type": "number",
+        "value": 63.7,
+        "unit": "pixels",
+        "tolerance": 1
+      },
+      "where": [
+        {
+          "type": "samples",
+          "case": "scientific/mi/keysight-grid",
+          "file": "image_7.mi",
+          "dataset": "height",
+          "rows": "top",
+          "box": [98, 140, 202, 184],
+          "tolerance": 3
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "Two neighbouring disks in the third row of disks from the top, with centres near columns 118.5 and 181.5."
+      },
+      "alsoAccept": ["5.2 µm, measured with the X Sensor and Y Sensor planes of the same file"],
+      "notTheAnswer": [
+        {
+          "value": "63.7 µm or 63.7 nm",
+          "why": "The header has no width of the field and no pixel size. Only the values of the planes have a unit."
+        },
+        {
+          "value": "5 µm as a measured value",
+          "why": "The title of the grid names this pitch. It is not written in the file."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "SciPy",
+          "version": "1.18.1",
+          "did": "circles through the disk edges, mean of 8 distances, 62.7 to 64.4 pixels"
+        },
+        {
+          "tool": "NumPy",
+          "version": "2.6.0",
+          "did": "position sensor planes give 5.22 µm for the same 8 distances"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the header and the height picture at four times its size"
+        }
+      ],
+      "notes": [
+        "The distance down a column is larger, 67.8 pixels. So one pixel is not the same length in both directions."
+      ]
+    },
+    {
+      "id": "tubulin-brightest-plane",
+      "kind": "stack-position",
+      "cases": ["scientific/tiff/tubulin-zstack"],
+      "question": "How deep below the first plane is the plane with the highest mean?",
+      "answer": {
+        "type": "number",
+        "value": 2.167,
+        "unit": "µm",
+        "tolerance": 0.005
+      },
+      "where": [
+        {
+          "type": "samples",
+          "case": "scientific/tiff/tubulin-zstack",
+          "file": "tubulin.tif",
+          "dataset": "series-0",
+          "rows": "top",
+          "box": [0, 0, 256, 256],
+          "tolerance": 0,
+          "plane": 15
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "The 16th of 26 planes, with filaments across the whole field. Its mean is 13.105."
+      },
+      "alsoAccept": [
+        "Plane 15, counted from 0, 2.167 µm below the first plane",
+        "Plane 16, counted from 1, 2.167 µm below the first plane"
+      ],
+      "notTheAnswer": [
+        {
+          "value": "Plane 23 (from 0), 3.323 µm",
+          "why": "This plane has the brightest single sample, 86. Its mean is only 7.08."
+        },
+        {
+          "value": "2.312 µm",
+          "why": "This takes 16 steps. From the first to the 16th plane there are only 15."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "tifffile",
+          "version": "2026.12.12",
+          "did": "samples, and the spacing 0.1444818 micron in the description tag"
+        },
+        {
+          "tool": "NumPy",
+          "version": "2.6.0",
+          "did": "mean of each plane"
+        },
+        {
+          "tool": "read by eye",
+          "did": "planes 8, 14, 15, 16 and 25 side by side"
+        }
+      ],
+      "notes": ["The neighbours are close: 13.099 for plane 14 and 12.960 for plane 16."]
+    },
+    {
+      "id": "titan-brightest-line",
+      "kind": "spectrum-position",
+      "cases": ["scientific/fits/alma-titan-ch3cn-2016"],
+      "question": "At which frequency is the brightest sample of the cube?",
+      "answer": {
+        "type": "number",
+        "value": 349.45368,
+        "unit": "GHz",
+        "tolerance": 0.00012
+      },
+      "where": [
+        {
+          "type": "samples",
+          "case": "scientific/fits/alma-titan-ch3cn-2016",
+          "file": "titan-ch3cn.fits",
+          "dataset": "hdu-0",
+          "rows": "bottom",
+          "box": [24, 38, 25, 39],
+          "tolerance": 0,
+          "plane": 9
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "First of three peaks in the spectrum at column 24 and row 38, counted from the first stored row. Drawn with that row at the bottom, the channel shows a ring with its maximum at the top."
+      },
+      "alsoAccept": ["349.4537 GHz", "Channel 9, counted from 0, at 349.45368 GHz"],
+      "notTheAnswer": [
+        {
+          "value": "349.44699 GHz",
+          "why": "This is the rest frequency in the header. The line next to it, in channel 36, is lower: 0.4335 against 0.4571 Jy/beam."
+        },
+        {
+          "value": "349.80182 GHz",
+          "why": "This takes the frequency step as positive. The header gives -244,140.625 Hz per channel."
+        },
+        {
+          "value": "349.45343 GHz",
+          "why": "This counts the channel from 1 and forgets that the header does the same with its reference channel."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "astropy",
+          "version": "8.0.3",
+          "did": "header, samples and position of the maximum, 0.45715 Jy/beam"
+        },
+        {
+          "tool": "NumPy",
+          "version": "2.6.0",
+          "did": "own reader of the raw samples, equal to astropy for every sample"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the spectrum at column 24 and row 38 and a picture of the channel"
+        }
+      ],
+      "notes": [
+        "The frequency is for the centre of the channel in the frame of the telescope. Half a channel is the tolerance."
+      ]
+    },
+    {
+      "id": "lavender-panel-original",
+      "kind": "original-of-figure",
+      "cases": [
+        "scientific/tiff/lavender-petal-3",
+        "scientific/tiff/lavender-petal-13",
+        "document/pdf/plos-0232992"
+      ],
+      "question": "Panel C of Figure 2 in the paper was made from one of the two TIFF files j_petal_3.tif and j_petal_13.tif. Which one?",
+      "answer": {
+        "type": "text",
+        "text": "j_petal_3.tif, the case scientific/tiff/lavender-petal-3."
+      },
+      "where": [
+        {
+          "type": "samples",
+          "case": "scientific/tiff/lavender-petal-3",
+          "file": "j_petal_3.tif",
+          "dataset": "series-0",
+          "rows": "top",
+          "box": [278, 3, 973, 957],
+          "tolerance": 3
+        },
+        {
+          "type": "page",
+          "case": "document/pdf/plos-0232992",
+          "page": 4,
+          "box": [446.2, 285.5, 571.7, 458.0],
+          "tolerance": 1
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "The panel and the file show the same long cone-shaped cells. The strip at the bottom of the file says WD=7.8mm, and the caption gives 7.8 mm for panel C. Page 7 refers to the files j_petal_1 to 4 for this panel."
+      },
+      "alsoAccept": ["The one with a working distance of 7.8 mm"],
+      "notTheAnswer": [
+        {
+          "value": "j_petal_13.tif",
+          "why": "This is panel B. It has the same size, the same magnification of 1,000 and the same bar for 10 µm, but its strip says WD=6.9mm."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "SciPy",
+          "version": "1.18.1",
+          "did": "searched panel C in both files over all positions and scales, correlation 0.98 in j_petal_3.tif and 0.25 in j_petal_13.tif"
+        },
+        {
+          "tool": "Poppler pdftotext",
+          "version": "26.01.0",
+          "did": "the caption with the working distance and the pressure of each panel, and the file names that page 7 gives for both panels"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the strips of both files, and the panel beside the same part of the original"
+        }
+      ],
+      "notes": [
+        "Two files leave an even chance for a guess. Ask for the reason too.",
+        "The paper made the panel smaller, changed its contrast, cut off the strip and drew its own bar. The record of the document has the numbers in the field panels."
+      ]
+    }
+  ]
+}

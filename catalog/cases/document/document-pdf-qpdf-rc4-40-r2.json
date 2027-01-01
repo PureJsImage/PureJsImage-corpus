@@ -9,7 +9,7 @@
     "family": "pdf",
     "extensions": ["pdf"],
     "mediaTypes": ["application/pdf"],
-    "features": ["format.pdf", "layout.single-file", "pdf.encrypted"]
+    "features": ["document.conformance", "format.pdf", "layout.single-file", "pdf.encrypted"]
   },
   "layout": {
     "kind": "single-file",
@@ -37,8 +37,8 @@
   },
   "rights": {
     "licenseName": "Apache-2.0",
-    "evidenceUrl": "https://github.com/qpdf/qpdf/blob/007cd91a12f33407b403da68f8610afaf9eefca5/LICENSE.txt",
-    "attribution": "qpdf contributors",
+    "evidenceUrl": "https://github.com/qpdf/qpdf/blob/007cd91a12f33407b403da68f8610afaf9eefca5/NOTICE.md",
+    "attribution": "qpdf test file, copyright Jay Berkenbilt, https://github.com/qpdf/qpdf (commit 007cd91a12f3). Apache License 2.0. Unchanged file.",
     "redistribution": "allowed",
     "spdx": "Apache-2.0"
   },
@@ -85,7 +85,7 @@
     }
   },
   "coverage": {
-    "features": ["format.pdf", "layout.single-file", "pdf.encrypted"],
+    "features": ["document.conformance", "format.pdf", "layout.single-file", "pdf.encrypted"],
     "selectionReason": "RC4 40 bit, revision 2, with an empty password.",
     "priority": "medium"
   },

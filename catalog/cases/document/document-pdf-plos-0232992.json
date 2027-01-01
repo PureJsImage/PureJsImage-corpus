@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/plos-0232992",
+  "caseRevision": 1,
+  "title": "PLOS ONE 0232992, plants in an electron microscope",
+  "description": "8 page paper. Two composite figures hold many SEM and TEM panels in one picture object each.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": ["compression.jpeg", "document.published", "format.pdf", "layout.single-file"]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "plos-0232992.pdf",
+    "requiredPaths": ["plos-0232992.pdf"]
+  },
+  "assets": [
+    {
+      "path": "plos-0232992.pdf",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "plos",
+      "sourcePath": "journal.pone.0232992",
+      "bytes": 2427455,
+      "sha256": "7ab411a4e3b628b5cffde58cdce40f8d4e73e89966f7ec5a42e3f18ba2542562",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0232992&type=printable"
+    }
+  ],
+  "provenance": {
+    "sourceId": "plos",
+    "originalUrl": "https://doi.org/10.1371/journal.pone.0232992",
+    "resolvedAt": "2027-01-01T02:52:27Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232992",
+    "attribution": "Takehara S, Takaku Y, Shimomura M, Hariyama T (2020) Imaging dataset of fresh hydrous plants obtained by field-emission scanning electron microscopy conducted using a protective NanoSuit. PLoS ONE 15(5): e0232992. https://doi.org/10.1371/journal.pone.0232992. CC BY 4.0.",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Names of the authors and one work mail address of the corresponding author. Collection places are a campus, a lake and a city."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "page boxes, rotations, picture rows, picture places and text lines",
+        "result": "success"
+      },
+      {
+        "implementation": "MuPDF",
+        "version": "1.28.7",
+        "operation": "page boxes, rotations, picture objects, picture places and text lines",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 8,
+      "images": 3,
+      "encrypted": "no",
+      "distinctImageObjects": 3,
+      "jpegImages": 3,
+      "rotation0Pages": 8,
+      "firstImageWidth": 38,
+      "firstImageHeight": 49,
+      "firstImageColor": "cmyk",
+      "firstImageBits": 8,
+      "firstImageEncoding": "jpeg"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 2427455,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 8,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": ["compression.jpeg", "document.published", "format.pdf", "layout.single-file"],
+    "selectionReason": "Panel letters, arrows and scale bars exist only as pixels inside two large JPEG figures.",
+    "priority": "high"
+  },
+  "relationships": [
+    {
+      "type": "same-work",
+      "caseId": "scientific/tiff/lavender-petal-13"
+    },
+    {
+      "type": "same-work",
+      "caseId": "scientific/tiff/lavender-petal-3"
+    }
+  ],
+  "notes": [
+    "Edition: Version of record, PLoS ONE 15(5): e0232992, 2020-05-11. Crossref lists no later correction.",
+    "Producer reported by pdfinfo: PDFlib+PDI 9.0.6 (C++/Win64).",
+    "The captions name the panels by letter. The PDF has no separate object for a panel.",
+    "Two original TIFF files from the authors are also here: scientific/tiff/lavender-petal-13 is panel B of Figure 2, and scientific/tiff/lavender-petal-3 is panel C. Their license is CC BY 4.0. The other files of the authors at Figshare were not reviewed."
+  ]
+}

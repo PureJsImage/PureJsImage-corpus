@@ -4,23 +4,11 @@ This file is generated from case-level rights records. It is evidence, not legal
 
 ## Apache-2.0
 
-Evidence: https://github.com/apache/pdfbox/blob/58d977c5f95574d4cfc560fe3a82a9b3813b5428/LICENSE.txt
+Evidence: https://github.com/qpdf/qpdf/blob/007cd91a12f33407b403da68f8610afaf9eefca5/NOTICE.md
 
 Attribution:
 
-- Apache PDFBox contributors
-
-Cases:
-
-- document/pdf/pdfbox-cmyk-jpx
-
-## Apache-2.0
-
-Evidence: https://github.com/qpdf/qpdf/blob/007cd91a12f33407b403da68f8610afaf9eefca5/LICENSE.txt
-
-Attribution:
-
-- qpdf contributors
+- qpdf test file, copyright Jay Berkenbilt, https://github.com/qpdf/qpdf (commit 007cd91a12f3). Apache License 2.0. Unchanged file.
 
 Cases:
 
@@ -29,7 +17,18 @@ Cases:
 - document/pdf/qpdf-bad-xref-entry
 - document/pdf/qpdf-rc4-128-r3
 - document/pdf/qpdf-rc4-40-r2
-- document/pdf/qpdf-rc4-jpeg-images
+
+## Apache-2.0
+
+Evidence: https://issues.apache.org/jira/browse/PDFBOX-1975
+
+Attribution:
+
+- JPXTestCMYK.pdf, Apache PDFBox, copyright The Apache Software Foundation, https://github.com/apache/pdfbox (commit 58d977c5f955). Apache License 2.0. Unchanged file.
+
+Cases:
+
+- document/pdf/pdfbox-cmyk-jpx
 
 ## Asset license not established
 
@@ -2189,7 +2188,7 @@ Evidence: https://arxiv.org/abs/2006.10256
 
 Attribution:
 
-- Charles R. Harris and coauthors, Array programming with NumPy
+- Harris, C. R., Millman, K. J., van der Walt, S. J. et al. (2020). Array Programming with NumPy. arXiv:2006.10256v1. CC BY 4.0.
 
 Cases:
 
@@ -2231,7 +2230,7 @@ Evidence: https://github.com/veraPDF/veraPDF-corpus/blob/bb75f4f0073d9350dfd058c
 
 Attribution:
 
-- veraPDF Consortium
+- veraPDF Consortium, veraPDF Corpus, file "veraPDF test suite 6-1-10-t01-fail-a.pdf", https://github.com/veraPDF/veraPDF-corpus. CC BY 4.0.
 
 Cases:
 
@@ -2239,11 +2238,23 @@ Cases:
 
 ## CC BY 4.0
 
+Evidence: https://joss.theoj.org/papers/10.21105/joss.05177
+
+Attribution:
+
+- Ræder, T. M. (2023). Dark-field X-ray microscopy visualization. Journal of Open Source Software, 8(84), 5177. https://doi.org/10.21105/joss.05177. CC BY 4.0.
+
+Cases:
+
+- document/pdf/joss-05177
+
+## CC BY 4.0
+
 Evidence: https://joss.theoj.org/papers/10.21105/joss.06775
 
 Attribution:
 
-- Frédéric Dux
+- Dux, F. (2024). lightcurver: A Python Pipeline for Precise Photometry of Multiple-Epoch Wide-Field Images. Journal of Open Source Software, 9(102), 6775. https://doi.org/10.21105/joss.06775. CC BY 4.0. Inset in Figure 1: "HST image: PI Tommaso Treu, proposal GO 15652".
 
 Cases:
 
@@ -2255,7 +2266,7 @@ Evidence: https://joss.theoj.org/papers/10.21105/joss.08200
 
 Attribution:
 
-- Ava Polzin
+- Polzin, A. (2025). spike: A Tool to Drizzle HST, JWST, and Roman PSFs for Improved Analyses. Journal of Open Source Software, 10(111), 8200. https://doi.org/10.21105/joss.08200. CC BY 4.0.
 
 Cases:
 
@@ -2263,15 +2274,87 @@ Cases:
 
 ## CC BY 4.0
 
+Evidence: https://joss.theoj.org/papers/10.21105/joss.08457
+
+Attribution:
+
+- Paschoud, M., Michel, L., & Kammer, D. S. (2025). Miop: a modular pipeline for 3D reconstruction from scanning electron microscope images. Journal of Open Source Software, 10(113), 8457. https://doi.org/10.21105/joss.08457. CC BY 4.0.
+
+Cases:
+
+- document/pdf/joss-08457
+
+## CC BY 4.0
+
+Evidence: https://joss.theoj.org/papers/10.21105/joss.09267
+
+Attribution:
+
+- Musacchio, F., Crux, S., Nebeling, F., Gockel, N., Fuhrmann, F., & Fuhrmann, M. (2025). MotilA – A Python pipeline for the analysis of microglial fine process motility in 3D time-lapse multiphoton microscopy data. Journal of Open Source Software, 10(116), 9267. https://doi.org/10.21105/joss.09267. CC BY 4.0. Image data in Figure 1: cutout https://zenodo.org/records/17803978 (CC BY 4.0) from https://zenodo.org/records/15061566 (CC BY-SA 4.0).
+
+Cases:
+
+- document/pdf/joss-09267
+
+## CC BY 4.0
+
 Evidence: https://joss.theoj.org/papers/10.21105/joss.09534
 
 Attribution:
 
-- Christopher Añorve
+- Añorve, C. (2025). GALFITools: A Python library to enhance GALFIT usage in galaxy image modeling. Journal of Open Source Software, 10(116), 9534. https://doi.org/10.21105/joss.09534. CC BY 4.0.
 
 Cases:
 
 - document/pdf/joss-09534
+
+## CC BY 4.0
+
+Evidence: https://joss.theoj.org/papers/10.21105/joss.11170
+
+Attribution:
+
+- Harrison, K., Fragata Mendes, M., Haasjes, C., & Hein, G. (2026). Optiland: Open-Source Optical Design Software in Python. Journal of Open Source Software, 11(127), 11170. https://doi.org/10.21105/joss.11170. CC BY 4.0.
+
+Cases:
+
+- document/pdf/joss-11170
+
+## CC BY 4.0
+
+Evidence: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232992
+
+Attribution:
+
+- Takehara S, Takaku Y, Shimomura M, Hariyama T (2020) Imaging dataset of fresh hydrous plants obtained by field-emission scanning electron microscopy conducted using a protective NanoSuit. PLoS ONE 15(5): e0232992. https://doi.org/10.1371/journal.pone.0232992. CC BY 4.0.
+
+Cases:
+
+- document/pdf/plos-0232992
+
+## CC BY 4.0
+
+Evidence: https://jsss.copernicus.org/articles/10/171/2021/
+
+Attribution:
+
+- Wu, Y., Wirthmann, E., Klöpzig, U., and Hausotte, T.: Investigation of a metrological atomic force microscope system with a combined cantilever position, bending and torsion detection system, J. Sens. Sens. Syst., 10, 171–177, https://doi.org/10.5194/jsss-10-171-2021, 2021. CC BY 4.0. Figure 1 is a changed version of Figure 1 in Wu et al. (2021), Nano Express 2, 010035, https://doi.org/10.1088/2632-959X/abed5e, CC BY 4.0.
+
+Cases:
+
+- document/pdf/copernicus-jsss-10-171-2021
+
+## CC BY 4.0
+
+Evidence: https://www.beilstein-journals.org/bjnano/articles/11/57
+
+Attribution:
+
+- Isiyaku, A. K.; Ali, A. H.; Nayan, N. Structural optical and electrical properties of a transparent conductive ITO/Al–Ag/ITO multilayer contact. Beilstein J. Nanotechnol. 2020, 11, 695–702. https://doi.org/10.3762/bjnano.11.57. CC BY 4.0.
+
+Cases:
+
+- document/pdf/beilstein-bjnano-11-57
 
 ## CC BY 4.0
 
@@ -2594,6 +2677,46 @@ Cases:
 
 - scientific/ndpi/hamamatsu-1
 
+## CC0 1.0 Universal
+
+Evidence: https://www.seanoe.org/data/00372/48324/
+
+Attribution:
+
+- Javier Escartin (2017). ODEMAR shipboard Pourquoi Pas? multibeam bathymetry. SEANOE. https://doi.org/10.17882/48324. CC0 1.0. Copy taken from https://doi.org/10.5281/zenodo.24775477, where it is listed as CC BY 4.0.
+
+Cases:
+
+- geo/netcdf-classic/odemar-bathymetry
+
+## CC0 1.0 Universal
+
+Evidence: https://zenodo.org/records/23291107
+
+Attribution:
+
+- Caillin Ryan (2025). Scanning Probe Microscope and Force-Displacement Behavior of HfTiZrNbTaCN Nanoindent, 5-c_3mN_QS-SPM_5um_5x5__018 TF_POST.bcrf. Zenodo. https://doi.org/10.5281/zenodo.23291107. CC0 1.0. Unchanged file.
+- Caillin Ryan (2025). Scanning Probe Microscope and Force-Displacement Behavior of HfTiZrNbTaCN Nanoindent, 5-c_3mN_QS-SPM_5um_5x5__018 TF_POST.sdf. Zenodo. https://doi.org/10.5281/zenodo.23291107. CC0 1.0. Unchanged file.
+
+Cases:
+
+- scientific/bcrf/hecn-indent-triboscan
+- scientific/sdf/hecn-indent-gwyddion
+
+## CC0 1.0 Universal
+
+Evidence: https://zenodo.org/records/8201849
+
+Attribution:
+
+- Crop of Au_UTC_330kX_2650e_0p1596s_03.dm3 and its label from: Sytwu, K., Rangel DaCosta, L., Scott, M. (2023). Segmented high-resolution transmission electron microscopy images of nanoparticles. https://doi.org/10.7941/D1SP93. CC0 1.0.
+- Sytwu, K., Rangel DaCosta, L., Scott, M. (2023). Segmented high-resolution transmission electron microscopy images of nanoparticles. https://doi.org/10.7941/D1SP93. CC0 1.0. Two files, Au_UTC_330kX_2650e_0p1596s_03.dm3 and its label, unpacked from the ZIP.
+
+Cases:
+
+- scientific/dm3/gold-hrtem-330kx-03
+- scientific/gsf/gold-hrtem-crop
+
 ## CC0-1.0
 
 Evidence: https://github.com/visualcommons/gamut-dng-samples/blob/795331a2b586c0141bbdcc2040cc1a52acda9c58/MANIFEST.toml
@@ -2691,6 +2814,19 @@ Cases:
 
 ## Creative Commons Attribution 4.0 International
 
+Evidence: https://figshare.com/articles/figure/j_Lavandula_angustifolia/7477886
+
+Attribution:
+
+- Takehara S, Takaku Y, Hariyama T (2019). j.Lavandula angustifolia. figshare. https://doi.org/10.6084/m9.figshare.7477886.v2. CC BY 4.0. Unchanged file.
+
+Cases:
+
+- scientific/tiff/lavender-petal-13
+- scientific/tiff/lavender-petal-3
+
+## Creative Commons Attribution 4.0 International
+
 Evidence: https://github.com/google/libultrahdr/tree/main/tests/data
 
 Attribution:
@@ -2750,6 +2886,42 @@ Cases:
 
 ## Creative Commons Attribution 4.0 International
 
+Evidence: https://rodare.hzdr.de/record/2630
+
+Attribution:
+
+- D. Barrie Clarke, Axel D. Renno, David C. Hamilton, Sabine Gilbricht and Kai Bachmann (2024). Data publication: The spatial association of accessory minerals with biotite in granitic rocks from the South Mountain Batholith, Nova Scotia, Canada. RODARE. https://doi.org/10.14278/rodare.2630. CC BY 4.0. One file, AB-1C_XBSE_spx_sel.xpoints, unpacked from the ZIP.
+
+Cases:
+
+- scientific/mla-xpoints/south-mountain-ab1c
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://zenodo.org/records/10365872
+
+Attribution:
+
+- Helia Hooshmand-Ziafi, Mingyu Liu, Athanasios Pappas, Adam Thompson, Richard Leach and Samanta Piano (2023). Dataset for 'Comparison of coherence scanning interferometry, focus variation and confocal microscopy for surface topography measurement', Fig1_CSI1.plux. Zenodo. https://doi.org/10.5281/zenodo.10365872. CC BY 4.0. Unchanged file.
+
+Cases:
+
+- scientific/plux/sensofar-csi-1
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://zenodo.org/records/13821437
+
+Attribution:
+
+- Samra Husremovic (2024). Tailored topotactic chemistry unlocks heterostructures of magnetic intercalation compounds, Figure_4b.bcf. Zenodo. https://doi.org/10.5281/zenodo.13821437. CC BY 4.0. Unchanged file.
+
+Cases:
+
+- scientific/bcf/intercalation-film-tem-eds
+
+## Creative Commons Attribution 4.0 International
+
 Evidence: https://zenodo.org/records/13834660
 
 Attribution:
@@ -2762,6 +2934,58 @@ Cases:
 
 ## Creative Commons Attribution 4.0 International
 
+Evidence: https://zenodo.org/records/13993339
+
+Attribution:
+
+- Andrea Mancini (2024). Data for "Visible-frequency hyperbolic plasmon polaritons in a natural van der Waals crystal", sSNOM 633nm O3A raw.gsf. Zenodo. https://doi.org/10.5281/zenodo.13993339. CC BY 4.0. Unchanged file.
+- Andrea Mancini (2024). Data for "Visible-frequency hyperbolic plasmon polaritons in a natural van der Waals crystal", sSNOM 730nm O3A raw.gsf. Zenodo. https://doi.org/10.5281/zenodo.13993339. CC BY 4.0. Unchanged file.
+
+Cases:
+
+- scientific/gsf/mancini-snom-633nm
+- scientific/gsf/mancini-snom-730nm-detail
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://zenodo.org/records/14094980
+
+Attribution:
+
+- Central Laser Facility, Centro de Láseres Pulsados, David Haddock, Sam Astbury, Iuliana-Mariana Vladisavlevici, Michael Ehret and Philip Bradford (2024). Optical profilometry of the surface of debris catchers used in laser-plasma experiments at ELI-NP, "Physical probe Profilometer Scan 300s 10mm 10mg.OPDx". Zenodo. https://doi.org/10.5281/zenodo.14094980. CC BY 4.0. Unchanged file.
+- Central Laser Facility, Centro de Láseres Pulsados, David Haddock, Sam Astbury, Iuliana-Mariana Vladisavlevici, Michael Ehret and Philip Bradford (2024). Optical profilometry of the surface of debris catchers used in laser-plasma experiments at ELI-NP, "VSI 2x 0.55xFOV high damage area.OPDx". Zenodo. https://doi.org/10.5281/zenodo.14094980. CC BY 4.0. Unchanged file.
+
+Cases:
+
+- scientific/opdx/eli-np-stylus-line
+- scientific/opdx/eli-np-vsi-damage
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://zenodo.org/records/15500562
+
+Attribution:
+
+- Marcela Díaz (2025). Spectral Phasor Analysis for Hyperspectral Imaging of Acridine Orange Photophysics in Cells, "fig 2_SP_NIH_fixed cell.lsm". Zenodo. https://doi.org/10.5281/zenodo.15500562. CC BY 4.0. Unchanged file.
+
+Cases:
+
+- scientific/lsm/acridine-orange-nih-lambda
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://zenodo.org/records/15525892
+
+Attribution:
+
+- Olivia Jackson (2025). Data for Determination of the atmospheric volatility of pesticides using FIGAERO-chemical ionisation mass spectrometry, "PEG Syringe and PEG atomisation 1.h5". Zenodo. https://doi.org/10.5281/zenodo.15525892. CC BY 4.0. Unchanged file.
+
+Cases:
+
+- scientific/tofwerk/figaero-peg-1
+
+## Creative Commons Attribution 4.0 International
+
 Evidence: https://zenodo.org/records/15789575
 
 Attribution:
@@ -2771,6 +2995,42 @@ Attribution:
 Cases:
 
 - scientific/gsf/hela-z
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://zenodo.org/records/17350453
+
+Attribution:
+
+- Sukanya Das, Roland Bennewitz, Tobias Kraus and Michael Alexander Horst Klos (2025). Data set for the manuscript "Local Networks of Electrical Conductance in Hybrid Gold Nanoparticle-Polymer Films", "scan area2_second_save-2024.03.05-16.36.20.646.jpk". Zenodo. https://doi.org/10.5281/zenodo.17350453. CC BY 4.0. Unchanged file.
+
+Cases:
+
+- scientific/jpk/das-conductive-film-height
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://zenodo.org/records/17736039
+
+Attribution:
+
+- Diego Morone (2025). Test sample for deconvolution benchmarking, small.tif. Zenodo. https://doi.org/10.5281/zenodo.17736039. CC BY 4.0. Unchanged file.
+
+Cases:
+
+- scientific/tiff/tubulin-zstack
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://zenodo.org/records/17895760
+
+Attribution:
+
+- Jan Eglinger and Laure Plantard (2025). Example OME-TIFF dataset acquired with VisiView version 7. Zenodo. https://doi.org/10.5281/zenodo.17895760. CC BY 4.0. Five files of position s1 and their companion file, unpacked from the ZIP.
+
+Cases:
+
+- scientific/ome-tiff/visiview-companion-sg1-s1
 
 ## Creative Commons Attribution 4.0 International
 
@@ -2822,10 +3082,35 @@ Cases:
 
 ## Creative Commons Attribution 4.0 International
 
+Evidence: https://zenodo.org/records/22109006
+
+Attribution:
+
+- Kevin Lydry Akamba, Thomas Florent Noel Kanaa and Ludovic Ngongang (2026). Surface Roughness Data and MATLAB Scripts, donnee1.x3p. Zenodo. https://doi.org/10.5281/zenodo.22109006. CC BY 4.0. Unchanged file.
+
+Cases:
+
+- scientific/x3p/mahr-ps10-profile
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://zenodo.org/records/3965930
+
+Attribution:
+
+- Martin Cordiner and Emmanuel Garcia-Berrios (2020). ALMA Titan image cubes for CH3CN, HC3N and HNC observed August 2016 and May 2017. Zenodo. https://doi.org/10.5281/zenodo.3965930. CC BY 4.0. Unchanged file. This work makes use of the following ALMA data: ADS/JAO.ALMA#2015.1.01023.S. ALMA is a partnership of ESO (representing its member states), NSF (USA) and NINS (Japan), together with NRC (Canada), NSTC and ASIAA (Taiwan), and KASI (Republic of Korea), in cooperation with the Republic of Chile. The Joint ALMA Observatory is operated by ESO, AUI/NRAO and NAOJ.
+
+Cases:
+
+- scientific/fits/alma-titan-ch3cn-2016
+
+## Creative Commons Attribution 4.0 International
+
 Evidence: https://zenodo.org/records/60434
 
 Attribution:
 
+- Christian Rankl (2016). Atomic Force Microscopy Images of Various Specimens, image_7.mi and image_7.png. Zenodo. https://doi.org/10.5281/zenodo.60434. CC BY 4.0. Unchanged files.
 - Christian Rankl. Atomic Force Microscopy Images of Various Specimens. Zenodo (2016). https://doi.org/10.5281/zenodo.60434 (CC BY 4.0). Unmodified files. The sample selections are independent measurements.
 
 Cases:
@@ -2844,6 +3129,18 @@ Attribution:
 Cases:
 
 - scientific/lif/project007-lif
+
+## Creative Commons Attribution 4.0 International
+
+Evidence: https://zenodo.org/records/7053322
+
+Attribution:
+
+- Lisanne Demelius, Matthias Blatnik, Katrin Unger, Paola Parlanti, Mauro Gemmi and Anna Maria Coclite (2022). 5D-NP-FABTECH_ALD - Open Dataset, ZnOonpHEMA_100cycles_30W_20210527_AFM_P2-4.nid. Zenodo. https://doi.org/10.5281/zenodo.7053322. CC BY 4.0. Unchanged file.
+
+Cases:
+
+- scientific/nid/zno-phema-down-scan
 
 ## Creative Commons Attribution 4.0 International
 
@@ -4086,12 +4383,15 @@ Evidence: https://pubs.usgs.gov/documentation/faq
 
 Attribution:
 
-- Albert Williams Jr.
 - Charles D. Walcott
 - Charles H. Thorman, Harald Drewes, Michael Lane
 - David W. Houseknecht, Katherine J. Whidden, Christopher D. Connors, Richard O. Lease, Christopher J. Schenk, Tracey J. Mercier, William A. Rouse, Palma J. Botterell, Rebecca A. Smith, Margaret M. Sanders, William H. Craddock, Christina A. DeVera, Christopher P. Garrity, Marc L. Buursink, C. Özgen Karacan, Samuel J. Heller, Thomas E. Moore, Julie A. Dumoulin, Marilyn E. Tennyson, Katherine L. French, Cheryl A. Woodall, Ronald M. Drake II, Kristen R. Marra, Thomas M. Finn, Scott A. Kinney, Chilisa M. Shorten
 - George Curtis Martin, Frank James Katz
+- Kinoshita, W.T., Davis, W.E., and Peterson, D.L., 1969, Principal facts for gravity stations in Lemhi and Birch Creek Valleys, Lemhi County, Idaho: U.S. Geological Survey Open-File Report 69-137, https://doi.org/10.3133/ofr69137. Public domain. Credit: U.S. Geological Survey.
+- Rupert, M.G., 1999, Improvements to the DRASTIC ground-water vulnerability mapping method: U.S. Geological Survey Fact Sheet 066-99, https://doi.org/10.3133/fs06699. Public domain. Credit: U.S. Geological Survey.
+- Twichell, D.C., 1979, Single-channel seismic-reflection profiles and side-scan sonar records collected during June 8-14, 1977, in the Middle Atlantic Shelf area: U.S. Geological Survey Open-File Report 79-580, https://doi.org/10.3133/ofr79580. Public domain. Credit: U.S. Geological Survey.
 - Whitman Cross, Samuel Franklin Emmons
+- Williams, A., 1883, Gold and silver conversion tables: U.S. Geological Survey Bulletin 2, https://doi.org/10.3133/b2. Credit: U.S. Geological Survey.
 
 Cases:
 
@@ -4100,7 +4400,26 @@ Cases:
 - document/pdf/usgs-b1500
 - document/pdf/usgs-b2
 - document/pdf/usgs-b500
+- document/pdf/usgs-fs06699-crop
 - document/pdf/usgs-fs20203001
+- document/pdf/usgs-ofr69137-rotated
+- document/pdf/usgs-ofr79580-scan
+
+## Public domain
+
+Evidence: https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf
+
+Attribution:
+
+- U.S. Geological Survey, 2025, Gallium, in Mineral commodity summaries 2025 (ver. 1.0, January 2025): U.S. Geological Survey, p. 74–75, https://doi.org/10.3133/mcs2025. Public domain. Credit: U.S. Geological Survey.
+- U.S. Geological Survey, 2025, Germanium, in Mineral commodity summaries 2025 (ver. 1.0, January 2025): U.S. Geological Survey, p. 80–81, https://doi.org/10.3133/mcs2025. Public domain. Credit: U.S. Geological Survey.
+- U.S. Geological Survey, 2025, Germanium, in Mineral commodity summaries 2025 (ver. 1.1, February 2025): U.S. Geological Survey, p. 80–81, https://doi.org/10.3133/mcs2025. Public domain. Credit: U.S. Geological Survey.
+
+Cases:
+
+- document/pdf/usgs-mcs2025-gallium
+- document/pdf/usgs-mcs2025-germanium-v1-0
+- document/pdf/usgs-mcs2025-germanium-v1-1
 
 ## Public domain (record license other-pd)
 
@@ -4120,7 +4439,7 @@ Evidence: https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-
 
 Attribution:
 
-- National Bureau of Standards
+- National Bureau of Standards (1980), DES Modes of Operation, Federal Information Processing Standards Publication 81, https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub81.pdf. Republished courtesy of the National Institute of Standards and Technology.
 - National Bureau of Standards, FIPS 81
 - National Institute of Standards and Technology
 
@@ -4264,6 +4583,18 @@ Attribution:
 Cases:
 
 - document/pdf/nasa-ntrs-rotated-scan
+
+## Unknown
+
+Evidence: https://github.com/qpdf/qpdf/blob/007cd91a12f33407b403da68f8610afaf9eefca5/NOTICE.md
+
+Attribution:
+
+- No known owner. The page picture is a monogram without a stated origin.
+
+Cases:
+
+- document/pdf/qpdf-rc4-jpeg-images
 
 ## USGS public domain data
 

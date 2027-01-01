@@ -9,7 +9,7 @@
     "family": "pdf",
     "extensions": ["pdf"],
     "mediaTypes": ["application/pdf"],
-    "features": ["format.pdf", "layout.single-file", "pdf.soft-mask"]
+    "features": ["document.published", "format.pdf", "layout.single-file", "pdf.soft-mask"]
   },
   "layout": {
     "kind": "single-file",
@@ -38,7 +38,7 @@
   "rights": {
     "licenseName": "CC BY 4.0",
     "evidenceUrl": "https://arxiv.org/abs/2006.10256",
-    "attribution": "Charles R. Harris and coauthors, Array programming with NumPy",
+    "attribution": "Harris, C. R., Millman, K. J., van der Walt, S. J. et al. (2020). Array Programming with NumPy. arXiv:2006.10256v1. CC BY 4.0.",
     "redistribution": "allowed",
     "spdx": "CC-BY-4.0"
   },
@@ -92,7 +92,7 @@
     }
   },
   "coverage": {
-    "features": ["format.pdf", "layout.single-file", "pdf.soft-mask"],
+    "features": ["document.published", "format.pdf", "layout.single-file", "pdf.soft-mask"],
     "selectionReason": "Large images with soft masks next to vector drawings.",
     "priority": "medium"
   },

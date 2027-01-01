@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/opdx/eli-np-vsi-damage",
+  "caseRevision": 1,
+  "title": "Optical profiler map of laser damage with missing heights",
+  "description": "1200 by 1000 heights in µm from a Bruker ContourX. 101,996 samples have no value.",
+  "domain": "scientific",
+  "format": {
+    "family": "opdx",
+    "extensions": ["opdx"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "discipline.surfaces",
+      "endian.little",
+      "format.opdx",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "samples.nan"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "vsi-damage.opdx",
+    "requiredPaths": ["vsi-damage.opdx"]
+  },
+  "assets": [
+    {
+      "path": "vsi-damage.opdx",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "eli-np-debris-14094980",
+      "sourcePath": "VSI 2x 0.55xFOV high damage area.OPDx",
+      "resolvedUrl": "https://zenodo.org/records/14094980/files/VSI%202x%200.55xFOV%20high%20damage%20area.OPDx?download=1",
+      "bytes": 9605019,
+      "sha256": "e84cd22fb7e31a62ba78f1d7f7500c05e04392c1938e64a0d9a480ba40429eac"
+    }
+  ],
+  "provenance": {
+    "sourceId": "eli-np-debris-14094980",
+    "originalUrl": "https://zenodo.org/records/14094980/files/VSI%202x%200.55xFOV%20high%20damage%20area.OPDx?download=1",
+    "resolvedAt": "2027-01-01T03:46:09Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://zenodo.org/records/14094980",
+    "attribution": "Central Laser Facility, Centro de Láseres Pulsados, David Haddock, Sam Astbury, Iuliana-Mariana Vladisavlevici, Michael Ehret and Philip Bradford (2024). Optical profilometry of the surface of debris catchers used in laser-plasma experiments at ELI-NP, \"VSI 2x 0.55xFOV high damage area.OPDx\". Zenodo. https://doi.org/10.5281/zenodo.14094980. CC BY 4.0. Unchanged file.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Surface of a debris catcher in a laser experiment. The metadata hold no operator, path or comment."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "SurfaceTopography",
+        "version": "1.31.0",
+        "operation": "second_sources.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "height",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1200,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 2.5212645706816925,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 1000,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 2.5212645706816925,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [-33.90239005215836],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "height",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1200,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 2.5212645706816925,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 1000,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 2.5212645706816925,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [-33.88242901187134],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "height",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1200,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 2.5212645706816925,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 1000,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 2.5212645706816925,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [
+            -33.84396777358246, -33.82094352962876, -33.802320073059086, -33.83505663564301,
+            -33.809911887809754, -33.83987741518402, -33.83989339314652, -33.867599180110936,
+            -33.84912409033585, -33.825093234745026, -33.86103452009201, -33.852808151973726,
+            -33.85194077686691, -33.8325298350029, -33.77483112987137
+          ],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "height",
+          "axes": [
+            {
+              "id": "x",
+              "length": 1200,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 2.5212645706816925,
+              "unit": "µm"
+            },
+            {
+              "id": "y",
+              "length": 1000,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 2.5212645706816925,
+              "unit": "µm"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [
+            null,
+            null,
+            -36.49133355353546,
+            -36.437001633358,
+            -36.2792717527504,
+            null,
+            null,
+            null,
+            null,
+            null,
+            -35.71865983042527,
+            -36.43038219175339,
+            -34.49473649056244,
+            -34.69053044296265,
+            -33.983014850902556
+          ],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 599,
+            "y": 497,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": []
+          }
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 9670555,
+      "maxFrames": 4,
+      "maxDecodedPixels": 32,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "discipline.surfaces",
+      "endian.little",
+      "format.opdx",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "samples.nan"
+    ],
+    "selectionReason": "An area map from the optical profiler writer of OPDx, with missing samples in a real measurement.",
+    "priority": "high"
+  },
+  "notes": [
+    "The file states a pixel size of 2.52126 µm. The stored extents are the distances between the first and the last sample, 1199 and 999 pixels.",
+    "Heights are the stored float32 values times the stored scale. Missing heights are NaN.",
+    "The record says that the instrument software filled some of the missing data in damaged areas."
+  ]
+}

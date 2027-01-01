@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "caseId": "document/pdf/usgs-fs06699-crop",
+  "input": {
+    "path": "usgs-fs06699-crop.pdf",
+    "bytes": 131860,
+    "sha256": "fb4b84cd50da6de96d8797a618c27efb7161f3613d73a5022881158da4eaf408"
+  },
+  "coordinates": {
+    "unit": "pt",
+    "origin": "top-left",
+    "y": "down",
+    "page": "displayed",
+    "order": ["left", "top", "right", "bottom"]
+  },
+  "reader": {
+    "name": "MuPDF",
+    "version": "1.28.7"
+  },
+  "check": {
+    "name": "Poppler",
+    "version": "26.01.0",
+    "largestDifference": {
+      "page": 0.0,
+      "picture": 0.005,
+      "lineSide": 0.004,
+      "lineEdge": 3.216
+    },
+    "disagreements": [
+      {
+        "page": 1,
+        "item": "edges of 'Improvements to the DRASTIC Ground-Water'",
+        "mupdf": "[116.97, 144.51]",
+        "poppler": "[124.01, 142.51]"
+      }
+    ]
+  },
+  "tolerance": {
+    "page": 0.01,
+    "picture": 0.05,
+    "lineSide": 1,
+    "lineEdge": 4
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "mediaBox": [-90.0, 0.0, 702.0, 792.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 792.0, 792.0],
+        "cropBox": [90.0, 0.0, 702.0, 792.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 2,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "mediaBox": [-90.0, 0.0, 702.0, 792.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 792.0, 792.0],
+        "cropBox": [90.0, 0.0, 702.0, 792.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 3,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "mediaBox": [-90.0, 0.0, 702.0, 792.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 792.0, 792.0],
+        "cropBox": [90.0, 0.0, 702.0, 792.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 4,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "mediaBox": [-90.0, 0.0, 702.0, 792.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 792.0, 792.0],
+        "cropBox": [90.0, 0.0, 702.0, 792.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 5,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "mediaBox": [-90.0, 0.0, 702.0, 792.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 792.0, 792.0],
+        "cropBox": [90.0, 0.0, 702.0, 792.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 6,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "mediaBox": [-90.0, 0.0, 702.0, 792.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 792.0, 792.0],
+        "cropBox": [90.0, 0.0, 702.0, 792.0]
+      },
+      "storedText": true
+    }
+  ],
+  "pictures": [
+    {
+      "object": 164,
+      "width": 1052,
+      "height": 732,
+      "bits": 8,
+      "colorSpace": "DeviceRGB",
+      "encoding": "jpeg",
+      "placements": [
+        {
+          "page": 1,
+          "box": [35.23, 21.71, 577.52, 220.35]
+        }
+      ]
+    },
+    {
+      "object": 165,
+      "width": 469,
+      "height": 370,
+      "bits": 8,
+      "colorSpace": "Indexed",
+      "encoding": "flate",
+      "paletteColors": 256,
+      "placements": [
+        {
+          "page": 1,
+          "box": [78.5, 358.74, 535.5, 719.26]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "page": 1,
+      "text": "U.S. Department of the Interior",
+      "box": [36.0, 734.66, 151.62, 745.68]
+    },
+    {
+      "page": 1,
+      "text": "Improvements to the DRASTIC Ground-Water",
+      "box": [36.0, 116.97, 465.14, 144.51]
+    },
+    {
+      "page": 3,
+      "text": "EXPLANATION FOR BOXPLOTS",
+      "box": [88.26, 36.02, 225.61, 48.28]
+    },
+    {
+      "page": 3,
+      "text": "soil drainage categories, upper Snake River Basin, 1991–94.",
+      "box": [324.94, 696.39, 567.05, 708.76]
+    },
+    {
+      "page": 5,
+      "text": "others (1991), eastern Snake River Plain, 1980–91.",
+      "box": [46.37, 722.68, 251.47, 736.05]
+    }
+  ]
+}

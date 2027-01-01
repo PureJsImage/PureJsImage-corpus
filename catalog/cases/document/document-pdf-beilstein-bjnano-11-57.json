@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/beilstein-bjnano-11-57",
+  "caseRevision": 1,
+  "title": "Beilstein J. Nanotechnol. 11, 695, ITO contacts",
+  "description": "8 page paper with AFM, FESEM, EDXS and XRD figures.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": [
+      "compression.jpeg",
+      "document.published",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.soft-mask"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "beilstein-bjnano-11-57.pdf",
+    "requiredPaths": ["beilstein-bjnano-11-57.pdf"]
+  },
+  "assets": [
+    {
+      "path": "beilstein-bjnano-11-57.pdf",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "beilstein",
+      "sourcePath": "bjnano/content/pdf/2190-4286-11-57.pdf",
+      "bytes": 1822370,
+      "sha256": "420193126be2c17d170a3a65394a8e097c4147ddbab6f0a93bc873b3fbf8db76",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://www.beilstein-journals.org/bjnano/content/pdf/2190-4286-11-57.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "beilstein",
+    "originalUrl": "https://doi.org/10.3762/bjnano.11.57",
+    "resolvedAt": "2027-01-01T03:01:01Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://www.beilstein-journals.org/bjnano/articles/11/57",
+    "attribution": "Isiyaku, A. K.; Ali, A. H.; Nayan, N. Structural optical and electrical properties of a transparent conductive ITO/Al–Ag/ITO multilayer contact. Beilstein J. Nanotechnol. 2020, 11, 695–702. https://doi.org/10.3762/bjnano.11.57. CC BY 4.0.",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Names and work addresses of the authors. Page 1 prints a private mail address as the contact of the corresponding author. Do not copy it into records, previews or examples."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "page boxes, rotations, picture rows, picture places and text lines",
+        "result": "success"
+      },
+      {
+        "implementation": "MuPDF",
+        "version": "1.28.7",
+        "operation": "page boxes, rotations, picture objects, picture places and text lines",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 8,
+      "images": 10,
+      "encrypted": "no",
+      "softMaskRows": 4,
+      "distinctImageObjects": 6,
+      "jpegImages": 2,
+      "otherImages": 8,
+      "rotation0Pages": 8,
+      "firstImageWidth": 962,
+      "firstImageHeight": 705,
+      "firstImageColor": "rgb",
+      "firstImageBits": 8,
+      "firstImageEncoding": "image"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 1822370,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 10,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "compression.jpeg",
+      "document.published",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.soft-mask"
+    ],
+    "selectionReason": "Four micrographs look alike, four pictures have a soft mask and two are JPEG without one. Table 2 has powers of ten and units.",
+    "priority": "high"
+  },
+  "notes": [
+    "Edition: Version of record, Beilstein J. Nanotechnol. 2020, 11, 695-702, 2020-04-27. Crossref lists no later correction.",
+    "Producer reported by pdfinfo: Beilstein Publishing System 5.2 and iText 2.1.7 (by lowagie.com).",
+    "No separate license was found for the journal logo on page 1. Do not cut it out."
+  ]
+}

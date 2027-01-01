@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "ryan-hecn-indent-23291107",
+  "project": "Scanning Probe Microscope and Force-Displacement Behavior of HfTiZrNbTaCN Nanoindentation",
+  "homepage": "https://zenodo.org/records/23291107",
+  "sourceType": "http-file",
+  "trackingRef": "https://zenodo.org/records/23291107",
+  "pinnedRevision": "10.5281/zenodo.23291107",
+  "evidence": {
+    "sourceUrls": [
+      "https://zenodo.org/records/23291107",
+      "https://doi.org/10.5281/zenodo.23291107"
+    ],
+    "licenseUrls": [
+      "https://zenodo.org/records/23291107",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Check the record, the license, the file checksums and the sample values before adding another version.",
+  "notes": ["The record page states the license for the whole upload."]
+}

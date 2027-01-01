@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/bcrf/hecn-indent-triboscan",
+  "caseRevision": 1,
+  "title": "Nanoindent in a ceramic, TriboScan BCRF",
+  "description": "512 by 512 float32 heights in nm over a field of 600 by 600 nm. The text header is UTF-16.",
+  "domain": "scientific",
+  "format": {
+    "family": "bcrf",
+    "extensions": ["bcrf"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "compression.none",
+      "discipline.surfaces",
+      "endian.little",
+      "format.bcrf",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "indent.bcrf",
+    "requiredPaths": ["indent.bcrf"]
+  },
+  "assets": [
+    {
+      "path": "indent.bcrf",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "ryan-hecn-indent-23291107",
+      "sourcePath": "5-c_3mN_QS-SPM_5um_5x5__018 TF_POST.bcrf",
+      "resolvedUrl": "https://zenodo.org/records/23291107/files/5-c_3mN_QS-SPM_5um_5x5__018%20TF_POST.bcrf?download=1",
+      "bytes": 1052672,
+      "sha256": "7f6ead35cb6c371e975795001e057b00f21da39d08cb7d06f9785e646e815feb"
+    }
+  ],
+  "provenance": {
+    "sourceId": "ryan-hecn-indent-23291107",
+    "originalUrl": "https://zenodo.org/records/23291107/files/5-c_3mN_QS-SPM_5um_5x5__018%20TF_POST.bcrf?download=1",
+    "resolvedAt": "2027-01-01T03:46:19Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC0 1.0 Universal",
+    "spdx": "CC0-1.0",
+    "evidenceUrl": "https://zenodo.org/records/23291107",
+    "attribution": "Caillin Ryan (2025). Scanning Probe Microscope and Force-Displacement Behavior of HfTiZrNbTaCN Nanoindent, 5-c_3mN_QS-SPM_5um_5x5__018 TF_POST.bcrf. Zenodo. https://doi.org/10.5281/zenodo.23291107. CC0 1.0. Unchanged file.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Polished ceramic sample. The header holds a sample number, the stage position and tip data."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "79fdc138e2a43b4757fc02d99a6109109014b0e3f406ae4f8713db76d2995fc1"
+      },
+      {
+        "implementation": "SurfaceTopography",
+        "version": "1.31.0",
+        "operation": "second_sources.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.171875,
+              "unit": "nm"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.171875,
+              "unit": "nm"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [167.75308227539062],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.171875,
+              "unit": "nm"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.171875,
+              "unit": "nm"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [167.50576782226562],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.171875,
+              "unit": "nm"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.171875,
+              "unit": "nm"
+            }
+          ],
+          "sampleType": "float64",
+          "values": [
+            134.69854736328125, 134.7180633544922, 134.77777099609375, 134.867919921875,
+            134.9298858642578, 134.54348754882812, 134.50399780273438, 134.55587768554688,
+            134.62692260742188, 134.71307373046875, 134.91738891601562, 134.90249633789062,
+            134.89938354492188, 134.9471893310547, 135.07647705078125
+          ],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 250,
+            "y": 250,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": []
+          }
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.171875,
+              "unit": "nm"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.171875,
+              "unit": "nm"
+            }
+          ],
+          "sampleType": "float64",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 512,
+            "height": 512,
+            "fixedIndices": []
+          },
+          "sha256": "79fdc138e2a43b4757fc02d99a6109109014b0e3f406ae4f8713db76d2995fc1"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 1118208,
+      "maxFrames": 4,
+      "maxDecodedPixels": 262161,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "compression.none",
+      "discipline.surfaces",
+      "endian.little",
+      "format.bcrf",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay"
+    ],
+    "selectionReason": "A Unicode BCRF from an instrument program with heights in nm. The other BCRF case has unknown rights.",
+    "priority": "high"
+  },
+  "notes": [
+    "The header size of 2048 counts characters of two bytes, so the samples start at byte 4096.",
+    "scientific/sdf/hecn-indent-gwyddion holds the same scan as text with six digits. The largest difference is 0.0005 nm."
+  ]
+}

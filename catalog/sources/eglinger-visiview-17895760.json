@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "eglinger-visiview-17895760",
+  "project": "Example OME-TIFF dataset acquired with VisiView version 7",
+  "homepage": "https://zenodo.org/records/17895760",
+  "sourceType": "archive",
+  "trackingRef": "https://zenodo.org/records/17895760",
+  "pinnedRevision": "10.5281/zenodo.17895760",
+  "evidence": {
+    "sourceUrls": [
+      "https://zenodo.org/records/17895760",
+      "https://doi.org/10.5281/zenodo.17895760"
+    ],
+    "licenseUrls": [
+      "https://zenodo.org/records/17895760",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Check the record, the license, the file checksums and the sample values before adding another version.",
+  "notes": ["The record page states the license for the whole upload."]
+}

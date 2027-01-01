@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/nid/zno-phema-down-scan",
+  "caseRevision": 1,
+  "title": "Nanosurf scan of zinc oxide on a polymer film, downward",
+  "description": "512 by 512 int16 samples over 500 by 500 nm with height, amplitude and phase in two directions. The scan direction is Down.",
+  "domain": "scientific",
+  "format": {
+    "family": "nid",
+    "extensions": ["nid"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "discipline.surfaces",
+      "endian.little",
+      "format.nid",
+      "image.bit-depth.16",
+      "image.sample.signed",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "zno-phema.nid",
+    "requiredPaths": ["zno-phema.nid"]
+  },
+  "assets": [
+    {
+      "path": "zno-phema.nid",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "zenodo-7053322",
+      "sourcePath": "ZnOonpHEMA_100cycles_30W_20210527_AFM_P2-4.nid",
+      "resolvedUrl": "https://zenodo.org/api/records/7053322/files/ZnOonpHEMA_100cycles_30W_20210527_AFM_P2-4.nid/content",
+      "bytes": 3163213,
+      "sha256": "06ee36689763efba23ad1bef61dc9048e8c6a99407a937eaf26521902b536e20"
+    }
+  ],
+  "provenance": {
+    "sourceId": "zenodo-7053322",
+    "originalUrl": "https://zenodo.org/api/records/7053322/files/ZnOonpHEMA_100cycles_30W_20210527_AFM_P2-4.nid/content",
+    "resolvedAt": "2027-01-01T03:46:39Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://zenodo.org/records/7053322",
+    "attribution": "Lisanne Demelius, Matthias Blatnik, Katrin Unger, Paola Parlanti, Mauro Gemmi and Anna Maria Coclite (2022). 5D-NP-FABTECH_ALD - Open Dataset, ZnOonpHEMA_100cycles_30W_20210527_AFM_P2-4.nid. Zenodo. https://doi.org/10.5281/zenodo.7053322. CC BY 4.0. Unchanged file.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Coated polymer film. The header holds the serial number of the controller and no person."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "4dde90c633902959168b295b15a024c82b0b8eb12c0f0a5a30c62bcc4d88dd63"
+      },
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "388bbd64c01a8ecf9bd85abe5332ea266e81dd5dc1e18f72e291f127a0f743bb"
+      },
+      {
+        "implementation": "SurfaceTopography",
+        "version": "1.31.0",
+        "operation": "second_sources.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "channel/1/forward",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "step": 9.765625e-10,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "step": -9.765625e-10,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "int16",
+          "values": [18944],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "channel/1/forward",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "step": 9.765625e-10,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "step": -9.765625e-10,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "int16",
+          "values": [19005],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "channel/1/forward",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "step": 9.765625e-10,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "step": -9.765625e-10,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "int16",
+          "values": [
+            19616, 19617, 19613, 19615, 19613, 19623, 19623, 19620, 19621, 19622, 19628, 19626,
+            19628, 19628, 19630
+          ],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 311,
+            "y": 37,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "channel/1/forward",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "step": 9.765625e-10,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "step": -9.765625e-10,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "int16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 512,
+            "height": 512,
+            "fixedIndices": []
+          },
+          "sha256": "4dde90c633902959168b295b15a024c82b0b8eb12c0f0a5a30c62bcc4d88dd63"
+        },
+        {
+          "dataset": "channel/1/backward",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "step": 9.765625e-10,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "step": -9.765625e-10,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "int16",
+          "values": [18925],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "channel/1/backward",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "step": 9.765625e-10,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "step": -9.765625e-10,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "int16",
+          "values": [19029],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "channel/1/backward",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "step": 9.765625e-10,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "step": -9.765625e-10,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "int16",
+          "values": [
+            19626, 19627, 19625, 19626, 19628, 19630, 19629, 19629, 19626, 19629, 19642, 19641,
+            19638, 19641, 19640
+          ],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 311,
+            "y": 37,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": []
+          }
+        },
+        {
+          "dataset": "channel/1/backward",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "step": 9.765625e-10,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "step": -9.765625e-10,
+              "unit": "m"
+            }
+          ],
+          "sampleType": "int16",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 512,
+            "height": 512,
+            "fixedIndices": []
+          },
+          "sha256": "388bbd64c01a8ecf9bd85abe5332ea266e81dd5dc1e18f72e291f127a0f743bb"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 3228749,
+      "maxFrames": 8,
+      "maxDecodedPixels": 524322,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "discipline.surfaces",
+      "endian.little",
+      "format.nid",
+      "image.bit-depth.16",
+      "image.sample.signed",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay"
+    ],
+    "selectionReason": "16-bit samples and the scan direction Down. The other NID case has 32-bit samples and the direction Up.",
+    "priority": "medium"
+  },
+  "notes": [
+    "The regions hold the stored height counts. Metres are -8.64e-7 + (count + 32768) * 1.728e-6 / 65536.",
+    "The regions start at the last stored line, as SurfaceTopography and Gwyddion show the file. NSFopen returns the lines in file order. The header does not say which edge of the sample comes first, so the vertical direction has no independent proof.",
+    "The dataset names follow scientific/nid/nid-1-nid."
+  ]
+}

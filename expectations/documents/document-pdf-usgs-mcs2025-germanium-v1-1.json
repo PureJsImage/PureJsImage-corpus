@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "caseId": "document/pdf/usgs-mcs2025-germanium-v1-1",
+  "input": {
+    "path": "usgs-mcs2025-germanium-v1-1.pdf",
+    "bytes": 809495,
+    "sha256": "91c1abf4271928e13390c07baa9ee399fab52b4a3cf163cf57d3058999a39c87"
+  },
+  "coordinates": {
+    "unit": "pt",
+    "origin": "top-left",
+    "y": "down",
+    "page": "displayed",
+    "order": ["left", "top", "right", "bottom"]
+  },
+  "reader": {
+    "name": "MuPDF",
+    "version": "1.28.7"
+  },
+  "check": {
+    "name": "Poppler",
+    "version": "26.01.0",
+    "largestDifference": {
+      "page": 0.0,
+      "picture": 0.0,
+      "lineSide": 0.005,
+      "lineEdge": 0.004
+    },
+    "disagreements": []
+  },
+  "tolerance": {
+    "page": 0.01,
+    "picture": 0.05,
+    "lineSide": 1,
+    "lineEdge": 4
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 612.0, 792.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 612.0, 792.0],
+        "cropBox": [0.0, 0.0, 612.0, 792.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 2,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 612.0, 792.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 612.0, 792.0],
+        "cropBox": [0.0, 0.0, 612.0, 792.0]
+      },
+      "storedText": true
+    }
+  ],
+  "pictures": [],
+  "lines": [
+    {
+      "page": 1,
+      "text": "(Data in kilograms, germanium content, unless otherwise specified)",
+      "box": [157.2, 56.48, 454.6, 70.24]
+    },
+    {
+      "page": 1,
+      "text": "Price, annual average, dollars per kilogram:4",
+      "box": [46.32, 353.36, 242.88, 367.12]
+    },
+    {
+      "page": 2,
+      "text": "were estimated to have decreased",
+      "box": [410.78, 133.4, 562.75, 147.16]
+    },
+    {
+      "page": 2,
+      "text": "by about 8% in 2024",
+      "box": [45.36, 144.39, 136.69, 158.15]
+    },
+    {
+      "page": 2,
+      "text": "Antimony and titanium are substitutes for use as polymerization catalysts.",
+      "box": [45.37, 595.52, 370.74, 609.28]
+    }
+  ]
+}

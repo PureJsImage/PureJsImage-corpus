@@ -11,6 +11,7 @@
     "mediaTypes": ["application/pdf"],
     "features": [
       "compression.jpeg",
+      "document.published",
       "format.pdf",
       "layout.single-file",
       "pdf.header-offset",
@@ -100,6 +101,7 @@
   "coverage": {
     "features": [
       "compression.jpeg",
+      "document.published",
       "format.pdf",
       "layout.single-file",
       "pdf.header-offset",

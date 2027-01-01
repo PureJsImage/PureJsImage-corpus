@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "sytwu-hrtem-8201849",
+  "project": "Segmented high-resolution transmission electron microscopy images of nanoparticles",
+  "homepage": "https://zenodo.org/records/8201849",
+  "sourceType": "archive",
+  "trackingRef": "https://zenodo.org/records/8201849",
+  "pinnedRevision": "10.7941/D1SP93",
+  "evidence": {
+    "sourceUrls": ["https://zenodo.org/records/8201849", "https://doi.org/10.7941/D1SP93"],
+    "licenseUrls": [
+      "https://zenodo.org/records/8201849",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Check the record, the license, the file checksums and the sample values before adding another version.",
+  "notes": [
+    "The record names Katherine Sytwu, Luis Rangel DaCosta and Mary Scott. It is released under CC0 1.0."
+  ]
+}

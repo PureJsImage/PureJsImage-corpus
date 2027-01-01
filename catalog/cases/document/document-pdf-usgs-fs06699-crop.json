@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/usgs-fs06699-crop",
+  "caseRevision": 1,
+  "title": "USGS Fact Sheet 066-99, crop box",
+  "description": "6 page fact sheet with a crop box of 612 by 792 points inside a page of 792 by 792.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": [
+      "compression.jpeg",
+      "document.published",
+      "format.pdf",
+      "image.color.indexed",
+      "layout.single-file",
+      "pdf.crop-box",
+      "pdf.vector-figure"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "usgs-fs06699-crop.pdf",
+    "requiredPaths": ["usgs-fs06699-crop.pdf"]
+  },
+  "assets": [
+    {
+      "path": "usgs-fs06699-crop.pdf",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "usgs-publications",
+      "sourcePath": "fs/1999/0066/report.pdf",
+      "bytes": 131860,
+      "sha256": "fb4b84cd50da6de96d8797a618c27efb7161f3613d73a5022881158da4eaf408",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://pubs.usgs.gov/fs/1999/0066/report.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "usgs-publications",
+    "originalUrl": "https://pubs.usgs.gov/publication/fs06699",
+    "resolvedAt": "2027-01-01T02:56:42Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "evidenceUrl": "https://pubs.usgs.gov/documentation/faq",
+    "attribution": "Rupert, M.G., 1999, Improvements to the DRASTIC ground-water vulnerability mapping method: U.S. Geological Survey Fact Sheet 066-99, https://doi.org/10.3133/fs06699. Public domain. Credit: U.S. Geological Survey.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Name of the author and the address of a USGS office. The banner photograph shows a landscape without people."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "page boxes, rotations, picture rows, picture places and text lines",
+        "result": "success"
+      },
+      {
+        "implementation": "MuPDF",
+        "version": "1.28.7",
+        "operation": "page boxes, rotations, picture objects, picture places and text lines",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 6,
+      "images": 2,
+      "encrypted": "no",
+      "distinctImageObjects": 2,
+      "jpegImages": 1,
+      "otherImages": 1,
+      "rotation0Pages": 6,
+      "firstImageWidth": 1052,
+      "firstImageHeight": 732,
+      "firstImageColor": "rgb",
+      "firstImageBits": 8,
+      "firstImageEncoding": "jpeg"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 131860,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 6,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "compression.jpeg",
+      "document.published",
+      "format.pdf",
+      "image.color.indexed",
+      "layout.single-file",
+      "pdf.crop-box",
+      "pdf.vector-figure"
+    ],
+    "selectionReason": "The crop starts 90 points from the left, so every position is wrong when a reader uses the full page. The map and its legend are pixels only, the box plots are vector drawings.",
+    "priority": "high"
+  },
+  "notes": [
+    "Edition: USGS Fact Sheet 066-99, March 1999.",
+    "Producer reported by pdfinfo: Acrobat Distiller 3.01 for Power Macintosh.",
+    "The banner on page 1 holds the USGS logo, which USGS restricts to official publications. For a preview do not use the banner of page 1.",
+    "The lower 428 of the 732 rows of the banner picture are white. Its box ends at y 220.35, but the colored part ends at y 104.2, so the box covers the title and the first lines of text."
+  ]
+}

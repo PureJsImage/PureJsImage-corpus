@@ -1,38 +1,38 @@
 # Corpus coverage
 
-Total cases: 1125
+Total cases: 1160
 
 ## discipline
 
 | Value | Cases |
 | --- | ---: |
 | arrays | 57 |
-| astronomy | 33 |
+| astronomy | 34 |
 | cameras | 36 |
-| chemistry | 7 |
+| chemistry | 8 |
 | diffraction | 39 |
 | earth | 14 |
-| geo | 116 |
+| geo | 117 |
 | medical | 21 |
-| microscopy | 183 |
+| microscopy | 191 |
 | planetary | 19 |
-| spectroscopy | 73 |
-| surfaces | 56 |
+| spectroscopy | 74 |
+| surfaces | 66 |
 | weather | 23 |
 
 ## comparison
 
 | Value | Cases |
 | --- | ---: |
-| regions | 668 |
-| structural | 457 |
+| regions | 690 |
+| structural | 470 |
 
 ## numericalEvidence
 
 | Value | Cases |
 | --- | ---: |
 | published | 75 |
-| replay | 594 |
+| replay | 616 |
 
 ## numericalCasesByFamily
 
@@ -45,8 +45,8 @@ Total cases: 1125
 | asdf | 6 |
 | astro-zarr | 2 |
 | bag | 4 |
-| bcf | 9 |
-| bcrf | 1 |
+| bcf | 10 |
+| bcrf | 2 |
 | bdv | 2 |
 | blockfile | 2 |
 | bsb | 3 |
@@ -58,7 +58,7 @@ Total cases: 1125
 | delmic | 14 |
 | dicom | 6 |
 | digital-surf | 12 |
-| dm3 | 27 |
+| dm3 | 28 |
 | dm4 | 30 |
 | dsn6 | 2 |
 | dted | 2 |
@@ -79,7 +79,7 @@ Total cases: 1125
 | evt3 | 1 |
 | fit2d | 2 |
 | fit2d-mask | 2 |
-| fits | 22 |
+| fits | 23 |
 | flir | 2 |
 | frt | 2 |
 | gaussian-cube | 2 |
@@ -91,7 +91,7 @@ Total cases: 1125
 | grib1 | 1 |
 | grib2 | 16 |
 | gsc | 1 |
-| gsf | 2 |
+| gsf | 5 |
 | gtx | 2 |
 | gwy | 3 |
 | gxf | 2 |
@@ -109,7 +109,7 @@ Total cases: 1125
 | isis3 | 2 |
 | jdem | 1 |
 | jobin-yvon | 9 |
-| jpk | 2 |
+| jpk | 3 |
 | kcd | 1 |
 | lan | 2 |
 | landsat | 4 |
@@ -117,7 +117,7 @@ Total cases: 1125
 | leveller | 1 |
 | lext | 2 |
 | lif | 3 |
-| lsm | 2 |
+| lsm | 3 |
 | mar345 | 3 |
 | marccd | 2 |
 | mat | 1 |
@@ -132,7 +132,7 @@ Total cases: 1125
 | minc1 | 2 |
 | minc2 | 3 |
 | mirax | 2 |
-| mla-xpoints | 1 |
+| mla-xpoints | 2 |
 | mpa | 1 |
 | mrc | 5 |
 | n5 | 2 |
@@ -144,11 +144,11 @@ Total cases: 1125
 | ndpi | 2 |
 | netcdf-4 | 12 |
 | netcdf-cf | 1 |
-| netcdf-classic | 10 |
+| netcdf-classic | 11 |
 | neuroglancer | 1 |
 | nexrad-level2 | 2 |
 | nexus | 6 |
-| nid | 1 |
+| nid | 2 |
 | nifti | 7 |
 | nitf | 5 |
 | npy | 19 |
@@ -159,10 +159,10 @@ Total cases: 1125
 | nwt-grd | 1 |
 | odim-h5 | 1 |
 | oir | 2 |
-| ome-tiff | 2 |
+| ome-tiff | 3 |
 | ome-zarr | 3 |
 | opd | 2 |
-| opdx | 2 |
+| opdx | 4 |
 | opendx | 1 |
 | panta-rhei | 2 |
 | par-rec | 2 |
@@ -172,13 +172,13 @@ Total cases: 1125
 | pds4 | 1 |
 | philips-tiff | 2 |
 | plu | 1 |
-| plux | 1 |
+| plux | 2 |
 | ptu | 2 |
 | rmf | 6 |
 | rpl | 2 |
 | scanimage | 1 |
 | scn | 2 |
-| sdf | 2 |
+| sdf | 3 |
 | sdt | 1 |
 | segy | 2 |
 | semper | 9 |
@@ -194,8 +194,8 @@ Total cases: 1125
 | terragen | 1 |
 | tia-emi | 2 |
 | tia-ser | 2 |
-| tiff | 2 |
-| tofwerk | 1 |
+| tiff | 5 |
+| tofwerk | 2 |
 | trivista | 9 |
 | tvips | 2 |
 | usgsdem | 1 |
@@ -205,7 +205,7 @@ Total cases: 1125
 | vk | 3 |
 | vti | 2 |
 | wdf | 13 |
-| x3p | 6 |
+| x3p | 7 |
 | xisf | 4 |
 | xsf | 1 |
 | zarr | 2 |
@@ -223,8 +223,8 @@ Total cases: 1125
 | astro-zarr | 2 |
 | avif | 2 |
 | bag | 4 |
-| bcf | 9 |
-| bcrf | 1 |
+| bcf | 10 |
+| bcrf | 2 |
 | bdv | 2 |
 | blockfile | 2 |
 | bmp | 15 |
@@ -237,7 +237,7 @@ Total cases: 1125
 | delmic | 14 |
 | dicom | 6 |
 | digital-surf | 12 |
-| dm3 | 27 |
+| dm3 | 28 |
 | dm4 | 30 |
 | dng | 29 |
 | dsn6 | 2 |
@@ -259,7 +259,7 @@ Total cases: 1125
 | evt3 | 1 |
 | fit2d | 2 |
 | fit2d-mask | 2 |
-| fits | 22 |
+| fits | 23 |
 | flir | 2 |
 | frt | 2 |
 | gaussian-cube | 2 |
@@ -272,7 +272,7 @@ Total cases: 1125
 | grib1 | 1 |
 | grib2 | 16 |
 | gsc | 1 |
-| gsf | 2 |
+| gsf | 5 |
 | gtx | 2 |
 | gwy | 3 |
 | gxf | 2 |
@@ -297,7 +297,7 @@ Total cases: 1125
 | jp2 | 1 |
 | jpeg | 116 |
 | jpeg-xl | 26 |
-| jpk | 2 |
+| jpk | 3 |
 | kcd | 1 |
 | lan | 2 |
 | landsat | 4 |
@@ -305,7 +305,7 @@ Total cases: 1125
 | leveller | 1 |
 | lext | 2 |
 | lif | 3 |
-| lsm | 2 |
+| lsm | 3 |
 | mar345 | 3 |
 | marccd | 2 |
 | mat | 1 |
@@ -320,7 +320,7 @@ Total cases: 1125
 | minc1 | 2 |
 | minc2 | 3 |
 | mirax | 2 |
-| mla-xpoints | 1 |
+| mla-xpoints | 2 |
 | mpa | 1 |
 | mrc | 5 |
 | n5 | 2 |
@@ -332,11 +332,11 @@ Total cases: 1125
 | ndpi | 2 |
 | netcdf-4 | 12 |
 | netcdf-cf | 1 |
-| netcdf-classic | 10 |
+| netcdf-classic | 11 |
 | neuroglancer | 1 |
 | nexrad-level2 | 2 |
 | nexus | 6 |
-| nid | 1 |
+| nid | 2 |
 | nifti | 7 |
 | nitf | 5 |
 | npy | 19 |
@@ -347,10 +347,10 @@ Total cases: 1125
 | nwt-grd | 1 |
 | odim-h5 | 1 |
 | oir | 2 |
-| ome-tiff | 2 |
+| ome-tiff | 3 |
 | ome-zarr | 3 |
 | opd | 2 |
-| opdx | 2 |
+| opdx | 4 |
 | opendx | 1 |
 | openexr | 16 |
 | pam | 1 |
@@ -359,14 +359,14 @@ Total cases: 1125
 | pbm | 2 |
 | pcidsk | 3 |
 | pcraster | 1 |
-| pdf | 26 |
+| pdf | 39 |
 | pds3 | 2 |
 | pds4 | 1 |
 | pfm | 2 |
 | pgm | 1 |
 | philips-tiff | 2 |
 | plu | 1 |
-| plux | 1 |
+| plux | 2 |
 | png | 10 |
 | ppm | 1 |
 | psd | 25 |
@@ -377,7 +377,7 @@ Total cases: 1125
 | rpl | 2 |
 | scanimage | 1 |
 | scn | 2 |
-| sdf | 2 |
+| sdf | 3 |
 | sdt | 1 |
 | segy | 2 |
 | semper | 9 |
@@ -394,8 +394,8 @@ Total cases: 1125
 | tga | 1 |
 | tia-emi | 2 |
 | tia-ser | 2 |
-| tiff | 17 |
-| tofwerk | 1 |
+| tiff | 20 |
+| tofwerk | 2 |
 | trivista | 9 |
 | tvips | 2 |
 | usgsdem | 1 |
@@ -406,7 +406,7 @@ Total cases: 1125
 | vti | 2 |
 | wdf | 13 |
 | webp | 7 |
-| x3p | 6 |
+| x3p | 7 |
 | xisf | 4 |
 | xsf | 1 |
 | zarr | 2 |
@@ -417,16 +417,16 @@ Total cases: 1125
 | Value | Cases |
 | --- | ---: |
 | stac-offset-applied | 1 |
-| unspecified | 1124 |
+| unspecified | 1159 |
 
 ## layoutType
 
 | Value | Cases |
 | --- | ---: |
 | archive | 2 |
-| companion-set | 94 |
+| companion-set | 97 |
 | directory-tree | 22 |
-| single-file | 1007 |
+| single-file | 1039 |
 
 ## classification
 
@@ -434,15 +434,15 @@ Total cases: 1125
 | --- | ---: |
 | invalid | 14 |
 | nonconformant | 2 |
-| valid | 1109 |
+| valid | 1144 |
 
 ## certification
 
 | Value | Cases |
 | --- | ---: |
 | generator-reviewed | 15 |
-| multi-oracle | 202 |
-| single-oracle | 885 |
+| multi-oracle | 226 |
+| single-oracle | 896 |
 | upstream-conformance-vector | 23 |
 
 ## bitDepth
@@ -450,24 +450,24 @@ Total cases: 1125
 | Value | Cases |
 | --- | ---: |
 | 1 | 132 |
-| 8 | 234 |
+| 8 | 238 |
 | 9 | 1 |
 | 10 | 1 |
 | 12 | 7 |
 | 14 | 1 |
-| 16 | 73 |
-| 32 | 15 |
-| text | 1 |
+| 16 | 76 |
+| 32 | 25 |
+| text | 2 |
 | unknown | 13 |
 
 ## sampleType
 
 | Value | Cases |
 | --- | ---: |
-| float | 34 |
-| signed | 29 |
+| float | 46 |
+| signed | 31 |
 | unknown | 13 |
-| unsigned | 298 |
+| unsigned | 305 |
 
 ## colorModel
 
@@ -477,10 +477,10 @@ Total cases: 1125
 | cfa | 28 |
 | cmyk | 5 |
 | duotone | 1 |
-| gray | 49 |
-| indexed | 1 |
+| gray | 58 |
+| indexed | 6 |
 | lab | 1 |
-| multiband | 19 |
+| multiband | 20 |
 | rgb | 193 |
 | rgba | 29 |
 | rgbe | 1 |
@@ -492,19 +492,19 @@ Total cases: 1125
 | --- | ---: |
 | av1 | 2 |
 | b44 | 1 |
-| ccitt | 4 |
+| ccitt | 5 |
 | ccitt-2dh | 1 |
 | ccitt-g4 | 1 |
-| deflate | 20 |
+| deflate | 23 |
 | gzip | 8 |
 | htj2k | 14 |
-| jbig2 | 128 |
-| jpeg | 126 |
+| jbig2 | 129 |
+| jpeg | 130 |
 | jpeg-lossless | 22 |
 | jpeg-xl | 26 |
 | jpeg2000 | 8 |
 | lzw | 2 |
-| none | 104 |
+| none | 117 |
 | piz | 6 |
 | pxr24 | 2 |
 | qoi | 8 |
@@ -517,22 +517,22 @@ Total cases: 1125
 
 | Value | Cases |
 | --- | ---: |
-| big | 30 |
-| little | 59 |
+| big | 33 |
+| little | 72 |
 
 ## frameCount
 
 | Value | Cases |
 | --- | ---: |
-| multiple | 8 |
-| single | 270 |
+| multiple | 10 |
+| single | 275 |
 
 ## dimensionalityAndAxes
 
 | Value | Cases |
 | --- | ---: |
-| xy | 504 |
-| xyz | 36 |
+| xy | 517 |
+| xyz | 38 |
 
 ## tiling
 
@@ -548,21 +548,21 @@ Total cases: 1125
 
 | Value | Cases |
 | --- | ---: |
-| no | 1031 |
-| yes | 94 |
+| no | 1063 |
+| yes | 97 |
 
 ## directoryTrees
 
 | Value | Cases |
 | --- | ---: |
-| no | 1103 |
+| no | 1138 |
 | yes | 22 |
 
 ## httpRange
 
 | Value | Cases |
 | --- | ---: |
-| no | 1125 |
+| no | 1160 |
 
 ## pureJsImageRegistration
 
@@ -573,7 +573,7 @@ Total cases: 1125
 | asdf | 6 |
 | astro-zarr | 2 |
 | avif | 2 |
-| bcf | 9 |
+| bcf | 10 |
 | bdv | 2 |
 | blockfile | 2 |
 | bmp | 14 |
@@ -581,7 +581,7 @@ Total cases: 1125
 | chgcar | 1 |
 | czi | 3 |
 | dicom | 6 |
-| digital-micrograph | 57 |
+| digital-micrograph | 58 |
 | digital-surf | 12 |
 | dsn6 | 2 |
 | dv | 2 |
@@ -596,7 +596,7 @@ Total cases: 1125
 | envi | 7 |
 | esri-ascii-grid | 1 |
 | evt3 | 1 |
-| fits | 22 |
+| fits | 23 |
 | flir | 2 |
 | gaussian-cube | 2 |
 | geo-envi | 3 |
@@ -604,10 +604,10 @@ Total cases: 1125
 | geozarr | 5 |
 | gif | 2 |
 | grib2 | 16 |
-| gsf | 2 |
+| gsf | 5 |
 | gwy | 3 |
 | h5oina | 3 |
-| hdf5 | 11 |
+| hdf5 | 12 |
 | heic | 4 |
 | hspy | 9 |
 | ico | 1 |
@@ -619,10 +619,10 @@ Total cases: 1125
 | jp2 | 1 |
 | jpeg | 31 |
 | jpeg-xl | 26 |
-| jpk | 2 |
+| jpk | 3 |
 | landsat | 4 |
 | lif | 3 |
-| lsm | 2 |
+| lsm | 3 |
 | mar345 | 3 |
 | mat | 1 |
 | mat5 | 1 |
@@ -633,7 +633,7 @@ Total cases: 1125
 | micro-manager | 1 |
 | minc2 | 3 |
 | mirax | 2 |
-| mla-xpoints | 1 |
+| mla-xpoints | 2 |
 | mrc | 5 |
 | n5 | 2 |
 | nanonis-3ds | 1 |
@@ -642,7 +642,7 @@ Total cases: 1125
 | ncem-emd | 11 |
 | nd2 | 3 |
 | ndpi | 2 |
-| netcdf-cf | 2 |
+| netcdf-cf | 3 |
 | netcdf4 | 3 |
 | netpbm | 7 |
 | neuroglancer | 1 |
@@ -681,7 +681,7 @@ Total cases: 1125
 | tga | 1 |
 | tia-emi | 2 |
 | tia-ser | 2 |
-| tiff | 15 |
+| tiff | 18 |
 | tofwerk | 1 |
 | velox-emd | 9 |
 | ventana | 1 |

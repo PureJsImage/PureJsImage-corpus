@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/lsm/acridine-orange-nih-lambda",
+  "caseRevision": 1,
+  "title": "Spectral stack of fixed cells with 22 wavelength channels",
+  "description": "512 by 512 uint8 samples in 22 channels of 10 nm, from 497.8 nm to 717.8 nm.",
+  "domain": "scientific",
+  "format": {
+    "family": "lsm",
+    "extensions": ["lsm"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "compression.none",
+      "discipline.microscopy",
+      "endian.little",
+      "format.lsm",
+      "image.bit-depth.8",
+      "image.color.multiband",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.lsm"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "nih-fixed-lambda.lsm",
+    "requiredPaths": ["nih-fixed-lambda.lsm"]
+  },
+  "assets": [
+    {
+      "path": "nih-fixed-lambda.lsm",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "diaz-acridine-orange-15500562",
+      "sourcePath": "fig 2_SP_NIH_fixed cell.lsm",
+      "resolvedUrl": "https://zenodo.org/records/15500562/files/fig%202_SP_NIH_fixed%20cell.lsm?download=1",
+      "bytes": 6590674,
+      "sha256": "524dc5b4bfc0962a432c38d86adfea73dd8a69e1dc8f1c8047fedba6e1ee1300"
+    }
+  ],
+  "provenance": {
+    "sourceId": "diaz-acridine-orange-15500562",
+    "originalUrl": "https://zenodo.org/records/15500562/files/fig%202_SP_NIH_fixed%20cell.lsm?download=1",
+    "resolvedAt": "2027-01-01T03:45:38Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://zenodo.org/records/15500562",
+    "attribution": "Marcela Díaz (2025). Spectral Phasor Analysis for Hyperspectral Imaging of Acridine Orange Photophysics in Cells, \"fig 2_SP_NIH_fixed cell.lsm\". Zenodo. https://doi.org/10.5281/zenodo.15500562. CC BY 4.0. Unchanged file.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Cultured cells, named NIH in the file. The user field holds the standard value of the instrument program."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "9a1237a2faf7552c02a15e60d918d60fa19821e385991b1b7899a2e1d3ac5d01"
+      },
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "5fa4460ce473cc6ac1d83242bd4a12568940a969b6e30fd2a938bd44a379c562"
+      },
+      {
+        "implementation": "tifffile",
+        "version": "2026.12.12",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "2115716e827cf5e39e363b953bc9982aefe81025e2083e14d64f33b647df6593"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "image-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 7e-6,
+              "step": 1.0543058043985259e-7,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.0543058043985259e-7,
+              "unit": "m"
+            },
+            {
+              "id": "z",
+              "length": 1
+            },
+            {
+              "id": "channel",
+              "length": 22
+            },
+            {
+              "id": "time",
+              "length": 1
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [22],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 0
+              },
+              {
+                "axisId": "channel",
+                "index": 0
+              },
+              {
+                "axisId": "time",
+                "index": 0
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "image-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 7e-6,
+              "step": 1.0543058043985259e-7,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.0543058043985259e-7,
+              "unit": "m"
+            },
+            {
+              "id": "z",
+              "length": 1
+            },
+            {
+              "id": "channel",
+              "length": 22
+            },
+            {
+              "id": "time",
+              "length": 1
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [7],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 0
+              },
+              {
+                "axisId": "channel",
+                "index": 0
+              },
+              {
+                "axisId": "time",
+                "index": 0
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "image-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 7e-6,
+              "step": 1.0543058043985259e-7,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.0543058043985259e-7,
+              "unit": "m"
+            },
+            {
+              "id": "z",
+              "length": 1
+            },
+            {
+              "id": "channel",
+              "length": 22
+            },
+            {
+              "id": "time",
+              "length": 1
+            }
+          ],
+          "sampleType": "uint8",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 512,
+            "height": 512,
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 0
+              },
+              {
+                "axisId": "channel",
+                "index": 0
+              },
+              {
+                "axisId": "time",
+                "index": 0
+              }
+            ]
+          },
+          "sha256": "9a1237a2faf7552c02a15e60d918d60fa19821e385991b1b7899a2e1d3ac5d01"
+        },
+        {
+          "dataset": "image-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 7e-6,
+              "step": 1.0543058043985259e-7,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.0543058043985259e-7,
+              "unit": "m"
+            },
+            {
+              "id": "z",
+              "length": 1
+            },
+            {
+              "id": "channel",
+              "length": 22
+            },
+            {
+              "id": "time",
+              "length": 1
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [25],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 0
+              },
+              {
+                "axisId": "channel",
+                "index": 7
+              },
+              {
+                "axisId": "time",
+                "index": 0
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "image-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 7e-6,
+              "step": 1.0543058043985259e-7,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.0543058043985259e-7,
+              "unit": "m"
+            },
+            {
+              "id": "z",
+              "length": 1
+            },
+            {
+              "id": "channel",
+              "length": 22
+            },
+            {
+              "id": "time",
+              "length": 1
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [14],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 0
+              },
+              {
+                "axisId": "channel",
+                "index": 7
+              },
+              {
+                "axisId": "time",
+                "index": 0
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "image-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 7e-6,
+              "step": 1.0543058043985259e-7,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.0543058043985259e-7,
+              "unit": "m"
+            },
+            {
+              "id": "z",
+              "length": 1
+            },
+            {
+              "id": "channel",
+              "length": 22
+            },
+            {
+              "id": "time",
+              "length": 1
+            }
+          ],
+          "sampleType": "uint8",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 512,
+            "height": 512,
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 0
+              },
+              {
+                "axisId": "channel",
+                "index": 7
+              },
+              {
+                "axisId": "time",
+                "index": 0
+              }
+            ]
+          },
+          "sha256": "5fa4460ce473cc6ac1d83242bd4a12568940a969b6e30fd2a938bd44a379c562"
+        },
+        {
+          "dataset": "image-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 7e-6,
+              "step": 1.0543058043985259e-7,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.0543058043985259e-7,
+              "unit": "m"
+            },
+            {
+              "id": "z",
+              "length": 1
+            },
+            {
+              "id": "channel",
+              "length": 22
+            },
+            {
+              "id": "time",
+              "length": 1
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [0],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 0
+              },
+              {
+                "axisId": "channel",
+                "index": 21
+              },
+              {
+                "axisId": "time",
+                "index": 0
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "image-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 7e-6,
+              "step": 1.0543058043985259e-7,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.0543058043985259e-7,
+              "unit": "m"
+            },
+            {
+              "id": "z",
+              "length": 1
+            },
+            {
+              "id": "channel",
+              "length": 22
+            },
+            {
+              "id": "time",
+              "length": 1
+            }
+          ],
+          "sampleType": "uint8",
+          "values": [0],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 0
+              },
+              {
+                "axisId": "channel",
+                "index": 21
+              },
+              {
+                "axisId": "time",
+                "index": 0
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "image-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 7e-6,
+              "step": 1.0543058043985259e-7,
+              "unit": "m"
+            },
+            {
+              "id": "y",
+              "length": 512,
+              "coordinateType": "linear",
+              "origin": 0.0,
+              "step": 1.0543058043985259e-7,
+              "unit": "m"
+            },
+            {
+              "id": "z",
+              "length": 1
+            },
+            {
+              "id": "channel",
+              "length": 22
+            },
+            {
+              "id": "time",
+              "length": 1
+            }
+          ],
+          "sampleType": "uint8",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 512,
+            "height": 512,
+            "fixedIndices": [
+              {
+                "axisId": "z",
+                "index": 0
+              },
+              {
+                "axisId": "channel",
+                "index": 21
+              },
+              {
+                "axisId": "time",
+                "index": 0
+              }
+            ]
+          },
+          "sha256": "2115716e827cf5e39e363b953bc9982aefe81025e2083e14d64f33b647df6593"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 6656210,
+      "maxFrames": 9,
+      "maxDecodedPixels": 786438,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xy",
+      "calibration.linear",
+      "compression.none",
+      "discipline.microscopy",
+      "endian.little",
+      "format.lsm",
+      "image.bit-depth.8",
+      "image.color.multiband",
+      "image.sample.unsigned",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.lsm"
+    ],
+    "selectionReason": "A lambda stack with a wavelength table from an openly licensed LSM file. The two other LSM cases have unknown rights.",
+    "priority": "high"
+  },
+  "notes": [
+    "The regions check channels 0, 7 and 21. The wavelength limits are in the ChannelWavelength table of the file."
+  ]
+}

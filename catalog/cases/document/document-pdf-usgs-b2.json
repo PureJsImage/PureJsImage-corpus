@@ -9,7 +9,13 @@
     "family": "pdf",
     "extensions": ["pdf"],
     "mediaTypes": ["application/pdf"],
-    "features": ["compression.ccitt", "format.pdf", "layout.single-file", "pdf.invisible-text"]
+    "features": [
+      "compression.ccitt",
+      "document.published",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.invisible-text"
+    ]
   },
   "layout": {
     "kind": "single-file",
@@ -38,7 +44,7 @@
   "rights": {
     "licenseName": "Public domain",
     "evidenceUrl": "https://pubs.usgs.gov/documentation/faq",
-    "attribution": "Albert Williams Jr.",
+    "attribution": "Williams, A., 1883, Gold and silver conversion tables: U.S. Geological Survey Bulletin 2, https://doi.org/10.3133/b2. Credit: U.S. Geological Survey.",
     "redistribution": "allowed"
   },
   "privacy": {
@@ -91,7 +97,13 @@
     }
   },
   "coverage": {
-    "features": ["compression.ccitt", "format.pdf", "layout.single-file", "pdf.invisible-text"],
+    "features": [
+      "compression.ccitt",
+      "document.published",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.invisible-text"
+    ],
     "selectionReason": "Check 11 pages, 11 ccitt images, Gold and silver conversion tables, giving the coining values of troy ounces of fine metal, and the weights of fine metal represented by given sums of United States money, 10 streams with invisible text.",
     "priority": "medium"
   },

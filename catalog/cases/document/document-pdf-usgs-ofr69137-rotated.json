@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/usgs-ofr69137-rotated",
+  "caseRevision": 1,
+  "title": "USGS Open-File Report 69-137, turned pages",
+  "description": "8 page scan of gravity tables from 1969 with page rotations of 90, 180 and 270 degrees.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": [
+      "compression.jbig2",
+      "document.published",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.invisible-text",
+      "pdf.rotated"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "usgs-ofr69137-rotated.pdf",
+    "requiredPaths": ["usgs-ofr69137-rotated.pdf"]
+  },
+  "assets": [
+    {
+      "path": "usgs-ofr69137-rotated.pdf",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "usgs-publications",
+      "sourcePath": "of/1969/0137/report.pdf",
+      "bytes": 393055,
+      "sha256": "34bd7046e314b2d808a0842ab2451f774310690ed4e1d41c13d08807431c92ac",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://pubs.usgs.gov/of/1969/0137/report.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "usgs-publications",
+    "originalUrl": "https://pubs.usgs.gov/publication/ofr69137",
+    "resolvedAt": "2027-01-01T02:55:33Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "evidenceUrl": "https://pubs.usgs.gov/documentation/faq",
+    "attribution": "Kinoshita, W.T., Davis, W.E., and Peterson, D.L., 1969, Principal facts for gravity stations in Lemhi and Birch Creek Valleys, Lemhi County, Idaho: U.S. Geological Survey Open-File Report 69-137, https://doi.org/10.3133/ofr69137. Public domain. Credit: U.S. Geological Survey.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Names of the authors. The coordinates are 286 gravity stations of 1969 along roads and hills, not homes or persons."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "page boxes, rotations, picture rows, picture places and text lines",
+        "result": "success"
+      },
+      {
+        "implementation": "MuPDF",
+        "version": "1.28.7",
+        "operation": "page boxes, rotations, picture objects, picture places and text lines",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 8,
+      "images": 8,
+      "encrypted": "no",
+      "distinctImageObjects": 8,
+      "jbig2Images": 8,
+      "rotation90Pages": 1,
+      "rotation180Pages": 1,
+      "rotation270Pages": 6,
+      "firstImageWidth": 5600,
+      "firstImageHeight": 3424,
+      "firstImageColor": "gray",
+      "firstImageBits": 1,
+      "firstImageEncoding": "jbig2"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 393055,
+      "maxDecodedPixels": 200000000,
+      "maxFrames": 8,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "compression.jbig2",
+      "document.published",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.invisible-text",
+      "pdf.rotated"
+    ],
+    "selectionReason": "The text of all eight pages lies on its side after the page rotation. The stored text has reading mistakes, so text and picture disagree.",
+    "priority": "high"
+  },
+  "notes": [
+    "Edition: USGS Open-File Report 69-137, 1969.",
+    "Producer reported by pdfinfo: SAFER Create 3.000.",
+    "The values are signed and in milligals."
+  ]
+}

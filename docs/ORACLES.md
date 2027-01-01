@@ -1177,11 +1177,12 @@ python3.12 -m venv .cache/oracles
 npm run corpus -- sync --collection numeric-smoke --offline
 npm run corpus -- sync --collection verified-measurements-smoke --offline
 npm run corpus -- sync --collection registered-measurements-smoke --offline
+npm run corpus -- sync --collection real-measurements --offline
 .cache/oracles/bin/python oracles/regions.py --local
 .cache/oracles/bin/python oracles/test_regions.py
 ```
 
-The three offline collections cover 68 distinct cases. The larger run
+The four offline collections cover 77 distinct cases. The larger run
 downloads several gigabytes including medical data under
 pending privacy review. Use an isolated, approved environment. After sync
 there is no network requirement. Use `--case <id>` to check one measurement.
@@ -1267,6 +1268,53 @@ the numeric arrays. Keep the logs local.
   the file's own header. These recipes only handle the pinned layouts.
   NumPy supplies array and arithmetic operations. It does not provide a
   general vendor format reader. No expected sample comes from PureJsImage.
+
+## Files from open research records
+
+[second_sources.py](../oracles/second_sources.py) has one function for each of 22 files that researchers
+published with an open license. Nine of them are in the offline collection `real-measurements`:
+
+| Case | Values from | Independent check |
+| --- | --- | --- |
+| `scientific/gsf/mancini-snom-633nm`, `scientific/gsf/mancini-snom-730nm-detail` | NumPy and the text header | gsffile 0.5.5 |
+| `scientific/gsf/gold-hrtem-crop` | NumPy and the text header | gsffile 0.5.5, and the DM3 source by digest |
+| `scientific/jpk/das-conductive-film-height` | tifffile and SurfaceTopography | AFMReader 0.0.8 for the heights |
+| `scientific/opdx/eli-np-stylus-line` | SurfaceTopography | none |
+| `scientific/x3p/mahr-ps10-profile` | NumPy and the XML | the MD5 stored in the file |
+| `scientific/fits/alma-titan-ch3cn-2016` | Astropy and NumPy | fitsio 1.4.2 |
+| `scientific/tiff/lavender-petal-3`, `scientific/tiff/lavender-petal-13` | tifffile | Pillow |
+
+```sh
+npm run corpus -- sync --collection real-measurements --offline
+.cache/oracles/bin/python -B oracles/regions.py --collection real-measurements
+```
+
+The readers in the last column were run once and are not part of the replay environment. ncempy 1.18,
+surfalize 0.19.2 and NSFopen 2.5.1 gave the same samples for `scientific/dm3/gold-hrtem-330kx-03`,
+`scientific/plux/sensofar-csi-1` and `scientific/nid/zno-phema-down-scan`. NSFopen returns the lines of
+the NID file in file order, so they were turned before the comparison.
+
+[gold_crop.py](../oracles/gold_crop.py) makes the gold crop and its label again from the DM3 case. The
+[recipe](../recipes/independent/scientific-gsf-gold-hrtem-crop.json) records both hashes.
+
+Some points need care when you compare a reader with these cases:
+
+- The JPK and NID regions start at the top of the picture, which is the last stored line. Nothing in the NID
+  file proves which edge of the sample comes first.
+- The stored extent of an OPDx file is the distance between the first and the last sample. Divide it by the
+  number of samples minus one.
+- The OPDx map has 101,996 samples without a value. One box lies across a hole, and `null` stands for
+  a missing sample.
+- `scientific/bcrf/hecn-indent-triboscan` and `scientific/sdf/hecn-indent-gwyddion` are the same scan.
+  The SDF file has six digits, so the heights differ by up to 0.0005 nm.
+- The lavender files state 271 dots per inch. This is a print value and not a pixel size, so the regions have
+  plain indices. The only length scale is the bar drawn in the strip at the bottom: 107 pixels for 10 µm.
+  [panels.py](../oracles/panels.py) compares both files with [a figure of the paper](documents.md#panels-with-their-original-files).
+- The map of `scientific/bcf/intercalation-film-tem-eds` is not checked, only its electron picture and the
+  stored sum spectrum.
+
+`scientific/mi/keysight-grid` also measures a step. The mean height of a disk minus the mean of the floor on
+both sides is 148.94 nm. The plane is not leveled, and the record gives no nominal height.
 
 ## Positioning and the antimeridian
 

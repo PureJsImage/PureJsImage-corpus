@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "copernicus",
+  "project": "Copernicus Publications",
+  "homepage": "https://publications.copernicus.org/",
+  "sourceType": "http-index",
+  "pinnedRevision": "Versions of record identified by DOI and PDF digest",
+  "evidence": {
+    "sourceUrls": ["https://jsss.copernicus.org/articles/10/171/2021/"],
+    "licenseUrls": ["https://jsss.copernicus.org/articles/10/171/2021/"]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "release",
+  "updatePolicy": "Review the article page and PDF before accepting a new digest.",
+  "notes": ["The selected article carries a CC BY 4.0 license."]
+}

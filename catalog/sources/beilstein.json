@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "beilstein",
+  "project": "Beilstein Journal of Nanotechnology",
+  "homepage": "https://www.beilstein-journals.org/bjnano/",
+  "sourceType": "http-index",
+  "pinnedRevision": "Versions of record identified by DOI and PDF digest",
+  "evidence": {
+    "sourceUrls": ["https://doi.org/10.3762/bjnano.11.57"],
+    "licenseUrls": ["https://www.beilstein-journals.org/bjnano/terms"]
+  },
+  "defaultRedistribution": "unknown",
+  "expectedStability": "release",
+  "updatePolicy": "Review the article page and PDF before accepting a new digest.",
+  "notes": [
+    "The selected article carries a CC BY 4.0 license. No separate license was found for the journal logo."
+  ]
+}

@@ -9,6 +9,7 @@ export interface SchemaValidators {
   collection: ValidateFunction;
   recipe: ValidateFunction;
   picture: ValidateFunction;
+  document: ValidateFunction;
 }
 
 async function schema(name: string, root: string): Promise<object> {
@@ -42,13 +43,14 @@ export async function createSchemaValidators(root = fromRoot()): Promise<SchemaV
       );
     },
   });
-  const [sourceSchema, caseSchema, collectionSchema, recipeSchema, pictureSchema] =
+  const [sourceSchema, caseSchema, collectionSchema, recipeSchema, pictureSchema, documentSchema] =
     await Promise.all([
       schema('source', root),
       schema('case', root),
       schema('collection', root),
       schema('recipe', root),
       schema('picture', root),
+      schema('document', root),
     ]);
   return {
     source: ajv.compile(sourceSchema),
@@ -56,6 +58,7 @@ export async function createSchemaValidators(root = fromRoot()): Promise<SchemaV
     collection: ajv.compile(collectionSchema),
     recipe: ajv.compile(recipeSchema),
     picture: ajv.compile(pictureSchema),
+    document: ajv.compile(documentSchema),
   };
 }
 

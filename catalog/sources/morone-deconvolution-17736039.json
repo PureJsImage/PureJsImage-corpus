@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "morone-deconvolution-17736039",
+  "project": "Test sample for deconvolution benchmarking",
+  "homepage": "https://zenodo.org/records/17736039",
+  "sourceType": "archive",
+  "trackingRef": "https://zenodo.org/records/17736039",
+  "pinnedRevision": "10.5281/zenodo.17736039",
+  "evidence": {
+    "sourceUrls": [
+      "https://zenodo.org/records/17736039",
+      "https://doi.org/10.5281/zenodo.17736039"
+    ],
+    "licenseUrls": [
+      "https://zenodo.org/records/17736039",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Check the record, the license, the file checksums and the sample values before adding another version.",
+  "notes": ["The record of Diego Morone covers the file under CC BY 4.0."]
+}

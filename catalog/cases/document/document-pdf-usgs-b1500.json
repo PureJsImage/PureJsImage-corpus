@@ -12,6 +12,7 @@
     "features": [
       "compression.ccitt",
       "compression.jpeg",
+      "document.published",
       "format.pdf",
       "layout.single-file",
       "pdf.invisible-text"
@@ -102,6 +103,7 @@
     "features": [
       "compression.ccitt",
       "compression.jpeg",
+      "document.published",
       "format.pdf",
       "layout.single-file",
       "pdf.invisible-text"

@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/fits/alma-titan-ch3cn-2016",
+  "caseRevision": 1,
+  "title": "ALMA cube of CH3CN on Titan",
+  "description": "51 by 51 pixels and 131 frequency channels of float32 samples in Jy/beam. The frequency falls from channel to channel.",
+  "domain": "scientific",
+  "format": {
+    "family": "fits",
+    "extensions": ["fits"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "axes.xyz",
+      "calibration.linear",
+      "compression.none",
+      "discipline.astronomy",
+      "endian.big",
+      "format.fits",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.fits"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "titan-ch3cn.fits",
+    "requiredPaths": ["titan-ch3cn.fits"]
+  },
+  "assets": [
+    {
+      "path": "titan-ch3cn.fits",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "zenodo-3965930",
+      "sourcePath": "Titan_CH3CN_2016_imageSubCube.fits",
+      "resolvedUrl": "https://zenodo.org/api/records/3965930/files/Titan_CH3CN_2016_imageSubCube.fits/content",
+      "bytes": 1370880,
+      "sha256": "c3d29acfe44e102d2b6a938dc0e1e676569ad0fa8a2d9547c6204c4613bd40da"
+    }
+  ],
+  "provenance": {
+    "sourceId": "zenodo-3965930",
+    "originalUrl": "https://zenodo.org/api/records/3965930/files/Titan_CH3CN_2016_imageSubCube.fits/content",
+    "resolvedAt": "2027-01-01T03:46:04Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://zenodo.org/records/3965930",
+    "attribution": "Martin Cordiner and Emmanuel Garcia-Berrios (2020). ALMA Titan image cubes for CH3CN, HC3N and HNC observed August 2016 and May 2017. Zenodo. https://doi.org/10.5281/zenodo.3965930. CC BY 4.0. Unchanged file. This work makes use of the following ALMA data: ADS/JAO.ALMA#2015.1.01023.S. ALMA is a partnership of ESO (representing its member states), NSF (USA) and NINS (Japan), together with NRC (Canada), NSTC and ASIAA (Taiwan), and KASI (Republic of Korea), in cooperation with the Republic of Chile. The Joint ALMA Observatory is operated by ESO, AUI/NRAO and NAOJ.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Public observatory data of a moon of Saturn. The header names the observatory account of the program leader."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "astropy",
+        "version": "8.0.3",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "d6cbd047f622136bd4bb80b88fc2a6a49de28bed8e749a0896eafd6ebf61d052"
+      },
+      {
+        "implementation": "astropy",
+        "version": "8.0.3",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "f6ca9a9c1a3655de94b44361b04c67a93b9139ffcb7d46c46dec4544f0609871"
+      },
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "operation": "second_sources.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "hdu-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 51,
+              "unit": "deg"
+            },
+            {
+              "id": "y",
+              "length": 51,
+              "unit": "deg"
+            },
+            {
+              "id": "axis-3",
+              "length": 131,
+              "coordinateType": "linear",
+              "origin": 349455873076.2,
+              "step": -244140.625,
+              "unit": "Hz"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [0.08272455632686615],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "axis-3",
+                "index": 9
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "hdu-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 51,
+              "unit": "deg"
+            },
+            {
+              "id": "y",
+              "length": 51,
+              "unit": "deg"
+            },
+            {
+              "id": "axis-3",
+              "length": 131,
+              "coordinateType": "linear",
+              "origin": 349455873076.2,
+              "step": -244140.625,
+              "unit": "Hz"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [0.09643293172121048],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "axis-3",
+                "index": 9
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "hdu-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 51,
+              "unit": "deg"
+            },
+            {
+              "id": "y",
+              "length": 51,
+              "unit": "deg"
+            },
+            {
+              "id": "axis-3",
+              "length": 131,
+              "coordinateType": "linear",
+              "origin": 349455873076.2,
+              "step": -244140.625,
+              "unit": "Hz"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [
+            0.45642077922821045, 0.45488134026527405, 0.4518505036830902, 0.44782814383506775,
+            0.4431474804878235, 0.45714855194091797, 0.45618027448654175, 0.4530850946903229,
+            0.4483846127986908, 0.44243124127388, 0.4465855658054352, 0.4462954103946686,
+            0.44330212473869324, 0.4381331205368042, 0.43116214871406555
+          ],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 24,
+            "y": 37,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": [
+              {
+                "axisId": "axis-3",
+                "index": 9
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "hdu-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 51,
+              "unit": "deg"
+            },
+            {
+              "id": "y",
+              "length": 51,
+              "unit": "deg"
+            },
+            {
+              "id": "axis-3",
+              "length": 131,
+              "coordinateType": "linear",
+              "origin": 349455873076.2,
+              "step": -244140.625,
+              "unit": "Hz"
+            }
+          ],
+          "sampleType": "float32",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 51,
+            "height": 51,
+            "fixedIndices": [
+              {
+                "axisId": "axis-3",
+                "index": 9
+              }
+            ]
+          },
+          "sha256": "d6cbd047f622136bd4bb80b88fc2a6a49de28bed8e749a0896eafd6ebf61d052"
+        },
+        {
+          "dataset": "hdu-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 51,
+              "unit": "deg"
+            },
+            {
+              "id": "y",
+              "length": 51,
+              "unit": "deg"
+            },
+            {
+              "id": "axis-3",
+              "length": 131,
+              "coordinateType": "linear",
+              "origin": 349455873076.2,
+              "step": -244140.625,
+              "unit": "Hz"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [0.012573745101690292],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "axis-3",
+                "index": 65
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "hdu-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 51,
+              "unit": "deg"
+            },
+            {
+              "id": "y",
+              "length": 51,
+              "unit": "deg"
+            },
+            {
+              "id": "axis-3",
+              "length": 131,
+              "coordinateType": "linear",
+              "origin": 349455873076.2,
+              "step": -244140.625,
+              "unit": "Hz"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [0.016421925276517868],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 7,
+            "y": 13,
+            "width": 1,
+            "height": 1,
+            "fixedIndices": [
+              {
+                "axisId": "axis-3",
+                "index": 65
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "hdu-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 51,
+              "unit": "deg"
+            },
+            {
+              "id": "y",
+              "length": 51,
+              "unit": "deg"
+            },
+            {
+              "id": "axis-3",
+              "length": 131,
+              "coordinateType": "linear",
+              "origin": 349455873076.2,
+              "step": -244140.625,
+              "unit": "Hz"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [
+            0.08479148894548416, 0.08750947564840317, 0.09003496170043945, 0.09203524887561798,
+            0.09315630048513412, 0.0872587114572525, 0.08995947986841202, 0.09234199672937393,
+            0.09407742321491241, 0.09479715675115585, 0.08643539994955063, 0.08912992477416992,
+            0.0913848876953125, 0.09288547188043594, 0.09326941519975662
+          ],
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 24,
+            "y": 37,
+            "width": 5,
+            "height": 3,
+            "fixedIndices": [
+              {
+                "axisId": "axis-3",
+                "index": 65
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "hdu-0",
+          "axes": [
+            {
+              "id": "x",
+              "length": 51,
+              "unit": "deg"
+            },
+            {
+              "id": "y",
+              "length": 51,
+              "unit": "deg"
+            },
+            {
+              "id": "axis-3",
+              "length": 131,
+              "coordinateType": "linear",
+              "origin": 349455873076.2,
+              "step": -244140.625,
+              "unit": "Hz"
+            }
+          ],
+          "sampleType": "float32",
+          "selection": {
+            "displayAxes": ["x", "y"],
+            "x": 0,
+            "y": 0,
+            "width": 51,
+            "height": 51,
+            "fixedIndices": [
+              {
+                "axisId": "axis-3",
+                "index": 65
+              }
+            ]
+          },
+          "sha256": "f6ca9a9c1a3655de94b44361b04c67a93b9139ffcb7d46c46dec4544f0609871"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 1436416,
+      "maxFrames": 8,
+      "maxDecodedPixels": 5236,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "axes.xyz",
+      "calibration.linear",
+      "compression.none",
+      "discipline.astronomy",
+      "endian.big",
+      "format.fits",
+      "image.bit-depth.32",
+      "image.color.gray",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.fits"
+    ],
+    "selectionReason": "A small real interferometer cube with a clear unit, a descending spectral axis and strong structure.",
+    "priority": "high"
+  },
+  "notes": [
+    "Channel 9 holds the brightest sample, 0.45715 Jy/beam at x 24, y 38. Channel 65 is the middle of the cube.",
+    "The regions check the unit of the sky axes but no step. CDELT1 is negative, and a reader may report the size of a pixel instead."
+  ]
+}

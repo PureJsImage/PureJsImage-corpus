@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/tofwerk/figaero-peg-1",
+  "caseRevision": 1,
+  "title": "Time series of mass spectra from a TofDaq file",
+  "description": "HDF5 file with 35 positions, 33 of them written, and 86,272 samples in each spectrum. It is not an image.",
+  "domain": "scientific",
+  "format": {
+    "family": "tofwerk",
+    "extensions": ["h5"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "compression.deflate",
+      "discipline.chemistry",
+      "format.tofwerk",
+      "image.bit-depth.32",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.hdf5"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "figaero-peg-1.h5",
+    "requiredPaths": ["figaero-peg-1.h5"]
+  },
+  "assets": [
+    {
+      "path": "figaero-peg-1.h5",
+      "role": "primary",
+      "storage": "external",
+      "sourceId": "zenodo-15525892",
+      "sourcePath": "PEG Syringe and PEG atomisation 1.h5",
+      "resolvedUrl": "https://zenodo.org/api/records/15525892/files/PEG%20Syringe%20and%20PEG%20atomisation%201.h5/content",
+      "bytes": 2426530,
+      "sha256": "11fa77e589de9c8d340e0f8216d06f46b9f45a422d630e6bfbe9b18c81282fce"
+    }
+  ],
+  "provenance": {
+    "sourceId": "zenodo-15525892",
+    "originalUrl": "https://zenodo.org/api/records/15525892/files/PEG%20Syringe%20and%20PEG%20atomisation%201.h5/content",
+    "resolvedAt": "2027-01-01T03:49:42Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://zenodo.org/records/15525892",
+    "attribution": "Olivia Jackson (2025). Data for Determination of the atmospheric volatility of pesticides using FIGAERO-chemical ionisation mass spectrometry, \"PEG Syringe and PEG atomisation 1.h5\". Zenodo. https://doi.org/10.5281/zenodo.15525892. CC BY 4.0. Unchanged file.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Polyethylene glycol aerosol. The attributes hold folder names of the instrument program and no person."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "h5py",
+        "version": "3.16.0",
+        "operation": "second_sources.py",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "dataset": "/FullSpectra/TofData",
+          "axes": [
+            {
+              "id": "axis0",
+              "length": 7,
+              "coordinateType": "index"
+            },
+            {
+              "id": "axis1",
+              "length": 5,
+              "coordinateType": "index"
+            },
+            {
+              "id": "axis2",
+              "length": 1,
+              "coordinateType": "index"
+            },
+            {
+              "id": "axis3",
+              "length": 86272,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [
+            39624.08984375, 47945.82421875, 42118.9609375, 34744.43359375, 47018.34765625,
+            45841.80078125, 33523.62890625, 47414.859375, 47762.12109375, 29669.73046875,
+            45167.3515625, 48520.73828125, 26367.3515625, 42985.34375, 49137.37890625
+          ],
+          "selection": {
+            "displayAxes": ["axis3", "axis0"],
+            "x": 27906,
+            "y": 2,
+            "width": 3,
+            "height": 5,
+            "fixedIndices": [
+              {
+                "axisId": "axis1",
+                "index": 0
+              },
+              {
+                "axisId": "axis2",
+                "index": 0
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "/FullSpectra/TofData",
+          "axes": [
+            {
+              "id": "axis0",
+              "length": 7,
+              "coordinateType": "index"
+            },
+            {
+              "id": "axis1",
+              "length": 5,
+              "coordinateType": "index"
+            },
+            {
+              "id": "axis2",
+              "length": 1,
+              "coordinateType": "index"
+            },
+            {
+              "id": "axis3",
+              "length": 86272,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [
+            35397.125, 47376.453125, 45599.30859375, 34220.52734375, 47058.75, 46161.2109375,
+            33195.1328125, 46689.33203125, 46434.7578125, 28553.353515625, 44363.68359375,
+            48185.4921875, 0.0, 0.0, 0.0
+          ],
+          "selection": {
+            "displayAxes": ["axis3", "axis0"],
+            "x": 27906,
+            "y": 2,
+            "width": 3,
+            "height": 5,
+            "fixedIndices": [
+              {
+                "axisId": "axis1",
+                "index": 3
+              },
+              {
+                "axisId": "axis2",
+                "index": 0
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "/PeakData/PeakData",
+          "axes": [
+            {
+              "id": "axis0",
+              "length": 7,
+              "coordinateType": "index"
+            },
+            {
+              "id": "axis1",
+              "length": 5,
+              "coordinateType": "index"
+            },
+            {
+              "id": "axis2",
+              "length": 1,
+              "coordinateType": "index"
+            },
+            {
+              "id": "axis3",
+              "length": 1034,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [
+            33.81290817260742, 0.19673779606819153, 0.3658704161643982, 34.13760757446289,
+            0.18925943970680237, 0.36566027998924255, 34.931800842285156, 0.19305340945720673,
+            0.34149837493896484, 34.625328063964844, 0.20275937020778656, 0.3679393231868744,
+            34.13809585571289, 0.20023003220558167, 0.35467636585235596
+          ],
+          "selection": {
+            "displayAxes": ["axis3", "axis0"],
+            "x": 124,
+            "y": 2,
+            "width": 3,
+            "height": 5,
+            "fixedIndices": [
+              {
+                "axisId": "axis1",
+                "index": 0
+              },
+              {
+                "axisId": "axis2",
+                "index": 0
+              }
+            ]
+          }
+        },
+        {
+          "dataset": "/PeakData/PeakData",
+          "axes": [
+            {
+              "id": "axis0",
+              "length": 7,
+              "coordinateType": "index"
+            },
+            {
+              "id": "axis1",
+              "length": 5,
+              "coordinateType": "index"
+            },
+            {
+              "id": "axis2",
+              "length": 1,
+              "coordinateType": "index"
+            },
+            {
+              "id": "axis3",
+              "length": 1034,
+              "coordinateType": "index"
+            }
+          ],
+          "sampleType": "float32",
+          "values": [
+            13.720133781433105, 0.08538740873336792, 0.0822213739156723, 13.807363510131836,
+            0.07576411962509155, 0.08405795693397522, 13.653938293457031, 0.09512241929769516,
+            0.08197781443595886, 13.59107780456543, 0.08425011485815048, 0.08046292513608932,
+            13.416322708129883, 0.08670565485954285, 0.08370940387248993
+          ],
+          "selection": {
+            "displayAxes": ["axis3", "axis0"],
+            "x": 142,
+            "y": 2,
+            "width": 3,
+            "height": 5,
+            "fixedIndices": [
+              {
+                "axisId": "axis1",
+                "index": 1
+              },
+              {
+                "axisId": "axis2",
+                "index": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 2492066,
+      "maxFrames": 4,
+      "maxDecodedPixels": 60,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "compression.deflate",
+      "discipline.chemistry",
+      "format.tofwerk",
+      "image.bit-depth.32",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay",
+      "purejsimage.reader.hdf5"
+    ],
+    "selectionReason": "TofDaq 1.99 from a chemical ionisation instrument. The other Tofwerk case is an ion beam image.",
+    "priority": "medium"
+  },
+  "notes": [
+    "The file starts with a user block of 512 bytes.",
+    "Buffers 3 and 4 of the last write hold zeros.",
+    "The file has no unit for the samples. The regions use the HDF5 axes as indices."
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "caseId": "document/pdf/plos-0232992",
+  "input": {
+    "path": "plos-0232992.pdf",
+    "bytes": 2427455,
+    "sha256": "7ab411a4e3b628b5cffde58cdce40f8d4e73e89966f7ec5a42e3f18ba2542562"
+  },
+  "coordinates": {
+    "unit": "pt",
+    "origin": "top-left",
+    "y": "down",
+    "page": "displayed",
+    "order": ["left", "top", "right", "bottom"]
+  },
+  "reader": {
+    "name": "MuPDF",
+    "version": "1.28.7"
+  },
+  "check": {
+    "name": "Poppler",
+    "version": "26.01.0",
+    "largestDifference": {
+      "page": 0.0,
+      "picture": 0.004,
+      "lineSide": 0.004,
+      "lineEdge": 0.96
+    },
+    "disagreements": []
+  },
+  "tolerance": {
+    "page": 0.01,
+    "picture": 0.05,
+    "lineSide": 1,
+    "lineEdge": 4
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 612.0, 792.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 612.0, 792.0],
+        "cropBox": [0.0, 0.0, 612.0, 792.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 2,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 612.0, 792.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 612.0, 792.0],
+        "cropBox": [0.0, 0.0, 612.0, 792.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 3,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 612.0, 792.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 612.0, 792.0],
+        "cropBox": [0.0, 0.0, 612.0, 792.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 4,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 612.0, 792.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 612.0, 792.0],
+        "cropBox": [0.0, 0.0, 612.0, 792.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 5,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 612.0, 792.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 612.0, 792.0],
+        "cropBox": [0.0, 0.0, 612.0, 792.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 6,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 612.0, 792.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 612.0, 792.0],
+        "cropBox": [0.0, 0.0, 612.0, 792.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 7,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 612.0, 792.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 612.0, 792.0],
+        "cropBox": [0.0, 0.0, 612.0, 792.0]
+      },
+      "storedText": true
+    },
+    {
+      "page": 8,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "mediaBox": [0.0, 0.0, 612.0, 792.0],
+      "stored": {
+        "mediaBox": [0.0, 0.0, 612.0, 792.0],
+        "cropBox": [0.0, 0.0, 612.0, 792.0]
+      },
+      "storedText": true
+    }
+  ],
+  "pictures": [
+    {
+      "object": 30,
+      "width": 2220,
+      "height": 1772,
+      "bits": 8,
+      "colorSpace": "ICCBased",
+      "encoding": "jpeg",
+      "placements": [
+        {
+          "page": 3,
+          "box": [43.2, 217.13, 576.0, 642.39]
+        }
+      ]
+    },
+    {
+      "object": 42,
+      "width": 2220,
+      "height": 1521,
+      "bits": 8,
+      "colorSpace": "ICCBased",
+      "encoding": "jpeg",
+      "placements": [
+        {
+          "page": 4,
+          "box": [43.2, 282.33, 576.0, 647.32]
+        }
+      ]
+    },
+    {
+      "object": 283,
+      "width": 38,
+      "height": 49,
+      "bits": 8,
+      "colorSpace": "DeviceCMYK",
+      "encoding": "jpeg",
+      "placements": [
+        {
+          "page": 1,
+          "box": [36.0, 342.26, 45.07, 353.99]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "page": 1,
+      "text": "RESEARCH ARTICLE",
+      "box": [200.01, 94.97, 279.04, 102.97]
+    },
+    {
+      "page": 1,
+      "text": "approximately 70–80% of living tissue is water. Therefore, biological specimens routinely",
+      "box": [200.01, 635.98, 553.07, 645.98]
+    },
+    {
+      "page": 3,
+      "text": "Preparation for standard SEM",
+      "box": [200.01, 120.51, 351.22, 132.51]
+    },
+    {
+      "page": 4,
+      "text": "Preparation for transmission electron microscopy",
+      "box": [200.01, 211.73, 449.0, 223.73]
+    },
+    {
+      "page": 5,
+      "text": "Table 1. Overview of the raw image files.",
+      "box": [36.0, 76.88, 171.12, 84.88]
+    },
+    {
+      "page": 5,
+      "text": "embedded in an Epon-Araldite mixture. Ultra-thin sections (approximately 70 nm) were cut",
+      "box": [200.01, 360.39, 567.2, 370.39]
+    }
+  ],
+  "panels": [
+    {
+      "letter": "B",
+      "page": 4,
+      "object": 42,
+      "pixels": [1140, 12, 1660, 732],
+      "box": [316.8, 285.21, 441.6, 457.99],
+      "source": {
+        "caseId": "scientific/tiff/lavender-petal-13",
+        "path": "j_petal_13.tif",
+        "pixels": [311.3, 2.3, 1024.5, 957.9]
+      },
+      "scale": [0.7291, 0.7535],
+      "match": {
+        "correlation": 0.9843,
+        "withCurve": 0.9948,
+        "difference": 3.7,
+        "largestShift": 0.06,
+        "otherOriginal": 0.25
+      },
+      "grayCurve": [[64, 74], [96, 127], [128, 181], [160, 222], [192, 251]],
+      "scaleBar": {
+        "micrometers": 10,
+        "original": 107,
+        "expected": 78.0,
+        "drawn": 77.5
+      }
+    },
+    {
+      "letter": "C",
+      "page": 4,
+      "object": 42,
+      "pixels": [1679, 13, 2202, 732],
+      "box": [446.16, 285.45, 571.68, 457.99],
+      "source": {
+        "caseId": "scientific/tiff/lavender-petal-3",
+        "path": "j_petal_3.tif",
+        "pixels": [277.6, 2.7, 973.0, 956.9]
+      },
+      "scale": [0.7521, 0.7535],
+      "match": {
+        "correlation": 0.9941,
+        "withCurve": 0.9955,
+        "difference": 3.0,
+        "largestShift": 0.04,
+        "otherOriginal": 0.25
+      },
+      "grayCurve": [[64, 47], [96, 65], [128, 106], [160, 151], [192, 192]],
+      "scaleBar": {
+        "micrometers": 10,
+        "original": 107,
+        "expected": 80.5,
+        "drawn": 77.6
+      }
+    }
+  ]
+}

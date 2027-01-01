@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific/x3p/mahr-ps10-profile",
+  "caseRevision": 1,
+  "title": "Stylus roughness profile from a Mahr PS 10, X3P",
+  "description": "One profile of 9,600 heights in metres, stored as decimal text in main.xml with a step of 0.5 µm.",
+  "domain": "scientific",
+  "format": {
+    "family": "x3p",
+    "extensions": ["x3p"],
+    "mediaTypes": ["application/octet-stream"],
+    "features": [
+      "calibration.linear",
+      "compression.deflate",
+      "discipline.surfaces",
+      "format.x3p",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "mahr-ps10.x3p",
+    "requiredPaths": ["mahr-ps10.x3p"]
+  },
+  "assets": [
+    {
+      "path": "mahr-ps10.x3p",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "zenodo-22109006",
+      "sourcePath": "donnee1.x3p",
+      "resolvedUrl": "https://zenodo.org/api/records/22109006/files/donnee1.x3p/content",
+      "bytes": 60159,
+      "sha256": "3800e665c5799c48bf5f8b76cf24f637a710220b435c2cd72f8f2fdb4d03ad09"
+    }
+  ],
+  "provenance": {
+    "sourceId": "zenodo-22109006",
+    "originalUrl": "https://zenodo.org/api/records/22109006/files/donnee1.x3p/content",
+    "resolvedAt": "2027-01-01T03:45:59Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "evidenceUrl": "https://zenodo.org/records/22109006",
+    "attribution": "Kevin Lydry Akamba, Thomas Florent Noel Kanaa and Ludovic Ngongang (2026). Surface Roughness Data and MATLAB Scripts, donnee1.x3p. Zenodo. https://doi.org/10.5281/zenodo.22109006. CC BY 4.0. Unchanged file.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "none",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Roughness measurement. The fields for inspector, object and comment are empty. The file names the number of the instrument and no person."
+    ]
+  },
+  "certification": {
+    "status": "single-oracle",
+    "evidence": [
+      {
+        "implementation": "numpy",
+        "version": "2.5.5",
+        "operation": "second_sources.py",
+        "result": "success",
+        "canonicalOutputSha256": "edfc5ba86b735755bab8b576d42222223a96c36d0ac88f26b49429ce08d80e63"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata", "region-read"],
+    "comparison": {
+      "method": "regions",
+      "regions": [
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 9600,
+              "coordinateType": "linear",
+              "unit": "m",
+              "step": 5e-7
+            }
+          ],
+          "sampleType": "float64",
+          "values": [
+            -3.692122581073018e-5, -3.68437741098476e-5, -3.68050482594063e-5,
+            -3.677406757905327e-5, -3.666563519781764e-5
+          ],
+          "selection": {
+            "displayAxes": ["x"],
+            "x": 0,
+            "y": 0,
+            "width": 5,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 9600,
+              "coordinateType": "linear",
+              "unit": "m",
+              "step": 5e-7
+            }
+          ],
+          "sampleType": "float64",
+          "values": [
+            -4.005801969647504e-5, -4.03291006495641e-5, -3.997282282550419e-5,
+            -3.946938676976736e-5, -3.960105466126776e-5, -3.981017425365075e-5,
+            -3.927575751756088e-5, -3.8501240508735e-5, -3.836957261723459e-5,
+            -3.856320186944107e-5, -3.829212091635201e-5, -3.781966554096822e-5,
+            -3.794358826238036e-5, -3.836957261723459e-5, -3.826114023599898e-5,
+            -3.775770418026214e-5, -3.766476213920304e-5, -3.79745689427334e-5,
+            -3.79358430922921e-5, -3.748662322717308e-5, -3.727750363479009e-5,
+            -3.746338771690831e-5, -3.757956526823219e-5, -3.752534907761438e-5,
+            -3.768799764946781e-5, -3.809074649405728e-5, -3.829212091635201e-5,
+            -3.82379047257342e-5, -3.830761125652852e-5, -3.8501240508735e-5, -3.847025982838197e-5,
+            -3.825339506591071e-5, -3.816045302485161e-5, -3.824564989582246e-5,
+            -3.820692404538116e-5, -3.794358826238036e-5, -3.772672349990911e-5,
+            -3.777319452043866e-5, -3.788937207176256e-5, -3.768799764946781e-5,
+            -3.724652295443705e-5, -3.705289370223058e-5, -3.723103261426054e-5,
+            -3.720779710399576e-5, -3.675083206878849e-5, -3.652622213622898e-5,
+            -3.692897098081844e-5, -3.733946499549617e-5, -3.713809057320143e-5,
+            -3.677406757905327e-5, -3.691348064064193e-5, -3.725426812452532e-5,
+            -3.724652295443705e-5, -3.709936472276014e-5, -3.720005193390751e-5,
+            -3.733946499549617e-5, -3.726201329461358e-5, -3.716132608346621e-5,
+            -3.713034540311318e-5, -3.69367161509067e-5, -3.661916417728809e-5,
+            -3.630161220366947e-5, -3.591435369925652e-5, -3.536444662299014e-5
+          ],
+          "selection": {
+            "displayAxes": ["x"],
+            "x": 5000,
+            "y": 0,
+            "width": 64,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 9600,
+              "coordinateType": "linear",
+              "unit": "m",
+              "step": 5e-7
+            }
+          ],
+          "sampleType": "float64",
+          "values": [
+            -3.235157545865743e-5, -3.218118171671574e-5, -3.240579164927524e-5,
+            -3.287050185457078e-5, -3.299442457598292e-5
+          ],
+          "selection": {
+            "displayAxes": ["x"],
+            "x": 9595,
+            "y": 0,
+            "width": 5,
+            "height": 1,
+            "fixedIndices": []
+          }
+        },
+        {
+          "axes": [
+            {
+              "id": "x",
+              "length": 9600,
+              "coordinateType": "linear",
+              "unit": "m",
+              "step": 5e-7
+            }
+          ],
+          "sampleType": "float64",
+          "selection": {
+            "displayAxes": ["x"],
+            "x": 0,
+            "y": 0,
+            "width": 9600,
+            "height": 1,
+            "fixedIndices": []
+          },
+          "sha256": "edfc5ba86b735755bab8b576d42222223a96c36d0ac88f26b49429ce08d80e63"
+        }
+      ]
+    },
+    "metadata": {},
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 125695,
+      "maxFrames": 4,
+      "maxDecodedPixels": 9674,
+      "maxHeapMiB": 512
+    }
+  },
+  "coverage": {
+    "features": [
+      "calibration.linear",
+      "compression.deflate",
+      "discipline.surfaces",
+      "format.x3p",
+      "image.sample.float",
+      "layout.single-file",
+      "oracle.region",
+      "oracle.replay"
+    ],
+    "selectionReason": "A PRF profile with values as XML text. The other X3P cases are surfaces.",
+    "priority": "high"
+  },
+  "notes": [
+    "The feature type is PRF. A reader that only accepts surfaces (SUR) refuses this file.",
+    "The MD5 in md5checksum.hex matches main.xml."
+  ]
+}

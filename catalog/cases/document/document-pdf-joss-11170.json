@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/joss-11170",
+  "caseRevision": 1,
+  "title": "JOSS 11170, Optiland",
+  "description": "6 page paper. Both figures on page 4 are vector drawings, and page 3 has a text table with powers of ten.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": [
+      "document.published",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.soft-mask",
+      "pdf.vector-figure"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "joss-11170.pdf",
+    "requiredPaths": ["joss-11170.pdf"]
+  },
+  "assets": [
+    {
+      "path": "joss-11170.pdf",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "joss",
+      "sourcePath": "papers/10.21105/joss.11170.pdf",
+      "bytes": 272689,
+      "sha256": "5102217b86e1b6db82ddddf6de72c82d0db1116a67d712ee6c92e27b2a2ae8f7",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://joss.theoj.org/papers/10.21105/joss.11170.pdf",
+      "mirrors": [
+        "https://raw.githubusercontent.com/openjournals/joss-papers/d80b205ce932c2a4a48be0fceabe2e71d1cb1459/joss.11170/10.21105.joss.11170.pdf"
+      ]
+    }
+  ],
+  "provenance": {
+    "sourceId": "joss",
+    "originalUrl": "https://joss.theoj.org/papers/10.21105/joss.11170",
+    "resolvedAt": "2027-01-01T03:02:51Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://joss.theoj.org/papers/10.21105/joss.11170",
+    "attribution": "Harrison, K., Fragata Mendes, M., Haasjes, C., & Hein, G. (2026). Optiland: Open-Source Optical Design Software in Python. Journal of Open Source Software, 11(127), 11170. https://doi.org/10.21105/joss.11170. CC BY 4.0.",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": ["Names, affiliations and ORCID links of the authors, editor and reviewers."]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "page boxes, rotations, picture rows, picture places and text lines",
+        "result": "success"
+      },
+      {
+        "implementation": "MuPDF",
+        "version": "1.28.7",
+        "operation": "page boxes, rotations, picture objects, picture places and text lines",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 6,
+      "images": 12,
+      "encrypted": "no",
+      "softMaskRows": 6,
+      "distinctImageObjects": 1,
+      "otherImages": 12,
+      "rotation0Pages": 6,
+      "firstImageWidth": 650,
+      "firstImageHeight": 249,
+      "firstImageColor": "rgb",
+      "firstImageBits": 8,
+      "firstImageEncoding": "image"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 272689,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 12,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "document.published",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.soft-mask",
+      "pdf.vector-figure"
+    ],
+    "selectionReason": "The figures have no picture object. The text table uses negative exponents that plain text turns into 10−18.",
+    "priority": "high"
+  },
+  "notes": [
+    "Edition: DOI 10.21105/joss.11170, volume 11, issue 127, published 2026-11-04.",
+    "Producer reported by pdfinfo: LuaHBTeX, Version 1.18.0 (TeX Live 2024).",
+    "Every page header shows the JOSS logo, which is CC BY 4.0. Page 1 shows ORCID iD icons, a trademark of ORCID. Do not edit them.",
+    "Page 1 shows ROR logos, which are CC BY-ND 4.0. For a preview scale the whole page. Do not cut out or edit the logos.",
+    "Figure 1 is drawn from the numbers of an expired patent, which the caption names."
+  ]
+}

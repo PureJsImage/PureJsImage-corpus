@@ -18,7 +18,7 @@ before redistributing them.
 | Set | Files | Independent checks |
 | --- | ---: | --- |
 | [PSD and PSB](../catalog/cases/document) | 22 PSD, 3 PSB | ImageMagick 7.1.2-18 measured size and image count. Photoshop layer records include group markers. The largest count is 31. |
-| [PDF](../catalog/cases/document) | 26 | Poppler 26.01.0 counted pages, rotations and image rows. The USGS scans include CCITT and JPEG. Two Internet Archive books use JPEG 2000 and JBIG2. Three JOSS papers include repeated images and soft masks. |
+| [PDF](../catalog/cases/document) | 26 external | Poppler 26.01.0 counted pages, rotations and image rows. The USGS scans include CCITT and JPEG. Two Internet Archive books use JPEG 2000 and JBIG2. Three JOSS papers include repeated images and soft masks. |
 | [JBIG2 masks](../catalog/cases/document) | 8 | Poppler measured the masks in the books. Each stream starts at its case offset and spans exactly the asset byte count. |
 | [JBIG2 files](../catalog/cases/document) | 117 | The expected pixels come from the bitmap that was encoded. Poppler gives the same pixels for 97. |
 | [HTJ2K](../expectations/pictures) | 14 | OpenJPEG 2.5.4 and OpenJPH 0.33.0 read the same bytes. Eight reversible streams have exact references. |
@@ -30,6 +30,8 @@ before redistributing them.
 The document cases check structure. They make no claim about rendered pages or composited layers.
 Check Photoshop resource 1057 before using a merged picture. Its flag is false in
 `adjustment-fillers`, `blend-and-clipping` and `layer-name-emoji`. Some editors omit the flag.
+
+Thirteen more PDF files are in Git. [Published papers and reports](documents.md) describes them.
 
 For PDFs use `pdfinfo -f 1 -l N` with the page count in place of N, then `pdfimages -list`.
 Count repeated uses, masks and soft masks as separate rows. The invisible text count covers

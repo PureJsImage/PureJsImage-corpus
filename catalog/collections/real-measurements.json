@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "real-measurements",
+  "title": "Measurement files from open research records",
+  "description": "Small unchanged files from open research records and one crop of a micrograph with its label. All bytes are in Git.",
+  "intendedUse": "Test real instrument files and answer measurement questions without a network.",
+  "networkPolicy": "offline",
+  "maximumVendoredBytes": 9000000,
+  "caseIds": [
+    "scientific/fits/alma-titan-ch3cn-2016",
+    "scientific/gsf/gold-hrtem-crop",
+    "scientific/gsf/mancini-snom-633nm",
+    "scientific/gsf/mancini-snom-730nm-detail",
+    "scientific/jpk/das-conductive-film-height",
+    "scientific/opdx/eli-np-stylus-line",
+    "scientific/tiff/lavender-petal-13",
+    "scientific/tiff/lavender-petal-3",
+    "scientific/x3p/mahr-ps10-profile"
+  ],
+  "selectors": [],
+  "exclusions": []
+}

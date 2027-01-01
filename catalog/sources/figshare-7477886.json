@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "figshare-7477886",
+  "project": "j.Lavandula angustifolia",
+  "homepage": "https://doi.org/10.6084/m9.figshare.7477886.v2",
+  "sourceType": "archive",
+  "trackingRef": "https://doi.org/10.6084/m9.figshare.7477886.v2",
+  "pinnedRevision": "10.6084/m9.figshare.7477886.v2",
+  "evidence": {
+    "sourceUrls": [
+      "https://doi.org/10.6084/m9.figshare.7477886.v2",
+      "https://figshare.com/articles/figure/j_Lavandula_angustifolia/7477886"
+    ],
+    "licenseUrls": [
+      "https://figshare.com/articles/figure/j_Lavandula_angustifolia/7477886",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Check the record, the license, the file checksums and the sample values before adding another version.",
+  "notes": [
+    "The page of the record states CC BY 4.0. It was read in a browser on 2027-01-01. The article interface of Figshare has an empty license for this record. The record holds 33 files, and only two were reviewed."
+  ]
+}

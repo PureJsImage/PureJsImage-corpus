@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "zenodo-10365872",
+  "project": "Dataset for 'Comparison of coherence scanning interferometry, focus variation and confocal microscopy for surface topography measurement'",
+  "homepage": "https://zenodo.org/records/10365872",
+  "sourceType": "http-file",
+  "pinnedRevision": "10.5281/zenodo.10365872",
+  "evidence": {
+    "sourceUrls": [
+      "https://zenodo.org/records/10365872",
+      "https://zenodo.org/api/records/10365872"
+    ],
+    "licenseUrls": [
+      "https://zenodo.org/records/10365872",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Check the record, the license, the file checksums and the sample values before adding another version.",
+  "notes": ["The record page states the license for the whole upload."]
+}

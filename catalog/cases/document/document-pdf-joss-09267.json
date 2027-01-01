@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/joss-09267",
+  "caseRevision": 1,
+  "title": "JOSS 09267, MotilA",
+  "description": "5 page paper. The figure on page 3 mixes vector shapes with seven palette pictures of 1, 2 and 8 bits.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": [
+      "document.published",
+      "format.pdf",
+      "image.color.indexed",
+      "layout.single-file",
+      "pdf.clipped-picture",
+      "pdf.soft-mask"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "joss-09267.pdf",
+    "requiredPaths": ["joss-09267.pdf"]
+  },
+  "assets": [
+    {
+      "path": "joss-09267.pdf",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "joss",
+      "sourcePath": "papers/10.21105/joss.09267.pdf",
+      "bytes": 1505581,
+      "sha256": "f2080641bc99919ee1d5fe516d1f9e6e5fb374b740ccf64691c5be2e77c2fe10",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://joss.theoj.org/papers/10.21105/joss.09267.pdf",
+      "mirrors": [
+        "https://raw.githubusercontent.com/openjournals/joss-papers/bed8d3dbacd8733b5d9f47ffe8904a19993de400/joss.09267/10.21105.joss.09267.pdf"
+      ]
+    }
+  ],
+  "provenance": {
+    "sourceId": "joss",
+    "originalUrl": "https://joss.theoj.org/papers/10.21105/joss.09267",
+    "resolvedAt": "2027-01-01T03:02:51Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "evidenceUrl": "https://joss.theoj.org/papers/10.21105/joss.09267",
+    "attribution": "Musacchio, F., Crux, S., Nebeling, F., Gockel, N., Fuhrmann, F., & Fuhrmann, M. (2025). MotilA – A Python pipeline for the analysis of microglial fine process motility in 3D time-lapse multiphoton microscopy data. Journal of Open Source Software, 10(116), 9267. https://doi.org/10.21105/joss.09267. CC BY 4.0. Image data in Figure 1: cutout https://zenodo.org/records/17803978 (CC BY 4.0) from https://zenodo.org/records/15061566 (CC BY-SA 4.0).",
+    "redistribution": "allowed",
+    "spdx": "CC-BY-4.0"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Names and ORCID links of the authors, editor and reviewers. The pictures show cells of laboratory mice."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "page boxes, rotations, picture rows, picture places and text lines",
+        "result": "success"
+      },
+      {
+        "implementation": "MuPDF",
+        "version": "1.28.7",
+        "operation": "page boxes, rotations, picture objects, picture places and text lines",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 5,
+      "images": 18,
+      "encrypted": "no",
+      "softMaskRows": 5,
+      "distinctImageObjects": 8,
+      "otherImages": 18,
+      "rotation0Pages": 5,
+      "firstImageWidth": 650,
+      "firstImageHeight": 249,
+      "firstImageColor": "rgb",
+      "firstImageBits": 8,
+      "firstImageEncoding": "image"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 1505581,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 18,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "document.published",
+      "format.pdf",
+      "image.color.indexed",
+      "layout.single-file",
+      "pdf.clipped-picture",
+      "pdf.soft-mask"
+    ],
+    "selectionReason": "One palette picture is drawn twice. The second time it is turned by 90 degrees and clipped away completely.",
+    "priority": "high"
+  },
+  "notes": [
+    "Edition: DOI 10.21105/joss.09267, volume 10, issue 116, published 2025-12-23.",
+    "Producer reported by pdfinfo: LuaHBTeX, Version 1.18.0 (TeX Live 2024).",
+    "Every page header shows the JOSS logo, which is CC BY 4.0. Page 1 shows ORCID iD icons, a trademark of ORCID. Do not edit them.",
+    "The pictures in Figure 1 come from a cutout at https://zenodo.org/records/17803978 (CC BY 4.0) of https://zenodo.org/records/15061566 (CC BY-SA 4.0). Name both records beside a cut figure. The second record has more authors, and nothing shows that they agreed to CC BY 4.0, so follow the terms of CC BY-SA 4.0 for a cut."
+  ]
+}

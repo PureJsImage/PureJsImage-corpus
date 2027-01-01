@@ -21,7 +21,7 @@
     "format": "biome format --write .",
     "format:check": "biome format .",
     "test": "vitest run --dir test",
-    "check": "npm run typecheck && npm run lint && npm run format:check && npm test && npm run corpus -- validate && npm run corpus -- build-index --check && npm run corpus -- verify --collection smoke --offline && npm run corpus -- verify --collection numeric-smoke --offline"
+    "check": "npm run typecheck && npm run lint && npm run format:check && npm test && npm run corpus -- validate && npm run corpus -- build-index --check && npm run corpus -- verify --collection smoke --offline && npm run corpus -- verify --collection numeric-smoke --offline && npm run corpus -- verify --collection real-papers --offline && npm run corpus -- verify --collection real-measurements --offline"
   },
   "dependencies": {
     "ajv": "8.20.0",

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "document/pdf/usgs-ofr79580-scan",
+  "caseRevision": 1,
+  "title": "USGS Open-File Report 79-580, scan",
+  "description": "5 page scan of a report from 1979 with no stored text. Page 4 is a map and page 5 a sideways table.",
+  "domain": "document",
+  "format": {
+    "family": "pdf",
+    "extensions": ["pdf"],
+    "mediaTypes": ["application/pdf"],
+    "features": [
+      "compression.ccitt",
+      "document.published",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.no-stored-text"
+    ]
+  },
+  "layout": {
+    "kind": "single-file",
+    "entrypoint": "usgs-ofr79580-scan.pdf",
+    "requiredPaths": ["usgs-ofr79580-scan.pdf"]
+  },
+  "assets": [
+    {
+      "path": "usgs-ofr79580-scan.pdf",
+      "role": "primary",
+      "storage": "vendored",
+      "sourceId": "usgs-publications",
+      "sourcePath": "of/1979/0580/ofr1979580.pdf",
+      "bytes": 475182,
+      "sha256": "47ce0a13a22749b353751dd21018881fdb125c0bd3239afcd2d056748963f251",
+      "mediaType": "application/pdf",
+      "resolvedUrl": "https://pubs.usgs.gov/of/1979/0580/ofr1979580.pdf"
+    }
+  ],
+  "provenance": {
+    "sourceId": "usgs-publications",
+    "originalUrl": "https://pubs.usgs.gov/publication/ofr79580",
+    "resolvedAt": "2027-01-01T02:55:23Z",
+    "method": "downloaded"
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "evidenceUrl": "https://pubs.usgs.gov/documentation/faq",
+    "attribution": "Twichell, D.C., 1979, Single-channel seismic-reflection profiles and side-scan sonar records collected during June 8-14, 1977, in the Middle Atlantic Shelf area: U.S. Geological Survey Open-File Report 79-580, https://doi.org/10.3133/ofr79580. Public domain. Credit: U.S. Geological Survey.",
+    "redistribution": "allowed"
+  },
+  "privacy": {
+    "reviewStatus": "passed",
+    "containsHumanData": false,
+    "phi": "none",
+    "burnedInText": "present",
+    "gps": "none",
+    "faces": "none",
+    "deidentified": "not-applicable",
+    "notes": [
+      "Name of the author and the address of his USGS office. Handwritten report marks on pages 1 and 3."
+    ]
+  },
+  "certification": {
+    "status": "multi-oracle",
+    "evidence": [
+      {
+        "implementation": "Poppler",
+        "version": "26.01.0",
+        "operation": "page boxes, rotations, picture rows, picture places and text lines",
+        "result": "success"
+      },
+      {
+        "implementation": "MuPDF",
+        "version": "1.28.7",
+        "operation": "page boxes, rotations, picture objects, picture places and text lines",
+        "result": "success"
+      }
+    ]
+  },
+  "expected": {
+    "classification": "valid",
+    "outcome": "success",
+    "operations": ["metadata"],
+    "comparison": {
+      "method": "structural"
+    },
+    "metadata": {
+      "pages": 5,
+      "images": 5,
+      "encrypted": "no",
+      "distinctImageObjects": 5,
+      "ccittImages": 5,
+      "rotation0Pages": 5,
+      "firstImageWidth": 2547,
+      "firstImageHeight": 3292,
+      "firstImageColor": "gray",
+      "firstImageBits": 1,
+      "firstImageEncoding": "ccitt"
+    },
+    "resourceLimits": {
+      "timeoutMs": 60000,
+      "maxInputBytes": 475182,
+      "maxDecodedPixels": 50000000,
+      "maxFrames": 5,
+      "maxHeapMiB": 1024
+    }
+  },
+  "coverage": {
+    "features": [
+      "compression.ccitt",
+      "document.published",
+      "format.pdf",
+      "layout.single-file",
+      "pdf.no-stored-text"
+    ],
+    "selectionReason": "All text has to be read from CCITT pictures. The table lies on its side while the page rotation is 0, and its printed side-scan total of 711 km does not match its rows, which add up to 771 km.",
+    "priority": "high"
+  },
+  "notes": [
+    "Edition: USGS Open-File Report 79-580, 1979. Scan from 2003, file changed 2018.",
+    "Producer reported by pdfinfo: Acrobat 5.0 Scan Plug-in for Windows.",
+    "The cover title starts with Notes on the Availability of. The title of the publication record does not."
+  ]
+}

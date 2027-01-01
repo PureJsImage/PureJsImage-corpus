@@ -38,7 +38,8 @@ Set `archive.range.offset` to the absolute offset of the local header and
 `archive.range.objectBytes` to the size of the remote ZIP. In this case
 `archive.bytes` and `archive.sha256` cover the selected record, including
 its local header. The opened file still has its own size and digest. Sync
-requires HTTP 206 with the exact range and total. A full response is rejected.
+requires HTTP 206 with the exact range and total. If bit 3 of the flags in the local header is set, the
+range must also include the 16 byte data descriptor behind the data. A full response is rejected.
 Document how the record was found. Leave these objects external and retain
 the ZIP review requirement.
 

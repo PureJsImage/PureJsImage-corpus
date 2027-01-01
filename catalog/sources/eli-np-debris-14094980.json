@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "eli-np-debris-14094980",
+  "project": "Optical profilometry of the surface of debris catchers used in laser-plasma experiments at ELI-NP",
+  "homepage": "https://zenodo.org/records/14094980",
+  "sourceType": "http-file",
+  "trackingRef": "https://zenodo.org/records/14094980",
+  "pinnedRevision": "10.5281/zenodo.14094980",
+  "evidence": {
+    "sourceUrls": [
+      "https://zenodo.org/records/14094980",
+      "https://doi.org/10.5281/zenodo.14094980"
+    ],
+    "licenseUrls": [
+      "https://zenodo.org/records/14094980",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Check the record, the license, the file checksums and the sample values before adding another version.",
+  "notes": ["The record page states the license for the whole upload."]
+}

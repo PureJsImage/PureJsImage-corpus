@@ -1,0 +1,487 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/a-r-d/purejsimage-corpus/schemas/document.schema.json",
+  "title": "Reference values for one PDF document",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "caseId",
+    "input",
+    "coordinates",
+    "reader",
+    "check",
+    "tolerance",
+    "pages",
+    "pictures",
+    "lines"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "caseId": {
+      "type": "string",
+      "pattern": "^document/pdf/"
+    },
+    "input": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "bytes", "sha256"],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "coordinates": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["unit", "origin", "y", "page", "order"],
+      "properties": {
+        "unit": {
+          "const": "pt"
+        },
+        "origin": {
+          "const": "top-left"
+        },
+        "y": {
+          "const": "down"
+        },
+        "page": {
+          "const": "displayed"
+        },
+        "order": {
+          "const": ["left", "top", "right", "bottom"]
+        }
+      }
+    },
+    "reader": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "version"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "check": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "version", "largestDifference", "disagreements"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "largestDifference": {
+          "description": "Largest difference in points between the two readers that is within the tolerance. Every larger one is in disagreements.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["page", "picture", "lineSide", "lineEdge"],
+          "properties": {
+            "page": {
+              "type": "number",
+              "minimum": 0
+            },
+            "picture": {
+              "type": "number",
+              "minimum": 0
+            },
+            "lineSide": {
+              "type": "number",
+              "minimum": 0
+            },
+            "lineEdge": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        },
+        "disagreements": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["page", "item", "mupdf", "poppler"],
+            "properties": {
+              "page": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "item": {
+                "type": "string",
+                "minLength": 1
+              },
+              "mupdf": {
+                "type": "string"
+              },
+              "poppler": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "tolerance": {
+      "description": "Largest accepted difference in points. lineSide is for the start and end of a line of text, lineEdge for its top and bottom.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["page", "picture", "lineSide", "lineEdge"],
+      "properties": {
+        "page": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "picture": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "lineSide": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "lineEdge": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "pages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["page", "width", "height", "rotation", "mediaBox", "stored", "storedText"],
+        "properties": {
+          "page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "width": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "height": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "rotation": {
+            "enum": [0, 90, 180, 270]
+          },
+          "mediaBox": {
+            "$ref": "#/$defs/box"
+          },
+          "stored": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["mediaBox", "cropBox"],
+            "properties": {
+              "mediaBox": {
+                "$ref": "#/$defs/box"
+              },
+              "cropBox": {
+                "$ref": "#/$defs/box"
+              }
+            }
+          },
+          "storedText": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "pictures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["object", "width", "height", "bits", "colorSpace", "encoding", "placements"],
+        "properties": {
+          "object": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "width": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "height": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "bits": {
+            "enum": [1, 2, 4, 8, 16]
+          },
+          "colorSpace": {
+            "type": "string",
+            "minLength": 1
+          },
+          "encoding": {
+            "enum": ["flate", "jpeg", "ccitt", "jbig2", "jpx"]
+          },
+          "paletteColors": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 256
+          },
+          "softMask": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["object", "width", "height", "bits"],
+            "properties": {
+              "object": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "width": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "height": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "bits": {
+                "enum": [1, 2, 4, 8, 16]
+              }
+            }
+          },
+          "placements": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["page", "box"],
+              "properties": {
+                "page": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "box": {
+                  "$ref": "#/$defs/box"
+                },
+                "visible": {
+                  "oneOf": [
+                    {
+                      "$ref": "#/$defs/box"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "lines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["page", "text", "box"],
+        "properties": {
+          "page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "box": {
+            "$ref": "#/$defs/box"
+          }
+        }
+      }
+    },
+    "panels": {
+      "description": "Panels of a stored picture whose original file is also in the catalog.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "letter",
+          "page",
+          "object",
+          "pixels",
+          "box",
+          "source",
+          "scale",
+          "match",
+          "grayCurve",
+          "scaleBar"
+        ],
+        "properties": {
+          "letter": {
+            "type": "string",
+            "pattern": "^[A-Z]$"
+          },
+          "page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "object": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "pixels": {
+            "description": "Left, top, right and bottom in pixels of the stored picture.",
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "box": {
+            "$ref": "#/$defs/box"
+          },
+          "source": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["caseId", "path", "pixels"],
+            "properties": {
+              "caseId": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:[/-][a-z0-9]+)+$"
+              },
+              "path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pixels": {
+                "description": "The part of the original that the panel shows, in pixels of the original.",
+                "$ref": "#/$defs/box"
+              }
+            }
+          },
+          "scale": {
+            "description": "Pixels of the stored picture for one pixel of the original, across and down.",
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          },
+          "match": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["correlation", "withCurve", "difference", "largestShift", "otherOriginal"],
+            "properties": {
+              "correlation": {
+                "type": "number",
+                "minimum": -1,
+                "maximum": 1
+              },
+              "withCurve": {
+                "description": "Correlation after the gray curve.",
+                "type": "number",
+                "minimum": -1,
+                "maximum": 1
+              },
+              "difference": {
+                "description": "Root mean square of the gray values that differ after the gray curve, from 0 to 255.",
+                "type": "number",
+                "minimum": 0
+              },
+              "largestShift": {
+                "description": "The largest shift of one of nine parts, in pixels of the stored picture.",
+                "type": "number",
+                "minimum": 0
+              },
+              "otherOriginal": {
+                "description": "The best correlation with another original, over all positions and scales.",
+                "type": "number",
+                "minimum": -1,
+                "maximum": 1
+              }
+            }
+          },
+          "grayCurve": {
+            "description": "Gray values of the original and the values that the paper shows for them.",
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 255
+              }
+            }
+          },
+          "scaleBar": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["micrometers", "original", "expected", "drawn"],
+            "properties": {
+              "micrometers": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "original": {
+                "description": "Length of the bar in the original, in its pixels.",
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "expected": {
+                "description": "This length at the scale of the panel.",
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "drawn": {
+                "description": "Length of the bar that the paper drew, in pixels of the stored picture.",
+                "type": "number",
+                "exclusiveMinimum": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "box": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "number"
+      }
+    }
+  }
+}

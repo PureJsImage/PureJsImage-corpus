@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "zenodo-7053322",
+  "project": "5D-NP-FABTECH_ALD - Open Dataset",
+  "homepage": "https://zenodo.org/records/7053322",
+  "sourceType": "http-file",
+  "pinnedRevision": "10.5281/zenodo.7053322",
+  "evidence": {
+    "sourceUrls": ["https://zenodo.org/records/7053322", "https://zenodo.org/api/records/7053322"],
+    "licenseUrls": [
+      "https://zenodo.org/records/7053322",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  "defaultRedistribution": "allowed",
+  "expectedStability": "release",
+  "updatePolicy": "Check the record, the license, the file checksums and the sample values before adding another version.",
+  "notes": ["The record page states the license for the whole upload."]
+}
