@@ -1,0 +1,234 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/a-r-d/purejsimage-corpus/schemas/document-tasks.schema.json",
+  "title": "Public example questions about documents and scientific files",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "about", "coordinates", "pages", "documentQuestions"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "about": { "$ref": "#/$defs/text" },
+    "coordinates": {
+      "const": {
+        "unit": "pt",
+        "origin": "top-left",
+        "y": "down",
+        "page": "displayed",
+        "order": ["left", "top", "right", "bottom"]
+      }
+    },
+    "pages": {
+      "description": "Displayed width and height in points of every page, for each document.",
+      "type": "object",
+      "propertyNames": { "pattern": "^document/" },
+      "additionalProperties": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": { "type": "number", "exclusiveMinimum": 0 }
+        }
+      }
+    },
+    "documentQuestions": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/question" }
+    },
+    "scientificQuestions": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/question" }
+    }
+  },
+  "$defs": {
+    "text": { "type": "string", "minLength": 1, "pattern": "\\S" },
+    "caseId": { "type": "string", "pattern": "^[a-z0-9]+(?:[/-][a-z0-9]+)+$" },
+    "box": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": { "type": "number", "minimum": 0 }
+    },
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "cases",
+        "question",
+        "answer",
+        "where",
+        "evidence",
+        "alsoAccept",
+        "notTheAnswer",
+        "checkedBy"
+      ],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+        "kind": {
+          "enum": [
+            "table-value",
+            "similar-values",
+            "conflicting-values",
+            "picture-value",
+            "picture-box",
+            "repeated-picture",
+            "hidden-picture",
+            "drawn-figure",
+            "scan",
+            "turned-page",
+            "crop-box",
+            "edition-change",
+            "similar-documents",
+            "not-stated",
+            "wrong-total",
+            "calibrated-length",
+            "calibrated-height",
+            "uncalibrated-axis",
+            "stack-position",
+            "spectrum-position"
+          ]
+        },
+        "cases": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/caseId" }
+        },
+        "question": { "$ref": "#/$defs/text" },
+        "answer": { "$ref": "#/$defs/answer" },
+        "where": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/place" } },
+        "evidence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "text"],
+          "properties": {
+            "type": { "enum": ["quote", "picture"] },
+            "text": { "$ref": "#/$defs/text" }
+          }
+        },
+        "alsoAccept": { "type": "array", "items": { "$ref": "#/$defs/text" } },
+        "notTheAnswer": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["value", "why"],
+            "properties": {
+              "value": { "$ref": "#/$defs/text" },
+              "why": { "$ref": "#/$defs/text" }
+            }
+          }
+        },
+        "checkedBy": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["tool", "did"],
+            "properties": {
+              "tool": { "$ref": "#/$defs/text" },
+              "version": { "$ref": "#/$defs/text" },
+              "did": { "$ref": "#/$defs/text" }
+            }
+          }
+        },
+        "notes": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/text" } }
+      }
+    },
+    "answer": {
+      "oneOf": [
+        {
+          "description": "A number that the page prints.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "value", "unit", "printed", "decimals"],
+          "properties": {
+            "type": { "const": "printed" },
+            "value": { "type": "number" },
+            "unit": { "$ref": "#/$defs/text" },
+            "printed": { "$ref": "#/$defs/text" },
+            "decimals": { "type": "integer", "minimum": 0 }
+          }
+        },
+        {
+          "description": "A number that was measured, counted or calculated.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "value", "unit", "tolerance"],
+          "properties": {
+            "type": { "const": "number" },
+            "value": { "type": "number" },
+            "unit": { "$ref": "#/$defs/text" },
+            "tolerance": { "type": "number", "minimum": 0 }
+          }
+        },
+        {
+          "description": "A stored picture. The places are in the field where.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "pixels", "places"],
+          "properties": {
+            "type": { "const": "picture" },
+            "pixels": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": { "type": "integer", "minimum": 1 }
+            },
+            "places": { "type": "integer", "minimum": 1 }
+          }
+        },
+        {
+          "description": "An answer in words, or the statement that the file does not say.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "text"],
+          "properties": {
+            "type": { "enum": ["text", "not-stated"] },
+            "text": { "$ref": "#/$defs/text" }
+          }
+        }
+      ]
+    },
+    "place": {
+      "oneOf": [
+        {
+          "description": "A box in points on the displayed page.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "case", "page", "box", "tolerance"],
+          "properties": {
+            "type": { "const": "page" },
+            "case": { "$ref": "#/$defs/caseId" },
+            "page": { "type": "integer", "minimum": 1 },
+            "box": { "$ref": "#/$defs/box" },
+            "tolerance": { "type": "number", "exclusiveMinimum": 0 }
+          }
+        },
+        {
+          "description": "A box of samples, from the first column and row up to but not including the last.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "case", "file", "dataset", "rows", "box", "tolerance"],
+          "properties": {
+            "type": { "const": "samples" },
+            "case": { "$ref": "#/$defs/caseId" },
+            "file": { "$ref": "#/$defs/text" },
+            "dataset": { "$ref": "#/$defs/text" },
+            "plane": { "type": "integer", "minimum": 0 },
+            "rows": { "enum": ["top", "bottom"] },
+            "box": { "$ref": "#/$defs/box" },
+            "tolerance": { "type": "number", "minimum": 0 }
+          }
+        }
+      ]
+    }
+  }
+}
