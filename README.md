@@ -18,7 +18,7 @@
 
 <p>
   <a href="https://github.com/PureJsImage/PureJsImage-corpus/actions/workflows/ci.yml"><img alt="CI status" src="https://img.shields.io/github/actions/workflow/status/PureJsImage/PureJsImage-corpus/ci.yml?branch=main&amp;logo=githubactions&amp;logoColor=white&amp;label=CI&amp;labelColor=262a3e"></a>
-  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-1158-d52677?labelColor=262a3e"></a>
+  <a href="#format-table"><img alt="Logical datasets" src="https://img.shields.io/badge/datasets-1160-d52677?labelColor=262a3e"></a>
   <a href="generated/coverage.md"><img alt="Format families" src="https://img.shields.io/badge/format_families-196-0866cd?labelColor=262a3e"></a>
   <a href="LICENSE"><img alt="Code license MIT" src="https://img.shields.io/badge/code_license-MIT-6b57e8?labelColor=262a3e"></a>
 </p>
@@ -104,7 +104,7 @@ follow [Test PureJsImage](#test-purejsimage).
 | [`inspection-acquisitions`](docs/inspection.md#independent-measurements) | Verify two atomic force microscope scans, a thermal image, a microscopy pyramid, photon events, radar and two grids. |
 | [`picture-references`](docs/ORACLES.md#ordinary-pictures) | Compare ordinary photos and pictures with values measured by another decoder. |
 | [`real-papers`](docs/documents.md) | Read 13 published papers and federal reports offline, with reference boxes for pages, pictures and text. |
-| [`real-measurements`](docs/ORACLES.md#files-from-open-research-records) | Check seven small acquisitions from open research records offline. |
+| [`real-measurements`](docs/ORACLES.md#files-from-open-research-records) | Check nine small acquisitions from open research records offline. |
 | [`reader-originals`](docs/reader-originals.md) | Check layered documents, PDF masks, HTJ2K, OpenEXR and DNG. |
 | [`painting-matches`](docs/reader-originals.md#painting-matches) | Match reproductions of one painting and distinguish other versions. |
 | [`look-alikes`](docs/reader-originals.md#look-alike-pairs) | Keep two different pictures that look alike apart. |
@@ -371,7 +371,7 @@ generated; external files are checksum-checked downloads.
 | **`tga`** | Truevision TGA raster images. | 1 | 1 | 1 | 0 | ordinary | single-file |
 | **`tia-emi`** | FEI/TIA metadata paired with SER microscopy data. | 2 | 4 | 0 | 4 | scientific | companion-set |
 | **`tia-ser`** | FEI/TIA SER microscopy images and spectra. | 2 | 2 | 0 | 2 | scientific | single-file |
-| **`tiff`** | Tagged Image File Format strips, compression, and sample layouts. | 18 | 136 | 63 | 73 | negative, ordinary, scientific | directory-tree, single-file |
+| **`tiff`** | Tagged Image File Format strips, compression, and sample layouts. | 20 | 138 | 65 | 73 | negative, ordinary, scientific | directory-tree, single-file |
 | **`tofwerk`** | Tofwerk fibTOF nominal peak intensities by sputter slice, position and mass. | 2 | 2 | 0 | 2 | scientific | single-file |
 | **`trivista`** | TriVista spectroscopy and line scans. | 9 | 9 | 0 | 9 | scientific | single-file |
 | **`tvips`** | TVIPS electron microscopy frame sequences. | 2 | 2 | 0 | 2 | scientific | single-file |
@@ -388,7 +388,7 @@ generated; external files are checksum-checked downloads.
 | **`xsf`** | XCrySDen XSF. | 1 | 1 | 0 | 1 | scientific | single-file |
 | **`zarr`** | Zarr. | 2 | 7 | 0 | 7 | scientific | directory-tree |
 | **`zspy`** | HyperSpy ZSpy. | 4 | 4 | 0 | 4 | scientific | single-file |
-| **Total: 196 formats** | Logical files, including shared references | **1158** | **1766** | **290** | **1476** | — | — |
+| **Total: 196 formats** | Logical files, including shared references | **1160** | **1768** | **292** | **1476** | — | — |
 
 ## Use the catalog in another tool
 

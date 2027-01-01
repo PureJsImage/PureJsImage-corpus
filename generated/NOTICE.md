@@ -2814,6 +2814,19 @@ Cases:
 
 ## Creative Commons Attribution 4.0 International
 
+Evidence: https://figshare.com/articles/figure/j_Lavandula_angustifolia/7477886
+
+Attribution:
+
+- Takehara S, Takaku Y, Hariyama T (2019). j.Lavandula angustifolia. figshare. https://doi.org/10.6084/m9.figshare.7477886.v2. CC BY 4.0. Unchanged file.
+
+Cases:
+
+- scientific/tiff/lavender-petal-13
+- scientific/tiff/lavender-petal-3
+
+## Creative Commons Attribution 4.0 International
+
 Evidence: https://github.com/google/libultrahdr/tree/main/tests/data
 
 Attribution:

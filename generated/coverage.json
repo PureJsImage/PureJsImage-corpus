@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "totalCases": 1158,
+  "totalCases": 1160,
   "families": 196,
   "research": {
-    "cases": 737,
+    "cases": 739,
     "families": 175
   },
   "uniqueStorage": {
     "inGit": {
-      "objects": 282,
-      "bytes": 23899044
+      "objects": 284,
+      "bytes": 26577604
     },
     "externalMembers": {
       "objects": 1465,
@@ -21,9 +21,9 @@
     }
   },
   "numerical": {
-    "cases": 688,
+    "cases": 690,
     "families": 172,
-    "regions": 1165,
+    "regions": 1175,
     "series": 83,
     "calibrated": 304,
     "transforms": 298,
@@ -47,19 +47,19 @@
       "earth": 14,
       "geo": 117,
       "medical": 21,
-      "microscopy": 189,
+      "microscopy": 191,
       "planetary": 19,
       "spectroscopy": 74,
       "surfaces": 66,
       "weather": 23
     },
     "comparison": {
-      "regions": 688,
+      "regions": 690,
       "structural": 470
     },
     "numericalEvidence": {
       "published": 75,
-      "replay": 614
+      "replay": 616
     },
     "numericalCasesByFamily": {
       "afni": 2,
@@ -218,7 +218,7 @@
       "terragen": 1,
       "tia-emi": 2,
       "tia-ser": 2,
-      "tiff": 3,
+      "tiff": 5,
       "tofwerk": 2,
       "trivista": 9,
       "tvips": 2,
@@ -415,7 +415,7 @@
       "tga": 1,
       "tia-emi": 2,
       "tia-ser": 2,
-      "tiff": 18,
+      "tiff": 20,
       "tofwerk": 2,
       "trivista": 9,
       "tvips": 2,
@@ -435,28 +435,28 @@
     },
     "dialect": {
       "stac-offset-applied": 1,
-      "unspecified": 1157
+      "unspecified": 1159
     },
     "layoutType": {
       "archive": 2,
       "companion-set": 97,
       "directory-tree": 22,
-      "single-file": 1037
+      "single-file": 1039
     },
     "classification": {
       "invalid": 14,
       "nonconformant": 2,
-      "valid": 1142
+      "valid": 1144
     },
     "certification": {
       "generator-reviewed": 15,
-      "multi-oracle": 224,
+      "multi-oracle": 226,
       "single-oracle": 896,
       "upstream-conformance-vector": 23
     },
     "bitDepth": {
       "1": 132,
-      "8": 236,
+      "8": 238,
       "9": 1,
       "10": 1,
       "12": 7,
@@ -470,7 +470,7 @@
       "float": 46,
       "signed": 31,
       "unknown": 13,
-      "unsigned": 303
+      "unsigned": 305
     },
     "colorModel": {
       "bilevel": 133,
@@ -478,7 +478,7 @@
       "cmyk": 5,
       "duotone": 1,
       "gray": 58,
-      "indexed": 4,
+      "indexed": 6,
       "lab": 1,
       "multiband": 20,
       "rgb": 193,
@@ -501,7 +501,7 @@
       "jpeg-xl": 26,
       "jpeg2000": 8,
       "lzw": 2,
-      "none": 115,
+      "none": 117,
       "piz": 6,
       "pxr24": 2,
       "qoi": 8,
@@ -512,28 +512,28 @@
     },
     "endianness": {
       "big": 33,
-      "little": 70
+      "little": 72
     },
     "frameCount": {
       "multiple": 10,
-      "single": 273
+      "single": 275
     },
     "dimensionalityAndAxes": {
-      "xy": 515,
+      "xy": 517,
       "xyz": 38
     },
     "tiling": {},
     "pyramids": {},
     "companionFiles": {
-      "no": 1061,
+      "no": 1063,
       "yes": 97
     },
     "directoryTrees": {
-      "no": 1136,
+      "no": 1138,
       "yes": 22
     },
     "httpRange": {
-      "no": 1158
+      "no": 1160
     },
     "pureJsImageRegistration": {
       "afni": 2,
@@ -649,7 +649,7 @@
       "tga": 1,
       "tia-emi": 2,
       "tia-ser": 2,
-      "tiff": 16,
+      "tiff": 18,
       "tofwerk": 1,
       "velox-emd": 9,
       "ventana": 1,

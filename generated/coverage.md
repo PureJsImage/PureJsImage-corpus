@@ -1,6 +1,6 @@
 # Corpus coverage
 
-Total cases: 1158
+Total cases: 1160
 
 ## discipline
 
@@ -14,7 +14,7 @@ Total cases: 1158
 | earth | 14 |
 | geo | 117 |
 | medical | 21 |
-| microscopy | 189 |
+| microscopy | 191 |
 | planetary | 19 |
 | spectroscopy | 74 |
 | surfaces | 66 |
@@ -24,7 +24,7 @@ Total cases: 1158
 
 | Value | Cases |
 | --- | ---: |
-| regions | 688 |
+| regions | 690 |
 | structural | 470 |
 
 ## numericalEvidence
@@ -32,7 +32,7 @@ Total cases: 1158
 | Value | Cases |
 | --- | ---: |
 | published | 75 |
-| replay | 614 |
+| replay | 616 |
 
 ## numericalCasesByFamily
 
@@ -194,7 +194,7 @@ Total cases: 1158
 | terragen | 1 |
 | tia-emi | 2 |
 | tia-ser | 2 |
-| tiff | 3 |
+| tiff | 5 |
 | tofwerk | 2 |
 | trivista | 9 |
 | tvips | 2 |
@@ -394,7 +394,7 @@ Total cases: 1158
 | tga | 1 |
 | tia-emi | 2 |
 | tia-ser | 2 |
-| tiff | 18 |
+| tiff | 20 |
 | tofwerk | 2 |
 | trivista | 9 |
 | tvips | 2 |
@@ -417,7 +417,7 @@ Total cases: 1158
 | Value | Cases |
 | --- | ---: |
 | stac-offset-applied | 1 |
-| unspecified | 1157 |
+| unspecified | 1159 |
 
 ## layoutType
 
@@ -426,7 +426,7 @@ Total cases: 1158
 | archive | 2 |
 | companion-set | 97 |
 | directory-tree | 22 |
-| single-file | 1037 |
+| single-file | 1039 |
 
 ## classification
 
@@ -434,14 +434,14 @@ Total cases: 1158
 | --- | ---: |
 | invalid | 14 |
 | nonconformant | 2 |
-| valid | 1142 |
+| valid | 1144 |
 
 ## certification
 
 | Value | Cases |
 | --- | ---: |
 | generator-reviewed | 15 |
-| multi-oracle | 224 |
+| multi-oracle | 226 |
 | single-oracle | 896 |
 | upstream-conformance-vector | 23 |
 
@@ -450,7 +450,7 @@ Total cases: 1158
 | Value | Cases |
 | --- | ---: |
 | 1 | 132 |
-| 8 | 236 |
+| 8 | 238 |
 | 9 | 1 |
 | 10 | 1 |
 | 12 | 7 |
@@ -467,7 +467,7 @@ Total cases: 1158
 | float | 46 |
 | signed | 31 |
 | unknown | 13 |
-| unsigned | 303 |
+| unsigned | 305 |
 
 ## colorModel
 
@@ -478,7 +478,7 @@ Total cases: 1158
 | cmyk | 5 |
 | duotone | 1 |
 | gray | 58 |
-| indexed | 4 |
+| indexed | 6 |
 | lab | 1 |
 | multiband | 20 |
 | rgb | 193 |
@@ -504,7 +504,7 @@ Total cases: 1158
 | jpeg-xl | 26 |
 | jpeg2000 | 8 |
 | lzw | 2 |
-| none | 115 |
+| none | 117 |
 | piz | 6 |
 | pxr24 | 2 |
 | qoi | 8 |
@@ -518,20 +518,20 @@ Total cases: 1158
 | Value | Cases |
 | --- | ---: |
 | big | 33 |
-| little | 70 |
+| little | 72 |
 
 ## frameCount
 
 | Value | Cases |
 | --- | ---: |
 | multiple | 10 |
-| single | 273 |
+| single | 275 |
 
 ## dimensionalityAndAxes
 
 | Value | Cases |
 | --- | ---: |
-| xy | 515 |
+| xy | 517 |
 | xyz | 38 |
 
 ## tiling
@@ -548,21 +548,21 @@ Total cases: 1158
 
 | Value | Cases |
 | --- | ---: |
-| no | 1061 |
+| no | 1063 |
 | yes | 97 |
 
 ## directoryTrees
 
 | Value | Cases |
 | --- | ---: |
-| no | 1136 |
+| no | 1138 |
 | yes | 22 |
 
 ## httpRange
 
 | Value | Cases |
 | --- | ---: |
-| no | 1158 |
+| no | 1160 |
 
 ## pureJsImageRegistration
 
@@ -681,7 +681,7 @@ Total cases: 1158
 | tga | 1 |
 | tia-emi | 2 |
 | tia-ser | 2 |
-| tiff | 16 |
+| tiff | 18 |
 | tofwerk | 1 |
 | velox-emd | 9 |
 | ventana | 1 |
