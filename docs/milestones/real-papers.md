@@ -53,22 +53,11 @@ come from PureJsImage, so that a test of document and measurement tasks runs wit
 
 Git grew by 19,176,977 bytes: 13,085,861 for the PDF files and 6,091,116 for the measurement files.
 
-## What PureJsImage 0.34.0 does with the 20 new science cases
+## What PureJsImage 0.34.0 does with these files
 
-It passes 13 cases. These seven do not pass:
-
-| Case | Result |
-| --- | --- |
-| `scientific/opdx/eli-np-stylus-line` | The heights match. The profile has no coordinates, although the file holds a step of 0.33331 µm. |
-| `scientific/opdx/eli-np-vsi-damage` | The heights match. The pixel size is 0.1 percent too small, because the extent is divided by the number of samples. |
-| `scientific/x3p/mahr-ps10-profile` | Refused. Only surfaces are supported, not profiles. |
-| `scientific/bcrf/hecn-indent-triboscan` | Refused. The heights are in nm, and only µm is supported. |
-| `scientific/sdf/hecn-indent-gwyddion` | Not recognized. The header is `aBCR-0.0`. |
-| `scientific/nid/zno-phema-down-scan` | Refused. Only scans with the direction Up are supported. |
-| `scientific/ome-tiff/visiview-companion-sg1-s1` | Not recognized from its companion file. |
-
-`scientific/bcf/intercalation-film-tem-eds` passes, but only its picture and sum spectrum open. The
-library skips the map of spectra, because this file uses more than one chunk index.
+The published package passes 13 of the 20 new science cases. The sizes, rotations and pictures of all 68
+pages match the records. The results and the reason for each difference are in the
+[PureJsImage expectations](../../expectations/purejsimage/README.md#real-papers-and-measurements).
 
 ## Left out
 

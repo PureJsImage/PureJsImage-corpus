@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "library": {
+    "packageName": "purejsimage",
+    "version": "0.34.0",
+    "distSha256": "d8001acce5797905ecd7676bac7e0274359a1b97eb2ade439c6c37486311ff9e"
+  },
+  "runtime": {
+    "node": "v26.15.1",
+    "platform": "linux",
+    "arch": "x64"
+  },
+  "measured": "2027-01-01",
+  "documents": {
+    "about": "The public PDF functions against expectations/documents. The case runner has no PDF support and reports the 13 cases as unsupported.",
+    "documents": 13,
+    "pages": 68,
+    "same": [
+      "number of pages",
+      "displayed size",
+      "rotation",
+      "stored text yes or no",
+      "72 places of pictures"
+    ],
+    "different": [
+      {
+        "what": "Lines of text with a raised or lowered character. The character becomes a word of its own, such as LiNbO 3.",
+        "count": 7
+      },
+      {
+        "what": "Top and bottom of the title on page 1 of document/pdf/usgs-fs06699-crop. The box is 122 to 142 points, and the record has 116.97 to 144.51.",
+        "count": 1
+      }
+    ]
+  },
+  "measurements": [
+    {
+      "caseId": "geo/netcdf-classic/odemar-bathymetry",
+      "caseRevision": 1,
+      "verdict": "pass",
+      "operation": "metadata+region-read",
+      "implementation": "purejsimage/geo/netcdf@1.2.0"
+    },
+    {
+      "caseId": "scientific/bcf/intercalation-film-tem-eds",
+      "caseRevision": 1,
+      "verdict": "pass",
+      "operation": "metadata+region-read",
+      "implementation": "purejsimage/bcf@1.0.0",
+      "note": "The picture and the sum spectrum open. The map of spectra is skipped, because the file uses more than one chunk index."
+    },
+    {
+      "caseId": "scientific/bcrf/hecn-indent-triboscan",
+      "caseRevision": 1,
+      "verdict": "unsupported",
+      "operation": "open",
+      "code": "UNSUPPORTED_OPERATION",
+      "note": "Refused. The heights are in nm, and only µm is supported."
+    },
+    {
+      "caseId": "scientific/dm3/gold-hrtem-330kx-03",
+      "caseRevision": 1,
+      "verdict": "pass",
+      "operation": "metadata+region-read",
+      "implementation": "purejsimage/digital-micrograph@1.1.0"
+    },
+    {
+      "caseId": "scientific/fits/alma-titan-ch3cn-2016",
+      "caseRevision": 1,
+      "verdict": "pass",
+      "operation": "metadata+region-read",
+      "implementation": "purejsimage/fits@1.1.0"
+    },
+    {
+      "caseId": "scientific/gsf/gold-hrtem-crop",
+      "caseRevision": 1,
+      "verdict": "pass",
+      "operation": "metadata+region-read",
+      "implementation": "purejsimage/gsf@1.0.0"
+    },
+    {
+      "caseId": "scientific/gsf/mancini-snom-633nm",
+      "caseRevision": 1,
+      "verdict": "pass",
+      "operation": "metadata+region-read",
+      "implementation": "purejsimage/gsf@1.0.0"
+    },
+    {
+      "caseId": "scientific/gsf/mancini-snom-730nm-detail",
+      "caseRevision": 1,
+      "verdict": "pass",
+      "operation": "metadata+region-read",
+      "implementation": "purejsimage/gsf@1.0.0"
+    },
+    {
+      "caseId": "scientific/jpk/das-conductive-film-height",
+      "caseRevision": 1,
+      "verdict": "pass",
+      "operation": "metadata+region-read",
+      "implementation": "purejsimage/jpk@1.1.0"
+    },
+    {
+      "caseId": "scientific/lsm/acridine-orange-nih-lambda",
+      "caseRevision": 1,
+      "verdict": "pass",
+      "operation": "metadata+region-read",
+      "implementation": "purejsimage/lsm@1.0.0"
+    },
+    {
+      "caseId": "scientific/mla-xpoints/south-mountain-ab1c",
+      "caseRevision": 1,
+      "verdict": "pass",
+      "operation": "metadata+region-read",
+      "implementation": "purejsimage/mla-xpoints@1.0.0"
+    },
+    {
+      "caseId": "scientific/nid/zno-phema-down-scan",
+      "caseRevision": 1,
+      "verdict": "unsupported",
+      "operation": "open",
+      "code": "UNSUPPORTED_OPERATION",
+      "note": "Refused. Only scans with the direction Up are supported."
+    },
+    {
+      "caseId": "scientific/ome-tiff/visiview-companion-sg1-s1",
+      "caseRevision": 1,
+      "verdict": "unsupported",
+      "operation": "open",
+      "code": "UNSUPPORTED_FORMAT",
+      "note": "Not recognized from its companion file."
+    },
+    {
+      "caseId": "scientific/opdx/eli-np-stylus-line",
+      "caseRevision": 1,
+      "verdict": "fail",
+      "operation": "metadata+region-read",
+      "implementation": "purejsimage/opdx@1.0.0",
+      "discrepancies": 20,
+      "note": "The heights match. The profile has no coordinates, although the file holds a step of 0.33331 µm."
+    },
+    {
+      "caseId": "scientific/opdx/eli-np-vsi-damage",
+      "caseRevision": 1,
+      "verdict": "fail",
+      "operation": "metadata+region-read",
+      "implementation": "purejsimage/opdx@1.0.0",
+      "discrepancies": 8,
+      "note": "The heights match. The pixel size is 0.1 percent too small, because the extent is divided by the number of samples."
+    },
+    {
+      "caseId": "scientific/plux/sensofar-csi-1",
+      "caseRevision": 1,
+      "verdict": "pass",
+      "operation": "metadata+region-read",
+      "implementation": "purejsimage/plux@1.0.0"
+    },
+    {
+      "caseId": "scientific/sdf/hecn-indent-gwyddion",
+      "caseRevision": 1,
+      "verdict": "unsupported",
+      "operation": "open",
+      "code": "UNSUPPORTED_FORMAT",
+      "note": "Not recognized. The header is aBCR-0.0."
+    },
+    {
+      "caseId": "scientific/tiff/tubulin-zstack",
+      "caseRevision": 1,
+      "verdict": "pass",
+      "operation": "metadata+region-read",
+      "implementation": "purejsimage/tiff@1.3.0"
+    },
+    {
+      "caseId": "scientific/tofwerk/figaero-peg-1",
+      "caseRevision": 1,
+      "verdict": "pass",
+      "operation": "metadata+region-read",
+      "implementation": "purejsimage/hdf5@1.2.0"
+    },
+    {
+      "caseId": "scientific/x3p/mahr-ps10-profile",
+      "caseRevision": 1,
+      "verdict": "unsupported",
+      "operation": "open",
+      "code": "UNSUPPORTED_OPERATION",
+      "note": "Refused. Only surfaces are supported, not profiles."
+    }
+  ]
+}
