@@ -6,6 +6,7 @@ from importlib.metadata import version
 
 import numpy as np
 
+from microanalysis import region
 from selection import samples
 
 
@@ -90,6 +91,15 @@ def mi(path):
         for a in r["axes"]:
             a.update(coordinateType="index")
         regions.append(r)
+    if path.name == "image_7.mi":
+        # One raised disk of the grid and the floor to its left and right, without leveling.
+        axes = [dict(id=k, length=256, coordinateType="index") for k in "xy"]
+        disk, left, right = [region("height", axes, ["x", "y"], x, 156, data[::-1][156:173, x:x+w])
+                             for x, w in [(174, 17), (148, 5), (212, 5)]]
+        step = np.mean(disk["values"]) - (np.mean(left["values"]) + np.mean(right["values"])) / 2
+        if abs(step - 0.14893973153374552) > 1e-12:
+            raise ValueError(f"Unexpected step height {step} um")
+        regions += [disk, left, right]
     return regions
 
 
