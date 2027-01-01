@@ -1,0 +1,21 @@
+docs/documents.md
+  s_8ccd3553d86d61::t_e128369a6d1d9b 81-86
+docs/milestones/real-papers.md
+  s_8ccd3553d86d61::t_462267da3e31c3 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "20f6883a99dcd1bfaf1f1f4c3dc23dafff15c197",
+  "prompts": {},
+  "sessions": {
+    "s_8ccd3553d86d61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "957b7cf0-828a-4515-8e05-f72b90f2f850",
+        "model": "unknown"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
