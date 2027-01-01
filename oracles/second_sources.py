@@ -190,6 +190,30 @@ def tubulin(path):
     return ["tifffile", "pillow"], [r for z in (0, 7, 13) for r in windows("series-0", stack[z], axes, z=z)]
 
 
+def petal(path):
+    from PIL import Image
+    import tifffile
+    with tifffile.TiffFile(path) as tiff:
+        page = tiff.pages[0]
+        image, tags, palette = page.asarray(), page.tags, page.colormap
+    # The palette is the plain gray ramp, so an index is also the gray value.
+    np.testing.assert_array_equal(palette, np.tile(np.arange(256) * 257, (3, 1)))
+    # 271 dots per inch is a size on paper. No tag gives the size of a pixel on the petal.
+    if [tags[t].value for t in ("XResolution", "YResolution", "ResolutionUnit")] != [(2710000, 10000)] * 2 + [2]:
+        raise ValueError("Unexpected print resolution")
+    with Image.open(path) as picture:
+        np.testing.assert_array_equal(np.asarray(picture), image)
+    expect(image, (1024, 1280), "uint8", 0, 255)
+    # The instrument wrote a black strip below row 960, with a white bar for 10 um in columns 850 to 956.
+    bar = np.zeros((15, 115), np.uint8)
+    bar[:, 4:111] = 255
+    if image[960:969, :961].any():
+        raise ValueError("Unexpected strip")
+    np.testing.assert_array_equal(image[969:984, 846:961], bar)
+    axes = [dict(id=name, length=n, coordinateType="index") for name, n in (("x", 1280), ("y", 1024))]
+    return ["tifffile", "pillow"], windows("series-0", image, axes, [(510, 380, 5, 3), (846, 976, 115, 1)])
+
+
 def header_text(text):
     pairs = (line.split("=", 1) for line in text.splitlines() if "=" in line and not line.startswith("#"))
     return {key.strip(): value.strip() for key, value in pairs}
@@ -413,7 +437,8 @@ def ridge(path):
 METHODS = {
     "gsf": {"snom-633nm.gsf": snom, "snom-730nm.gsf": snom, "gold-hrtem-crop.gsf": gold_crop},
     "opdx": {"stylus-line.opdx": stylus, "vsi-damage.opdx": damage},
-    "dm3": gold, "jpk": jpk, "lsm": lambda_stack, "tiff": tubulin, "bcrf": triboscan, "sdf": gwyddion_sdf,
+    "dm3": gold, "jpk": jpk, "lsm": lambda_stack,
+    "tiff": {"tubulin.tif": tubulin, "j_petal_3.tif": petal, "j_petal_13.tif": petal}, "bcrf": triboscan, "sdf": gwyddion_sdf,
     "plux": sensofar, "nid": nanosurf, "x3p": profile, "fits": titan, "mla-xpoints": granite,
     "ome-tiff": companion, "bcf": film, "tofwerk": aerosol, "netcdf-classic": ridge,
 }

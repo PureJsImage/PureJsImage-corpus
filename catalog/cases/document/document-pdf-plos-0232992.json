@@ -104,10 +104,20 @@
     "selectionReason": "Panel letters, arrows and scale bars exist only as pixels inside two large JPEG figures.",
     "priority": "high"
   },
+  "relationships": [
+    {
+      "type": "same-work",
+      "caseId": "scientific/tiff/lavender-petal-13"
+    },
+    {
+      "type": "same-work",
+      "caseId": "scientific/tiff/lavender-petal-3"
+    }
+  ],
   "notes": [
     "Edition: Version of record, PLoS ONE 15(5): e0232992, 2020-05-11. Crossref lists no later correction.",
     "Producer reported by pdfinfo: PDFlib+PDI 9.0.6 (C++/Win64).",
     "The captions name the panels by letter. The PDF has no separate object for a panel.",
-    "The license review covers this PDF. It does not cover the original TIFF files at Figshare."
+    "Two original TIFF files from the authors are also here: scientific/tiff/lavender-petal-13 is panel B of Figure 2, and scientific/tiff/lavender-petal-3 is panel C. Their license is CC BY 4.0. The other files of the authors at Figshare were not reviewed."
   ]
 }
