@@ -1,0 +1,33 @@
+docs/document-questions.md
+  s_8ccd3553d86d61::t_680fee9a9192b5 21,29-31,37-59,68-70,96-99
+expectations/documents/tasks.json
+  s_8ccd3553d86d61::t_d72d32742a6b0a 145-147,399,434,475-476,491,600,1321,1442-1443,1453,1455,1463,1465,1493,1500,1512,1520,1550-1551,1558,1570,1578,1580,1615,1620,1626-1627,1638-1641,1685-1686,1695,1697,1725
+schemas/document-tasks.schema.json
+  s_8ccd3553d86d61::t_3ef0872e44759d 157-162
+schemas/document.schema.json
+  s_8ccd3553d86d61::t_a836c07d87e658 97,147
+src/catalog/document-tasks.ts
+  s_8ccd3553d86d61::t_0d684f21be8386 4,6,12-20,32,79-139,141-146,149-152,155-156,163-164,170-172,180-186
+src/purejsimage/documents.ts
+  s_8ccd3553d86d61::t_c72b52995d4c3f 61,84-124
+test/document-tasks.test.ts
+  s_8ccd3553d86d61::t_bb3b11485c1eaf 9,11-15,17-35,39-40,77-81,83-84,87-122,124-125,127-165
+test/documents.test.ts
+  s_8ccd3553d86d61::t_887d6cbfbf7e0c 4-8,34-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "db19e4e9797c43a81929d3b48bddcbb79c98d1e2",
+  "prompts": {},
+  "sessions": {
+    "s_8ccd3553d86d61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "957b7cf0-828a-4515-8e05-f72b90f2f850",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
