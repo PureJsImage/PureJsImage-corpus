@@ -1,0 +1,27 @@
+CHANGELOG.md
+  s_8ccd3553d86d61::t_3195ffedfdf5fd 7
+README.template.md
+  s_8ccd3553d86d61::t_fef41894cf03d5 107
+docs/ORACLES.md
+  s_8ccd3553d86d61::t_bc1b8f70c1b0ef 1185,1274-1275,1285,1310-1312
+docs/documents.md
+  s_8ccd3553d86d61::t_bacb081c4ccaee 111-133,136,176
+docs/milestones/real-papers.md
+  s_8ccd3553d86d61::t_8cc12ca9394c9f 13,15,17-19,41,43,45-46,49,51,56-58,62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "260dad5e1d0d5c5f66974422a5ba5b6c6189383d",
+  "prompts": {},
+  "sessions": {
+    "s_8ccd3553d86d61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "957b7cf0-828a-4515-8e05-f72b90f2f850",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
