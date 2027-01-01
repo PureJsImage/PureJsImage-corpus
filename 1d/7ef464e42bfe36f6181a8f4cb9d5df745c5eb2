@@ -1,0 +1,33 @@
+ASSET-LICENSING.md
+  s_8ccd3553d86d61::t_d37f2798595f1a 36-45
+CHANGELOG.md
+  s_8ccd3553d86d61::t_b9d6d9c481dbc0 5-11
+README.template.md
+  s_8ccd3553d86d61::t_e8bdd55d5ad970 106-107
+docs/ADDING_CASES.md
+  s_8ccd3553d86d61::t_666d83cf06a099 41-42
+docs/ORACLES.md
+  s_8ccd3553d86d61::t_94796f779bb0d1 1272-1314
+docs/documents.md
+  s_8ccd3553d86d61::t_83e41e48991f0c 1-118
+docs/milestones/real-papers.md
+  s_8ccd3553d86d61::t_49af5c290aa81d 1-114
+docs/reader-originals.md
+  s_8ccd3553d86d61::t_33c84243833f9f 21,34-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1d7ef464e42bfe36f6181a8f4cb9d5df745c5eb2",
+  "prompts": {},
+  "sessions": {
+    "s_8ccd3553d86d61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "957b7cf0-828a-4515-8e05-f72b90f2f850",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
