@@ -133,8 +133,9 @@ contrast, and added a letter and a new scale bar. Some things do not match:
 
 ## Questions with answers
 
-[`tasks.json`](../expectations/documents/tasks.json) has 30 questions about these papers and about six
+[`tasks.json`](../expectations/documents/tasks.json) has questions about these papers and about some
 measurement files. Each one has an independently checked answer, its place and a wrong answer that is easy to pick.
+Questions marked `needsDownload` use files that are not in Git.
 See [Document questions](document-questions.md).
 
 ## Licenses and credit
@@ -143,11 +144,13 @@ The MIT license of this repository does not cover the PDF files. The papers are 
 reports are in the public domain in the United States, and the credit line of each case names the
 Geological Survey. Copy the `attribution` of the case when you show a page or a part of it, and say what you changed.
 
-Read the `notes` of the case before you make a preview picture. Three rules come from them:
+Read the `notes` of the case before you make a preview picture. Four rules come from them:
 
 - Do not use the banner on page 1 of `usgs-fs06699-crop`. It holds the USGS logo.
 - Show page 1 of `joss-11170` only as a whole, scaled page. Its ROR logos may not be edited.
 - Name both papers beside a cut of Figure 1 in `copernicus-jsss-10-171-2021`.
+- Follow CC BY-SA 4.0 for a cut of Figure 1 in `joss-09267`, and name both data records. See
+  [Asset licensing](../ASSET-LICENSING.md#papers-and-measurement-files).
 
 A contact line that a publisher or agency printed in its own publication may stay, whatever the mail
 provider. Private addresses, account names of people whom the record does not name, and patient data

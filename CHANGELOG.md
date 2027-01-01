@@ -4,6 +4,9 @@
 
 - Add [13 published papers and federal reports](docs/documents.md) as PDF files in Git, with reference
   boxes for pages, pictures and lines of text. The offline collection is `real-papers`.
+- Mark the [document questions](docs/document-questions.md#questions-that-need-a-download) that need a
+  download, and state the [ShareAlike limit](ASSET-LICENSING.md#papers-and-measurement-files) of the
+  figure data in `document/pdf/joss-09267`.
 - Add 22 measurement files from open research records. Nine are in Git, in the offline collection
   [`real-measurements`](docs/ORACLES.md#files-from-open-research-records).
 - Separate published documents from conformance files among the PDF cases. Correct their credit lines

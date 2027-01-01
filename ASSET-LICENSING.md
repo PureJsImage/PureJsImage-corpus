@@ -37,6 +37,12 @@ The [M16 mosaic](catalog/sources/stsci-heritage-m16.json) is CC BY 4.0 under the
 
 - The 13 files of [`real-papers`](docs/documents.md#licenses-and-credit) are in Git. Seven papers are
   CC BY 4.0. Six reports are works of the United States government in the public domain.
+- Figure 1 of [`joss-09267`](catalog/cases/document/document-pdf-joss-09267.json) has a ShareAlike limit.
+  The paper is CC BY 4.0. Its image data comes from a [cutout](https://zenodo.org/records/17803978)
+  under CC BY 4.0 of a [larger record](https://zenodo.org/records/15061566) under
+  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The larger record names more authors,
+  and nothing shows that they agreed to CC BY 4.0. Follow CC BY-SA 4.0 when you reuse the figure or a
+  cut of it, and name both records. The PDF in Git is the unchanged file of the publisher.
 - The files of [`real-measurements`](catalog/collections/real-measurements.json) are CC BY 4.0, except the gold
   crop and its label, which are CC0. The [ALMA cube](catalog/cases/scientific/scientific-fits-alma-titan-ch3cn-2016.json)
   needs the full ALMA sentence in its credit line.

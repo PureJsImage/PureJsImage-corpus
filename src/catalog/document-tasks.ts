@@ -42,6 +42,8 @@ export interface DocumentTask {
   id: string;
   kind: string;
   cases: string[];
+  /** Present when a file of the cases is not in Git. */
+  needsDownload?: true;
   question: string;
   answer: Answer;
   where: Place[];
@@ -129,8 +131,8 @@ function sampleProblem(
 }
 
 /**
- * List what the schema cannot check: cases, files, page sizes, boxes, pictures, printed numbers,
- * short quotes and the two checks.
+ * List what the schema cannot check: cases, files, downloads, page sizes, boxes, pictures, printed
+ * numbers, short quotes and the two checks.
  */
 export function documentTaskProblems(
   tasks: DocumentTasks,
@@ -154,6 +156,12 @@ export function documentTaskProblems(
     ids.add(task.id);
     for (const id of task.cases)
       if (!cases.some((entry) => entry.id === id)) report(`${id} is not in the catalog`);
+    const outside = cases.some(
+      ({ id, assets }) =>
+        task.cases.includes(id) && assets.some(({ storage }) => storage === 'external'),
+    );
+    if (outside && !task.needsDownload) report('a file is not in Git, so it needs needsDownload');
+    if (!outside && task.needsDownload) report('all files are in Git, so remove needsDownload');
     for (const place of task.where) {
       const [left, top, right, bottom] = place.box;
       if (!task.cases.includes(place.case)) report(`${place.case} is not one of its cases`);
