@@ -163,6 +163,24 @@
       "note": "Not recognized. The header is aBCR-0.0."
     },
     {
+      "caseId": "scientific/tiff/lavender-petal-13",
+      "caseRevision": 1,
+      "verdict": "fail",
+      "operation": "metadata+region-read",
+      "implementation": "purejsimage/tiff@1.3.0",
+      "discrepancies": 10,
+      "note": "The samples match. Both axes are in µm with a step of 93.727, which is the print resolution of 271 dots per inch. The file has no pixel size."
+    },
+    {
+      "caseId": "scientific/tiff/lavender-petal-3",
+      "caseRevision": 1,
+      "verdict": "fail",
+      "operation": "metadata+region-read",
+      "implementation": "purejsimage/tiff@1.3.0",
+      "discrepancies": 10,
+      "note": "The samples match. Both axes are in µm with a step of 93.727, which is the print resolution of 271 dots per inch. The file has no pixel size."
+    },
+    {
       "caseId": "scientific/tiff/tubulin-zstack",
       "caseRevision": 1,
       "verdict": "pass",

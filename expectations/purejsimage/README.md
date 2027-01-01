@@ -34,9 +34,9 @@ its sign. It is an observation and not an accepted baseline.
 
 ## Real papers and measurements
 
-The [0.34.0 run](0.34.0-real-papers.json) uses the package from npm with the 20 new science cases and the
+The [0.34.0 run](0.34.0-real-papers.json) uses the package from npm with the 22 new science cases and the
 13 PDF files of `real-papers`. It is an observation and not an accepted baseline. No reference value was
-changed because of it. 13 science cases pass. These seven do not:
+changed because of it. 13 science cases pass. These nine do not:
 
 | Case | Result |
 | --- | --- |
@@ -47,6 +47,7 @@ changed because of it. 13 science cases pass. These seven do not:
 | `scientific/sdf/hecn-indent-gwyddion` | Not recognized. The header is `aBCR-0.0`. |
 | `scientific/nid/zno-phema-down-scan` | Refused. Only scans with the direction Up are supported. |
 | `scientific/ome-tiff/visiview-companion-sg1-s1` | Not recognized from its companion file. |
+| `scientific/tiff/lavender-petal-3`, `scientific/tiff/lavender-petal-13` | The samples match. The axes get a pixel size of 93.7 µm, which comes from the 271 dots per inch for printing. The bar in the picture says about 0.093 µm. |
 
 `scientific/bcf/intercalation-film-tem-eds` passes, but only its picture and sum spectrum open. The library
 skips the map of spectra, because this file uses more than one chunk index.
