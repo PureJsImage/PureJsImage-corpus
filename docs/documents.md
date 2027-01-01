@@ -60,13 +60,21 @@ left. It is missing when nothing is clipped.
 
 ### How the values were made
 
-MuPDF gives the values and Poppler reads the same file. The record keeps the largest difference, the
-tolerance and every disagreement. Over all 13 files the largest difference is 0.009 points, except
-for one line. MuPDF and Poppler give another top edge and height to the title on page 1 of
-`usgs-fs06699-crop`, so the tolerance for the top and bottom of a line is 4 points.
+MuPDF gives the values and Poppler reads the same file. The record keeps the largest difference within
+the tolerance, the tolerance, and every disagreement. Over all 13 files:
+
+- Page boxes, picture boxes and the two ends of a line agree within 0.009 points.
+- The top and bottom of a line differ by up to 3.632 points, in `usgs-ofr69137-rotated`. Both programs
+  take the height of a line from different font values, so the tolerance here is 4 points.
+- One title is over that tolerance. On page 1 of `usgs-fs06699-crop` its top edge differs by 7.04
+  points. The record lists this as a disagreement and keeps the box from MuPDF.
 
 `visible` comes from MuPDF alone. When it is `null`, a drawing made by Poppler has to agree that nothing
 is there. All boxes were also drawn on their pages and looked at.
+
+`npm run check` does not open the PDF files. It checks their hashes, and that the records, the cases and
+the questions fit together. Only `oracles/documents.py` opens the files and measures them again. On
+Debian and Ubuntu, install the package `python3-venv` first.
 
 ```sh
 python3 -m venv .cache/documents
@@ -78,9 +86,31 @@ python3 -m venv .cache/documents
 The third command measures all files again and compares the result with the records. It needs Poppler 26.01.0.
 The last one draws the boxes on pictures of the pages.
 
+### Compare a box from your reader
+
+Save this as `compare.ts` in the root of this repository and run `node --import tsx compare.ts`:
+
+```ts
+import { fromRoot } from './src/catalog/paths.js';
+import { loadDocuments } from './src/purejsimage/documents.js';
+
+// What your reader found for Figure 1 on page 3.
+const measured = [43.2, 217.1, 576, 642.4];
+
+const documents = await loadDocuments(fromRoot());
+const record = documents.find(({ caseId }) => caseId === 'document/pdf/plos-0232992');
+const figure = record?.pictures.find(({ width, height }) => width === 2220 && height === 1772);
+const box = figure?.placements[0]?.box;
+if (!record || !box) throw new Error('No such picture');
+const apart = Math.max(...box.map((side, i) => Math.abs(side - (measured[i] ?? 0))));
+console.log(apart <= record.tolerance.picture ? 'same place' : `${apart.toFixed(2)} points apart`);
+```
+
+It prints `same place`.
+
 ## Questions with answers
 
-[`tasks.json`](../expectations/documents/tasks.json) has 29 questions about these papers and about five
+[`tasks.json`](../expectations/documents/tasks.json) has 29 questions about these papers and about four
 measurement files. Each one has an independently checked answer, its place and a wrong answer that is easy to pick.
 See [Document questions](document-questions.md).
 

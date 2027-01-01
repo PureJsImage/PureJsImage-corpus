@@ -25446,7 +25446,8 @@
       "notes": [
         "Edition: USGS Fact Sheet 066-99, March 1999.",
         "Producer reported by pdfinfo: Acrobat Distiller 3.01 for Power Macintosh.",
-        "The banner on page 1 holds the USGS logo, which USGS restricts to official publications. For a preview do not use the banner of page 1."
+        "The banner on page 1 holds the USGS logo, which USGS restricts to official publications. For a preview do not use the banner of page 1.",
+        "The lower 428 of the 732 rows of the banner picture are white. Its box ends at y 220.35, but the colored part ends at y 104.2, so the box covers the title and the first lines of text."
       ]
     },
     {

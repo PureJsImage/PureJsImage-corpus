@@ -72,44 +72,22 @@ library skips the map of spectra, because this file uses more than one chunk ind
 
 ## Left out
 
-Papers and reports:
+These candidates may come up again. Each row has one reason.
 
-| Candidate | Reason |
+| Reason | Papers and reports |
 | --- | --- |
-| JOSS 08144 | No source is given for the thin section pictures and for the logo of the program. |
-| JOSS 08754 | Accepted by the review, not selected. Five of the chosen papers already have soft masks. |
-| JOSS 06416 | 8.2 MB. One figure uses pictures from two older journal papers. |
-| JOSS 04644 | No pictures. JOSS 09534 already covers that. |
-| JOSS 07953 | 4.4 MB. The license of one thin section is unknown. |
-| JOSS 04024 | A part of Figure 1 comes from a person who is not an author. |
-| JOSS 03091 | No measurement in it. It adds little. |
-| JOSS 10279 | JOSS 11170 covers vector figures in fewer bytes. |
-| JOSS 07710 | Numbers and models come from a handbook whose terms were not checked. |
-| USGS Mineral Commodity Summaries 2024, silver, original edition (replaced) | Accepted by the review. The germanium pair does the same job. |
-| USGS Mineral Commodity Summaries 2024, silver, corrected edition | Accepted by the review. Not needed without the original. |
-| USGS Open-File Reports 81-1143, 81-1145, 81-1146 and 81-1147 | Their maps are adapted from others. |
-| USGS Fact Sheet 146-99 | Not all authors worked for the federal government. |
-| Beilstein J. Nanotechnol. 11, 32 | Covers less than 11, 57 of the same journal. |
-| Eur. J. Mineral. 38, 575 | 2.7 MB. The source of the crystal drawings needs a check. |
-| IUCrData and Acta Cryst. E | Not reviewed. No file was fetched. |
+| A part comes from another owner, or its source is not clear | JOSS 04024, 06416, 07710, 07953 and 08144. USGS Open-File Reports 81-1143, 81-1145, 81-1146 and 81-1147. Eur. J. Mineral. 38, 575. |
+| Not all authors worked for the federal government | USGS Fact Sheet 146-99 |
+| Another file here does the same job | JOSS 08754 and 10279. Beilstein J. Nanotechnol. 11, 32. Both editions of the USGS silver sheet of 2024. |
+| Not reviewed, no file was fetched | IUCrData and Acta Cryst. E |
 
-Measurement files:
-
-| Candidate | Reason |
+| Reason | Measurement files |
 | --- | --- |
-| Raman map of an otolith, Renishaw WDF | Holds instrument scripts of another owner, and a folder path with the name of a person outside the record. |
-| Two petal micrographs, Figshare 7477886 | Two sources disagree about the license. A person has to read the page once. |
-| JPK force curve | No format family for it in the catalog, and its rights were not reviewed. |
-| Data of a cobalt oxide paper, Fordatis 118 | CC BY-NC-ND 4.0 does not fit, and it has tables instead of pictures. |
-| README and toolbox beside the X3P profile | Not part of the measurement. |
-| XML file beside the depth grid | It has postal addresses. |
-| Weather radar volume of Brisbane, ODIM HDF5 | The record says CC BY 4.0, but the file names the Bureau of Meteorology as owner. |
-| V-groove scan with the name `.nid` | The file is a PNG picture. |
-| Elevation map of Buenos Aires, PCRaster | The name points to the Copernicus elevation model, which has its own license. |
-| Cobalt oxide particles in TEM | No pixel size for each picture, and rescaled values. The gold set does this better. |
-| Titanium dioxide particles | The license forbids commercial use and changes. |
-| Seven AFM scans of bacteriorhodopsin | The lattice is hardly visible. |
-| Labeled nuclei, Zenodo 7949940 | Spare. Two thirds of the field is empty, and the catalog already has labeled nuclei. |
-| Indentation mark with a mask, Zenodo 7639190 | Spare. No pixel size in the file. |
-| Electron diffraction of Al-Co-Cu, Zenodo 13370975 | Spare. The scale is only printed in the picture. |
-| Micrographs with masks, NIST mds2-3838 | Simulated, not measured. |
+| A person has to read the license page once | Two petal micrographs, Figshare 7477886 |
+| The license does not fit, or the owner is not clear | Cobalt oxide paper, Fordatis 118. Titanium dioxide particles. Weather radar of Brisbane, ODIM HDF5. Elevation map of Buenos Aires, PCRaster. |
+| The file has scripts of another owner and the name of a person outside the record | Raman map of an otolith, Renishaw WDF |
+| No usable pixel size in the file | Cobalt oxide particles in TEM. Indentation mark, Zenodo 7639190. Electron diffraction of Al-Co-Cu, Zenodo 13370975. |
+| No format family in the catalog, rights not reviewed | JPK force curve |
+| The lattice is hardly visible | Seven AFM scans of bacteriorhodopsin |
+| The catalog already has labeled nuclei | Labeled nuclei, Zenodo 7949940 |
+| Simulated, not measured | Micrographs with masks, NIST mds2-3838 |
