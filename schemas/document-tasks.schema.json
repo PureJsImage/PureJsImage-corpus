@@ -90,7 +90,8 @@
             "calibrated-height",
             "uncalibrated-axis",
             "stack-position",
-            "spectrum-position"
+            "spectrum-position",
+            "original-of-figure"
           ]
         },
         "cases": {

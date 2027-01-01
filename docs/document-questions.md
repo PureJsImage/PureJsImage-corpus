@@ -56,6 +56,7 @@ The kinds are:
 | `calibrated-length`, `calibrated-height` | The result needs the calibration in the file. |
 | `uncalibrated-axis` | The file has no scale for this axis, so the answer stays in pixels. |
 | `stack-position`, `spectrum-position` | The position comes from a plane or channel number and a step. |
+| `original-of-figure` | One of two similar files is the original of a panel. |
 
 ## Places
 

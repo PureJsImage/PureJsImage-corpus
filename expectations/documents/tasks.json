@@ -1728,6 +1728,69 @@
       "notes": [
         "The frequency is for the centre of the channel in the frame of the telescope. Half a channel is the tolerance."
       ]
+    },
+    {
+      "id": "lavender-panel-original",
+      "kind": "original-of-figure",
+      "cases": [
+        "scientific/tiff/lavender-petal-3",
+        "scientific/tiff/lavender-petal-13",
+        "document/pdf/plos-0232992"
+      ],
+      "question": "Panel C of Figure 2 in the paper was made from one of the two TIFF files j_petal_3.tif and j_petal_13.tif. Which one?",
+      "answer": {
+        "type": "text",
+        "text": "j_petal_3.tif, the case scientific/tiff/lavender-petal-3."
+      },
+      "where": [
+        {
+          "type": "samples",
+          "case": "scientific/tiff/lavender-petal-3",
+          "file": "j_petal_3.tif",
+          "dataset": "series-0",
+          "rows": "top",
+          "box": [278, 3, 973, 957],
+          "tolerance": 3
+        },
+        {
+          "type": "page",
+          "case": "document/pdf/plos-0232992",
+          "page": 4,
+          "box": [446.2, 285.5, 571.7, 458.0],
+          "tolerance": 1
+        }
+      ],
+      "evidence": {
+        "type": "picture",
+        "text": "The panel and the file show the same long cone-shaped cells. The strip at the bottom of the file says WD=7.8mm, and the caption gives 7.8 mm for panel C. Page 7 refers to the files j_petal_1 to 4 for this panel."
+      },
+      "alsoAccept": ["The one with a working distance of 7.8 mm"],
+      "notTheAnswer": [
+        {
+          "value": "j_petal_13.tif",
+          "why": "This is panel B. It has the same size, the same magnification of 1,000 and the same bar for 10 µm, but its strip says WD=6.9mm."
+        }
+      ],
+      "checkedBy": [
+        {
+          "tool": "SciPy",
+          "version": "1.18.1",
+          "did": "searched panel C in both files over all positions and scales, correlation 0.98 in j_petal_3.tif and 0.25 in j_petal_13.tif"
+        },
+        {
+          "tool": "Poppler pdftotext",
+          "version": "26.01.0",
+          "did": "the caption with the working distance and the pressure of each panel, and the file names that page 7 gives for both panels"
+        },
+        {
+          "tool": "read by eye",
+          "did": "the strips of both files, and the panel beside the same part of the original"
+        }
+      ],
+      "notes": [
+        "Two files leave an even chance for a guess. Ask for the reason too.",
+        "The paper made the panel smaller, changed its contrast, cut off the strip and drew its own bar. The record of the document has the numbers in the field panels."
+      ]
     }
   ]
 }

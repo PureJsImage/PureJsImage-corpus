@@ -45,7 +45,12 @@ describe('document questions', () => {
   it('keeps document questions and scientific questions in separate blocks', () => {
     const cases = (questions: DocumentTask[]) => questions.flatMap((task) => task.cases);
     expect(cases(tasks.documentQuestions).filter((id) => !id.startsWith('document/'))).toEqual([]);
-    expect(cases(scientific).filter((id) => !id.startsWith('scientific/'))).toEqual([]);
+    // A scientific question can also name the document that shows its file.
+    const documentOnly = scientific.filter(
+      (task) => !task.cases.some((id) => id.startsWith('scientific/')),
+    );
+    expect(documentOnly).toEqual([]);
+    expect(cases(scientific).filter((id) => !/^(?:scientific|document)\//.test(id))).toEqual([]);
     expect(Object.keys(tasks.pages).sort()).toEqual(
       [...new Set(cases(tasks.documentQuestions))].sort(),
     );
@@ -156,6 +161,12 @@ describe('document questions', () => {
     expect(changed({ dataset: 'stack' })).toEqual([
       `${id}: scientific/tiff/tubulin-zstack has no dataset stack`,
     ]);
+    const original = 'lavender-panel-original';
+    expect(
+      problemsAfter(original, (task) => {
+        task.cases = task.cases.filter((name) => name !== 'scientific/tiff/lavender-petal-3');
+      }),
+    ).toEqual([`${original}: scientific/tiff/lavender-petal-3 is not one of its cases`]);
     expect(changed({ plane: 26 })).toEqual([`${id}: series-0 has no plane 26`]);
     expect(changed({ box: [0, 0, 256, 257] })).toEqual([
       `${id}: a box leaves the samples of series-0`,
