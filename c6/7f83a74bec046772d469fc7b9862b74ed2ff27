@@ -1,0 +1,63 @@
+.github/workflows/ci.yml
+  s_8ccd3553d86d61::t_fd6d85d558f50c 34
+catalog/cases/scientific/scientific-dm3-gold-hrtem-330kx-03.json
+  s_8ccd3553d86d61::t_98b687bd41e3d5 1-287
+catalog/cases/scientific/scientific-fits-alma-titan-ch3cn-2016.json
+  s_8ccd3553d86d61::t_87e21c20f3cad3 1-450
+catalog/cases/scientific/scientific-gsf-gold-hrtem-crop.json
+  s_8ccd3553d86d61::t_9cc5f31dcdac71 1-282
+catalog/cases/scientific/scientific-gsf-mancini-snom-633nm.json
+  s_8ccd3553d86d61::t_0859fd1156209c 1-218
+catalog/cases/scientific/scientific-gsf-mancini-snom-730nm-detail.json
+  s_8ccd3553d86d61::t_469f585280bf55 1-213
+catalog/cases/scientific/scientific-jpk-das-conductive-film-height.json
+  s_8ccd3553d86d61::t_490d4400150510 1-313
+catalog/cases/scientific/scientific-opdx-eli-np-stylus-line.json
+  s_8ccd3553d86d61::t_3bb56c6372626d 1-252
+catalog/cases/scientific/scientific-x3p-mahr-ps10-profile.json
+  s_8ccd3553d86d61::t_f1df50f2a4955c 1-223
+catalog/collections/real-measurements.json
+  s_8ccd3553d86d61::t_c64daf275677b6 1-20
+catalog/sources/das-conductance-17350453.json
+  s_8ccd3553d86d61::t_d263ebfadbec65 1-23
+catalog/sources/eli-np-debris-14094980.json
+  s_8ccd3553d86d61::t_28a337b322cc5e 1-23
+catalog/sources/mancini-hyperbolic-13993339.json
+  s_8ccd3553d86d61::t_f3b0850d58dab3 1-23
+catalog/sources/sytwu-hrtem-8201849.json
+  s_8ccd3553d86d61::t_8d994c1d6594b9 1-22
+catalog/sources/zenodo-22109006.json
+  s_8ccd3553d86d61::t_ff6dd22ad72f05 1-24
+catalog/sources/zenodo-3965930.json
+  s_8ccd3553d86d61::t_02107fd8348e2f 1-21
+docs/ORACLES.md
+  s_8ccd3553d86d61::t_89df845e8696cc 1180,1185
+oracles/gold_crop.py
+  s_8ccd3553d86d61::t_b631e9c939ca91 1-35
+oracles/regions.py
+  s_8ccd3553d86d61::t_0cbe2daf6fc55d 570-571,712
+oracles/second_sources.py
+  s_8ccd3553d86d61::t_8291422681094e 1-430
+package.json
+  s_8ccd3553d86d61::t_628e5a18efd542 24
+recipes/independent/scientific-gsf-gold-hrtem-crop.json
+  s_8ccd3553d86d61::t_173cfea024c5a9 1-21
+test/spectral-measurements.test.ts
+  s_8ccd3553d86d61::t_cedd6ba85f537c 9,19-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c67f83a74bec046772d469fc7b9862b74ed2ff27",
+  "prompts": {},
+  "sessions": {
+    "s_8ccd3553d86d61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "957b7cf0-828a-4515-8e05-f72b90f2f850",
+        "model": "unknown"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
